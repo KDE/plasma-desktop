@@ -16,7 +16,6 @@ import org.kde.plasma.plasmoid
 KCMUtils.SimpleKCM {
     id: root
 
-    readonly property bool plasmaPaAvailable: Qt.createComponent("PulseAudio.qml").status === Component.Ready
     readonly property bool plasmoidVertical: Plasmoid.formFactor === PlasmaCore.Types.Vertical
     readonly property bool iconOnly: Plasmoid.pluginName === "org.kde.plasma.icontasks"
 
@@ -64,12 +63,11 @@ KCMUtils.SimpleKCM {
                 }
             }
             Kirigami.FormEntry {
-                enabled: root.plasmaPaAvailable
                 contentItem: QQC2.CheckBox {
                     id: tooltipControls
                     Layout.fillWidth: true
                     text: i18nc("@option:check completes In task tooltips …", "Show media and volume controls")
-                    checked: root.cfg_tooltipControls && root.plasmaPaAvailable
+                    checked: root.cfg_tooltipControls
                     onToggled: root.cfg_tooltipControls = checked
                 }
             }
@@ -78,24 +76,23 @@ KCMUtils.SimpleKCM {
         Kirigami.FormGroup {
             Kirigami.FormEntry {
                 title: i18nc("@title:group for pair of checkboxes", "On tasks playing audio:")
-                enabled: root.plasmaPaAvailable
                 contentItem: QQC2.CheckBox {
                     id: indicateAudioStreams
                     Layout.fillWidth: true
                     text: i18nc("@option:check On tasks playing audio…", "Show an indicator on task icon")
-                    checked: root.cfg_indicateAudioStreams && root.plasmaPaAvailable
+                    checked: root.cfg_indicateAudioStreams
                     onToggled: root.cfg_indicateAudioStreams = checked
                 }
             }
             Kirigami.FormEntry {
-                enabled: indicateAudioStreams.checked && root.plasmaPaAvailable
+                enabled: indicateAudioStreams.checked
                 contentItem: QQC2.CheckBox {
                     id: interactiveMute
                     Layout.fillWidth: true
                     leftPadding: mirrored ? 0 : (indicateAudioStreams.indicator.width + indicateAudioStreams.spacing)
                     rightPadding: mirrored ? (indicateAudioStreams.indicator.width + indicateAudioStreams.spacing) : 0
                     text: i18nc("@option:check On tasks playing audio…", "Mute task when clicking indicator")
-                    checked: root.cfg_interactiveMute && root.plasmaPaAvailable
+                    checked: root.cfg_interactiveMute
                     onToggled: root.cfg_interactiveMute = checked
                 }
             }
