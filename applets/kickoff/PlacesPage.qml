@@ -9,6 +9,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Templates as T
 import org.kde.plasma.extras as PlasmaExtras
+import org.kde.plasma.plasmoid
 
 BasePage {
     id: root
@@ -18,6 +19,17 @@ BasePage {
         focus: true // needed for Loaders
         model: placesCategoryModel
         isSidebar: true
+        defaultCurrentIndex: {
+            switch (Plasmoid.configuration.defaultPage) {
+            case Plasmoid.configuration.defaultPageEnum.Computer:
+                return 0;
+            case Plasmoid.configuration.defaultPageEnum.History:
+                return 1;
+            case Plasmoid.configuration.defaultPageEnum.FrequentlyUsed:
+                return 2;
+            }
+            return 0;
+        }
         delegate: KickoffListDelegate {
             id: delegate
             url: ""

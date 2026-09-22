@@ -52,6 +52,7 @@ BasePage {
         focus: true // needed for Loaders
         model: kickoff.rootModel
         isSidebar: true
+        defaultCurrentIndex: Plasmoid.configuration.defaultPage === Plasmoid.configuration.defaultPageEnum.AllApps ? 1 : 0
         // needed otherwise app displayed at top-level will show a first character as group.
         section.property: ""
         delegate: KickoffListDelegate {
@@ -147,7 +148,7 @@ BasePage {
         readonly property Component preferredAppsViewComponent: Plasmoid.configuration.applicationsDisplay === 0 ? applicationsGridViewComponent : applicationsListViewComponent
         // NOTE: The 0 index modelForRow isn't supposed to be used. That's just how it works.
         // But to trigger model data update, set initial value to 0
-        property int appsModelRow: 0
+        property int appsModelRow: Plasmoid.configuration.defaultPage === Plasmoid.configuration.defaultPageEnum.AllApps ? 1 : 0
         readonly property Kicker.AppsModel appsModel: kickoff.rootModel.modelForRow(appsModelRow)
         Connections {
             target: kickoff.rootModel
@@ -156,7 +157,7 @@ BasePage {
             }
         }
         focus: true
-        initialItem: preferredFavoritesViewComponent
+        initialItem: Plasmoid.configuration.defaultPage === Plasmoid.configuration.defaultPageEnum.AllApps ? preferredAllAppsViewComponent : preferredFavoritesViewComponent
 
         function showSectionView(sectionName: string, parentView: KickoffListView): void {
             stackView.push(applicationsSectionViewComponent, {

@@ -73,5 +73,18 @@
             <label>Whether to highlight newly-installed applications</label>
             <default>true</default>
         </entry>
+        <entry name="defaultPage" type="Enum">
+            <label>What page to open on Kickoff by default</label>
+            <choices>
+              <!-- Apps tab -->
+              <choice name="Favorites"/>
+              <choice name="AllApps"/>
+              <!-- Places tab -->
+              <choice name="Computer"/>
+              <choice name="History"/>
+              <choice name="FrequentlyUsed"/>
+            </choices>
+            <default>Favorites</default>
+        </entry>
     </group>
 </kcfg>
