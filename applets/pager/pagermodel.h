@@ -76,8 +76,6 @@ public:
     int layoutRows() const;
     QSize pagerItemSize() const;
 
-    int stackingOrder(const QModelIndex &window) const;
-
     Q_INVOKABLE void refresh();
 
     Q_INVOKABLE void moveWindow(const QModelIndex &window,

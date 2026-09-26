@@ -16,15 +16,8 @@ class WindowModel : public TaskManager::TaskFilterProxyModel
     Q_OBJECT
 
 public:
-    enum WindowModelRoles {
-        PagerStackingOrder = Qt::UserRole + 1,
-    };
-    Q_ENUM(WindowModelRoles)
-
     explicit WindowModel(PagerModel *parent);
     ~WindowModel() override;
-
-    QHash<int, QByteArray> roleNames() const override;
 
     QVariant data(const QModelIndex &index, int role) const override;
 

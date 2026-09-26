@@ -383,11 +383,6 @@ QSize PagerModel::pagerItemSize() const
     return d->virtualGeometry.size();
 }
 
-int PagerModel::stackingOrder(const QModelIndex &index) const
-{
-    return index.data(TaskManager::AbstractTasksModel::StackingOrder).toInt();
-}
-
 void PagerModel::refresh()
 {
     if (!d->componentComplete) {

@@ -9,7 +9,6 @@
 #include <abstracttasksmodel.h>
 
 #include <QGuiApplication>
-#include <QMetaEnum>
 #include <QScreen>
 
 #include <KWindowSystem>
@@ -39,28 +38,10 @@ WindowModel::WindowModel(PagerModel *parent)
 {
     d->pagerModel = parent;
     connect(parent, &PagerModel::pagerItemSizeChanged, this, &WindowModel::onPagerItemSizeChanged);
-    connect(this, &QAbstractItemModel::dataChanged, this, [this](const QModelIndex &topLeft, const QModelIndex &bottomRight, const QList<int> &roles) {
-        if (roles.contains(AbstractTasksModel::StackingOrder)) {
-            Q_EMIT dataChanged(topLeft, bottomRight, {WindowModelRoles::PagerStackingOrder});
-        }
-    });
 }
 
 WindowModel::~WindowModel()
 {
-}
-
-QHash<int, QByteArray> WindowModel::roleNames() const
-{
-    QHash<int, QByteArray> roles = TaskFilterProxyModel::roleNames();
-
-    QMetaEnum e = metaObject()->enumerator(metaObject()->indexOfEnumerator("WindowModelRoles"));
-
-    for (int i = 0; i < e.keyCount(); ++i) {
-        roles.insert(e.value(i), e.key(i));
-    }
-
-    return roles;
 }
 
 QVariant WindowModel::data(const QModelIndex &index, int role) const
@@ -77,14 +58,6 @@ QVariant WindowModel::data(const QModelIndex &index, int role) const
 
         // Restrict to desktop/screen rect.
         return windowGeo.intersected(clampingRect);
-    } else if (role == WindowModelRoles::PagerStackingOrder) {
-        const auto &winId = TaskFilterProxyModel::data(index, AbstractTasksModel::WinIdList);
-        const int z = d->pagerModel->stackingOrder(index);
-
-        if (z != -1) {
-            return z;
-        }
-        return 0;
     }
 
     return TaskFilterProxyModel::data(index, role);
