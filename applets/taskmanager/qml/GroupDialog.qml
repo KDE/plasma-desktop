@@ -13,6 +13,7 @@ import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.components as PlasmaComponents3
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.plasmoid
+import org.kde.taskmanager as TaskManager
 import plasma.applet.org.kde.plasma.taskmanager as TaskManagerApplet
 
 PlasmaCore.PopupPlasmaWindow {
@@ -64,15 +65,19 @@ PlasmaCore.PopupPlasmaWindow {
     property /*PlasmaCore.ItemStatus*/int _oldAppletStatus: PlasmaCore.Types.UnknownStatus
 
     function findActiveTaskIndex(): void {
-        if (!tasksModel.activeTask) {
-            return;
-        }
+        // The active task, or else the one used last, has the latest activation time
+        let lastActivated = 0;
+        let index = -1;
         for (let i = 0; i < groupListView.count; i++) {
-            if (tasksModel.makeModelIndex((visualParent as Task).index, i) === tasksModel.activeTask) {
-                groupListView.positionViewAtIndex(i, ListView.Contain); // Prevent visual glitches
-                groupListView.currentIndex = i;
-                return;
+            const activated = tasksModel.data(tasksModel.makeModelIndex((visualParent as Task).index, i), TaskManager.AbstractTasksModel.LastActivated);
+            if (activated > lastActivated) {
+                lastActivated = activated;
+                index = i;
             }
+        }
+        if (index >= 0) {
+            groupListView.positionViewAtIndex(index, ListView.Contain); // Prevent visual glitches
+            groupListView.currentIndex = index;
         }
     }
 
