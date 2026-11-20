@@ -12,6 +12,15 @@ import org.kde.plasma.plasmoid
 Item {
     id: root
 
+    property alias badge: badgeRect
+    property int position: TaskBadgeOverlay.Position.TopRight
+    property bool show
+
+    enum Position {
+        TopRight,
+        BottomLeft
+    }
+
     readonly property bool verySmallIcon:
         icon.width < Kirigami.Units.iconSizes.smallMedium ||
         icon.height < Kirigami.Units.iconSizes.smallMedium
@@ -33,16 +42,16 @@ Item {
         anchors.fill: parent
 
         Rectangle {
+            id: maskRectangle
 
-            anchors.right: parent.right
-            anchors.rightMargin: -root.offset + root.extraHorizontalOffset
+            visible: root.show
+
             y: root.badgeMaskY
 
             Behavior on y {
                 NumberAnimation { duration: Kirigami.Units.longDuration }
             }
 
-            visible: task.smartLauncherItem.countVisible
             width: badgeRect.width + root.offset * 2
             height: badgeRect.height + root.offset * 2
             radius: height
@@ -81,30 +90,61 @@ Item {
     Kirigami.Badge {
         id: badgeRect
 
-        anchors.right: parent.right
-        anchors.rightMargin: root.extraHorizontalOffset
         y: root.badgeMaskY + root.offset
+        visible: root.show
 
         Behavior on y {
             NumberAnimation { duration: Kirigami.Units.longDuration }
         }
 
-        visible: task.smartLauncherItem.countVisible
-
         padding: Math.floor(root.badgeScaleFactor * 2)
 
         font.pointSize: Math.floor((Kirigami.Theme.smallFont.pointSize * root.badgeScaleFactor))
 
-        text: {
-            let unreadCount = task.smartLauncherItem.count;
-            if (unreadCount > 9999) {
-                return i18nc("'k' is a suffix for 'thousand'; keep to one character or else the badge could overflow!", "9k+");
-            } else if (unreadCount > 999) {
-                let rounded = Math.floor(unreadCount / 1000);
-                return i18nc("'k' is a suffix for 'thousand'; keep to one character or else the badge could overflow!", "%1k", rounded);
-            } else {
-               return unreadCount.toLocaleString(Qt.locale(), 'f', 0);
+    }
+
+    states: [
+        State {
+            name: "topRight"
+            when: root.position == TaskBadgeOverlay.Position.TopRight
+            AnchorChanges {
+                target: maskRectangle
+                anchors.top: parent.top
+                anchors.right: badgeMask.right
+            }
+            AnchorChanges {
+                target: badgeRect
+                anchors.top: parent.top
+                anchors.right: root.right
+            }
+            PropertyChanges {
+                maskRectangle.anchors.rightMargin: -root.offset + root.extraHorizontalOffset
+                badgeRect.anchors.rightMargin: root.extraHorizontalOffset
+            }
+            StateChangeScript {
+                script: maskShaderSource.scheduleUpdate();
+            }
+        },
+        State {
+            name: "bottomLeft"
+            when: root.position == TaskBadgeOverlay.Position.BottomLeft
+            AnchorChanges {
+                target: maskRectangle
+                anchors.left: badgeMask.left
+                anchors.bottom: badgeMask.bottom
+            }
+            AnchorChanges {
+                target: badgeRect
+                anchors.left: root.left
+                anchors.bottom: root.bottom
+            }
+            PropertyChanges {
+                badgeRect.anchors.leftMargin: root.offset
+                badgeRect.anchors.bottomMargin: root.offset
+            }
+            StateChangeScript {
+                script: maskShaderSource.scheduleUpdate();
             }
         }
-    }
+    ]
 }

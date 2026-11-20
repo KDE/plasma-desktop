@@ -58,12 +58,13 @@ PlasmaCore.ToolTipArea {
     property bool toolTipOpen: false
     property bool inPopup: false
     property bool isWindow: model.IsWindow
+    property bool showShortcutHelper: false
     property int childCount: model.ChildCount
     property int previousChildCount: 0
     property alias labelText: label.text
     property QtObject contextMenu: null
     readonly property bool smartLauncherEnabled: !inPopup
-    property QtObject smartLauncherItem: null
+    property SmartLauncherItem smartLauncherItem: null
 
     property Item audioStreamIcon: null
     property var audioStreams: []
@@ -160,7 +161,7 @@ PlasmaCore.ToolTipArea {
         }
 
         let smartLauncherDescription = "";
-        if (iconBox.active) {
+        if (iconBox.active && task.smartLauncherItem?.count) {
             smartLauncherDescription += i18ncp("@info:tooltip", "There is %1 new message.", "There are %1 new messages.", task.smartLauncherItem.count);
         }
 
@@ -540,6 +541,12 @@ PlasmaCore.ToolTipArea {
     Loader {
         id: iconBox
 
+        property bool showShortcutHelper: {
+            const badgeText = backend.activationKeys[task.index] || ""
+            return task.showShortcutHelper && badgeText && badgeText != "\0"
+        }
+        property bool showCountBadge: height >= Kirigami.Units.iconSizes.small && task.smartLauncherItem && task.smartLauncherItem.countVisible
+
         anchors {
             left: parent.left
             leftMargin: adjustMargin(true, parent.width, taskFrame.margins.left)
@@ -552,9 +559,36 @@ PlasmaCore.ToolTipArea {
                  - adjustMargin(false, parent.height, taskFrame.margins.bottom))
 
         asynchronous: true
-        active: height >= Kirigami.Units.iconSizes.small
-                && task.smartLauncherItem && task.smartLauncherItem.countVisible
-        source: "TaskBadgeOverlay.qml"
+        sourceComponent: TaskBadgeOverlay {
+            id: countBadge
+
+            show: iconBox.showShortcutHelper || iconBox.showCountBadge
+            position: iconBox.showShortcutHelper ? TaskBadgeOverlay.Position.BottomLeft : TaskBadgeOverlay.Position.TopRight
+            badge.text: {
+                if (iconBox.showShortcutHelper) {
+                    return backend.activationKeys[task.index]
+                }
+                if (!iconBox.showCountBadge) {
+                    return ""
+                }
+                let unreadCount = task.smartLauncherItem.count;
+                if (unreadCount > 9999) {
+                    return i18nc("'k' is a suffix for 'thousand'; keep to one character or else the badge could overflow!", "9k+");
+                } else if (unreadCount > 999) {
+                    let rounded = Math.floor(unreadCount / 1000);
+                    return i18nc("'k' is a suffix for 'thousand'; keep to one character or else the badge could overflow!", "%1k", rounded);
+                } else {
+                    return unreadCount.toLocaleString(Qt.locale(), 'f', 0);
+                }
+            }
+            badge.font.underline: iconBox.showShortcutHelper
+            Binding {
+                when: (iconBox.showShortcutHelper &&
+                    iconBox.height > Kirigami.Units.iconSizes.medium &&
+                    iconBox.width > Kirigami.Units.iconSizes.medium)
+                countBadge.badge.font.pointSize: 8
+            }
+        }
 
         function adjustMargin(isVertical: bool, size: real, margin: real): real {
             if (!size) {
