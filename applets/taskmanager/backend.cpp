@@ -36,7 +36,9 @@
 #include <QVersionNumber>
 
 #include <KGlobalAccel>
+#include <KModifierKeyInfo>
 
+#include <memory>
 #include <mutex>
 
 #include <PlasmaActivities/Consumer>
@@ -46,6 +48,7 @@
 
 #include <processcore/process.h>
 #include <processcore/processes.h>
+#include <qnamespace.h>
 
 namespace KAStats = KActivities::Stats;
 
@@ -54,7 +57,44 @@ using namespace KAStats::Terms;
 
 static constexpr int NoApplications = 2; // kactivitymanager StatsPlugin WhatToRemember.
 
+static constexpr QLatin1String taskmanagerBinding("activate task manager entry %1");
+
 QVector<Backend *> Backend::s_instances;
+
+MetaTracker Backend::s_metaTracker;
+
+QList<QChar> Backend::s_activationKeys(10);
+
+MetaTracker::MetaTracker()
+    : m_modifierInfo(std::make_unique<KModifierKeyInfo>())
+    , m_timer(std::make_unique<QTimer>())
+{
+    m_timer->setInterval(200);
+    m_timer->setSingleShot(true);
+    QObject::connect(KGlobalAccel::self(), &KGlobalAccel::globalShortcutChanged, m_timer.get(), [](const QAction *action, const QKeySequence &sequence) {
+        Q_UNUSED(sequence);
+        if (action->objectName().startsWith(taskmanagerBinding.arg(QString()))) {
+            Backend::checkHighlightableShortcuts();
+        }
+    });
+    QObject::connect(m_modifierInfo.get(), &KModifierKeyInfo::keyPressed, m_timer.get(), [this](Qt::Key key, bool pressed) {
+        if (key != Qt::Key_Meta) {
+            m_timer->stop();
+            Backend::dispatchMetaHold(false);
+        } else {
+            if (pressed && !m_modifierInfo->isKeyPressed(Qt::Key_Control) && !m_modifierInfo->isKeyPressed(Qt::Key_Alt)
+                && !m_modifierInfo->isKeyPressed(Qt::Key_Shift)) {
+                m_timer->start();
+            } else {
+                m_timer->stop();
+                Backend::dispatchMetaHold(false);
+            }
+        }
+    });
+    QObject::connect(m_timer.get(), &QTimer::timeout, m_timer.get(), []() {
+        Backend::dispatchMetaHold(true);
+    });
+};
 
 Backend::Backend(QObject *parent)
     : QObject(parent)
@@ -117,6 +157,15 @@ void Backend::setShowsOnlyCurrentScreen(bool shows)
         m_showsOnlyCurrentScreen = shows;
         Q_EMIT showsOnlyCurrentScreenChanged();
     }
+}
+
+void Backend::setShowShortcutHelper(bool show)
+{
+    if (m_showShortcutHelper == show) {
+        return;
+    }
+    m_showShortcutHelper = show;
+    Q_EMIT showShortcutHelperChanged();
 }
 
 QUrl Backend::tryDecodeApplicationsUrl(const QUrl &launcherUrl)
@@ -555,6 +604,11 @@ qint64 Backend::parentPid(qint64 pid) const
     return -1;
 }
 
+QList<QChar> Backend::activationKeys() const
+{
+    return Backend::s_activationKeys;
+}
+
 void Backend::setupShortcuts()
 {
     static std::once_flag once;
@@ -602,7 +656,42 @@ void Backend::setupShortcuts()
                 dispatchActivateTaskAtIndex(i);
             });
         }
+
+        checkHighlightableShortcuts();
     });
+}
+
+void Backend::checkHighlightableShortcuts()
+{
+    QList<QChar> activationKeys(10);
+    for (int i = 0; i < 10; ++i) {
+        const int entryNumber = i + 1;
+        const auto &bindings = KGlobalAccel::self()->globalShortcut(QStringLiteral("plasmashell"), taskmanagerBinding.arg(QString::number(entryNumber)));
+
+        auto value = std::find_if(bindings.cbegin(), bindings.cend(), [](const auto &sequence) {
+            const auto &modifier = sequence[0].keyboardModifiers();
+            const auto &key = sequence[0].key();
+            return sequence.count() == 1 && modifier == Qt::MetaModifier && ((key >= Qt::Key_0 && key <= Qt::Key_9) || (key >= Qt::Key_A && key <= Qt::Key_Z));
+        });
+        if (value < bindings.cend()) {
+            activationKeys[i] = QChar::fromLatin1((*value)[0].key());
+        }
+    }
+    setActivationKeys(activationKeys);
+    s_haveValidShortcut = std::any_of(activationKeys.cbegin(), activationKeys.cend(), [](QChar key) {
+        return !key.isNull();
+    });
+}
+
+void Backend::setActivationKeys(const QList<QChar> &newActivationKeys)
+{
+    if (s_activationKeys == newActivationKeys) {
+        return;
+    }
+    s_activationKeys = newActivationKeys;
+    for (auto *instance : std::as_const(s_instances)) {
+        Q_EMIT instance->activationKeysChanged();
+    }
 }
 
 Backend *Backend::findTargetBackend()
@@ -631,31 +720,52 @@ Backend *Backend::findTargetBackend()
     return fallback;
 }
 
-void Backend::dispatchActivateTaskAtIndex(int index)
+Backend *Backend::findIndexBackend()
 {
     // Prefer the same priority order as the other task shortcuts:
     // 1. Non-screen-filtered taskbar with the active task
     // 2. Screen-filtered taskbar with the active task
-    if (auto *target = findTargetBackend()) {
-        Q_EMIT target->activateTaskAtIndexRequested(index);
-        return;
+    auto target = Backend::findTargetBackend();
+    if (target) {
+        return target;
     }
 
     // If no task is active on any taskmanager (e.g. the user wants to
     // launch a pinned app), fallback: prefer a non-screen-filtered
     // instance, then the first available instance.
+
     Backend *fallback = nullptr;
     for (auto *instance : std::as_const(s_instances)) {
         if (!instance->m_showsOnlyCurrentScreen) {
-            Q_EMIT instance->activateTaskAtIndexRequested(index);
-            return;
+            return instance;
         }
         if (!fallback) {
             fallback = instance;
         }
     }
-    if (fallback) {
-        Q_EMIT fallback->activateTaskAtIndexRequested(index);
+    return fallback;
+}
+
+void Backend::dispatchActivateTaskAtIndex(int index)
+{
+    if (auto *target = findIndexBackend()) {
+        Q_EMIT target->activateTaskAtIndexRequested(index);
+    }
+}
+
+void Backend::dispatchMetaHold(bool held)
+{
+    if (!held) {
+        for (auto instance : s_instances) {
+            instance->setShowShortcutHelper(false);
+        }
+        return;
+    }
+    if (!s_haveValidShortcut) {
+        return;
+    }
+    if (auto *target = findIndexBackend()) {
+        target->setShowShortcutHelper(held);
     }
 }
 

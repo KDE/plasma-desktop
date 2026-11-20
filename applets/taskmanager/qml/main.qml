@@ -547,6 +547,7 @@ PlasmoidItem {
 
                     delegate: Task {
                         tasksRoot: tasks
+                        showShortcutHelper: backend.showShortcutHelper
                     }
                 }
             }
