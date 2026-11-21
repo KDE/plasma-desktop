@@ -319,7 +319,10 @@ EmptyPage {
                     case Qt.Key_Return:
                         /* Fall through*/
                     case Qt.Key_Enter:
-                        if (launchMatchTimer.running) {
+                        if (root.isSidebar && (currentItem as AbstractKickoffItemDelegate)?.model.hasChildren !== false) {
+                            // A category has nothing to launch: go to its contents, like the arrow key does
+                            kickoff.contentArea?.forceActiveFocus(Qt.TabFocusReason)
+                        } else if (launchMatchTimer.running) {
                             launchMatchTimer.stop()
                             launchMatchTimer.triggered()
                         } else if (!kickoff.runnerModel.querying || view.currentItem?.text.toLowerCase().includes(kickoff.runnerModel.query.toLowerCase())) {
