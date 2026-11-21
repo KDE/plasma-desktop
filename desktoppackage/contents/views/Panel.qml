@@ -194,7 +194,7 @@ Item {
         let floatingApplets = false
         if ((!floating || touchingWindowOrKeyboard) && (isOpaque || (touchingWindowOrKeyboard && isAdaptive))) {
             panelOpacity = 1
-            opaqueApplets = true
+            opaqueApplets = isOpaque
             floatingnessTarget = 0
             floatingApplets = (panel.floatingApplets && !floating)
         } else if ((!floating || touchingWindowOrKeyboard) && (isTransparent || (!touchingWindowOrKeyboard && isAdaptive))) {
