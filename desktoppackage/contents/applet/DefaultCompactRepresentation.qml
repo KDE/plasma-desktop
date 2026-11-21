@@ -69,6 +69,7 @@ Kirigami.Icon {
 
         anchors.fill: parent
         hoverEnabled: true
+        acceptedButtons: Qt.LeftButton | Qt.MiddleButton
         onPressed: wasExpanded = defaultCompactRepresentation.plasmoidItem.expanded
         onClicked: mouse => {
             if (mouse.button === Qt.MiddleButton) {
