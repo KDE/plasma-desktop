@@ -358,7 +358,7 @@ PlasmaCore.ToolTipArea {
         mainItem.blockingUpdates = (mainItem.isGroup !== model.IsGroupParent); // BUG 464597 Force unload the previous component
 
         mainItem.parentTask = this;
-        mainItem.rootIndex = tasksModel.makeModelIndex(index, -1);
+        mainItem.rootIndex = tasksModel.makePersistentModelIndex(index, -1);
 
         mainItem.appName = Qt.binding(() => model.AppName);
         mainItem.pidParent = Qt.binding(() => model.AppPid);
