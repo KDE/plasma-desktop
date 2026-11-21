@@ -480,7 +480,7 @@ FocusScope {
                     }
                     pressedItem.hideToolTip();
                     gridView.verticalDropHitscanOffset = pressedItem.iconArea.y + (pressedItem.iconArea.height / 2);
-                    dir.dragSelected(mouse.x, mouse.y);
+                    dir.dragSelected(pressX, pressY);
                     clearPressState();
                 } else {
                     // Disable rubberband in popup list view mode or while renaming
