@@ -419,6 +419,12 @@ ContainmentItem {
                 }
                 asynchronous: false
 
+                onLoaded: {
+                    if (root.focus) {
+                        item.forceActiveFocus();
+                    }
+                }
+
                 onFocusChanged: {
                     if (!focus && model) {
                         model.clearSelection();
