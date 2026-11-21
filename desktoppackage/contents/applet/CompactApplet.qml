@@ -314,7 +314,7 @@ PlasmaCore.ToolTipArea {
                         PropertyChanges {
                             separator.height: 1
                             appletParent.extraHeight: 1
-                            appletParent.extraWidth: 0
+                            appletParent.extraWidth: 1
                         }
                     },
                     State {
@@ -329,7 +329,7 @@ PlasmaCore.ToolTipArea {
                         }
                         PropertyChanges {
                             separator.width: 1
-                            appletParent.extraHeight: 0
+                            appletParent.extraHeight: 1
                             appletParent.extraWidth: 1
                         }
                     },
@@ -345,7 +345,7 @@ PlasmaCore.ToolTipArea {
                         }
                         PropertyChanges {
                             separator.width: 1
-                            appletParent.extraHeight: 0
+                            appletParent.extraHeight: 1
                             appletParent.extraWidth: 1
                         }
                     },
@@ -362,7 +362,7 @@ PlasmaCore.ToolTipArea {
                         PropertyChanges {
                             separator.height: 1
                             appletParent.extraHeight: 1
-                            appletParent.extraWidth: 0
+                            appletParent.extraWidth: 1
                         }
                     }
                 ]
