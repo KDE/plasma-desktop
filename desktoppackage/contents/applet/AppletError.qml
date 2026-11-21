@@ -26,6 +26,8 @@ PlasmoidItem {
 
     property var errorInformation
 
+    Plasmoid.icon: "dialog-error"
+
     readonly property real minimumPreferredWidth: Kirigami.Units.gridUnit * 12
     readonly property real minimumPreferredHeight: Kirigami.Units.gridUnit * 12
 
