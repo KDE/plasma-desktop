@@ -279,12 +279,9 @@ PC3.Page {
         }
 
         // The scrollbar changing visibility can lead to the content size changing due to word wrap
-        // A delayed binding gives some extra time, it'll come to a stop as there's only one scroll bar
+        // A delayed update gives some extra time, it'll come to a stop as there's only one scroll bar
         property bool scrollBarVisible
-        Binding on scrollBarVisible {
-            value: list.contentHeight > scrollView.height
-            delayed: true
-        }
+        onHeightChanged: scrollBarTimer.restart()
 
         PC3.ScrollBar.horizontal.policy: PC3.ScrollBar.AlwaysOff
         PC3.ScrollBar.vertical.visible: scrollBarVisible
@@ -324,6 +321,15 @@ PC3.Page {
                 id: descriptionFontMetrics
                 font: Kirigami.Theme.smallFont
             }
+
+            // Only show or hide the scrollbar once the add and displaced transitions are over: GridView
+            // doesn't move items that are still in a transition when the cell width changes
+            Timer {
+                id: scrollBarTimer
+                interval: Kirigami.Units.longDuration
+                onTriggered: scrollView.scrollBarVisible = list.contentHeight > scrollView.height
+            }
+            onContentHeightChanged: scrollBarTimer.restart()
 
             delegate: AppletDelegate {}
             highlight: PlasmaExtras.Highlight {
