@@ -122,7 +122,7 @@ KCMUtils.SimpleKCM {
             }
             Kirigami.FormEntry {
                 title: i18nc("@label:listbox", "Spacing between icons:")
-                visible: root.iconOnly
+                visible: root.iconOnly || !root.plasmoidVertical
                 contentItem: QQC2.ComboBox {
 
                     model: [
