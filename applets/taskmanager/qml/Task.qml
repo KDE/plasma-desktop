@@ -54,7 +54,7 @@ PlasmaCore.ToolTipArea {
     readonly property int pid: model.AppPid
     readonly property string appName: model.AppName
     readonly property string appId: model.AppId
-    readonly property bool isIcon: tasksRoot.iconsOnly || model.IsLauncher
+    readonly property bool isIcon: tasksRoot.iconsOnly || (model.IsLauncher && !tasksRoot.vertical)
     property bool toolTipOpen: false
     property bool inPopup: false
     property bool isWindow: model.IsWindow
@@ -615,7 +615,7 @@ PlasmaCore.ToolTipArea {
     PlasmaComponents3.Label {
         id: label
 
-        visible: (task.inPopup || !task.tasksRoot.iconsOnly && !task.model.IsLauncher
+        visible: (task.inPopup || !task.tasksRoot.iconsOnly && (!task.model.IsLauncher || task.tasksRoot.vertical)
             && (parent.width - iconBox.height - Kirigami.Units.smallSpacing) >= TaskManagerApplet.LayoutMetrics.spaceRequiredToShowText())
 
         anchors {
