@@ -28,9 +28,13 @@ PlasmoidItem {
     readonly property bool isActivityPager: Plasmoid.pluginName === "org.kde.plasma.activitypager"
     readonly property bool vertical: Plasmoid.formFactor === PlasmaCore.Types.Vertical
 
-    readonly property real aspectRatio: (((pagerModel.pagerItemSize.width * pagerItemGrid.effectiveColumns)
+    // Without window outlines desktops are only click targets: make them square unless they show names
+    readonly property size pagerItemSize: Plasmoid.configuration.showWindowOutlines || Plasmoid.configuration.displayedText === 1
+        ? pagerModel.pagerItemSize : Qt.size(pagerModel.pagerItemSize.height, pagerModel.pagerItemSize.height)
+
+    readonly property real aspectRatio: (((root.pagerItemSize.width * pagerItemGrid.effectiveColumns)
         + ((pagerItemGrid.effectiveColumns * pagerItemGrid.spacing) - pagerItemGrid.spacing))
-        / ((pagerModel.pagerItemSize.height * pagerItemGrid.effectiveRows)
+        / ((root.pagerItemSize.height * pagerItemGrid.effectiveRows)
         + ((pagerItemGrid.effectiveRows * pagerItemGrid.spacing) - pagerItemGrid.spacing)))
 
     Layout.minimumWidth: !root.vertical ? Math.floor(height * aspectRatio) : 1
@@ -288,7 +292,7 @@ PlasmoidItem {
             return Math.ceil(pagerModel.count / effectiveRows);
         }
 
-        readonly property real pagerItemSizeRatio: pagerModel.pagerItemSize.width / pagerModel.pagerItemSize.height
+        readonly property real pagerItemSizeRatio: root.pagerItemSize.width / root.pagerItemSize.height
         readonly property real widthScaleFactor: columnWidth / pagerModel.pagerItemSize.width
         readonly property real heightScaleFactor: rowHeight / pagerModel.pagerItemSize.height
 
