@@ -191,7 +191,7 @@ PlasmoidItem {
             text: Plasmoid.configuration.displayedText ? display : index + 1
             textFormat: Text.PlainText
 
-            wrapMode: Text.NoWrap
+            wrapMode: Text.Wrap
             elide: Text.ElideRight
 
             horizontalAlignment: Text.AlignHCenter
