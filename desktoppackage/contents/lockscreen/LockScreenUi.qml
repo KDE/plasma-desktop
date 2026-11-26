@@ -128,6 +128,9 @@ Item {
         function onAboutToSuspend() {
             root.clearPassword();
         }
+        function onResumingFromSuspend() {
+            lockScreenRoot.uiVisible = true;
+        }
     }
 
     RejectPasswordAnimation {
