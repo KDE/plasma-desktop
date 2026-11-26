@@ -25,7 +25,7 @@ PlasmaComponents.ToolButton {
     checked: menu.opened
     onToggled: {
         if (checked) {
-            menu.popup(root, 0, 0)
+            menu.popup(root, 0, -menu.implicitHeight)
         } else {
             menu.dismiss()
         }
@@ -38,6 +38,7 @@ PlasmaComponents.ToolButton {
         Kirigami.Theme.inherit: false
 
         id: menu
+        onOpened: currentIndex = root.currentIndex
         Instantiator {
             id: instantiator
             model: sessionModel
