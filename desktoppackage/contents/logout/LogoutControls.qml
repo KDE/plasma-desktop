@@ -10,6 +10,7 @@ import QtQuick.Layouts
 import org.kde.plasma.components as PlasmaComponents
 import org.kde.coreaddons as KCoreAddons
 import org.kde.kirigami as Kirigami
+import org.kde.plasma.private.logoutgreeter
 
 import org.kde.breeze.components
 
@@ -22,7 +23,7 @@ Item {
     anchors.fill: parent
 
     readonly property Item hostRoot: parent
-    readonly property bool showAllOptions: sdtype === ShutdownType.ShutdownTypeDefault
+    readonly property bool showAllOptions: hostRoot.shutdownType === hostRoot.shutdownTypeDefault
 
     opacity: 0
     onHostRootChanged: fadeIn.restart()
@@ -92,15 +93,15 @@ Item {
                 }
             }
             text: {
-                switch (sdtype) {
-                    case ShutdownType.ShutdownTypeReboot:
-                        return softwareUpdatePending ? i18ndp("plasma_shell_org.kde.plasma.desktop", "Installing software updates and restarting in 1 second", "Installing software updates and restarting in %1 seconds", controls.hostRoot.remainingTime)
+                switch (controls.hostRoot.shutdownType) {
+                    case controls.hostRoot.shutdownTypeReboot:
+                        return PackageKit.softwareUpdatePending ? i18ndp("plasma_shell_org.kde.plasma.desktop", "Installing software updates and restarting in 1 second", "Installing software updates and restarting in %1 seconds", controls.hostRoot.remainingTime)
                         : i18ndp("plasma_shell_org.kde.plasma.desktop", "Restarting in 1 second", "Restarting in %1 seconds", controls.hostRoot.remainingTime);
-                    case ShutdownType.ShutdownTypeNone:
+                    case controls.hostRoot.shutdownTypeNone:
                         return i18ndp("plasma_shell_org.kde.plasma.desktop", "Logging out in 1 second", "Logging out in %1 seconds", controls.hostRoot.remainingTime);
-                    case ShutdownType.ShutdownTypeHalt:
+                    case controls.hostRoot.shutdownTypeHalt:
                     default:
-                        return softwareUpdatePending ? i18ndp("plasma_shell_org.kde.plasma.desktop", "Installing software updates and shutting down in 1 second", "Installing software updates and shutting down in %1 seconds", controls.hostRoot.remainingTime)
+                        return PackageKit.softwareUpdatePending ? i18ndp("plasma_shell_org.kde.plasma.desktop", "Installing software updates and shutting down in 1 second", "Installing software updates and shutting down in %1 seconds", controls.hostRoot.remainingTime)
                         : i18ndp("plasma_shell_org.kde.plasma.desktop", "Shutting down in 1 second", "Shutting down in %1 seconds", controls.hostRoot.remainingTime);
                 }
             }
@@ -120,7 +121,7 @@ Item {
                          "%1 other users are currently logged in. If the computer is shut down or restarted, those users may lose work.",
                          otherSessionsModel.count)
             textFormat: Text.PlainText
-            visible: otherSessionsModel.count > 0 && (sdtype !== ShutdownType.ShutdownTypeNone || controls.showAllOptions)
+            visible: otherSessionsModel.count > 0 && (controls.hostRoot.shutdownType !== controls.hostRoot.shutdownTypeNone || controls.showAllOptions)
         }
 
         PlasmaComponents.Label {
@@ -132,14 +133,14 @@ Item {
             wrapMode: Text.WordWrap
             font.italic: true
             text: {
-                if (isUefi) {
+                if (Logind.isUefi) {
                     return i18nd("plasma_shell_org.kde.plasma.desktop", "When restarted, the computer will enter UEFI firmware settings.");
                 } else {
                     return i18nd("plasma_shell_org.kde.plasma.desktop", "When restarted, the computer will enter the firmware setup screen.");
                 }
             }
             textFormat: Text.PlainText
-            visible: rebootToFirmwareSetup
+            visible: Logind.rebootToFirmwareSetup
         }
 
         PlasmaComponents.Label {
@@ -152,7 +153,7 @@ Item {
             font.italic: true
             text: i18nd("plasma_shell_org.kde.plasma.desktop", "When restarted, the computer will enter the boot loader menu.")
             textFormat: Text.PlainText
-            visible: rebootToBootLoaderMenu
+            visible: Logind.rebootToBootLoaderMenu
         }
 
         PlasmaComponents.Label {
@@ -163,9 +164,9 @@ Item {
             horizontalAlignment: Text.AlignHCenter
             wrapMode: Text.WordWrap
             font.italic: true
-            text: i18ndc("plasma_shell_org.kde.plasma.desktop", "%1 is a boot loader entry", "When restarted, the computer will switch to %1.", rebootToBootLoaderEntry)
+            text: i18ndc("plasma_shell_org.kde.plasma.desktop", "%1 is a boot loader entry", "When restarted, the computer will switch to %1.", Logind.rebootToBootLoaderEntry)
             textFormat: Text.PlainText
-            visible: rebootToBootLoaderEntry != ""
+            visible: Logind.rebootToBootLoaderEntry !== ""
         }
 
         GridLayout {
@@ -188,10 +189,13 @@ Item {
                 icon.name: "system-suspend"
                 text: controls.showAllOptions ? i18ndc("plasma_shell_org.kde.plasma.desktop", "Suspend to RAM", "Slee&p")
                                           : i18ndc("plasma_shell_org.kde.plasma.desktop", "Suspend to RAM", "Slee&p Now")
-                onClicked: controls.hostRoot.sleepRequested()
+                onClicked: {
+                    controls.hostRoot.sessionManagement.suspend();
+                    Qt.quit();
+                }
                 KeyNavigation.left: cancelButton
                 KeyNavigation.right: hibernateButton
-                visible: spdMethods.SuspendState && controls.showAllOptions
+                visible: controls.hostRoot.sessionManagement.canSuspend && controls.showAllOptions
             }
             LogoutButton {
                 id: hibernateButton
@@ -199,17 +203,20 @@ Item {
                 icon.name: "system-suspend-hibernate"
                 text: controls.showAllOptions ? i18nd("plasma_shell_org.kde.plasma.desktop", "&Hibernate")
                                           : i18nd("plasma_shell_org.kde.plasma.desktop", "&Hibernate Now")
-                onClicked: controls.hostRoot.hibernateRequested()
+                onClicked: {
+                    controls.hostRoot.sessionManagement.hibernate();
+                    Qt.quit();
+                }
                 KeyNavigation.left: suspendButton
                 KeyNavigation.right: rebootButton
-                visible: spdMethods.HibernateState && controls.showAllOptions
+                visible: controls.hostRoot.sessionManagement.canHibernate && controls.showAllOptions
             }
             LogoutButton {
                 id: rebootButton
                 objectName: "rebootButton"
-                icon.name: softwareUpdatePending ? "system-reboot-update" : "system-reboot"
+                icon.name: PackageKit.softwareUpdatePending ? "system-reboot-update" : "system-reboot"
                 text: {
-                    if (softwareUpdatePending) {
+                    if (PackageKit.softwareUpdatePending) {
                         return i18ndc("plasma_shell_org.kde.plasma.desktop", "@action:button Keep short", "Install Updates and Restart")
                     } else {
                         return controls.showAllOptions ? i18nd("plasma_shell_org.kde.plasma.desktop", "&Restart")
@@ -217,36 +224,30 @@ Item {
                     }
                 }
                 onClicked: {
-                    if (softwareUpdatePending) {
-                        controls.hostRoot.rebootUpdateRequested();
-                    } else {
-                        controls.hostRoot.rebootRequested();
-                    }
+                    controls.hostRoot.requestReboot(PackageKit.softwareUpdatePending);
                 }
                 KeyNavigation.left: hibernateButton
                 KeyNavigation.right: rebootWithoutUpdatesButton
-                focus: sdtype === ShutdownType.ShutdownTypeReboot
-                visible: maysd && (sdtype === ShutdownType.ShutdownTypeReboot || controls.showAllOptions)
+                focus: controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeReboot
+                visible: controls.hostRoot.sessionManagement.canShutdown && (controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeReboot || controls.showAllOptions)
             }
             LogoutButton {
                 id: rebootWithoutUpdatesButton
                 objectName: "rebootWithoutUpdatesButton"
                 icon.name: "system-reboot"
                 text: controls.showAllOptions ? i18nd("plasma_shell_org.kde.plasma.desktop", "&Restart")
-                                          : i18nd("plasma_shell_org.kde.plasma.desktop", "&Restart Now")
-                onClicked: {
-                    controls.hostRoot.rebootRequested();
-                }
+                                           : i18nd("plasma_shell_org.kde.plasma.desktop", "&Restart Now")
+                onClicked: controls.hostRoot.requestReboot(false)
                 KeyNavigation.left: rebootButton
                 KeyNavigation.right: shutdownButton
-                visible: maysd && softwareUpdatePending && (sdtype === ShutdownType.ShutdownTypeReboot || controls.showAllOptions)
+                visible: controls.hostRoot.sessionManagement.canShutdown && PackageKit.softwareUpdatePending && (controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeReboot || controls.showAllOptions)
             }
             LogoutButton {
                 id: shutdownButton
                 objectName: "shutdownButton"
-                icon.name: softwareUpdatePending ? "system-shutdown-update" : "system-shutdown"
+                icon.name: PackageKit.softwareUpdatePending ? "system-shutdown-update" : "system-shutdown"
                 text: {
-                    if (softwareUpdatePending) {
+                    if (PackageKit.softwareUpdatePending) {
                         return i18ndc("plasma_shell_org.kde.plasma.desktop", "@action:button Keep short", "Install Updates and Shut Down")
                     } else {
                         return controls.showAllOptions ? i18nd("plasma_shell_org.kde.plasma.desktop", "&Shut Down")
@@ -254,30 +255,24 @@ Item {
                     }
                 }
                 onClicked: {
-                    if (softwareUpdatePending) {
-                        controls.hostRoot.haltUpdateRequested();
-                    } else {
-                        controls.hostRoot.haltRequested();
-                    }
+                    controls.hostRoot.requestShutdown(PackageKit.softwareUpdatePending);
                 }
                 KeyNavigation.left: rebootWithoutUpdatesButton
                 KeyNavigation.right: shutdownWithoutUpdatesButton
-                focus: sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions
-                visible: maysd && (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions)
+                focus: controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeHalt || controls.showAllOptions
+                visible: controls.hostRoot.sessionManagement.canShutdown && (controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeHalt || controls.showAllOptions)
             }
             LogoutButton {
                 id: shutdownWithoutUpdatesButton
                 objectName: "shutdownWithoutUpdatesButton"
                 icon.name: "system-shutdown"
                 text: controls.showAllOptions ? i18nd("plasma_shell_org.kde.plasma.desktop", "&Shut Down")
-                                          : i18nd("plasma_shell_org.kde.plasma.desktop", "&Shut Down Now")
-                onClicked: {
-                    controls.hostRoot.haltRequested();
-                }
+                                           : i18nd("plasma_shell_org.kde.plasma.desktop", "&Shut Down Now")
+                onClicked: controls.hostRoot.requestShutdown(false)
                 KeyNavigation.left: shutdownButton
                 KeyNavigation.right: logoutButton
-                focus: sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions
-                visible: maysd && softwareUpdatePending && (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions)
+                focus: controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeHalt || controls.showAllOptions
+                visible: controls.hostRoot.sessionManagement.canShutdown && PackageKit.softwareUpdatePending && (controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeHalt || controls.showAllOptions)
             }
             LogoutButton {
                 id: logoutButton
@@ -285,18 +280,18 @@ Item {
                 icon.name: "system-log-out"
                 text: controls.showAllOptions ? i18nd("plasma_shell_org.kde.plasma.desktop", "&Log Out")
                                           : i18nd("plasma_shell_org.kde.plasma.desktop", "&Log Out Now")
-                onClicked: controls.hostRoot.logoutRequested()
+                onClicked: controls.hostRoot.requestLogout()
                 KeyNavigation.left: shutdownWithoutUpdatesButton
                 KeyNavigation.right: cancelButton
-                focus: sdtype === ShutdownType.ShutdownTypeNone
-                visible: canLogout && (sdtype === ShutdownType.ShutdownTypeNone || controls.showAllOptions)
+                focus: controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeNone
+                visible: controls.hostRoot.sessionManagement.canLogout && (controls.hostRoot.shutdownType === controls.hostRoot.shutdownTypeNone || controls.showAllOptions)
             }
             LogoutButton {
                 id: cancelButton
                 objectName: "cancelButton"
                 icon.name: "dialog-cancel"
                 text: i18nd("plasma_shell_org.kde.plasma.desktop", "&Cancel")
-                onClicked: controls.hostRoot.cancelRequested()
+                onClicked: Qt.quit()
                 KeyNavigation.left: logoutButton
                 KeyNavigation.right: suspendButton
             }

@@ -9,6 +9,8 @@ import QtQuick.Controls as QQC2
 import QtQuick.Window
 
 import org.kde.kirigami as Kirigami
+import org.kde.kworkspace as KWorkspace
+import org.kde.plasma.private.logoutgreeter
 
 import "timer.js" as AutoTriggerTimer
 import "controlsowner.js" as ControlsOwner
@@ -18,23 +20,40 @@ Item {
     Kirigami.Theme.inherit: false
     Kirigami.Theme.colorSet: Kirigami.Theme.Complementary
 
-    signal logoutRequested()
-    signal haltRequested()
-    signal haltUpdateRequested()
-    signal suspendRequested(int spdMethod)
-    signal rebootRequested()
-    signal rebootRequested2(int opt)
-    signal rebootUpdateRequested()
-    signal cancelRequested()
-    signal lockScreenRequested()
-    signal cancelSoftwareUpdateRequested()
+    readonly property var sessionManagement: sessionManagementObject
+    readonly property int shutdownType: sdtype
+    readonly property int shutdownTypeDefault: -1
+    readonly property int shutdownTypeNone: 0
+    readonly property int shutdownTypeReboot: 1
+    readonly property int shutdownTypeHalt: 2
 
-    function sleepRequested() {
-        root.suspendRequested(2);
+    KWorkspace.SessionManagement {
+        id: sessionManagementObject
     }
 
-    function hibernateRequested() {
-        root.suspendRequested(4);
+    function requestLogout() {
+        sessionManagement.requestLogout(KWorkspace.SessionManagement.ConfirmationMode.Skip);
+        Qt.quit();
+    }
+
+    function requestReboot(installUpdates) {
+        if (installUpdates) {
+            PackageKit.triggerReboot();
+        } else if (PackageKit.softwareUpdatePending) {
+            PackageKit.cancel();
+        }
+        sessionManagement.requestReboot(KWorkspace.SessionManagement.ConfirmationMode.Skip);
+        Qt.quit();
+    }
+
+    function requestShutdown(installUpdates) {
+        if (installUpdates) {
+            PackageKit.triggerPowerOff();
+        } else if (PackageKit.softwareUpdatePending) {
+            PackageKit.cancel();
+        }
+        sessionManagement.requestShutdown(KWorkspace.SessionManagement.ConfirmationMode.Skip);
+        Qt.quit();
     }
 
     property real timeout: 30
@@ -43,16 +62,16 @@ Item {
 
     property var currentAction: {
         switch (sdtype) {
-        case ShutdownType.ShutdownTypeReboot:
-            return () => softwareUpdatePending ? rebootUpdateRequested() : rebootRequested();
-        case ShutdownType.ShutdownTypeHalt:
-            return () => softwareUpdatePending ? haltUpdateRequested() : haltRequested();
+        case root.shutdownTypeReboot:
+            return () => requestReboot(PackageKit.softwareUpdatePending);
+        case root.shutdownTypeHalt:
+            return () => requestShutdown(PackageKit.softwareUpdatePending);
         default:
-            return () => logoutRequested();
+            return () => requestLogout();
         }
     }
 
-    readonly property bool showAllOptions: sdtype === ShutdownType.ShutdownTypeDefault
+    readonly property bool showAllOptions: shutdownType === shutdownTypeDefault
 
     Component {
         id: controlsComponent
@@ -85,7 +104,7 @@ Item {
     }
 
     QQC2.Action {
-        onTriggered: root.cancelRequested()
+        onTriggered: Qt.quit()
         shortcut: "Escape"
     }
 
@@ -119,6 +138,6 @@ Item {
     }
     MouseArea {
         anchors.fill: parent
-        onClicked: root.cancelRequested()
+        onClicked: Qt.quit()
     }
 }
