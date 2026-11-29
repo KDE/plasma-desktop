@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 06:47+0000\n"
-"PO-Revision-Date: 2026-01-22 18:59+0300\n"
+"PO-Revision-Date: 2026-11-28 15:10+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -51,15 +51,13 @@ msgstr "Устройство:"
 #, kde-format
 msgctxt "@title:group currently only entry 'Enable device'"
 msgid "General:"
-msgstr ""
+msgstr "Основное:"
 
 #: ui/main.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix touchscreen device is enabled"
-#| msgid "Enabled:"
+#, kde-format
 msgctxt "@option:check prefix touchscreen device is enabled"
 msgid "Enable device"
-msgstr "Включено:"
+msgstr "Включить устройство"
 
 #: ui/main.qml:67
 #, kde-format

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 06:47+0000\n"
-"PO-Revision-Date: 2026-01-19 21:45+0100\n"
+"PO-Revision-Date: 2026-11-28 10:44+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kcmtouchscreen.cpp:48
 #, kde-format
@@ -52,15 +52,13 @@ msgstr "Устройство:"
 #, kde-format
 msgctxt "@title:group currently only entry 'Enable device'"
 msgid "General:"
-msgstr ""
+msgstr "Общи:"
 
 #: ui/main.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix touchscreen device is enabled"
-#| msgid "Enabled:"
+#, kde-format
 msgctxt "@option:check prefix touchscreen device is enabled"
 msgid "Enable device"
-msgstr "Активирано:"
+msgstr "Активиране на устройството"
 
 #: ui/main.qml:67
 #, kde-format

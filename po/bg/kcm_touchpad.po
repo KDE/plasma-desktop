@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-10-08 16:05+0200\n"
+"PO-Revision-Date: 2026-11-28 10:46+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: kcm.cpp:57
 #, kde-format
@@ -113,26 +113,22 @@ msgid "Enable device"
 msgstr "Активиране на устройството"
 
 #: ui/main.qml:128
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Disable while typing"
+#, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Disable while:"
-msgstr "Деактивиране по време на писане"
+msgstr "Деактивиране при:"
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Disable while mouse is connected"
+#, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Mouse is connected"
-msgstr "Деактивиране при налична свързана мишка"
+msgstr "Мишката е свързана"
 
 #: ui/main.qml:149
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Typing; re-enable after:"
-msgstr ""
+msgstr "Писане; повторно активиране след:"
 
 #: ui/main.qml:150
 #, kde-format
@@ -145,20 +141,20 @@ msgstr "Това може да доведе до смущения във вид�
 msgctxt "short for millisecond(s)"
 msgid "%1 ms"
 msgid_plural "%1 ms"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "%1 ms"
+msgstr[1] "%1 ms"
 
 #: ui/main.qml:181 ui/main.qml:235
 #, kde-format
 msgctxt "short for millisecond(s)"
 msgid "ms"
-msgstr ""
+msgstr "ms"
 
 #: ui/main.qml:204
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Using trackpoint; re-enable after:"
-msgstr ""
+msgstr "При използване на trackpoint; повторно активиране след:"
 
 #: ui/main.qml:254
 #, kde-format

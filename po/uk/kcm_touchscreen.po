@@ -1,13 +1,13 @@
-# Copyright (C) YEAR This file is copyright:
+# Copyright (C) 2026 This file is copyright:
 # This file is distributed under the same license as the plasma-desktop package.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2022, 2024, 2026.
+# SPDX-FileCopyrightText: 2022, 2024, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 06:47+0000\n"
-"PO-Revision-Date: 2026-01-14 02:40+0200\n"
+"PO-Revision-Date: 2026-11-28 12:42+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #: kcmtouchscreen.cpp:48
 #, kde-format
@@ -51,15 +51,13 @@ msgstr "Пристрій:"
 #, kde-format
 msgctxt "@title:group currently only entry 'Enable device'"
 msgid "General:"
-msgstr ""
+msgstr "Загальне:"
 
 #: ui/main.qml:60
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix touchscreen device is enabled"
-#| msgid "Enabled:"
+#, kde-format
 msgctxt "@option:check prefix touchscreen device is enabled"
 msgid "Enable device"
-msgstr "Увімкнено:"
+msgstr "Увімкнути пристрій"
 
 #: ui/main.qml:67
 #, kde-format

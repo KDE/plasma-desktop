@@ -3,13 +3,13 @@
 #
 # Zlatko Popov <zlatkopopov@fsa-bg.org>, 2006, 2007, 2008.
 # Yasen Pramatarov <yasen@lindeas.com>, 2009.
-# SPDX-FileCopyrightText: 2022, 2024, 2025, 2026 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2022, 2024-2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:27+0000\n"
-"PO-Revision-Date: 2026-02-25 19:18+0100\n"
+"PO-Revision-Date: 2026-11-28 11:21+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
 #: smserversettings.kcfg:9
@@ -112,17 +112,16 @@ msgid "Session Restore"
 msgstr "Възстановяване на сесия"
 
 #: ui/main.qml:79
-#, fuzzy, kde-format
-#| msgid "On login"
+#, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
-msgstr "При вход"
+msgstr "При вход:"
 
 #: ui/main.qml:82
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
-msgstr ""
+msgstr "Възстановяване на приложения от предишната сесия"
 
 #: ui/main.qml:93
 #, kde-format
@@ -131,21 +130,17 @@ msgid ""
 "When you log back in, Plasma will automatically reopen applications and "
 "windows that were running when you last logged out."
 msgstr ""
+"При повторно влизане Plasma автоматично ще отвори приложенията и прозорците, "
+"които са били активни при последното излизане."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
-msgstr ""
+msgstr "Възстановяване на ръчно запазена сесия"
 
 #: ui/main.qml:112
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <interface>Save Session</interface> button will appear in the "
-#| "<interface>Application Launcher</interface> menu. When you click it, "
-#| "Plasma will remember the apps that are open and restore them on the next "
-#| "login. Click it again to replace the set of remembered apps."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Adds a <interface>Save Session</interface> button to the "
@@ -153,29 +148,22 @@ msgid ""
 "will remember the open apps and restore them on the next login. Click it "
 "again to replace the set of remembered apps."
 msgstr ""
-"Бутон  <interface>Запазване на сесията</interface> ще се появи в менюто "
-"<interface>Стартиране на приложения</interface>. Като го натиснете, Plasma "
-"ще запомни приложенията, които са отворени и ще ги възстанови при следващото "
-"влизане.Щракнете отново върху него, за да замените запомнените приложения."
+"Добавя бутон <interface>Запазване на сесията</interface> в менюто "
+"<interface>Стартиране на приложения</interface>. При натискане Plasma ще "
+"запомни отворените приложения и ще ги възстанови при следващото влизане. "
+"Натиснете го отново за замяна на набора от запомнени приложения."
 
 #: ui/main.qml:121
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:radio Here 'session' refers to the technical concept of session "
-#| "restoration, whereby the windows that were open on logout are re-opened "
-#| "on the next login"
-#| msgid "Start with an empty session"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
-msgstr "Стартиране с нова сесия"
+msgstr "Стартиране с празна сесия"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
-msgstr "Игнориране приложения:"
+msgstr "Настройки на пропуснати приложения…"
 
 #: ui/main.qml:148
 #, kde-format
@@ -185,86 +173,49 @@ msgid ""
 "apps. Use each application's desktop file identifier (e.g. org.kde.kate."
 "desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgstr ""
+"Предотвратяване на автоматичното стартиране на зададени приложения заедно с "
+"останалите възстановени приложения от сесията. Използвайте идентификатора на "
+"десктоп файла на всяко приложение (напр. org.kde.kate.desktop) или, за "
+"XWayland приложения, името на изпълнимия файл (напр. xterm)."
 
 #: ui/main.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
-msgstr "Игнориране приложения:"
+msgstr "Пропуснати приложения"
 
 #: ui/main.qml:171
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr ""
+msgstr "Въвеждане на приложение (напр. org.kde.kate.desktop или xterm)"
 
 #: ui/main.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
-msgstr "Игнориране приложения:"
+msgstr "Пропускане на това приложение"
 
 #: ui/main.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
-msgstr "Игнориране приложения:"
+msgstr "Добавяне на %1 към списъка с пропуснати приложения"
 
 #: ui/main.qml:180
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
-msgstr ""
+msgstr "Добавяне на приложение към списъка с пропуснато приложения"
 
 #: ui/main.qml:214
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "Премахване"
 
 #: ui/main.qml:215
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
-msgstr ""
-
-#~ msgctxt "@title:group"
-#~ msgid "General"
-#~ msgstr "Общи"
-
-#~ msgctxt "@title:group prefix for radiobuttons"
-#~ msgid "On login, launch apps that were open:"
-#~ msgstr ""
-#~ "При влизане в системата да се стартират приложенията, които са били "
-#~ "отворени:"
-
-#~ msgctxt "@option:radio Automatic style of session restoration"
-#~ msgid "On last logout"
-#~ msgstr "При последното излизане от системата"
-
-#~ msgctxt "@option:radio Manual style of session restoration"
-#~ msgid "When session was manually saved"
-#~ msgstr "Когато сесията е ръчно запазена"
-
-#~ msgctxt "@info:whatsthis contextualhelpbutton tooltip"
-#~ msgid ""
-#~ "Write apps' desktop file identifier or, on X11, executable names here "
-#~ "(separated by commas or colons, for example 'xterm:org.kde.konsole."
-#~ "desktop' or 'xterm,org.kde.konsole.desktop') to prevent them from "
-#~ "autostarting along with other session-restored apps."
-#~ msgstr ""
-#~ "Въведете тук идентификатора на десктоп файла на приложенията или имената "
-#~ "на изпълнимите файлове в X11. (разделени със запетаи или двоеточия, "
-#~ "например 'xterm:org.kde.konsole.desktop' или 'xterm,org.kde.konsole."
-#~ "desktop'), за да предотвратите автоматичното им стартиране заедно с други "
-#~ "възстановени от сесията приложения."
-
-#~ msgctxt "@title:group"
-#~ msgid "Firmware"
-#~ msgstr "Фърмуер"
+msgstr "Премахване на %1 от списъка с пропуснати приложения"
