@@ -30,7 +30,6 @@ RecentFilesKcm::RecentFilesKcm(QObject *parent, const KPluginMetaData &data)
 KActivityManagerdPluginsSettings *RecentFilesKcm::settings() const
 {
     return m_data->settings();
-    ;
 }
 
 void RecentFilesKcm::forget(int count, const QString &what)

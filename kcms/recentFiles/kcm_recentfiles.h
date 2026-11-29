@@ -24,12 +24,6 @@ class RecentFilesKcm : public KQuickManagedConfigModule
     Q_PROPERTY(KActivityManagerdPluginsSettings *settings READ settings CONSTANT)
 
 public:
-    enum WhatToRemember {
-        AllApplications = 0,
-        SpecificApplications = 1,
-        NoApplications = 2,
-    };
-
     explicit RecentFilesKcm(QObject *parent, const KPluginMetaData &data);
 
     KActivityManagerdPluginsSettings *settings() const;

@@ -26,7 +26,17 @@ KCMUtils.SimpleKCM {
                         to: 61
                         wrap: true
                         value: kcm.settings.keepHistoryFor
-                        onValueModified: kcm.settings.keepHistoryFor = value
+                        onValueModified: {
+                            if (value === 0) {
+                                // 2 = no applications
+                                kcm.settings.whatToRemember = 2;
+                            } else if (kcm.settings.whatToRemember === 2) {
+                                // 0 = all applications
+                                kcm.settings.whatToRemember = 0;
+                            }
+                            // There is no real infinite so we set it to int max.
+                            kcm.settings.keepHistoryFor = value === 61 ? 2147483647 : value;
+                        }
 
                         readonly property regexp numberExtractionRegExp: /\D*?(-?\d*\.?\d*)\D*$/
                         textFromValue: (value) => {
