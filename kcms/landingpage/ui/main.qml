@@ -276,44 +276,18 @@ KCMUtils.SimpleKCM {
             }
         }
 
-        Kirigami.FormGroup {
-            Kirigami.FormEntry {
-                title: i18nc("@title:group for grid of buttons opening kcms", "Most used pages:")
-                contentItem: GridLayout {
-                    id: mostUsedGrid
+        Kirigami.GridFormGroup {
+            title: i18nc("@title:group for grid of buttons opening kcms", "Most used pages:")
+            Repeater {
+                model: kcm.mostUsedModel
 
-                    visible: recentlyUsedRepeater.count > 0
-                    Layout.fillWidth: true
-                    rows: 3
-                    columns: 2
-                    rowSpacing: Kirigami.Units.smallSpacing
-                    columnSpacing: Kirigami.Units.smallSpacing
-
-                    Kirigami.SizeGroup {
-                        id: mostUsedPagesSizeGroup
-                        mode: Kirigami.SizeGroup.Width
-                    }
-
-                    Repeater {
-                        id: recentlyUsedRepeater
-
-                        model: kcm.mostUsedModel
-                        delegate: MostUsedIcon {
-                            required property var model
-                            Layout.fillWidth: true
-
-                            kcmIcon: model.decoration
-                            kcmName: model.display
-                            onClicked: kcm.openKCM(model.kcmPlugin)
-                        }
-
-                        onItemAdded: (index, item) => {
-                            if (index === 0) {
-                                // Set buddy once, for an item in the first row.
-                                // No, it doesn't work as a binding on children list.
-                                mostUsedGrid.Kirigami.FormData.buddyFor = item;
-                            }
-                            mostUsedPagesSizeGroup.items.push(item);
+                delegate: Kirigami.FormAction {
+                    required property var model
+                    action: Kirigami.Action {
+                        icon.source: model.decoration
+                        text: model.display
+                        onTriggered: {
+                            kcm.openKCM(model.kcmPlugin)
                         }
                     }
                 }
