@@ -126,32 +126,21 @@ KCMUtils.SimpleKCM {
                     }
                 }
             }
+        }
 
-            Kirigami.FormSeparator {}
+        Kirigami.GridFormGroup {
+            title: i18nc("@title:group translate as short as possible", "More appearance settings:")
 
-            Kirigami.FormEntry {
-                title: i18nc("@title:group translate as short as possible", "More appearance settings:")
-                contentItem: RowLayout {
-                    id: appearanceButtonsRow
+            MostUsedIcon {
+                id: wallpaperKCMButton
+                kcmId: "kcm_wallpaper"
+                visible: kcmAction !== null
+            }
 
-                    Layout.fillWidth: true
-                    spacing: Kirigami.Units.smallSpacing
-
-                    MostUsedIcon {
-                        id: wallpaperKCMButton
-                        Layout.fillWidth: true
-                        Layout.preferredWidth: 50 // 50% of the available width
-                        kcmId: "kcm_wallpaper"
-                        visible: kcmAction !== null
-                    }
-
-                    MostUsedIcon {
-                        Layout.fillWidth: true
-                        Layout.preferredWidth: 50 // 50% of the available width
-                        kcmId: "kcm_lookandfeel"
-                        visible: kcmAction !== null
-                    }
-                }
+            MostUsedIcon {
+                Layout.fillWidth: true
+                kcmId: "kcm_lookandfeel"
+                visible: kcmAction !== null
             }
         }
 
