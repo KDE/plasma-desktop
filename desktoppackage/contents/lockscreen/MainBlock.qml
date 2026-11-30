@@ -32,6 +32,7 @@ SessionManagementScreen {
      * If username field is visible, it will be taken from that, otherwise from the "name" property of the currentIndex
      */
     signal passwordResult(string password)
+    signal wakeRequested()
 
     onUserSelected: {
         const nextControl = (passwordBox.visible ? passwordBox : loginButton);
@@ -83,6 +84,11 @@ SessionManagementScreen {
             //if empty and left or right is pressed change selection in user switch
             //this cannot be in keys.onLeftPressed as then it doesn't reach the password box
             Keys.onPressed: event => {
+                // A space that wakes up the hidden lock screen shouldn't become the first character of the password
+                if (event.key === Qt.Key_Space && !text && !sessionManager.lockScreenUiVisible) {
+                    sessionManager.wakeRequested();
+                    event.accepted = true
+                }
                 if (event.key === Qt.Key_Left && !text) {
                     sessionManager.userList.decrementCurrentIndex();
                     event.accepted = true

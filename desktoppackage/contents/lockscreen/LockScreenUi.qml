@@ -317,6 +317,7 @@ Item {
             initialItem: MainBlock {
                 id: mainBlock
                 lockScreenUiVisible: lockScreenRoot.uiVisible
+                onWakeRequested: lockScreenRoot.uiVisible = true
 
                 showUserList: userList.y + mainStack.y > 0
 
