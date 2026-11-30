@@ -13,8 +13,13 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.landingpage.kcm
 
-Column {
+ColumnLayout {
     id: root
+
+    Layout.fillWidth: true
+    Layout.minimumWidth: Kirigami.Units.gridUnit * 5
+    Layout.preferredWidth: Kirigami.Units.gridUnit * 8
+    Layout.maximumWidth: Kirigami.Units.gridUnit * 10
 
     required property ButtonGroup group
     property string packageId
@@ -40,8 +45,9 @@ Column {
 
         text: root.text
 
-        implicitWidth: root.implicitButtonWidth + implicitIndicatorWidth
-        implicitHeight: root.implicitButtonHeight
+        Layout.fillWidth: true
+        implicitWidth: root.implicitButtonWidth //+ implicitIndicatorWidth
+        implicitHeight: width/1.6//root.implicitButtonHeight
 
         ButtonGroup.group: root.group
         checkable: true
@@ -50,7 +56,7 @@ Column {
         Kirigami.Theme.colorSet: Kirigami.Theme.View
 
         padding: Kirigami.Units.smallSpacing
-        rightPadding: Kirigami.Units.smallSpacing + implicitIndicatorWidth
+        rightPadding: Kirigami.Units.smallSpacing //+ implicitIndicatorWidth
 
         onToggled: root.toggled()
 
@@ -61,8 +67,9 @@ Column {
             layer.enabled: true
         }
 
-        background: Kirigami.ShadowedRectangle {
-            Rectangle {
+        background: Kirigami.AbstractCard {
+            width: parent.width
+            Rectangle {visible: false
                 width: root.implicitButtonWidth
                 height: root.implicitButtonHeight
                 topLeftRadius: parent.radius
@@ -79,7 +86,7 @@ Column {
                     }
                 }
             }
-
+/*
             color: Kirigami.Theme.backgroundColor
             radius: Kirigami.Units.cornerRadius
 
@@ -88,18 +95,22 @@ Column {
                 yOffset: 2
                 size: 10
                 color: Qt.rgba(0, 0, 0, 0.3)
-            }
+            }*/
         }
 
         indicator: AbstractButton {
             id: indicator
-
+            z:1
             anchors.right: parent.right
 
             implicitWidth: visible ? Kirigami.Units.iconSizes.small + leftPadding + rightPadding : 0
             implicitHeight: root.implicitButtonHeight
 
             padding: Kirigami.Units.smallSpacing
+            leftInset: padding
+            topInset: padding
+            rightInset: padding
+            bottomInset: padding
 
             visible: root.popupEnabled
 
@@ -124,7 +135,7 @@ Column {
                         return Kirigami.Theme.backgroundColor;
                     }
                 }
-
+                opacity: 0.5
                 topRightRadius: Kirigami.Units.cornerRadius
                 bottomRightRadius: Kirigami.Units.cornerRadius
             }
@@ -142,6 +153,7 @@ Column {
 
     Label {
         id: label
+        Layout.alignment: Qt.AlignCenter
         width: button.implicitWidth
         text: root.text
         textFormat: Text.PlainText
