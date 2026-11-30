@@ -14,8 +14,8 @@
 #include <QByteArray>
 #include <QGuiApplication>
 #include <QMap>
-#include <QPair>
 #include <memory>
+#include <utility>
 class QDBusServiceWatcher;
 
 class XcbEventFilter : public QAbstractNativeEventFilter
@@ -28,7 +28,7 @@ class App : public QGuiApplication
 {
     Q_OBJECT
 public:
-    typedef QPair<uint, uint> TriggerKey;
+    typedef std::pair<uint, uint> TriggerKey;
     App(int &argc, char *argv[]);
     ~App() override;
     void setTriggerKeys(QList<TriggerKey> triggersList);
@@ -58,7 +58,7 @@ private:
     bool m_init;
     IBusBus *m_bus;
     IBusPanelImpanel *m_impanel;
-    QList<QPair<uint, uint>> m_triggersList;
+    QList<std::pair<uint, uint>> m_triggersList;
     bool m_keyboardGrabbed;
     bool m_doGrab;
     xcb_key_symbols_t *m_syms;

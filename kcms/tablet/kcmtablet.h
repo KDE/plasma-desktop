@@ -51,7 +51,7 @@ public:
     Q_SCRIPTABLE InputSequence toolButtonMapping(const QString &deviceName, uint button) const;
 
     Q_SCRIPTABLE QString toSerializedCurve(const QPointF &controlPoint1, const QPointF &controlPoint2);
-    // QML does not support QPair, so let's use a QList as a workaround
+    // QML does not support std::pair, so let's use a QList as a workaround
     Q_SCRIPTABLE QList<QPointF> fromSerializedCurve(const QString &curve);
 
     WacomDeviceDatabase *db() const;
@@ -67,7 +67,7 @@ private:
     void refreshNeedsSave();
 
     TabletsModel *m_tabletsModel;
-    QHash<QString, QHash<QString, QHash<QPair<uint, uint>, InputSequence>>> m_unsavedMappings;
+    QHash<QString, QHash<QString, QHash<std::pair<uint, uint>, InputSequence>>> m_unsavedMappings;
     WacomDeviceDatabase *m_db = nullptr;
     bool m_syncWithMouse;
 };

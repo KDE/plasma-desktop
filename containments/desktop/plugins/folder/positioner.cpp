@@ -1205,7 +1205,7 @@ QByteArray Positioner::prepareAndGetChangedPositionsJson()
     return QJsonDocument(jsonObj).toJson(QJsonDocument::Compact);
 }
 
-QPair<bool, bool> Positioner::restoreChangedPositions()
+std::pair<bool, bool> Positioner::restoreChangedPositions()
 {
     bool visited = false;
     bool restored = false;

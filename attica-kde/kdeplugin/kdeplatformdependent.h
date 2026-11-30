@@ -54,7 +54,7 @@ private:
 
     KSharedConfigPtr m_config;
     QNetworkAccessManager *m_accessManager{nullptr};
-    QHash<QString, QPair<QString, QString>> m_passwords;
+    QHash<QString, std::pair<QString, QString>> m_passwords;
     QString m_accessToken;
 };
 

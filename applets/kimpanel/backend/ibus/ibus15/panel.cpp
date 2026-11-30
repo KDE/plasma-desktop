@@ -13,12 +13,12 @@
 #include "xkblayoutmanager.h"
 #include <QByteArray>
 #include <QDebug>
-#include <QPair>
 #include <QStringList>
 #include <locale.h>
 #include <stdlib.h>
 #include <string.h>
 #include <string>
+#include <utility>
 
 #ifndef DBUS_ERROR_FAILED
 #define DBUS_ERROR_FAILED "org.freedesktop.DBus.Error.Failed"
@@ -507,7 +507,7 @@ static void impanel_update_triggers(IBusPanelImpanel *impanel, GVariant *variant
         triggers[0] = g_strdup("<Super>space");
     }
 
-    QList<QPair<uint, uint>> triggersList;
+    QList<std::pair<uint, uint>> triggersList;
     for (size_t i = 0; i < len; i++) {
         guint key = 0;
         GdkModifierType mod = (GdkModifierType)0;
