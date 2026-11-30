@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.homerun\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-11-18 18:52+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -17,27 +17,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Lokalize 26.08.3\n"
 
-#: code/tools.js:62
+#: code/tools.js:53
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Rimuovi dai preferiti"
 
-#: code/tools.js:66
+#: code/tools.js:57
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Aggiungi ai preferiti"
 
-#: code/tools.js:92
+#: code/tools.js:83
 #, kde-format
 msgid "On All Activities"
 msgstr "In tutte le attività"
 
-#: code/tools.js:142
+#: code/tools.js:133
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Sull'attività attuale"
 
-#: code/tools.js:156
+#: code/tools.js:147
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Mostra nei preferiti"
@@ -48,201 +48,198 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Generale"
 
-#: ConfigGeneral.qml:52
+#: ConfigGeneral.qml:45
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Icona:"
 
-#: ConfigGeneral.qml:139
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Scegli…"
+#: ConfigGeneral.qml:49
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "Applicazioni"
 
-#: ConfigGeneral.qml:144
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "Ripristina l'icona predefinita"
+#: ConfigGeneral.qml:50
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "Applicazioni"
 
-#: ConfigGeneral.qml:153
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr "Rimuovi icona"
-
-#: ConfigGeneral.qml:166
+#: ConfigGeneral.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Etichetta di testo:"
 
-#: ConfigGeneral.qml:167
+#: ConfigGeneral.qml:56
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Digita qui per aggiungere un'etichetta di testo"
 
-#: ConfigGeneral.qml:179
+#: ConfigGeneral.qml:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Ripristina l'etichetta del menu"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:87
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Mostra le applicazioni come:"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Solo il nome"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Solo la descrizione"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Nome (Descrizione)"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Descrizione (Nome)"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:100
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Behavior:"
 msgstr "Comportamento:"
 
-#: ConfigGeneral.qml:214
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Ordine alfabetico delle applicazioni"
 
-#: ConfigGeneral.qml:222
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Appiattisci i sottomenu a un singolo livello"
 
-#: ConfigGeneral.qml:230
+#: ConfigGeneral.qml:118
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Mostra le icone nel livello principale del menu"
 
-#: ConfigGeneral.qml:236
+#: ConfigGeneral.qml:124
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Evidenzia le applicazioni installate di recente"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:134
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Show categories:"
 msgstr "Mostra categorie:"
 
-#: ConfigGeneral.qml:249
+#: ConfigGeneral.qml:137
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Applicazioni recenti"
 
-#: ConfigGeneral.qml:250
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Applicazioni utilizzate spesso"
 
-#: ConfigGeneral.qml:257
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "File recenti"
 
-#: ConfigGeneral.qml:258
+#: ConfigGeneral.qml:146
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
 msgstr "File utilizzati spesso"
 
-#: ConfigGeneral.qml:265
+#: ConfigGeneral.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent places"
 msgstr "Risorse recenti"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:154
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Risorse utilizzate spesso"
 
-#: ConfigGeneral.qml:272
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Sort items in categories by:"
 msgstr "Ordina gli elementi in categorie per:"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Recently used"
 msgstr "Utilizzati di recente"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Often used"
 msgstr "Utilizzati spesso"
 
-#: ConfigGeneral.qml:283
+#: ConfigGeneral.qml:171
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Search:"
 msgstr "Cerca:"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:173
 #, kde-format
 msgctxt "@option:check"
 msgid "Expand search to bookmarks, files and emails"
 msgstr "Espandi la ricerca a segnalibri, file e messaggi di posta"
 
-#: ConfigGeneral.qml:293
+#: ConfigGeneral.qml:181
 #, kde-format
 msgctxt "@option:check"
 msgid "Align search results to bottom"
 msgstr "Allinea i risultati della ricerca in basso"
 
-#: ConfigGeneral.qml:298
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@label prefix for a checkbox toggling Dark Mode"
 msgid "Appearance:"
 msgstr "Aspetto:"
 
-#: ConfigGeneral.qml:303
+#: ConfigGeneral.qml:191
 #, kde-format
 msgctxt "@option:check"
 msgid "Prefer Dark Mode when available"
 msgstr "Preferisci la modalità scura quando disponibile"
 
-#: ConfigGeneral.qml:307
+#: ConfigGeneral.qml:195
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -318,6 +315,18 @@ msgctxt "@info:status"
 msgid "No matches"
 msgstr "Nessuna corrispondenza"
 
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Scegli…"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Ripristina l'icona predefinita"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Rimuovi icona"
+
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Ripristina icona"
@@ -388,9 +397,6 @@ msgstr "Nessuna corrispondenza"
 #~ msgctxt "Generic name (App name)"
 #~ msgid "%1 (%2)"
 #~ msgstr "%1 (%2)"
-
-#~ msgid "Applications"
-#~ msgstr "Applicazioni"
 
 #~ msgid "Unhide Applications in this Submenu"
 #~ msgstr "Mostra nuovamente applicazioni in questo sottomenu"

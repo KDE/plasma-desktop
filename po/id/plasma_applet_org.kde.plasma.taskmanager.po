@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 14:08+0000\n"
+"POT-Creation-Date: 2026-11-29 18:11+0000\n"
 "PO-Revision-Date: 2025-03-15 06:59+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -136,81 +136,134 @@ msgctxt "@title:group for configuration dialog page"
 msgid "Behavior"
 msgstr "Perilaku"
 
-#: qml/ConfigAppearance.qml:51
-#, kde-format
-msgctxt "@label for several checkboxes"
-msgid "General:"
-msgstr "Umum:"
+#: qml/ConfigAppearance.qml:50
+#, fuzzy, kde-format
+#| msgid "Show tooltips"
+msgctxt "@title:group for several checkboxes"
+msgid "In task tooltips:"
+msgstr "Tampilkan tip alat"
 
-#: qml/ConfigAppearance.qml:52
-#, kde-format
+#: qml/ConfigAppearance.qml:54
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+#| "window previews' "
+#| msgid "Shows small window previews"
 msgctxt "@option:check section General"
-msgid "Show small window previews when hovering over tasks"
-msgstr "Tampilkan jendela kecil ketika melintasi di atas tugas"
+msgid "Show small window previews"
+msgstr "Tampilkan pratinjau jendela kecil"
 
-#: qml/ConfigAppearance.qml:58
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over previews"
-msgstr "Sembunyikan jendela lain ketika melintasi di atas pratinjau"
-
-#: qml/ConfigAppearance.qml:58
+#: qml/ConfigAppearance.qml:62
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Hide other windows when hovering over previews"
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over tooltips"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over preview"
 msgstr "Sembunyikan jendela lain ketika melintasi di atas pratinjau"
 
-#: qml/ConfigAppearance.qml:64
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Show an indicator when a task is playing audio"
+#: qml/ConfigAppearance.qml:63
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Hide other windows when hovering over previews"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over task"
+msgstr "Sembunyikan jendela lain ketika melintasi di atas pratinjau"
+
+#: qml/ConfigAppearance.qml:71
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show media and volume controls in tooltip"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Show media and volume controls"
+msgstr "Tampilkan media dan kontrol volume di tips alat"
+
+#: qml/ConfigAppearance.qml:80
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show an indicator when a task is playing audio"
+msgctxt "@title:group for pair of checkboxes"
+msgid "On tasks playing audio:"
 msgstr "Tampilkan indikator ketika sebuah tugas sedang memutar audio"
 
-#: qml/ConfigAppearance.qml:75
-#, kde-format
-msgctxt "@option:check section General"
+#: qml/ConfigAppearance.qml:85
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show an indicator when a task is playing audio"
+msgctxt "@option:check On tasks playing audio…"
+msgid "Show an indicator on task icon"
+msgstr "Tampilkan indikator ketika sebuah tugas sedang memutar audio"
+
+#: qml/ConfigAppearance.qml:97
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Mute task when clicking indicator"
+msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Senyapkan tugas ketika mengeklik indikator"
 
-#: qml/ConfigAppearance.qml:84
+#: qml/ConfigAppearance.qml:105
 #, kde-format
-msgctxt "@option:check section General"
-msgid "Show media and volume controls in tooltip"
-msgstr "Tampilkan media dan kontrol volume di tips alat"
+msgctxt "@option:check prefix, completes … Fill free space"
+msgid "In panel:"
+msgstr ""
 
-#: qml/ConfigAppearance.qml:93
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Fill free space on panel"
+#: qml/ConfigAppearance.qml:109
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Fill free space on panel"
+msgctxt "@option:check completes In panel …"
+msgid "Fill available free space"
 msgstr "Isikan ruang kosong pada panel"
 
-#: qml/ConfigAppearance.qml:105
+#: qml/ConfigAppearance.qml:113
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
 msgstr "Maksimum lebar tugas:"
 
-#: qml/ConfigAppearance.qml:108
+#: qml/ConfigAppearance.qml:120
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Narrow"
 msgstr "Sempit"
 
-#: qml/ConfigAppearance.qml:109
+#: qml/ConfigAppearance.qml:121
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Medium"
 msgstr "Medium"
 
-#: qml/ConfigAppearance.qml:110
+#: qml/ConfigAppearance.qml:122
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Wide"
 msgstr "Luas"
 
-#: qml/ConfigAppearance.qml:122
+#: qml/ConfigAppearance.qml:127
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Spacing between icons:"
+msgstr "Jarak antar ikon:"
+
+#: qml/ConfigAppearance.qml:133
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Small"
+msgstr "Kecil"
+
+#: qml/ConfigAppearance.qml:137
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Normal"
+msgstr "Normal"
+
+#: qml/ConfigAppearance.qml:141
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Large"
+msgstr "Besar"
+
+#: qml/ConfigAppearance.qml:163
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -218,7 +271,7 @@ msgctxt ""
 msgid "Use multi-column view:"
 msgstr "Gunakan tampilan multi kolom:"
 
-#: qml/ConfigAppearance.qml:123
+#: qml/ConfigAppearance.qml:164
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -226,59 +279,35 @@ msgctxt ""
 msgid "Use multi-row view:"
 msgstr "Gunakan tampilan multi garis:"
 
-#: qml/ConfigAppearance.qml:129
+#: qml/ConfigAppearance.qml:174
 #, kde-format
 msgctxt "@option:radio Never use multi-column view for Task Manager"
 msgid "Never"
 msgstr "Tidak pernah"
 
-#: qml/ConfigAppearance.qml:140
+#: qml/ConfigAppearance.qml:188
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "When panel is low on space and thick enough"
 msgstr "Ketika panel ruangnya sedikit dan cukup tebal"
 
-#: qml/ConfigAppearance.qml:151
+#: qml/ConfigAppearance.qml:202
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "Always when panel is thick enough"
 msgstr "Selalu ketika panel cukup tebal"
 
-#: qml/ConfigAppearance.qml:158
+#: qml/ConfigAppearance.qml:207
 #, kde-format
 msgctxt "@label:spinbox maximum number of columns for tasks"
 msgid "Maximum columns:"
 msgstr "Kolom maksimum:"
 
-#: qml/ConfigAppearance.qml:159
+#: qml/ConfigAppearance.qml:208
 #, kde-format
 msgctxt "@label:spinbox maximum number of rows for tasks"
 msgid "Maximum rows:"
 msgstr "Baris maksimum:"
-
-#: qml/ConfigAppearance.qml:169
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Spacing between icons:"
-msgstr "Jarak antar ikon:"
-
-#: qml/ConfigAppearance.qml:173
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Small"
-msgstr "Kecil"
-
-#: qml/ConfigAppearance.qml:177
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Normal"
-msgstr "Normal"
-
-#: qml/ConfigAppearance.qml:181
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Large"
-msgstr "Besar"
 
 #: qml/ConfigBehavior.qml:50
 #, kde-format
@@ -290,63 +319,7 @@ msgid ""
 "app's developer."
 msgstr ""
 
-#: qml/ConfigBehavior.qml:66
-#, kde-format
-msgctxt "@label:listbox how to group tasks"
-msgid "Group:"
-msgstr "Kelompok:"
-
-#: qml/ConfigBehavior.qml:70
-#, kde-format
-msgctxt "@item:inlistbox how to group tasks"
-msgid "Do not group"
-msgstr "Jangan kelompokkan"
-
-#: qml/ConfigBehavior.qml:71
-#, kde-format
-msgctxt "@item:inlistbox how to group tasks"
-msgid "By program name"
-msgstr "Berdasarkan nama program"
-
-#: qml/ConfigBehavior.qml:77
-#, kde-format
-msgctxt "@label:listbox completes sentence like: … cycles through tasks"
-msgid "Clicking grouped task:"
-msgstr "Pengeklikan task yang dikelompokkan:"
-
-#: qml/ConfigBehavior.qml:84
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
-"tasks' "
-msgid "Cycles through tasks"
-msgstr "Siklus melalui task"
-
-#: qml/ConfigBehavior.qml:85
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-"window previews' "
-msgid "Shows small window previews"
-msgstr "Tampilkan pratinjau jendela kecil"
-
-#: qml/ConfigBehavior.qml:86
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
-"window previews' "
-msgid "Shows large window previews"
-msgstr "Tampilkan jendela besar pratinjau"
-
-#: qml/ConfigBehavior.qml:87
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
-"list' "
-msgid "Shows textual list"
-msgstr "Tampilkan daftar tekstual"
-
-#: qml/ConfigBehavior.qml:98
+#: qml/ConfigBehavior.qml:58
 #, kde-format
 msgctxt "@info displayed as InlineMessage"
 msgid ""
@@ -356,55 +329,111 @@ msgstr ""
 "Kompositor tidak mendukung tampilan jendela berdampingan, jadi daftar "
 "tekstual akan ditampilkan sebagai gantinya"
 
-#: qml/ConfigBehavior.qml:108
+#: qml/ConfigBehavior.qml:71
+#, kde-format
+msgctxt "@label:listbox how to group tasks"
+msgid "Group:"
+msgstr "Kelompok:"
+
+#: qml/ConfigBehavior.qml:77
+#, kde-format
+msgctxt "@item:inlistbox how to group tasks"
+msgid "Do not group"
+msgstr "Jangan kelompokkan"
+
+#: qml/ConfigBehavior.qml:78
+#, kde-format
+msgctxt "@item:inlistbox how to group tasks"
+msgid "By program name"
+msgstr "Berdasarkan nama program"
+
+#: qml/ConfigBehavior.qml:86
 #, kde-format
 msgctxt "@option:check grouped task"
 msgid "Combine into single button"
 msgstr "Kombinasikan kedalam tombol tunggal"
 
-#: qml/ConfigBehavior.qml:115
+#: qml/ConfigBehavior.qml:94
 #, kde-format
 msgctxt "@option:check grouped task"
 msgid "Group only when the Task Manager is full"
 msgstr "Kelompokkan hanya ketika Task Manager telah penuh"
 
-#: qml/ConfigBehavior.qml:127
+#: qml/ConfigBehavior.qml:101
+#, kde-format
+msgctxt "@label:listbox completes sentence like: … cycles through tasks"
+msgid "Clicking grouped task:"
+msgstr "Pengeklikan task yang dikelompokkan:"
+
+#: qml/ConfigBehavior.qml:110
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
+"tasks' "
+msgid "Cycles through tasks"
+msgstr "Siklus melalui task"
+
+#: qml/ConfigBehavior.qml:111
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+"window previews' "
+msgid "Shows small window previews"
+msgstr "Tampilkan pratinjau jendela kecil"
+
+#: qml/ConfigBehavior.qml:112
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
+"window previews' "
+msgid "Shows large window previews"
+msgstr "Tampilkan jendela besar pratinjau"
+
+#: qml/ConfigBehavior.qml:113
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
+"list' "
+msgid "Shows textual list"
+msgstr "Tampilkan daftar tekstual"
+
+#: qml/ConfigBehavior.qml:123
 #, kde-format
 msgctxt "@label:listbox sort tasks in grouped task"
 msgid "Sort:"
 msgstr "Urutkan:"
 
-#: qml/ConfigBehavior.qml:134
+#: qml/ConfigBehavior.qml:132
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Do not sort"
 msgstr "Jangan urutkan"
 
-#: qml/ConfigBehavior.qml:138
+#: qml/ConfigBehavior.qml:136
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Manually"
 msgstr "Secara Manual"
 
-#: qml/ConfigBehavior.qml:142
+#: qml/ConfigBehavior.qml:140
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Alphabetically"
 msgstr "Secara Alfabet"
 
-#: qml/ConfigBehavior.qml:146
+#: qml/ConfigBehavior.qml:144
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By desktop"
 msgstr "Berdasarkan desktop"
 
-#: qml/ConfigBehavior.qml:150
+#: qml/ConfigBehavior.qml:148
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By activity"
 msgstr "Berdasarkan aktivitas"
 
-#: qml/ConfigBehavior.qml:154
+#: qml/ConfigBehavior.qml:152
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By horizontal window position"
@@ -416,13 +445,13 @@ msgctxt "@option:check configure task sorting"
 msgid "Keep launchers separate"
 msgstr "Jaga pemisah peluncuran"
 
-#: qml/ConfigBehavior.qml:172
+#: qml/ConfigBehavior.qml:174
 #, kde-format
 msgctxt "@option:check for icons-and-text task manager"
 msgid "Hide launchers after application startup"
 msgstr "Sembunyikan peluncur sesudah pemulaian aplikasi"
 
-#: qml/ConfigBehavior.qml:182
+#: qml/ConfigBehavior.qml:181
 #, kde-format
 msgctxt ""
 "@label for checkbox Part of a sentence: 'Clicking active task minimizes the "
@@ -430,7 +459,7 @@ msgctxt ""
 msgid "Clicking active task:"
 msgstr "Pengeklikan task yang aktif:"
 
-#: qml/ConfigBehavior.qml:183
+#: qml/ConfigBehavior.qml:184
 #, kde-format
 msgctxt ""
 "@option:check Part of a sentence: 'Clicking active task minimizes the task'"
@@ -443,14 +472,14 @@ msgctxt "@label:listbox completes sentence like: … does nothing"
 msgid "Middle-clicking any task:"
 msgstr "Pengeklikan tengah task mana pun:"
 
-#: qml/ConfigBehavior.qml:192
+#: qml/ConfigBehavior.qml:194
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task does nothing'"
 msgid "Does nothing"
 msgstr "Tidak melakukan apa-apa"
 
-#: qml/ConfigBehavior.qml:193
+#: qml/ConfigBehavior.qml:195
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task closes window "
@@ -458,7 +487,7 @@ msgctxt ""
 msgid "Closes window or group"
 msgstr "Tutup jendela atau kelompok"
 
-#: qml/ConfigBehavior.qml:194
+#: qml/ConfigBehavior.qml:196
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task opens a new "
@@ -466,7 +495,7 @@ msgctxt ""
 msgid "Opens a new window"
 msgstr "Membuka sebuah jendela baru"
 
-#: qml/ConfigBehavior.qml:195
+#: qml/ConfigBehavior.qml:197
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task minimizes/"
@@ -474,7 +503,7 @@ msgctxt ""
 msgid "Minimizes/Restores window or group"
 msgstr "Minimalkan/Kembalikan jendela atau kelompok"
 
-#: qml/ConfigBehavior.qml:196
+#: qml/ConfigBehavior.qml:198
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task toggles "
@@ -482,7 +511,7 @@ msgctxt ""
 msgid "Toggles grouping"
 msgstr "Jungkitan pengelompokan"
 
-#: qml/ConfigBehavior.qml:197
+#: qml/ConfigBehavior.qml:199
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task brings it to "
@@ -490,7 +519,7 @@ msgctxt ""
 msgid "Brings it to the current virtual desktop"
 msgstr "Bawa ke desktop virtual saat ini"
 
-#: qml/ConfigBehavior.qml:207
+#: qml/ConfigBehavior.qml:204
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@label for checkbox group, completes sentence like: … from current screen"
@@ -502,7 +531,7 @@ msgctxt ""
 msgid "Scrolling behavior:"
 msgstr "Tampilkan hanya tugas:"
 
-#: qml/ConfigBehavior.qml:211
+#: qml/ConfigBehavior.qml:210
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Part of a sentence: 'Middle-clicking any task does "
@@ -512,7 +541,7 @@ msgctxt "@item:inlistbox Part of a sentence: 'Scrolling behavior does nothing'"
 msgid "Does nothing"
 msgstr "Tidak melakukan apa-apa"
 
-#: qml/ConfigBehavior.qml:212
+#: qml/ConfigBehavior.qml:211
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Completes the sentence 'Clicking grouped task cycles "
@@ -524,7 +553,7 @@ msgctxt ""
 msgid "Cycles through all tasks"
 msgstr "Siklus melalui task"
 
-#: qml/ConfigBehavior.qml:213
+#: qml/ConfigBehavior.qml:212
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Completes the sentence 'Clicking grouped task cycles "
@@ -536,7 +565,7 @@ msgctxt ""
 msgid "Cycles through the hovered task’s windows"
 msgstr "Siklus melalui task"
 
-#: qml/ConfigBehavior.qml:214
+#: qml/ConfigBehavior.qml:213
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Completes the sentence 'Clicking grouped task cycles "
@@ -548,13 +577,13 @@ msgctxt ""
 msgid "Adjusts the hovered task’s volume"
 msgstr "Siklus melalui task"
 
-#: qml/ConfigBehavior.qml:222
+#: qml/ConfigBehavior.qml:223
 #, kde-format
 msgctxt "@option:check mouse wheel task cycling"
 msgid "Skip minimized tasks"
 msgstr "Lewati task yang diminimalkan"
 
-#: qml/ConfigBehavior.qml:232
+#: qml/ConfigBehavior.qml:230
 #, kde-format
 msgctxt ""
 "@label for checkbox group, completes sentence like: … from current screen"
@@ -569,7 +598,7 @@ msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current desktop"
 msgstr "Dari desktop saat ini"
 
-#: qml/ConfigBehavior.qml:238
+#: qml/ConfigBehavior.qml:239
 #, fuzzy, kde-format
 #| msgctxt "@option:check completes sentence: show only tasks"
 #| msgid "From current activity"
@@ -577,7 +606,7 @@ msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current activity"
 msgstr "Dari aktivitas saat ini"
 
-#: qml/ConfigBehavior.qml:243
+#: qml/ConfigBehavior.qml:245
 #, fuzzy, kde-format
 #| msgctxt "@option:check completes sentence: show only tasks"
 #| msgid "From current screen"
@@ -585,7 +614,7 @@ msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current screen"
 msgstr "Dari layar saat ini"
 
-#: qml/ConfigBehavior.qml:248
+#: qml/ConfigBehavior.qml:251
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "That are minimized"
@@ -598,37 +627,37 @@ msgctxt ""
 msgid "When panel is hidden:"
 msgstr "Ketika panel disembunyikan:"
 
-#: qml/ConfigBehavior.qml:258
+#: qml/ConfigBehavior.qml:260
 #, kde-format
 msgctxt "@option:check completes sentence: When panel is hidden"
 msgid "Unhide when a window wants attention"
 msgstr "Tampakkan ketika sebuah jendela ingin perhatian"
 
-#: qml/ConfigBehavior.qml:273
+#: qml/ConfigBehavior.qml:270
 #, kde-format
 msgctxt "@label for radiobutton group completes sentence like: … on the bottom"
 msgid "New tasks appear:"
 msgstr "Tugas baru muncul:"
 
-#: qml/ConfigBehavior.qml:277
+#: qml/ConfigBehavior.qml:275
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the bottom"
 msgstr "Berada di Bawah"
 
-#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:300
+#: qml/ConfigBehavior.qml:279 qml/ConfigBehavior.qml:299
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the right"
 msgstr "Ke kanan"
 
-#: qml/ConfigBehavior.qml:283 qml/ConfigBehavior.qml:298
+#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:297
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the left"
 msgstr "Ke kiri"
 
-#: qml/ConfigBehavior.qml:294
+#: qml/ConfigBehavior.qml:293
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the top"
@@ -1035,6 +1064,14 @@ msgctxt "Which activities a window is currently on"
 msgid "Available on %1"
 msgstr "Tersedia di %1"
 
+#~ msgctxt "@label for several checkboxes"
+#~ msgid "General:"
+#~ msgstr "Umum:"
+
+#~ msgctxt "@option:check section General"
+#~ msgid "Show small window previews when hovering over tasks"
+#~ msgstr "Tampilkan jendela kecil ketika melintasi di atas tugas"
+
 #, fuzzy
 #~| msgid "&Shade"
 #~ msgctxt "action:inmenu"
@@ -1100,9 +1137,6 @@ msgstr "Tersedia di %1"
 #~ msgstr ""
 #~ "Tooltips dinonfungsikan, dan kompositor tidak mendukung tampilan jendela "
 #~ "berdampingan, jadi daftar tekstual akan ditampilkan sebagai gantinya"
-
-#~ msgid "Show tooltips"
-#~ msgstr "Tampilkan tip alat"
 
 #~ msgctxt ""
 #~ "Completes the sentence 'Clicking grouped task shows tooltip window "

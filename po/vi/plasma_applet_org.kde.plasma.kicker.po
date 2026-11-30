@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2021-05-26 21:20+0200\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -17,27 +17,27 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Lokalize 20.08.1\n"
 
-#: code/tools.js:62
+#: code/tools.js:53
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Xoá khỏi \"Ưa thích\""
 
-#: code/tools.js:66
+#: code/tools.js:57
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Thêm vào \"Ưa thích\""
 
-#: code/tools.js:92
+#: code/tools.js:83
 #, kde-format
 msgid "On All Activities"
 msgstr "Ở tất cả các Hoạt động"
 
-#: code/tools.js:142
+#: code/tools.js:133
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Ở Hoạt động hiện tại"
 
-#: code/tools.js:156
+#: code/tools.js:147
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Hiện trong \"Ưa thích\""
@@ -49,183 +49,180 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Chung"
 
-#: ConfigGeneral.qml:52
+#: ConfigGeneral.qml:45
 #, fuzzy, kde-format
 #| msgid "Icon:"
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Biểu tượng:"
 
-#: ConfigGeneral.qml:139
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Chọn…"
+#: ConfigGeneral.qml:49
+#, fuzzy, kde-format
+#| msgid "Edit Applications…"
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "Sửa ứng dụng…"
 
-#: ConfigGeneral.qml:144
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr ""
+#: ConfigGeneral.qml:50
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "Hiện ứng dụng thành:"
 
-#: ConfigGeneral.qml:153
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr ""
-
-#: ConfigGeneral.qml:166
+#: ConfigGeneral.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr ""
 
-#: ConfigGeneral.qml:167
+#: ConfigGeneral.qml:56
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr ""
 
-#: ConfigGeneral.qml:179
+#: ConfigGeneral.qml:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr ""
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:87
 #, fuzzy, kde-format
 #| msgid "Show applications as:"
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Hiện ứng dụng thành:"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, fuzzy, kde-format
 #| msgid "Name only"
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Chỉ tên"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, fuzzy, kde-format
 #| msgid "Description only"
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Chỉ mô tả"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, fuzzy, kde-format
 #| msgid "Name (Description)"
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Tên (mô tả)"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, fuzzy, kde-format
 #| msgid "Description (Name)"
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Mô tả (tên)"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:100
 #, fuzzy, kde-format
 #| msgid "Behavior:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Behavior:"
 msgstr "Ứng xử:"
 
-#: ConfigGeneral.qml:214
+#: ConfigGeneral.qml:102
 #, fuzzy, kde-format
 #| msgid "Sort applications alphabetically"
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Sắp xếp ứng dụng theo bảng chữ cái"
 
-#: ConfigGeneral.qml:222
+#: ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Flatten sub-menus to a single level"
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Làm phẳng các trình đơn con thành chỉ còn một cấp"
 
-#: ConfigGeneral.qml:230
+#: ConfigGeneral.qml:118
 #, fuzzy, kde-format
 #| msgid "Show icons on the root level of the menu"
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Hiện biểu tượng ở cấp gốc của trình đơn"
 
-#: ConfigGeneral.qml:236
+#: ConfigGeneral.qml:124
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Ứng dụng hay dùng"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:134
 #, fuzzy, kde-format
 #| msgid "Show categories:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Show categories:"
 msgstr "Hiện các mục:"
 
-#: ConfigGeneral.qml:249
+#: ConfigGeneral.qml:137
 #, fuzzy, kde-format
 #| msgid "Recent applications"
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Ứng dụng gần đây"
 
-#: ConfigGeneral.qml:250
+#: ConfigGeneral.qml:138
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Ứng dụng hay dùng"
 
-#: ConfigGeneral.qml:257
+#: ConfigGeneral.qml:145
 #, fuzzy, kde-format
 #| msgid "Recent files"
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Tệp gần đây"
 
-#: ConfigGeneral.qml:258
+#: ConfigGeneral.qml:146
 #, fuzzy, kde-format
 #| msgid "Often used files"
 msgctxt "@option:check"
 msgid "Often used files"
 msgstr "Tệp hay dùng"
 
-#: ConfigGeneral.qml:265
+#: ConfigGeneral.qml:153
 #, fuzzy, kde-format
 #| msgid "Recent files"
 msgctxt "@option:check"
 msgid "Recent places"
 msgstr "Tệp gần đây"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Often used files"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Tệp hay dùng"
 
-#: ConfigGeneral.qml:272
+#: ConfigGeneral.qml:160
 #, fuzzy, kde-format
 #| msgid "Sort items in categories by:"
 msgctxt "@label:listbox"
 msgid "Sort items in categories by:"
 msgstr "Sắp xếp các thứ trong mục theo:"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Recently used"
 msgstr "Dùng gần đây"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
@@ -235,40 +232,40 @@ msgctxt ""
 msgid "Often used"
 msgstr "Hay dùng"
 
-#: ConfigGeneral.qml:283
+#: ConfigGeneral.qml:171
 #, fuzzy, kde-format
 #| msgid "Search:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Search:"
 msgstr "Tìm kiếm:"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:173
 #, fuzzy, kde-format
 #| msgid "Expand search to bookmarks, files and emails"
 msgctxt "@option:check"
 msgid "Expand search to bookmarks, files and emails"
 msgstr "Mở rộng tìm kiếm ra cả dấu nhớ, tệp và thư"
 
-#: ConfigGeneral.qml:293
+#: ConfigGeneral.qml:181
 #, fuzzy, kde-format
 #| msgid "Align search results to bottom"
 msgctxt "@option:check"
 msgid "Align search results to bottom"
 msgstr "Căn kết quả tìm kiếm về cuối"
 
-#: ConfigGeneral.qml:298
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@label prefix for a checkbox toggling Dark Mode"
 msgid "Appearance:"
 msgstr ""
 
-#: ConfigGeneral.qml:303
+#: ConfigGeneral.qml:191
 #, kde-format
 msgctxt "@option:check"
 msgid "Prefer Dark Mode when available"
 msgstr ""
 
-#: ConfigGeneral.qml:307
+#: ConfigGeneral.qml:195
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -346,6 +343,10 @@ msgstr "Ưa thích"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr ""
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Chọn…"
 
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"

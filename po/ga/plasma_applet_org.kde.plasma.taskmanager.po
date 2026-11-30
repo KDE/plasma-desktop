@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdebase/plasma_applet_tasks.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 14:08+0000\n"
+"POT-Creation-Date: 2026-11-29 18:11+0000\n"
 "PO-Revision-Date: 2026-01-21 15:09+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish <http://weblate.amgelocalnet.duckdns.org/projects/kde-"
@@ -134,80 +134,133 @@ msgctxt "@title:group for configuration dialog page"
 msgid "Behavior"
 msgstr "Iompar"
 
-#: qml/ConfigAppearance.qml:51
+#: qml/ConfigAppearance.qml:50
 #, kde-format
-msgctxt "@label for several checkboxes"
-msgid "General:"
-msgstr "Ginearálta:"
-
-#: qml/ConfigAppearance.qml:52
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Show small window previews when hovering over tasks"
+msgctxt "@title:group for several checkboxes"
+msgid "In task tooltips:"
 msgstr ""
-"Taispeáin réamhamhairc fuinneoga beaga agus tú ag bogadh thar thascanna"
 
-#: qml/ConfigAppearance.qml:58
-#, kde-format
+#: qml/ConfigAppearance.qml:54
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+#| "window previews' "
+#| msgid "Shows small window previews"
 msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over previews"
+msgid "Show small window previews"
+msgstr "Taispeánann réamhamhairc fuinneoga beaga"
+
+#: qml/ConfigAppearance.qml:62
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Hide other windows when hovering over previews"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over preview"
 msgstr "Folaigh fuinneoga eile agus tú ag bogadh thar réamhamhairc"
 
-#: qml/ConfigAppearance.qml:58
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over tooltips"
+#: qml/ConfigAppearance.qml:63
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Hide other windows when hovering over tooltips"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over task"
 msgstr "Folaigh fuinneoga eile agus tú ag luascadh thar leideanna uirlisí"
 
-#: qml/ConfigAppearance.qml:64
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Show an indicator when a task is playing audio"
+#: qml/ConfigAppearance.qml:71
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show media and volume controls in tooltip"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Show media and volume controls"
+msgstr "Taispeáin rialuithe meán agus toirte sa leid uirlisí"
+
+#: qml/ConfigAppearance.qml:80
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show an indicator when a task is playing audio"
+msgctxt "@title:group for pair of checkboxes"
+msgid "On tasks playing audio:"
 msgstr "Taispeáin táscaire nuair a bhíonn tasc ag seinm fuaime"
 
-#: qml/ConfigAppearance.qml:75
-#, kde-format
-msgctxt "@option:check section General"
+#: qml/ConfigAppearance.qml:85
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show an indicator when a task is playing audio"
+msgctxt "@option:check On tasks playing audio…"
+msgid "Show an indicator on task icon"
+msgstr "Taispeáin táscaire nuair a bhíonn tasc ag seinm fuaime"
+
+#: qml/ConfigAppearance.qml:97
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Mute task when clicking indicator"
+msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Táscaire balbhaigh tasc nuair a chliceálann tú"
 
-#: qml/ConfigAppearance.qml:84
+#: qml/ConfigAppearance.qml:105
 #, kde-format
-msgctxt "@option:check section General"
-msgid "Show media and volume controls in tooltip"
-msgstr "Taispeáin rialuithe meán agus toirte sa leid uirlisí"
+msgctxt "@option:check prefix, completes … Fill free space"
+msgid "In panel:"
+msgstr ""
 
-#: qml/ConfigAppearance.qml:93
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Fill free space on panel"
+#: qml/ConfigAppearance.qml:109
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Fill free space on panel"
+msgctxt "@option:check completes In panel …"
+msgid "Fill available free space"
 msgstr "Líon an spás saor ar an bpainéal"
 
-#: qml/ConfigAppearance.qml:105
+#: qml/ConfigAppearance.qml:113
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
 msgstr "Leithead uasta tascanna:"
 
-#: qml/ConfigAppearance.qml:108
+#: qml/ConfigAppearance.qml:120
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Narrow"
 msgstr "Caol"
 
-#: qml/ConfigAppearance.qml:109
+#: qml/ConfigAppearance.qml:121
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Medium"
 msgstr "Meánach"
 
-#: qml/ConfigAppearance.qml:110
+#: qml/ConfigAppearance.qml:122
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Wide"
 msgstr "Leathan"
 
-#: qml/ConfigAppearance.qml:122
+#: qml/ConfigAppearance.qml:127
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Spacing between icons:"
+msgstr "Spásáil idir deilbhíní:"
+
+#: qml/ConfigAppearance.qml:133
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Small"
+msgstr "Beag"
+
+#: qml/ConfigAppearance.qml:137
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Normal"
+msgstr "Gnáth"
+
+#: qml/ConfigAppearance.qml:141
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Large"
+msgstr "Mór"
+
+#: qml/ConfigAppearance.qml:163
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -215,7 +268,7 @@ msgctxt ""
 msgid "Use multi-column view:"
 msgstr "Úsáid radharc ilcholún:"
 
-#: qml/ConfigAppearance.qml:123
+#: qml/ConfigAppearance.qml:164
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -223,60 +276,36 @@ msgctxt ""
 msgid "Use multi-row view:"
 msgstr "Úsáid radharc il-shraithe:"
 
-#: qml/ConfigAppearance.qml:129
+#: qml/ConfigAppearance.qml:174
 #, kde-format
 msgctxt "@option:radio Never use multi-column view for Task Manager"
 msgid "Never"
 msgstr "Choíche"
 
-#: qml/ConfigAppearance.qml:140
+#: qml/ConfigAppearance.qml:188
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "When panel is low on space and thick enough"
 msgstr ""
 "Nuair a bhíonn easpa spáis ar an bpainéal agus go bhfuil sé tiubh go leor"
 
-#: qml/ConfigAppearance.qml:151
+#: qml/ConfigAppearance.qml:202
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "Always when panel is thick enough"
 msgstr "I gcónaí nuair a bhíonn an painéal tiubh go leor"
 
-#: qml/ConfigAppearance.qml:158
+#: qml/ConfigAppearance.qml:207
 #, kde-format
 msgctxt "@label:spinbox maximum number of columns for tasks"
 msgid "Maximum columns:"
 msgstr "Uasmhéid colún:"
 
-#: qml/ConfigAppearance.qml:159
+#: qml/ConfigAppearance.qml:208
 #, kde-format
 msgctxt "@label:spinbox maximum number of rows for tasks"
 msgid "Maximum rows:"
 msgstr "Uasmhéid sraitheanna:"
-
-#: qml/ConfigAppearance.qml:169
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Spacing between icons:"
-msgstr "Spásáil idir deilbhíní:"
-
-#: qml/ConfigAppearance.qml:173
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Small"
-msgstr "Beag"
-
-#: qml/ConfigAppearance.qml:177
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Normal"
-msgstr "Gnáth"
-
-#: qml/ConfigAppearance.qml:181
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Large"
-msgstr "Mór"
 
 #: qml/ConfigBehavior.qml:50
 #, kde-format
@@ -292,63 +321,7 @@ msgstr ""
 "iompar sin a dhíchumasú. Mura bhfaighidh tú ceann, smaoinigh ar é seo a "
 "thuairisciú mar fhabht d'fhorbróir na haipe."
 
-#: qml/ConfigBehavior.qml:66
-#, kde-format
-msgctxt "@label:listbox how to group tasks"
-msgid "Group:"
-msgstr "Grúpa:"
-
-#: qml/ConfigBehavior.qml:70
-#, kde-format
-msgctxt "@item:inlistbox how to group tasks"
-msgid "Do not group"
-msgstr "Ná grúpáil"
-
-#: qml/ConfigBehavior.qml:71
-#, kde-format
-msgctxt "@item:inlistbox how to group tasks"
-msgid "By program name"
-msgstr "De réir ainm an chláir"
-
-#: qml/ConfigBehavior.qml:77
-#, kde-format
-msgctxt "@label:listbox completes sentence like: … cycles through tasks"
-msgid "Clicking grouped task:"
-msgstr "Ag cliceáil ar thasc grúpáilte:"
-
-#: qml/ConfigBehavior.qml:84
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
-"tasks' "
-msgid "Cycles through tasks"
-msgstr "Timthriallta trí thascanna"
-
-#: qml/ConfigBehavior.qml:85
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-"window previews' "
-msgid "Shows small window previews"
-msgstr "Taispeánann réamhamhairc fuinneoga beaga"
-
-#: qml/ConfigBehavior.qml:86
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
-"window previews' "
-msgid "Shows large window previews"
-msgstr "Taispeánann réamhamhairc fuinneoige móra"
-
-#: qml/ConfigBehavior.qml:87
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
-"list' "
-msgid "Shows textual list"
-msgstr "Taispeánann liosta téacsúil"
-
-#: qml/ConfigBehavior.qml:98
+#: qml/ConfigBehavior.qml:58
 #, kde-format
 msgctxt "@info displayed as InlineMessage"
 msgid ""
@@ -358,55 +331,111 @@ msgstr ""
 "Ní thacaíonn an cumadóir le fuinneoga a thaispeáint taobh le taobh, mar sin "
 "taispeánfar liosta téacsúil ina ionad."
 
-#: qml/ConfigBehavior.qml:108
+#: qml/ConfigBehavior.qml:71
+#, kde-format
+msgctxt "@label:listbox how to group tasks"
+msgid "Group:"
+msgstr "Grúpa:"
+
+#: qml/ConfigBehavior.qml:77
+#, kde-format
+msgctxt "@item:inlistbox how to group tasks"
+msgid "Do not group"
+msgstr "Ná grúpáil"
+
+#: qml/ConfigBehavior.qml:78
+#, kde-format
+msgctxt "@item:inlistbox how to group tasks"
+msgid "By program name"
+msgstr "De réir ainm an chláir"
+
+#: qml/ConfigBehavior.qml:86
 #, kde-format
 msgctxt "@option:check grouped task"
 msgid "Combine into single button"
 msgstr "Comhcheangail i gcnaipe amháin"
 
-#: qml/ConfigBehavior.qml:115
+#: qml/ConfigBehavior.qml:94
 #, kde-format
 msgctxt "@option:check grouped task"
 msgid "Group only when the Task Manager is full"
 msgstr "Grúpaigh ach amháin nuair a bhíonn an Bainisteoir Tascanna lán"
 
-#: qml/ConfigBehavior.qml:127
+#: qml/ConfigBehavior.qml:101
+#, kde-format
+msgctxt "@label:listbox completes sentence like: … cycles through tasks"
+msgid "Clicking grouped task:"
+msgstr "Ag cliceáil ar thasc grúpáilte:"
+
+#: qml/ConfigBehavior.qml:110
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
+"tasks' "
+msgid "Cycles through tasks"
+msgstr "Timthriallta trí thascanna"
+
+#: qml/ConfigBehavior.qml:111
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+"window previews' "
+msgid "Shows small window previews"
+msgstr "Taispeánann réamhamhairc fuinneoga beaga"
+
+#: qml/ConfigBehavior.qml:112
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
+"window previews' "
+msgid "Shows large window previews"
+msgstr "Taispeánann réamhamhairc fuinneoige móra"
+
+#: qml/ConfigBehavior.qml:113
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
+"list' "
+msgid "Shows textual list"
+msgstr "Taispeánann liosta téacsúil"
+
+#: qml/ConfigBehavior.qml:123
 #, kde-format
 msgctxt "@label:listbox sort tasks in grouped task"
 msgid "Sort:"
 msgstr "Sórtáil:"
 
-#: qml/ConfigBehavior.qml:134
+#: qml/ConfigBehavior.qml:132
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Do not sort"
 msgstr "Ná sórtáil"
 
-#: qml/ConfigBehavior.qml:138
+#: qml/ConfigBehavior.qml:136
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Manually"
 msgstr "De láimh"
 
-#: qml/ConfigBehavior.qml:142
+#: qml/ConfigBehavior.qml:140
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Alphabetically"
 msgstr "De réir aibítre"
 
-#: qml/ConfigBehavior.qml:146
+#: qml/ConfigBehavior.qml:144
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By desktop"
 msgstr "De réir deisce"
 
-#: qml/ConfigBehavior.qml:150
+#: qml/ConfigBehavior.qml:148
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By activity"
 msgstr "De réir gníomhaíochta"
 
-#: qml/ConfigBehavior.qml:154
+#: qml/ConfigBehavior.qml:152
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By horizontal window position"
@@ -418,13 +447,13 @@ msgctxt "@option:check configure task sorting"
 msgid "Keep launchers separate"
 msgstr "Coinnigh lainseálaithe ar leithligh"
 
-#: qml/ConfigBehavior.qml:172
+#: qml/ConfigBehavior.qml:174
 #, kde-format
 msgctxt "@option:check for icons-and-text task manager"
 msgid "Hide launchers after application startup"
 msgstr "Folaigh lainseálaithe tar éis thosú an fheidhmchláir"
 
-#: qml/ConfigBehavior.qml:182
+#: qml/ConfigBehavior.qml:181
 #, kde-format
 msgctxt ""
 "@label for checkbox Part of a sentence: 'Clicking active task minimizes the "
@@ -432,7 +461,7 @@ msgctxt ""
 msgid "Clicking active task:"
 msgstr "Ag cliceáil ar an tasc gníomhach:"
 
-#: qml/ConfigBehavior.qml:183
+#: qml/ConfigBehavior.qml:184
 #, kde-format
 msgctxt ""
 "@option:check Part of a sentence: 'Clicking active task minimizes the task'"
@@ -445,14 +474,14 @@ msgctxt "@label:listbox completes sentence like: … does nothing"
 msgid "Middle-clicking any task:"
 msgstr "Cliceáil sa lár ar aon tasc:"
 
-#: qml/ConfigBehavior.qml:192
+#: qml/ConfigBehavior.qml:194
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task does nothing'"
 msgid "Does nothing"
 msgstr "Ní dhéanann sé tada"
 
-#: qml/ConfigBehavior.qml:193
+#: qml/ConfigBehavior.qml:195
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task closes window "
@@ -460,7 +489,7 @@ msgctxt ""
 msgid "Closes window or group"
 msgstr "Dúnann sé fuinneog nó grúpa"
 
-#: qml/ConfigBehavior.qml:194
+#: qml/ConfigBehavior.qml:196
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task opens a new "
@@ -468,7 +497,7 @@ msgctxt ""
 msgid "Opens a new window"
 msgstr "Osclaíonn fuinneog nua"
 
-#: qml/ConfigBehavior.qml:195
+#: qml/ConfigBehavior.qml:197
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task minimizes/"
@@ -476,7 +505,7 @@ msgctxt ""
 msgid "Minimizes/Restores window or group"
 msgstr "Íoslaghdaíonn/Athchóiríonn fuinneog nó grúpa"
 
-#: qml/ConfigBehavior.qml:196
+#: qml/ConfigBehavior.qml:198
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task toggles "
@@ -484,7 +513,7 @@ msgctxt ""
 msgid "Toggles grouping"
 msgstr "Athraíonn grúpáil"
 
-#: qml/ConfigBehavior.qml:197
+#: qml/ConfigBehavior.qml:199
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task brings it to "
@@ -492,7 +521,7 @@ msgctxt ""
 msgid "Brings it to the current virtual desktop"
 msgstr "Tugann sé chuig an deasc fíorúil reatha é"
 
-#: qml/ConfigBehavior.qml:207
+#: qml/ConfigBehavior.qml:204
 #, kde-format
 msgctxt ""
 "@label:listbox Part of a sentence: 'Scrolling behavior does nothing/cycles "
@@ -501,13 +530,13 @@ msgctxt ""
 msgid "Scrolling behavior:"
 msgstr "Iompar scrollaigh:"
 
-#: qml/ConfigBehavior.qml:211
+#: qml/ConfigBehavior.qml:210
 #, kde-format
 msgctxt "@item:inlistbox Part of a sentence: 'Scrolling behavior does nothing'"
 msgid "Does nothing"
 msgstr "Ní dhéanann sé tada"
 
-#: qml/ConfigBehavior.qml:212
+#: qml/ConfigBehavior.qml:211
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Scrolling behavior cycles through all "
@@ -515,7 +544,7 @@ msgctxt ""
 msgid "Cycles through all tasks"
 msgstr "Téann sé trí na tascanna go léir"
 
-#: qml/ConfigBehavior.qml:213
+#: qml/ConfigBehavior.qml:212
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Scrolling behavior cycles through the "
@@ -523,7 +552,7 @@ msgctxt ""
 msgid "Cycles through the hovered task’s windows"
 msgstr "Téann sé trí fhuinneoga an tasc atá faoi chois"
 
-#: qml/ConfigBehavior.qml:214
+#: qml/ConfigBehavior.qml:213
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Scrolling behavior adjusts the hovered "
@@ -531,13 +560,13 @@ msgctxt ""
 msgid "Adjusts the hovered task’s volume"
 msgstr "Coigeartaíonn sé toirt an tasc atá faoi luamhán"
 
-#: qml/ConfigBehavior.qml:222
+#: qml/ConfigBehavior.qml:223
 #, kde-format
 msgctxt "@option:check mouse wheel task cycling"
 msgid "Skip minimized tasks"
 msgstr "Seachain tascanna íoslaghdaithe"
 
-#: qml/ConfigBehavior.qml:232
+#: qml/ConfigBehavior.qml:230
 #, kde-format
 msgctxt ""
 "@label for checkbox group, completes sentence like: … from current screen"
@@ -550,19 +579,19 @@ msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current desktop"
 msgstr "Ón deasc reatha"
 
-#: qml/ConfigBehavior.qml:238
+#: qml/ConfigBehavior.qml:239
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current activity"
 msgstr "Ón ngníomhaíocht reatha"
 
-#: qml/ConfigBehavior.qml:243
+#: qml/ConfigBehavior.qml:245
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current screen"
 msgstr "Ón scáileán reatha"
 
-#: qml/ConfigBehavior.qml:248
+#: qml/ConfigBehavior.qml:251
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "That are minimized"
@@ -575,37 +604,37 @@ msgctxt ""
 msgid "When panel is hidden:"
 msgstr "Nuair a bhíonn an painéal i bhfolach:"
 
-#: qml/ConfigBehavior.qml:258
+#: qml/ConfigBehavior.qml:260
 #, kde-format
 msgctxt "@option:check completes sentence: When panel is hidden"
 msgid "Unhide when a window wants attention"
 msgstr "Nochtadh nuair a bhíonn aird ag teastáil ó fhuinneog"
 
-#: qml/ConfigBehavior.qml:273
+#: qml/ConfigBehavior.qml:270
 #, kde-format
 msgctxt "@label for radiobutton group completes sentence like: … on the bottom"
 msgid "New tasks appear:"
 msgstr "Feictear tascanna nua:"
 
-#: qml/ConfigBehavior.qml:277
+#: qml/ConfigBehavior.qml:275
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the bottom"
 msgstr "Ar an mbun"
 
-#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:300
+#: qml/ConfigBehavior.qml:279 qml/ConfigBehavior.qml:299
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the right"
 msgstr "Ar dheis"
 
-#: qml/ConfigBehavior.qml:283 qml/ConfigBehavior.qml:298
+#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:297
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the left"
 msgstr "Ar chlé"
 
-#: qml/ConfigBehavior.qml:294
+#: qml/ConfigBehavior.qml:293
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the top"
@@ -979,6 +1008,15 @@ msgstr "Ar fáil freisin ar %1"
 msgctxt "Which activities a window is currently on"
 msgid "Available on %1"
 msgstr "Ar fáil ar %1"
+
+#~ msgctxt "@label for several checkboxes"
+#~ msgid "General:"
+#~ msgstr "Ginearálta:"
+
+#~ msgctxt "@option:check section General"
+#~ msgid "Show small window previews when hovering over tasks"
+#~ msgstr ""
+#~ "Taispeáin réamhamhairc fuinneoga beaga agus tú ag bogadh thar thascanna"
 
 #~ msgctxt "action:inmenu"
 #~ msgid "&Shade"

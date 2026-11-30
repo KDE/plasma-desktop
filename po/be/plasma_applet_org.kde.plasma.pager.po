@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2024-11-20 08:42\n"
 "Last-Translator: Darafei Praliaskouski <komzpa@licei2.com>\n"
 "Language-Team: Belarusian\n"
@@ -29,28 +29,28 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Асноўныя налады"
 
-#: qml/configGeneral.qml:39
+#: qml/configGeneral.qml:30
 #, fuzzy, kde-format
 #| msgid "General:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
 msgstr "Асноўныя:"
 
-#: qml/configGeneral.qml:41
+#: qml/configGeneral.qml:33
 #, fuzzy, kde-format
 #| msgid "Show window outlines"
 msgctxt "@option:check"
 msgid "Show window outlines"
 msgstr "Паказваць контуры акон"
 
-#: qml/configGeneral.qml:46
+#: qml/configGeneral.qml:43
 #, fuzzy, kde-format
 #| msgid "Show application icons on window outlines"
 msgctxt "@option:check"
-msgid "Show application icons on window outlines"
+msgid "Show application icons"
 msgstr "Паказваць значкі праграм на абрысах вокнаў"
 
-#: qml/configGeneral.qml:52
+#: qml/configGeneral.qml:50
 #, fuzzy, kde-format
 #| msgid "Show only current screen"
 msgctxt "@option:check"
@@ -64,14 +64,14 @@ msgctxt "@option:check"
 msgid "Navigation wraps around"
 msgstr "Цыклічная навігацыя"
 
-#: qml/configGeneral.qml:69
+#: qml/configGeneral.qml:65
 #, fuzzy, kde-format
 #| msgid "Layout:"
 msgctxt "@title:listbox"
 msgid "Layout:"
 msgstr "Макет:"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, fuzzy, kde-format
 #| msgctxt "The pager layout"
 #| msgid "Default"
@@ -79,63 +79,63 @@ msgctxt "@item:inlistbox The pager layout"
 msgid "Default"
 msgstr "Прадвызначаны"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, fuzzy, kde-format
 #| msgid "Horizontal"
 msgctxt "@item:inlistbox The pager layout"
 msgid "Horizontal"
 msgstr "Гарызантальны"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, fuzzy, kde-format
 #| msgid "Vertical"
 msgctxt "@item:inlistbox The pager layout"
 msgid "Vertical"
 msgstr "Вертыкальны"
 
-#: qml/configGeneral.qml:85
+#: qml/configGeneral.qml:78
 #, fuzzy, kde-format
 #| msgid "Text display:"
 msgctxt "@title:group prefix for radiobutton group"
 msgid "Text display:"
 msgstr "Тэкст:"
 
-#: qml/configGeneral.qml:88
+#: qml/configGeneral.qml:82
 #, fuzzy, kde-format
 #| msgid "No text"
 msgctxt "@option:radio text display"
 msgid "No text"
 msgstr "Няма тэксту"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, fuzzy, kde-format
 #| msgid "Activity number"
 msgctxt "@option:radio text display"
 msgid "Activity number"
 msgstr "Нумар пакоя"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, fuzzy, kde-format
 #| msgid "Desktop number"
 msgctxt "@option:radio text display"
 msgid "Desktop number"
 msgstr "Нумар працоўнага пакоя"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, fuzzy, kde-format
 #| msgid "Activity name"
 msgctxt "@option:radio text display"
 msgid "Activity name"
 msgstr "Назва пакоя"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, fuzzy, kde-format
 #| msgid "Desktop name"
 msgctxt "@option:radio text display"
 msgid "Desktop name"
 msgstr "Назва працоўнага стала"
 
-#: qml/configGeneral.qml:119
+#: qml/configGeneral.qml:114
 #, fuzzy, kde-format
 #| msgid "Selecting current Activity:"
 msgctxt ""
@@ -144,7 +144,7 @@ msgctxt ""
 msgid "Selecting current Activity:"
 msgstr "Выбар бягучага пакоя:"
 
-#: qml/configGeneral.qml:120
+#: qml/configGeneral.qml:115
 #, fuzzy, kde-format
 #| msgid "Selecting current virtual desktop:"
 msgctxt ""
@@ -153,7 +153,7 @@ msgctxt ""
 msgid "Selecting current virtual desktop:"
 msgstr "Выбар бягучага віртуальнага працоўнага стала:"
 
-#: qml/configGeneral.qml:123
+#: qml/configGeneral.qml:119
 #, fuzzy, kde-format
 #| msgid "Does nothing"
 msgctxt ""
@@ -162,7 +162,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "Нічога не рабіць"
 
-#: qml/configGeneral.qml:131
+#: qml/configGeneral.qml:129
 #, fuzzy, kde-format
 #| msgid "Shows the desktop"
 msgctxt ""

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-11-24 22:59+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -23,27 +23,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 25.12.3\n"
 
-#: code/tools.js:62
+#: code/tools.js:53
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Αφαίρεση από τα αγαπημένα"
 
-#: code/tools.js:66
+#: code/tools.js:57
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Προσθήκη στα αγαπημένα"
 
-#: code/tools.js:92
+#: code/tools.js:83
 #, kde-format
 msgid "On All Activities"
 msgstr "Σε όλες τις δραστηριότητες"
 
-#: code/tools.js:142
+#: code/tools.js:133
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Σχετικά με την τρέχουσα δραστηριότητα"
 
-#: code/tools.js:156
+#: code/tools.js:147
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Εμφάνιση στα αγαπημένα"
@@ -54,201 +54,198 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Γενικά"
 
-#: ConfigGeneral.qml:52
+#: ConfigGeneral.qml:45
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Εικονίδιο:"
 
-#: ConfigGeneral.qml:139
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Επιλογή…"
+#: ConfigGeneral.qml:49
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "Εφαρμογές"
 
-#: ConfigGeneral.qml:144
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "Επαναφορά στο προεπιλεγμένο εικονίδιο"
+#: ConfigGeneral.qml:50
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "Εφαρμογές"
 
-#: ConfigGeneral.qml:153
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr "Αφαίρεση εικονιδίου"
-
-#: ConfigGeneral.qml:166
+#: ConfigGeneral.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Ετικέτα κειμένου:"
 
-#: ConfigGeneral.qml:167
+#: ConfigGeneral.qml:56
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Πληκτρολογήστε εδώ για να προσθέσετε μια ετικέτα κειμένου"
 
-#: ConfigGeneral.qml:179
+#: ConfigGeneral.qml:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Επαναφορά ετικέτας μενού"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:87
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Εμφάνιση εφαρμογών ως:"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Μόνο όνομα"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Μόνο περιγραφή"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Όνομα (περιγραφή)"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Περιγραφή (όνομα)"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:100
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Behavior:"
 msgstr "Συμπεριφορά:"
 
-#: ConfigGeneral.qml:214
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Ταξινόμηση εφαρμογών αλφαβητικά"
 
-#: ConfigGeneral.qml:222
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Εμφάνιση των υπομενού σε ένα μόνο επίπεδο"
 
-#: ConfigGeneral.qml:230
+#: ConfigGeneral.qml:118
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Εμφάνιση εικονιδίων στο ριζικό επίπεδο του μενού"
 
-#: ConfigGeneral.qml:236
+#: ConfigGeneral.qml:124
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Επισήμανση νεοεγκατεστημένων εφαρμογών"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:134
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Show categories:"
 msgstr "Εμφάνιση κατηγοριών:"
 
-#: ConfigGeneral.qml:249
+#: ConfigGeneral.qml:137
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Πρόσφατες εφαρμογές"
 
-#: ConfigGeneral.qml:250
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Συχνά χρησιμοποιούμενες εφαρμογές"
 
-#: ConfigGeneral.qml:257
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Πρόσφατα αρχεία"
 
-#: ConfigGeneral.qml:258
+#: ConfigGeneral.qml:146
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
 msgstr "Συχνά χρησιμοποιούμενα αρχεία"
 
-#: ConfigGeneral.qml:265
+#: ConfigGeneral.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent places"
 msgstr "Πρόσφατες τοποθεσίες"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:154
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Συχνά χρησιμοποιούμενες τοποθεσίες"
 
-#: ConfigGeneral.qml:272
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Sort items in categories by:"
 msgstr "Ταξινόμηση αντικειμένων σε κατηγορίες κατά:"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Recently used"
 msgstr "Χρησιμοποιήθηκαν πρόσφατα"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Often used"
 msgstr "Χρησιμοποιούνται συχνά"
 
-#: ConfigGeneral.qml:283
+#: ConfigGeneral.qml:171
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Search:"
 msgstr "Αναζήτηση:"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:173
 #, kde-format
 msgctxt "@option:check"
 msgid "Expand search to bookmarks, files and emails"
 msgstr "Επέκταση αναζήτησης σε σελιδοδείκτες, αρχεία και αλληλογραφία"
 
-#: ConfigGeneral.qml:293
+#: ConfigGeneral.qml:181
 #, kde-format
 msgctxt "@option:check"
 msgid "Align search results to bottom"
 msgstr "Στοίχιση των αποτελεσμάτων αναζήτησης στο κάτω μέρος"
 
-#: ConfigGeneral.qml:298
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@label prefix for a checkbox toggling Dark Mode"
 msgid "Appearance:"
 msgstr "Εμφάνιση:"
 
-#: ConfigGeneral.qml:303
+#: ConfigGeneral.qml:191
 #, kde-format
 msgctxt "@option:check"
 msgid "Prefer Dark Mode when available"
 msgstr "Προτίμηση σκοτεινής λειτουργίας όταν είναι διαθέσιμη"
 
-#: ConfigGeneral.qml:307
+#: ConfigGeneral.qml:195
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -324,6 +321,18 @@ msgctxt "@info:status"
 msgid "No matches"
 msgstr "Δεν υπάρχουν αντιστοιχίες"
 
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Επιλογή…"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Επαναφορά στο προεπιλεγμένο εικονίδιο"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Αφαίρεση εικονιδίου"
+
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Καθαρισμός εικονιδίου"
@@ -398,9 +407,6 @@ msgstr "Δεν υπάρχουν αντιστοιχίες"
 #~ msgctxt "Generic name (App name)"
 #~ msgid "%1 (%2)"
 #~ msgstr "%1 (%2)"
-
-#~ msgid "Applications"
-#~ msgstr "Εφαρμογές"
 
 #~ msgid "Unhide Applications in this Submenu"
 #~ msgstr "Αναίρεση απόκρυψης εφαρμογών σε αυτό το υπο-μενού"

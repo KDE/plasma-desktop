@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-04-15 12:56+0300\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -21,27 +21,27 @@ msgstr ""
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
 "X-Generator: Poedit 3.8\n"
 
-#: code/tools.js:32
+#: code/tools.js:23
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Pašalinti iš žymelių"
 
-#: code/tools.js:36
+#: code/tools.js:27
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Įtraukti į žymeles"
 
-#: code/tools.js:60
+#: code/tools.js:51
 #, kde-format
 msgid "On All Activities"
 msgstr "Visose veiklose"
 
-#: code/tools.js:110
+#: code/tools.js:101
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Dabartinėje veikloje"
 
-#: code/tools.js:124
+#: code/tools.js:115
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Rodyti žymelėse"
@@ -52,77 +52,39 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Bendra"
 
-#: ConfigGeneral.qml:48
+#: ConfigGeneral.qml:43
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Piktograma:"
 
-#: ConfigGeneral.qml:54
-#, kde-format
-msgctxt "@action:button"
-msgid "Change Application Launcher's icon"
+#: ConfigGeneral.qml:45
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Change Application Launcher's icon"
+msgctxt "@label match translation with Kickoff's metadata.json"
+msgid "Application Launcher"
 msgstr "Keisti programų paleidyklės piktogramą"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"Current icon is %1. Click to open menu to change the current icon or reset "
-"to the default icon."
-msgstr ""
-"Dabartinė piktograma yra %1. Spustelėkite, norėdami atverti meniu ir "
-"pakeisti dabartinę piktogramą ar atstatyti numatytąją piktogramą."
-
-#: ConfigGeneral.qml:59
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Icon name is \"%1\""
-msgstr "Piktogramos pavadinimas yra „%1“"
-
-#: ConfigGeneral.qml:96
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Pasirinkti…"
-
-#: ConfigGeneral.qml:98
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid "Choose an icon for Application Launcher"
-msgstr "Pasirinkti programų paleidyklės piktogramą"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "Atstatyti į numatytąją piktogramą"
-
-#: ConfigGeneral.qml:108
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr "Šalinti piktogramą"
-
-#: ConfigGeneral.qml:119
+#: ConfigGeneral.qml:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Tekstinė etiketė:"
 
-#: ConfigGeneral.qml:121
+#: ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Rašykite, norėdami pridėti tekstinį užrašą"
 
-#: ConfigGeneral.qml:135
+#: ConfigGeneral.qml:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Atstatyti meniu etiketę"
 
-#: ConfigGeneral.qml:148
+#: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
@@ -130,49 +92,49 @@ msgstr ""
 "Tekstinė etiketė negali būti nustatyta, kai skydelis yra vertikalioje "
 "padėtyje."
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:92
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Programų rodymo būdas:"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Tik pavadinimas"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "TIk aprašas"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Pavadinimas (aprašas)"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Aprašas (pavadinimas)"
 
-#: ConfigGeneral.qml:170
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "General options"
 msgid "General:"
 msgstr "Bendra:"
 
-#: ConfigGeneral.qml:174
+#: ConfigGeneral.qml:106
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Rikiuoti programas pagal abėcėlę"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -182,115 +144,115 @@ msgstr ""
 "Tai nepaveikia to, kaip programos yra rikiuojamos paieškos rezultatuose ar "
 "mėgstamų puslapyje."
 
-#: ConfigGeneral.qml:184
+#: ConfigGeneral.qml:116
 #, kde-format
 msgctxt "@option:check"
 msgid "Use compact list item style"
 msgstr "Naudoti glaustą sąrašo elementų stilių"
 
-#: ConfigGeneral.qml:190
+#: ConfigGeneral.qml:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Paryškinti naujai įdiegtas programas"
 
-#: ConfigGeneral.qml:195
+#: ConfigGeneral.qml:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Perjungti šoninėje juostoje kategorijas užvedant ant jų pelę"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:133
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Konfigūruoti paieškos įskiepius…"
 
-#: ConfigGeneral.qml:211
+#: ConfigGeneral.qml:143
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Šoninės juostos vieta:"
 
-#: ConfigGeneral.qml:212 ConfigGeneral.qml:220
+#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Dešinėje"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Kairėje"
 
-#: ConfigGeneral.qml:220
+#: ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Kairėje"
 
-#: ConfigGeneral.qml:228
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Rodyti žymeles:"
 
-#: ConfigGeneral.qml:229
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "Tinkleliu"
 
-#: ConfigGeneral.qml:237
+#: ConfigGeneral.qml:169
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "Sąrašu"
 
-#: ConfigGeneral.qml:245
+#: ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Rodyti kitas programas:"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:178
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "Tinkleliu"
 
-#: ConfigGeneral.qml:254
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "Sąrašu"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:198
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Rodyti mygtukus į kuriuos įeina:"
 
-#: ConfigGeneral.qml:267
+#: ConfigGeneral.qml:199
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Maitinimas"
 
-#: ConfigGeneral.qml:276
+#: ConfigGeneral.qml:208
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Seansas"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
 msgstr "Maitinimas ir seansas"
 
-#: ConfigGeneral.qml:294
+#: ConfigGeneral.qml:226
 #, kde-format
 msgctxt "@option:check"
 msgid "Show action button captions"
@@ -409,6 +371,34 @@ msgstr "Istorija"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Dažniausiai naudojami"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "Current icon is %1. Click to open menu to change the current icon or "
+#~ "reset to the default icon."
+#~ msgstr ""
+#~ "Dabartinė piktograma yra %1. Spustelėkite, norėdami atverti meniu ir "
+#~ "pakeisti dabartinę piktogramą ar atstatyti numatytąją piktogramą."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Icon name is \"%1\""
+#~ msgstr "Piktogramos pavadinimas yra „%1“"
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Pasirinkti…"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid "Choose an icon for Application Launcher"
+#~ msgstr "Pasirinkti programų paleidyklės piktogramą"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Atstatyti į numatytąją piktogramą"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Šalinti piktogramą"
 
 #~ msgctxt "Newly installed app, badge, keep short"
 #~ msgid "New!"

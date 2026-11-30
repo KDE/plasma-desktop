@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdebase/plasma_applet_pager.po\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2026-01-21 11:04+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish <http://weblate.amgelocalnet.duckdns.org/projects/kde-"
@@ -25,25 +25,27 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Ginearálta"
 
-#: qml/configGeneral.qml:39
+#: qml/configGeneral.qml:30
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
 msgstr "Ginearálta:"
 
-#: qml/configGeneral.qml:41
+#: qml/configGeneral.qml:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Show window outlines"
 msgstr "Taispeáin imlínte na fuinneoige"
 
-#: qml/configGeneral.qml:46
-#, kde-format
+#: qml/configGeneral.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show application icons on window outlines"
 msgctxt "@option:check"
-msgid "Show application icons on window outlines"
+msgid "Show application icons"
 msgstr "Taispeáin deilbhíní feidhmchláir ar imlínte na fuinneoige"
 
-#: qml/configGeneral.qml:52
+#: qml/configGeneral.qml:50
 #, kde-format
 msgctxt "@option:check"
 msgid "Show only current screen"
@@ -55,67 +57,67 @@ msgctxt "@option:check"
 msgid "Navigation wraps around"
 msgstr "Fillteann an loingseoireacht timpeall"
 
-#: qml/configGeneral.qml:69
+#: qml/configGeneral.qml:65
 #, kde-format
 msgctxt "@title:listbox"
 msgid "Layout:"
 msgstr "Leagan Amach:"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Default"
 msgstr "Réamhshocrú"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Horizontal"
 msgstr "Cothrománach"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Vertical"
 msgstr "Ingearach"
 
-#: qml/configGeneral.qml:85
+#: qml/configGeneral.qml:78
 #, kde-format
 msgctxt "@title:group prefix for radiobutton group"
 msgid "Text display:"
 msgstr "Taispeántas téacs:"
 
-#: qml/configGeneral.qml:88
+#: qml/configGeneral.qml:82
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "No text"
 msgstr "Gan téacs"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity number"
 msgstr "Uimhir na gníomhaíochta"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop number"
 msgstr "Uimhir deisce"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity name"
 msgstr "Ainm na gníomhaíochta"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop name"
 msgstr "Ainm deisce"
 
-#: qml/configGeneral.qml:119
+#: qml/configGeneral.qml:114
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current activity does nothing/shows "
@@ -123,7 +125,7 @@ msgctxt ""
 msgid "Selecting current Activity:"
 msgstr "Ag roghnú na Gníomhaíochta Reatha:"
 
-#: qml/configGeneral.qml:120
+#: qml/configGeneral.qml:115
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current virtual desktop does nothing/"
@@ -131,7 +133,7 @@ msgctxt ""
 msgid "Selecting current virtual desktop:"
 msgstr "Ag roghnú an deasc fhíorúil reatha:"
 
-#: qml/configGeneral.qml:123
+#: qml/configGeneral.qml:119
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "
@@ -139,7 +141,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "Ní dhéanann sé tada"
 
-#: qml/configGeneral.qml:131
+#: qml/configGeneral.qml:129
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "

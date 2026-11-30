@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.pager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2026-07-18 17:44+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -23,25 +23,27 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "全般"
 
-#: qml/configGeneral.qml:39
+#: qml/configGeneral.qml:30
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
 msgstr "全般:"
 
-#: qml/configGeneral.qml:41
+#: qml/configGeneral.qml:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Show window outlines"
 msgstr "ウィンドウ枠を表示する"
 
-#: qml/configGeneral.qml:46
-#, kde-format
+#: qml/configGeneral.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show application icons on window outlines"
 msgctxt "@option:check"
-msgid "Show application icons on window outlines"
+msgid "Show application icons"
 msgstr "ウィンドウ枠にアプリケーションのアイコンを表示する"
 
-#: qml/configGeneral.qml:52
+#: qml/configGeneral.qml:50
 #, kde-format
 msgctxt "@option:check"
 msgid "Show only current screen"
@@ -53,67 +55,67 @@ msgctxt "@option:check"
 msgid "Navigation wraps around"
 msgstr "ナビゲーションを循環"
 
-#: qml/configGeneral.qml:69
+#: qml/configGeneral.qml:65
 #, kde-format
 msgctxt "@title:listbox"
 msgid "Layout:"
 msgstr "レイアウト:"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Default"
 msgstr "デフォルト"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Horizontal"
 msgstr "水平"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Vertical"
 msgstr "垂直"
 
-#: qml/configGeneral.qml:85
+#: qml/configGeneral.qml:78
 #, kde-format
 msgctxt "@title:group prefix for radiobutton group"
 msgid "Text display:"
 msgstr "テキスト表示:"
 
-#: qml/configGeneral.qml:88
+#: qml/configGeneral.qml:82
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "No text"
 msgstr "テキストなし"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity number"
 msgstr "アクティビティ番号"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop number"
 msgstr "デスクトップ番号"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity name"
 msgstr "アクティビティ名"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop name"
 msgstr "デスクトップ名"
 
-#: qml/configGeneral.qml:119
+#: qml/configGeneral.qml:114
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current activity does nothing/shows "
@@ -121,7 +123,7 @@ msgctxt ""
 msgid "Selecting current Activity:"
 msgstr "現在のアクティビティを選択:"
 
-#: qml/configGeneral.qml:120
+#: qml/configGeneral.qml:115
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current virtual desktop does nothing/"
@@ -129,7 +131,7 @@ msgctxt ""
 msgid "Selecting current virtual desktop:"
 msgstr "現在の仮想デスクトップを選択:"
 
-#: qml/configGeneral.qml:123
+#: qml/configGeneral.qml:119
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "
@@ -137,7 +139,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "何もしない"
 
-#: qml/configGeneral.qml:131
+#: qml/configGeneral.qml:129
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "

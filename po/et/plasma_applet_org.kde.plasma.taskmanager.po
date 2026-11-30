@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 14:08+0000\n"
+"POT-Creation-Date: 2026-11-29 18:11+0000\n"
 "PO-Revision-Date: 2022-10-19 22:48+0200\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -137,86 +137,123 @@ msgctxt "@title:group for configuration dialog page"
 msgid "Behavior"
 msgstr "Käitumine"
 
-#: qml/ConfigAppearance.qml:51
+#: qml/ConfigAppearance.qml:50
 #, fuzzy, kde-format
-#| msgid "General:"
-msgctxt "@label for several checkboxes"
-msgid "General:"
-msgstr "Üldine:"
+#| msgid "Show tooltips"
+msgctxt "@title:group for several checkboxes"
+msgid "In task tooltips:"
+msgstr "Kohtspikrite näitamine"
 
-#: qml/ConfigAppearance.qml:52
+#: qml/ConfigAppearance.qml:54
 #, fuzzy, kde-format
 #| msgid "Highlight windows when hovering over tasks"
 msgctxt "@option:check section General"
-msgid "Show small window previews when hovering over tasks"
+msgid "Show small window previews"
 msgstr "Akende esiletõstmine hiirekursori viimisel tegumi kohale"
 
-#: qml/ConfigAppearance.qml:58
+#: qml/ConfigAppearance.qml:62
 #, fuzzy, kde-format
 #| msgid "Hide other windows when hovering over previews"
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over previews"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over preview"
 msgstr "Akende esiletõstmine hiirekursori viimisel tegumi kohtspikri kohale"
 
-#: qml/ConfigAppearance.qml:58
+#: qml/ConfigAppearance.qml:63
 #, fuzzy, kde-format
 #| msgid "Hide other windows when hovering over previews"
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over tooltips"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over task"
 msgstr "Akende esiletõstmine hiirekursori viimisel tegumi kohtspikri kohale"
 
-#: qml/ConfigAppearance.qml:64
+#: qml/ConfigAppearance.qml:71
 #, kde-format
-msgctxt "@option:check section General"
-msgid "Show an indicator when a task is playing audio"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Show media and volume controls"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:75
+#: qml/ConfigAppearance.qml:80
 #, kde-format
-msgctxt "@option:check section General"
+msgctxt "@title:group for pair of checkboxes"
+msgid "On tasks playing audio:"
+msgstr ""
+
+#: qml/ConfigAppearance.qml:85
+#, kde-format
+msgctxt "@option:check On tasks playing audio…"
+msgid "Show an indicator on task icon"
+msgstr ""
+
+#: qml/ConfigAppearance.qml:97
+#, kde-format
+msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:84
+#: qml/ConfigAppearance.qml:105
 #, kde-format
-msgctxt "@option:check section General"
-msgid "Show media and volume controls in tooltip"
+msgctxt "@option:check prefix, completes … Fill free space"
+msgid "In panel:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:93
+#: qml/ConfigAppearance.qml:109
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Fill free space on Panel"
-msgctxt "@option:check section General"
-msgid "Fill free space on panel"
+msgctxt "@option:check completes In panel …"
+msgid "Fill available free space"
 msgstr "Paneeli vaba ruumi täitmine"
 
-#: qml/ConfigAppearance.qml:105
+#: qml/ConfigAppearance.qml:113
 #, fuzzy, kde-format
 #| msgid "Maximum rows:"
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
 msgstr "Maksimaalselt ridu:"
 
-#: qml/ConfigAppearance.qml:108
+#: qml/ConfigAppearance.qml:120
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Narrow"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:109
+#: qml/ConfigAppearance.qml:121
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Medium"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:110
+#: qml/ConfigAppearance.qml:122
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Wide"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:122
+#: qml/ConfigAppearance.qml:127
+#, fuzzy, kde-format
+#| msgid "Spacing between icons:"
+msgctxt "@label:listbox"
+msgid "Spacing between icons:"
+msgstr "Vahe ikoonide vahel:"
+
+#: qml/ConfigAppearance.qml:133
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Small"
+msgstr "Väike"
+
+#: qml/ConfigAppearance.qml:137
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Normal"
+msgstr "Tavaline"
+
+#: qml/ConfigAppearance.qml:141
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Large"
+msgstr "Suur"
+
+#: qml/ConfigAppearance.qml:163
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -224,7 +261,7 @@ msgctxt ""
 msgid "Use multi-column view:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:123
+#: qml/ConfigAppearance.qml:164
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -232,63 +269,38 @@ msgctxt ""
 msgid "Use multi-row view:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:129
+#: qml/ConfigAppearance.qml:174
 #, kde-format
 msgctxt "@option:radio Never use multi-column view for Task Manager"
 msgid "Never"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:140
+#: qml/ConfigAppearance.qml:188
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "When panel is low on space and thick enough"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:151
+#: qml/ConfigAppearance.qml:202
 #, fuzzy, kde-format
 #| msgid "When panel is hidden:"
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "Always when panel is thick enough"
 msgstr "Kui paneel on peidetud:"
 
-#: qml/ConfigAppearance.qml:158
+#: qml/ConfigAppearance.qml:207
 #, fuzzy, kde-format
 #| msgid "Maximum columns:"
 msgctxt "@label:spinbox maximum number of columns for tasks"
 msgid "Maximum columns:"
 msgstr "Maksimaalselt veerge:"
 
-#: qml/ConfigAppearance.qml:159
+#: qml/ConfigAppearance.qml:208
 #, fuzzy, kde-format
 #| msgid "Maximum rows:"
 msgctxt "@label:spinbox maximum number of rows for tasks"
 msgid "Maximum rows:"
 msgstr "Maksimaalselt ridu:"
-
-#: qml/ConfigAppearance.qml:169
-#, fuzzy, kde-format
-#| msgid "Spacing between icons:"
-msgctxt "@label:listbox"
-msgid "Spacing between icons:"
-msgstr "Vahe ikoonide vahel:"
-
-#: qml/ConfigAppearance.qml:173
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Small"
-msgstr "Väike"
-
-#: qml/ConfigAppearance.qml:177
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Normal"
-msgstr "Tavaline"
-
-#: qml/ConfigAppearance.qml:181
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Large"
-msgstr "Suur"
 
 #: qml/ConfigBehavior.qml:50
 #, kde-format
@@ -300,73 +312,7 @@ msgid ""
 "app's developer."
 msgstr ""
 
-#: qml/ConfigBehavior.qml:66
-#, fuzzy, kde-format
-#| msgid "Group:"
-msgctxt "@label:listbox how to group tasks"
-msgid "Group:"
-msgstr "Rühmitamine:"
-
-#: qml/ConfigBehavior.qml:70
-#, fuzzy, kde-format
-#| msgid "Do not group"
-msgctxt "@item:inlistbox how to group tasks"
-msgid "Do not group"
-msgstr "Ei rühmitata"
-
-#: qml/ConfigBehavior.qml:71
-#, fuzzy, kde-format
-#| msgid "By program name"
-msgctxt "@item:inlistbox how to group tasks"
-msgid "By program name"
-msgstr "Rakenduse nime järgi"
-
-#: qml/ConfigBehavior.qml:77
-#, fuzzy, kde-format
-#| msgid "Clicking grouped task:"
-msgctxt "@label:listbox completes sentence like: … cycles through tasks"
-msgid "Clicking grouped task:"
-msgstr "Klõps rühmitatud tegumil:"
-
-#: qml/ConfigBehavior.qml:84
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Completes the sentence 'Clicking grouped task cycles through tasks' "
-#| msgid "Cycles through tasks"
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
-"tasks' "
-msgid "Cycles through tasks"
-msgstr "Kerib läbi tegumite"
-
-#: qml/ConfigBehavior.qml:85
-#, fuzzy, kde-format
-#| msgid "Highlight windows when hovering over tasks"
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-"window previews' "
-msgid "Shows small window previews"
-msgstr "Akende esiletõstmine hiirekursori viimisel tegumi kohale"
-
-#: qml/ConfigBehavior.qml:86
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
-"window previews' "
-msgid "Shows large window previews"
-msgstr ""
-
-#: qml/ConfigBehavior.qml:87
-#, fuzzy, kde-format
-#| msgctxt "Completes the sentence 'Clicking grouped task shows textual list' "
-#| msgid "Shows textual list"
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
-"list' "
-msgid "Shows textual list"
-msgstr "Näitab tekstilist loendit"
-
-#: qml/ConfigBehavior.qml:98
+#: qml/ConfigBehavior.qml:58
 #, fuzzy, kde-format
 #| msgid ""
 #| "The 'Present Windows' effect is not enabled or otherwise available right "
@@ -379,63 +325,129 @@ msgstr ""
 "Olemasolevate akende efekt on kas keelatud või muul põhjusel mittesaadaval, "
 "seega näidatakse hoopis tekstilist loendit."
 
-#: qml/ConfigBehavior.qml:108
+#: qml/ConfigBehavior.qml:71
+#, fuzzy, kde-format
+#| msgid "Group:"
+msgctxt "@label:listbox how to group tasks"
+msgid "Group:"
+msgstr "Rühmitamine:"
+
+#: qml/ConfigBehavior.qml:77
+#, fuzzy, kde-format
+#| msgid "Do not group"
+msgctxt "@item:inlistbox how to group tasks"
+msgid "Do not group"
+msgstr "Ei rühmitata"
+
+#: qml/ConfigBehavior.qml:78
+#, fuzzy, kde-format
+#| msgid "By program name"
+msgctxt "@item:inlistbox how to group tasks"
+msgid "By program name"
+msgstr "Rakenduse nime järgi"
+
+#: qml/ConfigBehavior.qml:86
 #, fuzzy, kde-format
 #| msgid "Combine into single button"
 msgctxt "@option:check grouped task"
 msgid "Combine into single button"
 msgstr "Ühendamine üheks nupuks"
 
-#: qml/ConfigBehavior.qml:115
+#: qml/ConfigBehavior.qml:94
 #, fuzzy, kde-format
 #| msgid "Group only when the Task Manager is full"
 msgctxt "@option:check grouped task"
 msgid "Group only when the Task Manager is full"
 msgstr "Rühmitamine ainult siis, kui tegumihaldur on täis"
 
-#: qml/ConfigBehavior.qml:127
+#: qml/ConfigBehavior.qml:101
+#, fuzzy, kde-format
+#| msgid "Clicking grouped task:"
+msgctxt "@label:listbox completes sentence like: … cycles through tasks"
+msgid "Clicking grouped task:"
+msgstr "Klõps rühmitatud tegumil:"
+
+#: qml/ConfigBehavior.qml:110
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "Completes the sentence 'Clicking grouped task cycles through tasks' "
+#| msgid "Cycles through tasks"
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
+"tasks' "
+msgid "Cycles through tasks"
+msgstr "Kerib läbi tegumite"
+
+#: qml/ConfigBehavior.qml:111
+#, fuzzy, kde-format
+#| msgid "Highlight windows when hovering over tasks"
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+"window previews' "
+msgid "Shows small window previews"
+msgstr "Akende esiletõstmine hiirekursori viimisel tegumi kohale"
+
+#: qml/ConfigBehavior.qml:112
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
+"window previews' "
+msgid "Shows large window previews"
+msgstr ""
+
+#: qml/ConfigBehavior.qml:113
+#, fuzzy, kde-format
+#| msgctxt "Completes the sentence 'Clicking grouped task shows textual list' "
+#| msgid "Shows textual list"
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
+"list' "
+msgid "Shows textual list"
+msgstr "Näitab tekstilist loendit"
+
+#: qml/ConfigBehavior.qml:123
 #, fuzzy, kde-format
 #| msgid "Sort:"
 msgctxt "@label:listbox sort tasks in grouped task"
 msgid "Sort:"
 msgstr "Sortimine:"
 
-#: qml/ConfigBehavior.qml:134
+#: qml/ConfigBehavior.qml:132
 #, fuzzy, kde-format
 #| msgid "Do not sort"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Do not sort"
 msgstr "Ei sordita"
 
-#: qml/ConfigBehavior.qml:138
+#: qml/ConfigBehavior.qml:136
 #, fuzzy, kde-format
 #| msgid "Manually"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Manually"
 msgstr "Käsitsi"
 
-#: qml/ConfigBehavior.qml:142
+#: qml/ConfigBehavior.qml:140
 #, fuzzy, kde-format
 #| msgid "Alphabetically"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Alphabetically"
 msgstr "Tähestiku järgi"
 
-#: qml/ConfigBehavior.qml:146
+#: qml/ConfigBehavior.qml:144
 #, fuzzy, kde-format
 #| msgid "By desktop"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By desktop"
 msgstr "Töölaua järgi"
 
-#: qml/ConfigBehavior.qml:150
+#: qml/ConfigBehavior.qml:148
 #, fuzzy, kde-format
 #| msgid "By activity"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By activity"
 msgstr "Tegevuse järgi"
 
-#: qml/ConfigBehavior.qml:154
+#: qml/ConfigBehavior.qml:152
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By horizontal window position"
@@ -448,13 +460,13 @@ msgctxt "@option:check configure task sorting"
 msgid "Keep launchers separate"
 msgstr "Käivitajate hoidmine eraldi"
 
-#: qml/ConfigBehavior.qml:172
+#: qml/ConfigBehavior.qml:174
 #, kde-format
 msgctxt "@option:check for icons-and-text task manager"
 msgid "Hide launchers after application startup"
 msgstr ""
 
-#: qml/ConfigBehavior.qml:182
+#: qml/ConfigBehavior.qml:181
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Clicking active task minimizes the task'"
 #| msgid "Clicking active task:"
@@ -464,7 +476,7 @@ msgctxt ""
 msgid "Clicking active task:"
 msgstr "Klõps aktiivsel tegumil:"
 
-#: qml/ConfigBehavior.qml:183
+#: qml/ConfigBehavior.qml:184
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Clicking active task minimizes the task'"
 #| msgid "Minimizes the task"
@@ -480,7 +492,7 @@ msgctxt "@label:listbox completes sentence like: … does nothing"
 msgid "Middle-clicking any task:"
 msgstr "Keskklõps suvalisel tegumil:"
 
-#: qml/ConfigBehavior.qml:192
+#: qml/ConfigBehavior.qml:194
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task does nothing'"
 #| msgid "Does nothing"
@@ -489,7 +501,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "Ei tee midagi"
 
-#: qml/ConfigBehavior.qml:193
+#: qml/ConfigBehavior.qml:195
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Part of a sentence: 'Middle-clicking any task closes window or group'"
@@ -500,7 +512,7 @@ msgctxt ""
 msgid "Closes window or group"
 msgstr "Sulgeb akna või rühma"
 
-#: qml/ConfigBehavior.qml:194
+#: qml/ConfigBehavior.qml:196
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task opens a new window'"
 #| msgid "Opens a new window"
@@ -510,7 +522,7 @@ msgctxt ""
 msgid "Opens a new window"
 msgstr "Avab uue akna"
 
-#: qml/ConfigBehavior.qml:195
+#: qml/ConfigBehavior.qml:197
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Part of a sentence: 'Middle-clicking any task minimizes/restores window "
@@ -522,7 +534,7 @@ msgctxt ""
 msgid "Minimizes/Restores window or group"
 msgstr "Minimeerib või taastab akna või rühma"
 
-#: qml/ConfigBehavior.qml:196
+#: qml/ConfigBehavior.qml:198
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task toggles grouping'"
 #| msgid "Toggles grouping"
@@ -532,7 +544,7 @@ msgctxt ""
 msgid "Toggles grouping"
 msgstr "Lülitab rühmitamist"
 
-#: qml/ConfigBehavior.qml:197
+#: qml/ConfigBehavior.qml:199
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Part of a sentence: 'Middle-clicking any task brings it to the current "
@@ -544,7 +556,7 @@ msgctxt ""
 msgid "Brings it to the current virtual desktop"
 msgstr "Toob selle aktiivsele virtuaalsele töölauale"
 
-#: qml/ConfigBehavior.qml:207
+#: qml/ConfigBehavior.qml:204
 #, fuzzy, kde-format
 #| msgid "Show only tasks:"
 msgctxt ""
@@ -554,7 +566,7 @@ msgctxt ""
 msgid "Scrolling behavior:"
 msgstr "Näidatakse ainult:"
 
-#: qml/ConfigBehavior.qml:211
+#: qml/ConfigBehavior.qml:210
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task does nothing'"
 #| msgid "Does nothing"
@@ -562,7 +574,7 @@ msgctxt "@item:inlistbox Part of a sentence: 'Scrolling behavior does nothing'"
 msgid "Does nothing"
 msgstr "Ei tee midagi"
 
-#: qml/ConfigBehavior.qml:212
+#: qml/ConfigBehavior.qml:211
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Completes the sentence 'Clicking grouped task cycles through tasks' "
@@ -573,7 +585,7 @@ msgctxt ""
 msgid "Cycles through all tasks"
 msgstr "Kerib läbi tegumite"
 
-#: qml/ConfigBehavior.qml:213
+#: qml/ConfigBehavior.qml:212
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Completes the sentence 'Clicking grouped task cycles through tasks' "
@@ -584,7 +596,7 @@ msgctxt ""
 msgid "Cycles through the hovered task’s windows"
 msgstr "Kerib läbi tegumite"
 
-#: qml/ConfigBehavior.qml:214
+#: qml/ConfigBehavior.qml:213
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Completes the sentence 'Clicking grouped task cycles through tasks' "
@@ -595,14 +607,14 @@ msgctxt ""
 msgid "Adjusts the hovered task’s volume"
 msgstr "Kerib läbi tegumite"
 
-#: qml/ConfigBehavior.qml:222
+#: qml/ConfigBehavior.qml:223
 #, fuzzy, kde-format
 #| msgid "Skip minimized tasks"
 msgctxt "@option:check mouse wheel task cycling"
 msgid "Skip minimized tasks"
 msgstr "Minimeeritud tegumid jäetakse vahele"
 
-#: qml/ConfigBehavior.qml:232
+#: qml/ConfigBehavior.qml:230
 #, fuzzy, kde-format
 #| msgid "Show only tasks:"
 msgctxt ""
@@ -617,21 +629,21 @@ msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current desktop"
 msgstr "Aktiivse töölaua tegumeid"
 
-#: qml/ConfigBehavior.qml:238
+#: qml/ConfigBehavior.qml:239
 #, fuzzy, kde-format
 #| msgid "From current activity"
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current activity"
 msgstr "Aktiivse tegevuse tegumeid"
 
-#: qml/ConfigBehavior.qml:243
+#: qml/ConfigBehavior.qml:245
 #, fuzzy, kde-format
 #| msgid "From current screen"
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current screen"
 msgstr "Aktiivse ekraani tegumeid"
 
-#: qml/ConfigBehavior.qml:248
+#: qml/ConfigBehavior.qml:251
 #, fuzzy, kde-format
 #| msgid "That are minimized"
 msgctxt "@option:check completes sentence: show only tasks"
@@ -646,41 +658,41 @@ msgctxt ""
 msgid "When panel is hidden:"
 msgstr "Kui paneel on peidetud:"
 
-#: qml/ConfigBehavior.qml:258
+#: qml/ConfigBehavior.qml:260
 #, fuzzy, kde-format
 #| msgid "Unhide when a window wants attention"
 msgctxt "@option:check completes sentence: When panel is hidden"
 msgid "Unhide when a window wants attention"
 msgstr "Tähelepanu nõudva akna korral tuuakse peidust välja"
 
-#: qml/ConfigBehavior.qml:273
+#: qml/ConfigBehavior.qml:270
 #, fuzzy, kde-format
 #| msgid "New tasks appear:"
 msgctxt "@label for radiobutton group completes sentence like: … on the bottom"
 msgid "New tasks appear:"
 msgstr "Uued tegumid ilmuvad:"
 
-#: qml/ConfigBehavior.qml:277
+#: qml/ConfigBehavior.qml:275
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the bottom"
 msgstr ""
 
-#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:300
+#: qml/ConfigBehavior.qml:279 qml/ConfigBehavior.qml:299
 #, fuzzy, kde-format
 #| msgid "To the right"
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the right"
 msgstr "Paremale"
 
-#: qml/ConfigBehavior.qml:283 qml/ConfigBehavior.qml:298
+#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:297
 #, fuzzy, kde-format
 #| msgid "To the left"
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the left"
 msgstr "Vasakule"
 
-#: qml/ConfigBehavior.qml:294
+#: qml/ConfigBehavior.qml:293
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the top"
@@ -1086,6 +1098,18 @@ msgid "Available on %1"
 msgstr "Saadaval tegevuses %1"
 
 #, fuzzy
+#~| msgid "General:"
+#~ msgctxt "@label for several checkboxes"
+#~ msgid "General:"
+#~ msgstr "Üldine:"
+
+#, fuzzy
+#~| msgid "Highlight windows when hovering over tasks"
+#~ msgctxt "@option:check section General"
+#~ msgid "Show small window previews when hovering over tasks"
+#~ msgstr "Akende esiletõstmine hiirekursori viimisel tegumi kohale"
+
+#, fuzzy
 #~| msgid "&Shade"
 #~ msgctxt "action:inmenu"
 #~ msgid "&Shade"
@@ -1168,9 +1192,6 @@ msgstr "Saadaval tegevuses %1"
 #~ "Kohtspikrid on välja lülitatud ja olemasolevate akende efekt on kas "
 #~ "keelatud või muul põhjusel mittesaadaval, seega näidatakse hoopis "
 #~ "tekstilist loendit."
-
-#~ msgid "Show tooltips"
-#~ msgstr "Kohtspikrite näitamine"
 
 #~ msgctxt ""
 #~ "Completes the sentence 'Clicking grouped task shows tooltip window "

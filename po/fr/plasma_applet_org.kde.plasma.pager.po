@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2026-01-09 13:55+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: \n"
@@ -31,25 +31,27 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Général"
 
-#: qml/configGeneral.qml:39
+#: qml/configGeneral.qml:30
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
 msgstr "Général :"
 
-#: qml/configGeneral.qml:41
+#: qml/configGeneral.qml:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Show window outlines"
 msgstr "Afficher les contours de fenêtres"
 
-#: qml/configGeneral.qml:46
-#, kde-format
+#: qml/configGeneral.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show application icons on window outlines"
 msgctxt "@option:check"
-msgid "Show application icons on window outlines"
+msgid "Show application icons"
 msgstr "Afficher les icônes des applications dans les contours de fenêtres"
 
-#: qml/configGeneral.qml:52
+#: qml/configGeneral.qml:50
 #, kde-format
 msgctxt "@option:check"
 msgid "Show only current screen"
@@ -61,67 +63,67 @@ msgctxt "@option:check"
 msgid "Navigation wraps around"
 msgstr "Navigation circulaire entre bureaux"
 
-#: qml/configGeneral.qml:69
+#: qml/configGeneral.qml:65
 #, kde-format
 msgctxt "@title:listbox"
 msgid "Layout:"
 msgstr "Disposition :"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Default"
 msgstr "Par défaut"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Horizontal"
 msgstr "Horizontal"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Vertical"
 msgstr "Vertical"
 
-#: qml/configGeneral.qml:85
+#: qml/configGeneral.qml:78
 #, kde-format
 msgctxt "@title:group prefix for radiobutton group"
 msgid "Text display:"
 msgstr "Affichage du texte :"
 
-#: qml/configGeneral.qml:88
+#: qml/configGeneral.qml:82
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "No text"
 msgstr "Aucun texte"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity number"
 msgstr "Numéro de l'activité"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop number"
 msgstr "Numéro du bureau"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity name"
 msgstr "Nom de l'activité"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop name"
 msgstr "Nom du bureau"
 
-#: qml/configGeneral.qml:119
+#: qml/configGeneral.qml:114
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current activity does nothing/shows "
@@ -129,7 +131,7 @@ msgctxt ""
 msgid "Selecting current Activity:"
 msgstr "Sélection de l'activité courante :"
 
-#: qml/configGeneral.qml:120
+#: qml/configGeneral.qml:115
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current virtual desktop does nothing/"
@@ -137,7 +139,7 @@ msgctxt ""
 msgid "Selecting current virtual desktop:"
 msgstr "Sélection du bureau virtuel courant :"
 
-#: qml/configGeneral.qml:123
+#: qml/configGeneral.qml:119
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "
@@ -145,7 +147,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "Ne fait rien"
 
-#: qml/configGeneral.qml:131
+#: qml/configGeneral.qml:129
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "

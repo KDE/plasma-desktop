@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-11-23 18:16+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -18,27 +18,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 26.08.2\n"
 
-#: code/tools.js:32
+#: code/tools.js:23
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Sık Kullanılanlardan Kaldır"
 
-#: code/tools.js:36
+#: code/tools.js:27
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Sık Kullanılanlara Ekle"
 
-#: code/tools.js:60
+#: code/tools.js:51
 #, kde-format
 msgid "On All Activities"
 msgstr "Tüm Etkinliklerde"
 
-#: code/tools.js:110
+#: code/tools.js:101
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Yalnızca Geçerli Etkinlikte"
 
-#: code/tools.js:124
+#: code/tools.js:115
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Sık Kullanılanlarda Göster"
@@ -49,125 +49,87 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Genel"
 
-#: ConfigGeneral.qml:48
+#: ConfigGeneral.qml:43
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Simge:"
 
-#: ConfigGeneral.qml:54
-#, kde-format
-msgctxt "@action:button"
-msgid "Change Application Launcher's icon"
+#: ConfigGeneral.qml:45
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Change Application Launcher's icon"
+msgctxt "@label match translation with Kickoff's metadata.json"
+msgid "Application Launcher"
 msgstr "Uygulama Başlatıcısı Simgesini Değiştir"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"Current icon is %1. Click to open menu to change the current icon or reset "
-"to the default icon."
-msgstr ""
-"Geçerli simge %1. Menüyü açıp geçerli simgeyi değiştirmek veya varsayılan "
-"simgeye geri dönmek için tıklayın."
-
-#: ConfigGeneral.qml:59
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Icon name is \"%1\""
-msgstr "Simge adı “%1”"
-
-#: ConfigGeneral.qml:96
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Seç…"
-
-#: ConfigGeneral.qml:98
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid "Choose an icon for Application Launcher"
-msgstr "Uygulama Başlatıcısı için bir simge seç"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "Varsayılan Simgeye Dön"
-
-#: ConfigGeneral.qml:108
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr "Simgeyi Kaldır"
-
-#: ConfigGeneral.qml:119
+#: ConfigGeneral.qml:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Metin etiketi:"
 
-#: ConfigGeneral.qml:121
+#: ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Metin etiketi eklemek için yaz…"
 
-#: ConfigGeneral.qml:135
+#: ConfigGeneral.qml:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Menü etiketini sıfırla"
 
-#: ConfigGeneral.qml:148
+#: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
 msgstr "Panel dikeyken bir metin etiketi ayarlanamaz."
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:92
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Uygulamaları şöyle göster:"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Yalnızca ad"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Yalnızca açıklama"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Ad (açıklama)"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Açıklama (ad)"
 
-#: ConfigGeneral.qml:170
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "General options"
 msgid "General:"
 msgstr "Genel:"
 
-#: ConfigGeneral.qml:174
+#: ConfigGeneral.qml:106
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Uygulamaları abecesel olarak sırala"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -177,115 +139,115 @@ msgstr ""
 "Bu, uygulamaların arama sonuçlarında veya sık kullanılanlar sayfasında nasıl "
 "sıralandığını etkilemez."
 
-#: ConfigGeneral.qml:184
+#: ConfigGeneral.qml:116
 #, kde-format
 msgctxt "@option:check"
 msgid "Use compact list item style"
 msgstr "Sıkışık liste ögesi stilini kullan"
 
-#: ConfigGeneral.qml:190
+#: ConfigGeneral.qml:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Yeni kurulan uygulamaları vurgula"
 
-#: ConfigGeneral.qml:195
+#: ConfigGeneral.qml:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Üzerine gelindiğinde kenar çubuğu kategorisine geç"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:133
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Arama Eklentilerini Yapılandır…"
 
-#: ConfigGeneral.qml:211
+#: ConfigGeneral.qml:143
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Kenar çubuğu konumu:"
 
-#: ConfigGeneral.qml:212 ConfigGeneral.qml:220
+#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Sağ"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Sol"
 
-#: ConfigGeneral.qml:220
+#: ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Sol"
 
-#: ConfigGeneral.qml:228
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Sık kullanılanları göster:"
 
-#: ConfigGeneral.qml:229
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "Izgara içinde"
 
-#: ConfigGeneral.qml:237
+#: ConfigGeneral.qml:169
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "Liste olarak"
 
-#: ConfigGeneral.qml:245
+#: ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Diğer uygulamaları göster:"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:178
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "Izgara içinde"
 
-#: ConfigGeneral.qml:254
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "Liste olarak"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:198
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Şunlar için düğmeleri göster:"
 
-#: ConfigGeneral.qml:267
+#: ConfigGeneral.qml:199
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Güç"
 
-#: ConfigGeneral.qml:276
+#: ConfigGeneral.qml:208
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Oturum"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
 msgstr "Güç ve oturum"
 
-#: ConfigGeneral.qml:294
+#: ConfigGeneral.qml:226
 #, kde-format
 msgctxt "@option:check"
 msgid "Show action button captions"
@@ -404,6 +366,34 @@ msgstr "Geçmiş"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Sık Kullanılan"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "Current icon is %1. Click to open menu to change the current icon or "
+#~ "reset to the default icon."
+#~ msgstr ""
+#~ "Geçerli simge %1. Menüyü açıp geçerli simgeyi değiştirmek veya varsayılan "
+#~ "simgeye geri dönmek için tıklayın."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Icon name is \"%1\""
+#~ msgstr "Simge adı “%1”"
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Seç…"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid "Choose an icon for Application Launcher"
+#~ msgstr "Uygulama Başlatıcısı için bir simge seç"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Varsayılan Simgeye Dön"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Simgeyi Kaldır"
 
 #~ msgctxt "Newly installed app, badge, keep short"
 #~ msgid "New!"

@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 14:08+0000\n"
+"POT-Creation-Date: 2026-11-29 18:11+0000\n"
 "PO-Revision-Date: 2026-11-03 20:42+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -131,79 +131,134 @@ msgctxt "@title:group for configuration dialog page"
 msgid "Behavior"
 msgstr "行為"
 
-#: qml/ConfigAppearance.qml:51
-#, kde-format
-msgctxt "@label for several checkboxes"
-msgid "General:"
-msgstr "一般："
+#: qml/ConfigAppearance.qml:50
+#, fuzzy, kde-format
+#| msgid "Show tooltips"
+msgctxt "@title:group for several checkboxes"
+msgid "In task tooltips:"
+msgstr "顯示工具提示"
 
-#: qml/ConfigAppearance.qml:52
-#, kde-format
+#: qml/ConfigAppearance.qml:54
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+#| "window previews' "
+#| msgid "Shows small window previews"
 msgctxt "@option:check section General"
-msgid "Show small window previews when hovering over tasks"
-msgstr "當游標停留在工作上時顯示小的視窗預覽"
+msgid "Show small window previews"
+msgstr "顯示小的視窗預覽"
 
-#: qml/ConfigAppearance.qml:58
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over previews"
+#: qml/ConfigAppearance.qml:62
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Hide other windows when hovering over previews"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over preview"
 msgstr "當游標停留在預覽上時隱藏其他視窗"
 
-#: qml/ConfigAppearance.qml:58
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over tooltips"
+#: qml/ConfigAppearance.qml:63
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Hide other windows when hovering over tooltips"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over task"
 msgstr "當游標停留在工具提示上時隱藏其他視窗"
 
-#: qml/ConfigAppearance.qml:64
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Show an indicator when a task is playing audio"
+#: qml/ConfigAppearance.qml:71
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show media and volume controls in tooltip"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Show media and volume controls"
+msgstr "在工作提示中顯示媒體與音量控制"
+
+#: qml/ConfigAppearance.qml:80
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show an indicator when a task is playing audio"
+msgctxt "@title:group for pair of checkboxes"
+msgid "On tasks playing audio:"
 msgstr "工作項目播放音訊時顯示指示器"
 
-#: qml/ConfigAppearance.qml:75
-#, kde-format
-msgctxt "@option:check section General"
+#: qml/ConfigAppearance.qml:85
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Show an indicator when a task is playing audio"
+msgctxt "@option:check On tasks playing audio…"
+msgid "Show an indicator on task icon"
+msgstr "工作項目播放音訊時顯示指示器"
+
+#: qml/ConfigAppearance.qml:97
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Mute task when clicking indicator"
+msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "點擊指示器時將該工作項目靜音"
 
-#: qml/ConfigAppearance.qml:84
+#: qml/ConfigAppearance.qml:105
 #, kde-format
-msgctxt "@option:check section General"
-msgid "Show media and volume controls in tooltip"
-msgstr "在工作提示中顯示媒體與音量控制"
+msgctxt "@option:check prefix, completes … Fill free space"
+msgid "In panel:"
+msgstr ""
 
-#: qml/ConfigAppearance.qml:93
-#, kde-format
-msgctxt "@option:check section General"
-msgid "Fill free space on panel"
+#: qml/ConfigAppearance.qml:109
+#, fuzzy, kde-format
+#| msgctxt "@option:check section General"
+#| msgid "Fill free space on panel"
+msgctxt "@option:check completes In panel …"
+msgid "Fill available free space"
 msgstr "填滿面板上的可用空間"
 
-#: qml/ConfigAppearance.qml:105
+#: qml/ConfigAppearance.qml:113
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
 msgstr "工作項目最大寬度："
 
-#: qml/ConfigAppearance.qml:108
+#: qml/ConfigAppearance.qml:120
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Narrow"
 msgstr "狹窄"
 
-#: qml/ConfigAppearance.qml:109
+#: qml/ConfigAppearance.qml:121
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Medium"
 msgstr "中等"
 
-#: qml/ConfigAppearance.qml:110
+#: qml/ConfigAppearance.qml:122
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Wide"
 msgstr "寬廣"
 
-#: qml/ConfigAppearance.qml:122
+#: qml/ConfigAppearance.qml:127
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Spacing between icons:"
+msgstr "圖示間的距離："
+
+#: qml/ConfigAppearance.qml:133
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Small"
+msgstr "小"
+
+#: qml/ConfigAppearance.qml:137
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Normal"
+msgstr "中"
+
+#: qml/ConfigAppearance.qml:141
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Large"
+msgstr "大"
+
+#: qml/ConfigAppearance.qml:163
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -211,7 +266,7 @@ msgctxt ""
 msgid "Use multi-column view:"
 msgstr "使用多欄檢視："
 
-#: qml/ConfigAppearance.qml:123
+#: qml/ConfigAppearance.qml:164
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -219,59 +274,35 @@ msgctxt ""
 msgid "Use multi-row view:"
 msgstr "使用多列檢視："
 
-#: qml/ConfigAppearance.qml:129
+#: qml/ConfigAppearance.qml:174
 #, kde-format
 msgctxt "@option:radio Never use multi-column view for Task Manager"
 msgid "Never"
 msgstr "永不"
 
-#: qml/ConfigAppearance.qml:140
+#: qml/ConfigAppearance.qml:188
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "When panel is low on space and thick enough"
 msgstr "面板空間不足但是厚度足夠的時候"
 
-#: qml/ConfigAppearance.qml:151
+#: qml/ConfigAppearance.qml:202
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "Always when panel is thick enough"
 msgstr "面板厚度足夠的時候總是"
 
-#: qml/ConfigAppearance.qml:158
+#: qml/ConfigAppearance.qml:207
 #, kde-format
 msgctxt "@label:spinbox maximum number of columns for tasks"
 msgid "Maximum columns:"
 msgstr "最大欄數："
 
-#: qml/ConfigAppearance.qml:159
+#: qml/ConfigAppearance.qml:208
 #, kde-format
 msgctxt "@label:spinbox maximum number of rows for tasks"
 msgid "Maximum rows:"
 msgstr "最大列數："
-
-#: qml/ConfigAppearance.qml:169
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Spacing between icons:"
-msgstr "圖示間的距離："
-
-#: qml/ConfigAppearance.qml:173
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Small"
-msgstr "小"
-
-#: qml/ConfigAppearance.qml:177
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Normal"
-msgstr "中"
-
-#: qml/ConfigAppearance.qml:181
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Large"
-msgstr "大"
 
 #: qml/ConfigBehavior.qml:50
 #, kde-format
@@ -286,63 +317,7 @@ msgstr ""
 "應用程式裡尋找停用該行為的設定值。如果它沒有該設定值，也請考慮向該應用程式的"
 "開發者回報這個問題。"
 
-#: qml/ConfigBehavior.qml:66
-#, kde-format
-msgctxt "@label:listbox how to group tasks"
-msgid "Group:"
-msgstr "分組："
-
-#: qml/ConfigBehavior.qml:70
-#, kde-format
-msgctxt "@item:inlistbox how to group tasks"
-msgid "Do not group"
-msgstr "不要分組"
-
-#: qml/ConfigBehavior.qml:71
-#, kde-format
-msgctxt "@item:inlistbox how to group tasks"
-msgid "By program name"
-msgstr "依程式名稱"
-
-#: qml/ConfigBehavior.qml:77
-#, kde-format
-msgctxt "@label:listbox completes sentence like: … cycles through tasks"
-msgid "Clicking grouped task:"
-msgstr "點擊已分組的工作時："
-
-#: qml/ConfigBehavior.qml:84
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
-"tasks' "
-msgid "Cycles through tasks"
-msgstr "循環切換工作"
-
-#: qml/ConfigBehavior.qml:85
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-"window previews' "
-msgid "Shows small window previews"
-msgstr "顯示小的視窗預覽"
-
-#: qml/ConfigBehavior.qml:86
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
-"window previews' "
-msgid "Shows large window previews"
-msgstr "顯示大的視窗預覽"
-
-#: qml/ConfigBehavior.qml:87
-#, kde-format
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
-"list' "
-msgid "Shows textual list"
-msgstr "顯示文字型列表"
-
-#: qml/ConfigBehavior.qml:98
+#: qml/ConfigBehavior.qml:58
 #, kde-format
 msgctxt "@info displayed as InlineMessage"
 msgid ""
@@ -350,55 +325,111 @@ msgid ""
 "textual list will be displayed instead."
 msgstr "合成器不支援並排顯示視窗，因此會改為顯示文字型列表。"
 
-#: qml/ConfigBehavior.qml:108
+#: qml/ConfigBehavior.qml:71
+#, kde-format
+msgctxt "@label:listbox how to group tasks"
+msgid "Group:"
+msgstr "分組："
+
+#: qml/ConfigBehavior.qml:77
+#, kde-format
+msgctxt "@item:inlistbox how to group tasks"
+msgid "Do not group"
+msgstr "不要分組"
+
+#: qml/ConfigBehavior.qml:78
+#, kde-format
+msgctxt "@item:inlistbox how to group tasks"
+msgid "By program name"
+msgstr "依程式名稱"
+
+#: qml/ConfigBehavior.qml:86
 #, kde-format
 msgctxt "@option:check grouped task"
 msgid "Combine into single button"
 msgstr "結合成單一按鈕"
 
-#: qml/ConfigBehavior.qml:115
+#: qml/ConfigBehavior.qml:94
 #, kde-format
 msgctxt "@option:check grouped task"
 msgid "Group only when the Task Manager is full"
 msgstr "只在工作管理員空間不足時分組"
 
-#: qml/ConfigBehavior.qml:127
+#: qml/ConfigBehavior.qml:101
+#, kde-format
+msgctxt "@label:listbox completes sentence like: … cycles through tasks"
+msgid "Clicking grouped task:"
+msgstr "點擊已分組的工作時："
+
+#: qml/ConfigBehavior.qml:110
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
+"tasks' "
+msgid "Cycles through tasks"
+msgstr "循環切換工作"
+
+#: qml/ConfigBehavior.qml:111
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+"window previews' "
+msgid "Shows small window previews"
+msgstr "顯示小的視窗預覽"
+
+#: qml/ConfigBehavior.qml:112
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
+"window previews' "
+msgid "Shows large window previews"
+msgstr "顯示大的視窗預覽"
+
+#: qml/ConfigBehavior.qml:113
+#, kde-format
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
+"list' "
+msgid "Shows textual list"
+msgstr "顯示文字型列表"
+
+#: qml/ConfigBehavior.qml:123
 #, kde-format
 msgctxt "@label:listbox sort tasks in grouped task"
 msgid "Sort:"
 msgstr "排序："
 
-#: qml/ConfigBehavior.qml:134
+#: qml/ConfigBehavior.qml:132
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Do not sort"
 msgstr "不要排序"
 
-#: qml/ConfigBehavior.qml:138
+#: qml/ConfigBehavior.qml:136
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Manually"
 msgstr "手動排序"
 
-#: qml/ConfigBehavior.qml:142
+#: qml/ConfigBehavior.qml:140
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Alphabetically"
 msgstr "依字母排序"
 
-#: qml/ConfigBehavior.qml:146
+#: qml/ConfigBehavior.qml:144
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By desktop"
 msgstr "依桌面排序"
 
-#: qml/ConfigBehavior.qml:150
+#: qml/ConfigBehavior.qml:148
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By activity"
 msgstr "依活動排序"
 
-#: qml/ConfigBehavior.qml:154
+#: qml/ConfigBehavior.qml:152
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By horizontal window position"
@@ -410,13 +441,13 @@ msgctxt "@option:check configure task sorting"
 msgid "Keep launchers separate"
 msgstr "讓啟動器保持分開"
 
-#: qml/ConfigBehavior.qml:172
+#: qml/ConfigBehavior.qml:174
 #, kde-format
 msgctxt "@option:check for icons-and-text task manager"
 msgid "Hide launchers after application startup"
 msgstr "應用程式啟動後隱藏啟動器"
 
-#: qml/ConfigBehavior.qml:182
+#: qml/ConfigBehavior.qml:181
 #, kde-format
 msgctxt ""
 "@label for checkbox Part of a sentence: 'Clicking active task minimizes the "
@@ -424,7 +455,7 @@ msgctxt ""
 msgid "Clicking active task:"
 msgstr "點擊作用中的工作時："
 
-#: qml/ConfigBehavior.qml:183
+#: qml/ConfigBehavior.qml:184
 #, kde-format
 msgctxt ""
 "@option:check Part of a sentence: 'Clicking active task minimizes the task'"
@@ -437,14 +468,14 @@ msgctxt "@label:listbox completes sentence like: … does nothing"
 msgid "Middle-clicking any task:"
 msgstr "中鍵點擊任何工作時："
 
-#: qml/ConfigBehavior.qml:192
+#: qml/ConfigBehavior.qml:194
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task does nothing'"
 msgid "Does nothing"
 msgstr "什麼都不做"
 
-#: qml/ConfigBehavior.qml:193
+#: qml/ConfigBehavior.qml:195
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task closes window "
@@ -452,7 +483,7 @@ msgctxt ""
 msgid "Closes window or group"
 msgstr "關閉視窗或群組"
 
-#: qml/ConfigBehavior.qml:194
+#: qml/ConfigBehavior.qml:196
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task opens a new "
@@ -460,7 +491,7 @@ msgctxt ""
 msgid "Opens a new window"
 msgstr "開啟新視窗"
 
-#: qml/ConfigBehavior.qml:195
+#: qml/ConfigBehavior.qml:197
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task minimizes/"
@@ -468,7 +499,7 @@ msgctxt ""
 msgid "Minimizes/Restores window or group"
 msgstr "最小化/復原視窗或群組"
 
-#: qml/ConfigBehavior.qml:196
+#: qml/ConfigBehavior.qml:198
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task toggles "
@@ -476,7 +507,7 @@ msgctxt ""
 msgid "Toggles grouping"
 msgstr "切換分組"
 
-#: qml/ConfigBehavior.qml:197
+#: qml/ConfigBehavior.qml:199
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task brings it to "
@@ -484,7 +515,7 @@ msgctxt ""
 msgid "Brings it to the current virtual desktop"
 msgstr "將它移至目前虛擬桌面"
 
-#: qml/ConfigBehavior.qml:207
+#: qml/ConfigBehavior.qml:204
 #, kde-format
 msgctxt ""
 "@label:listbox Part of a sentence: 'Scrolling behavior does nothing/cycles "
@@ -493,13 +524,13 @@ msgctxt ""
 msgid "Scrolling behavior:"
 msgstr "捲動行為："
 
-#: qml/ConfigBehavior.qml:211
+#: qml/ConfigBehavior.qml:210
 #, kde-format
 msgctxt "@item:inlistbox Part of a sentence: 'Scrolling behavior does nothing'"
 msgid "Does nothing"
 msgstr "什麼都不做"
 
-#: qml/ConfigBehavior.qml:212
+#: qml/ConfigBehavior.qml:211
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Scrolling behavior cycles through all "
@@ -507,7 +538,7 @@ msgctxt ""
 msgid "Cycles through all tasks"
 msgstr "循環切換所有工作"
 
-#: qml/ConfigBehavior.qml:213
+#: qml/ConfigBehavior.qml:212
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Scrolling behavior cycles through the "
@@ -515,7 +546,7 @@ msgctxt ""
 msgid "Cycles through the hovered task’s windows"
 msgstr "循環切換游標下工作的視窗"
 
-#: qml/ConfigBehavior.qml:214
+#: qml/ConfigBehavior.qml:213
 #, kde-format
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Scrolling behavior adjusts the hovered "
@@ -523,13 +554,13 @@ msgctxt ""
 msgid "Adjusts the hovered task’s volume"
 msgstr "調整游標下工作的音量"
 
-#: qml/ConfigBehavior.qml:222
+#: qml/ConfigBehavior.qml:223
 #, kde-format
 msgctxt "@option:check mouse wheel task cycling"
 msgid "Skip minimized tasks"
 msgstr "跳過最小化工作"
 
-#: qml/ConfigBehavior.qml:232
+#: qml/ConfigBehavior.qml:230
 #, kde-format
 msgctxt ""
 "@label for checkbox group, completes sentence like: … from current screen"
@@ -542,19 +573,19 @@ msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current desktop"
 msgstr "目前桌面上的"
 
-#: qml/ConfigBehavior.qml:238
+#: qml/ConfigBehavior.qml:239
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current activity"
 msgstr "目前活動裡的"
 
-#: qml/ConfigBehavior.qml:243
+#: qml/ConfigBehavior.qml:245
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current screen"
 msgstr "目前螢幕上的"
 
-#: qml/ConfigBehavior.qml:248
+#: qml/ConfigBehavior.qml:251
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "That are minimized"
@@ -567,37 +598,37 @@ msgctxt ""
 msgid "When panel is hidden:"
 msgstr "當面板已隱藏時："
 
-#: qml/ConfigBehavior.qml:258
+#: qml/ConfigBehavior.qml:260
 #, kde-format
 msgctxt "@option:check completes sentence: When panel is hidden"
 msgid "Unhide when a window wants attention"
 msgstr "有視窗請求注意時取消隱藏"
 
-#: qml/ConfigBehavior.qml:273
+#: qml/ConfigBehavior.qml:270
 #, kde-format
 msgctxt "@label for radiobutton group completes sentence like: … on the bottom"
 msgid "New tasks appear:"
 msgstr "新工作出現在："
 
-#: qml/ConfigBehavior.qml:277
+#: qml/ConfigBehavior.qml:275
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the bottom"
 msgstr "底部"
 
-#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:300
+#: qml/ConfigBehavior.qml:279 qml/ConfigBehavior.qml:299
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the right"
 msgstr "右方"
 
-#: qml/ConfigBehavior.qml:283 qml/ConfigBehavior.qml:298
+#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:297
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the left"
 msgstr "左方"
 
-#: qml/ConfigBehavior.qml:294
+#: qml/ConfigBehavior.qml:293
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the top"
@@ -964,6 +995,14 @@ msgctxt "Which activities a window is currently on"
 msgid "Available on %1"
 msgstr "於 %1 上可用"
 
+#~ msgctxt "@label for several checkboxes"
+#~ msgid "General:"
+#~ msgstr "一般："
+
+#~ msgctxt "@option:check section General"
+#~ msgid "Show small window previews when hovering over tasks"
+#~ msgstr "當游標停留在工作上時顯示小的視窗預覽"
+
 #~ msgctxt "action:inmenu"
 #~ msgid "&Shade"
 #~ msgstr "收起(&S)"
@@ -1012,9 +1051,6 @@ msgstr "於 %1 上可用"
 
 #~ msgid "Always arrange tasks in columns of as many rows"
 #~ msgstr "總是將工作安排在與行數一樣多的列中"
-
-#~ msgid "Show tooltips"
-#~ msgstr "顯示工具提示"
 
 #~ msgid "Icon size:"
 #~ msgstr "圖示大小："

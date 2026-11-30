@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_pager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2026-02-03 21:57+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -24,25 +24,27 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "일반"
 
-#: qml/configGeneral.qml:39
+#: qml/configGeneral.qml:30
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
 msgstr "일반:"
 
-#: qml/configGeneral.qml:41
+#: qml/configGeneral.qml:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Show window outlines"
 msgstr "창 외곽선 표시"
 
-#: qml/configGeneral.qml:46
-#, kde-format
+#: qml/configGeneral.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show application icons on window outlines"
 msgctxt "@option:check"
-msgid "Show application icons on window outlines"
+msgid "Show application icons"
 msgstr "창 외곽선에 앱 아이콘 표시"
 
-#: qml/configGeneral.qml:52
+#: qml/configGeneral.qml:50
 #, kde-format
 msgctxt "@option:check"
 msgid "Show only current screen"
@@ -54,67 +56,67 @@ msgctxt "@option:check"
 msgid "Navigation wraps around"
 msgstr "탐색 시 끝에 도달했을 때 되돌아가기"
 
-#: qml/configGeneral.qml:69
+#: qml/configGeneral.qml:65
 #, kde-format
 msgctxt "@title:listbox"
 msgid "Layout:"
 msgstr "레이아웃:"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Default"
 msgstr "기본값"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Horizontal"
 msgstr "수평"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Vertical"
 msgstr "수직"
 
-#: qml/configGeneral.qml:85
+#: qml/configGeneral.qml:78
 #, kde-format
 msgctxt "@title:group prefix for radiobutton group"
 msgid "Text display:"
 msgstr "텍스트 표시:"
 
-#: qml/configGeneral.qml:88
+#: qml/configGeneral.qml:82
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "No text"
 msgstr "텍스트 없음"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity number"
 msgstr "활동 번호"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop number"
 msgstr "바탕 화면 번호"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity name"
 msgstr "활동 이름"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Desktop name"
 msgstr "바탕 화면 이름"
 
-#: qml/configGeneral.qml:119
+#: qml/configGeneral.qml:114
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current activity does nothing/shows "
@@ -122,7 +124,7 @@ msgctxt ""
 msgid "Selecting current Activity:"
 msgstr "현재 활동 선택 시:"
 
-#: qml/configGeneral.qml:120
+#: qml/configGeneral.qml:115
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current virtual desktop does nothing/"
@@ -130,7 +132,7 @@ msgctxt ""
 msgid "Selecting current virtual desktop:"
 msgstr "현재 가상 바탕 화면 선택 시:"
 
-#: qml/configGeneral.qml:123
+#: qml/configGeneral.qml:119
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "
@@ -138,7 +140,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "아무것도 하지 않음"
 
-#: qml/configGeneral.qml:131
+#: qml/configGeneral.qml:129
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "

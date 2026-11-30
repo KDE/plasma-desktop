@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-07-24 14:05+0900\n"
 "Last-Translator: Ryuichi Yamada <ryuichi_ya220@outlook.jp>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -19,27 +19,27 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 "X-Generator: Lokalize 26.04.3\n"
 
-#: code/tools.js:62
+#: code/tools.js:53
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "お気に入りから削除"
 
-#: code/tools.js:66
+#: code/tools.js:57
 #, kde-format
 msgid "Add to Favorites"
 msgstr "お気に入りに追加"
 
-#: code/tools.js:92
+#: code/tools.js:83
 #, kde-format
 msgid "On All Activities"
 msgstr "すべてのアクティビティ"
 
-#: code/tools.js:142
+#: code/tools.js:133
 #, kde-format
 msgid "On the Current Activity"
 msgstr "現在のアクティビティ"
 
-#: code/tools.js:156
+#: code/tools.js:147
 #, kde-format
 msgid "Show in Favorites"
 msgstr "お気に入りに表示"
@@ -50,201 +50,200 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "全般"
 
-#: ConfigGeneral.qml:52
+#: ConfigGeneral.qml:45
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "アイコン:"
 
-#: ConfigGeneral.qml:139
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "選択..."
+#: ConfigGeneral.qml:49
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu launches kmenuedit"
+#| msgid "Edit Applications…"
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "アプリケーションを編集..."
 
-#: ConfigGeneral.qml:144
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "標準のアイコンに戻す"
+#: ConfigGeneral.qml:50
+#, fuzzy, kde-format
+#| msgctxt "@label:listbox"
+#| msgid "Show applications as:"
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "アプリケーションの表示方法:"
 
-#: ConfigGeneral.qml:153
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr ""
-
-#: ConfigGeneral.qml:166
+#: ConfigGeneral.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr ""
 
-#: ConfigGeneral.qml:167
+#: ConfigGeneral.qml:56
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr ""
 
-#: ConfigGeneral.qml:179
+#: ConfigGeneral.qml:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr ""
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:87
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "アプリケーションの表示方法:"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "名前のみ"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "説明のみ"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "名前 (説明)"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "説明 (名前)"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:100
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Behavior:"
 msgstr "挙動:"
 
-#: ConfigGeneral.qml:214
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "アプリケーションをアルファベット順にソート"
 
-#: ConfigGeneral.qml:222
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "サブメニューを単一階層にフラット化"
 
-#: ConfigGeneral.qml:230
+#: ConfigGeneral.qml:118
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "メニューの第一階層でアイコンを表示"
 
-#: ConfigGeneral.qml:236
+#: ConfigGeneral.qml:124
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "新しくインストールしたアプリケーションを強調"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:134
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Show categories:"
 msgstr "表示するカテゴリ:"
 
-#: ConfigGeneral.qml:249
+#: ConfigGeneral.qml:137
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "最近のアプリケーション"
 
-#: ConfigGeneral.qml:250
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "よく使用するアプリケーション"
 
-#: ConfigGeneral.qml:257
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "最近のファイル"
 
-#: ConfigGeneral.qml:258
+#: ConfigGeneral.qml:146
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
 msgstr "よく使用するファイル"
 
-#: ConfigGeneral.qml:265
+#: ConfigGeneral.qml:153
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent places"
 msgstr "最近使用した場所"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:154
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "よく使用する場所"
 
-#: ConfigGeneral.qml:272
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Sort items in categories by:"
 msgstr "カテゴリ内のアイテムのソート方法:"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Recently used"
 msgstr "最近使用したアイテム"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Often used"
 msgstr "よく使用するアイテム"
 
-#: ConfigGeneral.qml:283
+#: ConfigGeneral.qml:171
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Search:"
 msgstr "検索:"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:173
 #, kde-format
 msgctxt "@option:check"
 msgid "Expand search to bookmarks, files and emails"
 msgstr "検索対象をブックマークとファイル、メールに拡大する"
 
-#: ConfigGeneral.qml:293
+#: ConfigGeneral.qml:181
 #, kde-format
 msgctxt "@option:check"
 msgid "Align search results to bottom"
 msgstr "検索結果を下部に配置する"
 
-#: ConfigGeneral.qml:298
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@label prefix for a checkbox toggling Dark Mode"
 msgid "Appearance:"
 msgstr "外観:"
 
-#: ConfigGeneral.qml:303
+#: ConfigGeneral.qml:191
 #, kde-format
 msgctxt "@option:check"
 msgid "Prefer Dark Mode when available"
 msgstr "利用可能なときはダークモードを使用"
 
-#: ConfigGeneral.qml:307
+#: ConfigGeneral.qml:195
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -319,3 +318,11 @@ msgstr "お気に入り"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "一致なし"
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "選択..."
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "標準のアイコンに戻す"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-13 08:43+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2023-05-09 21:22+0200\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: \n"
@@ -23,28 +23,27 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr ""
 
-#: qml/configGeneral.qml:31
+#: qml/configGeneral.qml:32
 #, kde-format
 msgctxt "@title:group of radio buttons, options are language codes or images"
 msgid "Display style:"
 msgstr ""
 
-#: qml/configGeneral.qml:65
+#: qml/configGeneral.qml:73
 #, kde-format
 msgctxt "@info:placeholder Make this translation as short as possible"
 msgid "No flag available"
 msgstr ""
 
-#: qml/configGeneral.qml:102
-#, fuzzy, kde-format
-#| msgid "Layouts:"
-msgctxt "@label prefixed to button, as in 'keyboard layouts'"
-msgid "Layouts:"
-msgstr "Distribuciones:"
-
-#: qml/configGeneral.qml:103
+#: qml/configGeneral.qml:113
 #, fuzzy, kde-format
 #| msgid "Configure…"
 msgctxt "@action:button opens kcm_keyboard"
-msgid "Configure…"
+msgid "Configure Layouts…"
 msgstr "Configurar…"
+
+#, fuzzy
+#~| msgid "Layouts:"
+#~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
+#~ msgid "Layouts:"
+#~ msgstr "Distribuciones:"

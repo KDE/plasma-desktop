@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeplasma-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2019-11-17 15:50+0530\n"
 "Last-Translator: Subin Siby <subins2000@gmail.com>\n"
 "Language-Team: SMC <smc.org.in>\n"
@@ -12,27 +12,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: code/tools.js:62
+#: code/tools.js:53
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "ഇഷ്ടപെട്ടവയിൽ നിന്നും നീക്കംചെയ്യുക"
 
-#: code/tools.js:66
+#: code/tools.js:57
 #, kde-format
 msgid "Add to Favorites"
 msgstr "ഇഷ്ടപെട്ടവയിലേക്ക് ചേർക്കുക"
 
-#: code/tools.js:92
+#: code/tools.js:83
 #, kde-format
 msgid "On All Activities"
 msgstr "എല്ലാ പ്രവർത്തനങ്ങളിലും"
 
-#: code/tools.js:142
+#: code/tools.js:133
 #, fuzzy, kde-format
 msgid "On the Current Activity"
 msgstr "നിലവിലെ പ്രവർത്തനത്തിൽ"
 
-#: code/tools.js:156
+#: code/tools.js:147
 #, fuzzy, kde-format
 msgid "Show in Favorites"
 msgstr "ഇഷ്ടപെട്ടവയിൽ കാണിക്കുക"
@@ -44,181 +44,178 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "സാധാരണ"
 
-#: ConfigGeneral.qml:52
+#: ConfigGeneral.qml:45
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr ""
 
-#: ConfigGeneral.qml:139
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr ""
+#: ConfigGeneral.qml:49
+#, fuzzy, kde-format
+#| msgid "Edit Applications..."
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "പ്രയോഗങ്ങൾ തിരുത്തുക..."
 
-#: ConfigGeneral.qml:144
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr ""
+#: ConfigGeneral.qml:50
+#, fuzzy, kde-format
+#| msgid "Show applications as:"
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "അപ്ലിക്കേഷനുകൾ ഇതായി കാണിക്കുക:"
 
-#: ConfigGeneral.qml:153
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr ""
-
-#: ConfigGeneral.qml:166
+#: ConfigGeneral.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr ""
 
-#: ConfigGeneral.qml:167
+#: ConfigGeneral.qml:56
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr ""
 
-#: ConfigGeneral.qml:179
+#: ConfigGeneral.qml:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr ""
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:87
 #, fuzzy, kde-format
 #| msgid "Show applications as:"
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "അപ്ലിക്കേഷനുകൾ ഇതായി കാണിക്കുക:"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, fuzzy, kde-format
 #| msgid "Name only"
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "പേര് മാത്രം"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, fuzzy, kde-format
 #| msgid "Description only"
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "വിവരണം മാത്രം"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, fuzzy, kde-format
 #| msgid "Name (Description)"
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "പേര് (വിവരണം)"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, fuzzy, kde-format
 #| msgid "Description (Name)"
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "വിവരണം (പേര്)"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:100
 #, fuzzy, kde-format
 #| msgid "Behavior:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Behavior:"
 msgstr "പെരുമാറ്റം:"
 
-#: ConfigGeneral.qml:214
+#: ConfigGeneral.qml:102
 #, fuzzy, kde-format
 #| msgid "Sort applications alphabetically"
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "അപ്ലിക്കേഷനുകൾ അക്ഷരമാലാക്രമത്തിൽ അടുക്കുക"
 
-#: ConfigGeneral.qml:222
+#: ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Flatten sub-menus to a single level"
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "ഒരൊറ്റ തലത്തിലേക്ക് ഉപമെനു പരത്തുക"
 
-#: ConfigGeneral.qml:230
+#: ConfigGeneral.qml:118
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr ""
 
-#: ConfigGeneral.qml:236
+#: ConfigGeneral.qml:124
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "കൂടുതലായി ഉപയോഗിക്കുന്ന പ്രയോഗങ്ങൾ"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:134
 #, fuzzy, kde-format
 #| msgid "Show categories:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Show categories:"
 msgstr "വിഭാഗങ്ങൾ കാണിക്കുക:"
 
-#: ConfigGeneral.qml:249
+#: ConfigGeneral.qml:137
 #, fuzzy, kde-format
 #| msgid "Recent applications"
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "സമീപകാല അപ്ലിക്കേഷനുകൾ"
 
-#: ConfigGeneral.qml:250
+#: ConfigGeneral.qml:138
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "കൂടുതലായി ഉപയോഗിക്കുന്ന പ്രയോഗങ്ങൾ"
 
-#: ConfigGeneral.qml:257
+#: ConfigGeneral.qml:145
 #, fuzzy, kde-format
 #| msgid "Recent documents"
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Recent documents"
 
-#: ConfigGeneral.qml:258
+#: ConfigGeneral.qml:146
 #, fuzzy, kde-format
 #| msgid "Often used documents"
 msgctxt "@option:check"
 msgid "Often used files"
 msgstr "കൂടുതലായി ഉപയോഗിക്കുന്ന പ്രമാണങ്ങൾ"
 
-#: ConfigGeneral.qml:265
+#: ConfigGeneral.qml:153
 #, fuzzy, kde-format
 #| msgid "Recent documents"
 msgctxt "@option:check"
 msgid "Recent places"
 msgstr "Recent documents"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Often used documents"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "കൂടുതലായി ഉപയോഗിക്കുന്ന പ്രമാണങ്ങൾ"
 
-#: ConfigGeneral.qml:272
+#: ConfigGeneral.qml:160
 #, fuzzy, kde-format
 #| msgid "Sort items in categories by:"
 msgctxt "@label:listbox"
 msgid "Sort items in categories by:"
 msgstr "വിഭാഗങ്ങളിൽ ഇനങ്ങൾ അടുക്കുക:"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Recently used"
 msgstr ""
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, fuzzy, kde-format
 #| msgid "Often used documents"
 msgctxt ""
@@ -226,40 +223,40 @@ msgctxt ""
 msgid "Often used"
 msgstr "കൂടുതലായി ഉപയോഗിക്കുന്ന പ്രമാണങ്ങൾ"
 
-#: ConfigGeneral.qml:283
+#: ConfigGeneral.qml:171
 #, fuzzy, kde-format
 #| msgid "Search:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Search:"
 msgstr "തിരയുക:"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:173
 #, fuzzy, kde-format
 #| msgid "Expand search to bookmarks, files and emails"
 msgctxt "@option:check"
 msgid "Expand search to bookmarks, files and emails"
 msgstr "ബുക്ക്മാർക്കുകൾ, ഫയലുകൾ, ഇമെയിലുകൾ എന്നിവയിലേക്ക് തിരയൽ വിപുലീകരിക്കുക"
 
-#: ConfigGeneral.qml:293
+#: ConfigGeneral.qml:181
 #, fuzzy, kde-format
 #| msgid "Align search results to bottom"
 msgctxt "@option:check"
 msgid "Align search results to bottom"
 msgstr "തിരയൽ ഫലങ്ങൾ താഴേക്ക് വിന്യസിക്കുക"
 
-#: ConfigGeneral.qml:298
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@label prefix for a checkbox toggling Dark Mode"
 msgid "Appearance:"
 msgstr ""
 
-#: ConfigGeneral.qml:303
+#: ConfigGeneral.qml:191
 #, kde-format
 msgctxt "@option:check"
 msgid "Prefer Dark Mode when available"
 msgstr ""
 
-#: ConfigGeneral.qml:307
+#: ConfigGeneral.qml:195
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""

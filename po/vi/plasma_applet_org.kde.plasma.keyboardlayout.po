@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-13 08:43+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2022-08-22 08:43+0200\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -24,32 +24,31 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Chung"
 
-#: qml/configGeneral.qml:31
+#: qml/configGeneral.qml:32
 #, fuzzy, kde-format
 #| msgid "Display style:"
 msgctxt "@title:group of radio buttons, options are language codes or images"
 msgid "Display style:"
 msgstr "Kiểu cách hiển thị:"
 
-#: qml/configGeneral.qml:65
+#: qml/configGeneral.qml:73
 #, kde-format
 msgctxt "@info:placeholder Make this translation as short as possible"
 msgid "No flag available"
 msgstr "Không có cờ nào"
 
-#: qml/configGeneral.qml:102
-#, fuzzy, kde-format
-#| msgid "Layouts:"
-msgctxt "@label prefixed to button, as in 'keyboard layouts'"
-msgid "Layouts:"
-msgstr "Bố cục:"
-
-#: qml/configGeneral.qml:103
+#: qml/configGeneral.qml:113
 #, fuzzy, kde-format
 #| msgid "Configure…"
 msgctxt "@action:button opens kcm_keyboard"
-msgid "Configure…"
+msgid "Configure Layouts…"
 msgstr "Cấu hình…"
+
+#, fuzzy
+#~| msgid "Layouts:"
+#~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
+#~ msgid "Layouts:"
+#~ msgstr "Bố cục:"
 
 #~ msgid "Show label"
 #~ msgstr "Hiện nhãn"

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kickoff\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-04-10 08:32+0300\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -20,27 +20,27 @@ msgstr ""
 "%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 23.04.3\n"
 
-#: code/tools.js:32
+#: code/tools.js:23
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Вилучити з улюблених"
 
-#: code/tools.js:36
+#: code/tools.js:27
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Додати до улюблених"
 
-#: code/tools.js:60
+#: code/tools.js:51
 #, kde-format
 msgid "On All Activities"
 msgstr "На усіх просторах дій"
 
-#: code/tools.js:110
+#: code/tools.js:101
 #, kde-format
 msgid "On the Current Activity"
 msgstr "На поточному просторі дій"
 
-#: code/tools.js:124
+#: code/tools.js:115
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Показати в «Улюбленому»"
@@ -51,125 +51,87 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Загальне"
 
-#: ConfigGeneral.qml:48
+#: ConfigGeneral.qml:43
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Піктограма:"
 
-#: ConfigGeneral.qml:54
-#, kde-format
-msgctxt "@action:button"
-msgid "Change Application Launcher's icon"
+#: ConfigGeneral.qml:45
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Change Application Launcher's icon"
+msgctxt "@label match translation with Kickoff's metadata.json"
+msgid "Application Launcher"
 msgstr "Змінити піктограму засобу запуску програм"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"Current icon is %1. Click to open menu to change the current icon or reset "
-"to the default icon."
-msgstr ""
-"Поточною піктограмою є %1. Натисніть, щоб відкрити меню для зміни поточної "
-"піктограми або відновлення типової піктограми."
-
-#: ConfigGeneral.qml:59
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Icon name is \"%1\""
-msgstr "Назвою піктограми є «%1»"
-
-#: ConfigGeneral.qml:96
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Вибрати…"
-
-#: ConfigGeneral.qml:98
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid "Choose an icon for Application Launcher"
-msgstr "Виберіть піктограму засобу запуску програм"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "Повернутися до типової піктограми"
-
-#: ConfigGeneral.qml:108
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr "Вилучити піктограму"
-
-#: ConfigGeneral.qml:119
+#: ConfigGeneral.qml:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Текстова мітка:"
 
-#: ConfigGeneral.qml:121
+#: ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Тут ви можете додати текстову мітку"
 
-#: ConfigGeneral.qml:135
+#: ConfigGeneral.qml:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Відновити мітку меню"
 
-#: ConfigGeneral.qml:148
+#: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
 msgstr "Не можна встановлювати текстову мітку, якщо панель є вертикальною."
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:92
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Показ програм:"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "лише назви"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "лише описи"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "назва (опис)"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "опис (назва)"
 
-#: ConfigGeneral.qml:170
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "General options"
 msgid "General:"
 msgstr "Загальне:"
 
-#: ConfigGeneral.qml:174
+#: ConfigGeneral.qml:106
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Впорядкувати програми за абеткою"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -179,115 +141,115 @@ msgstr ""
 "Це не стосуватимуться упорядковування програм у результатах пошуку або на "
 "сторінці улюблених програм."
 
-#: ConfigGeneral.qml:184
+#: ConfigGeneral.qml:116
 #, kde-format
 msgctxt "@option:check"
 msgid "Use compact list item style"
 msgstr "Компактний стиль пунктів списку"
 
-#: ConfigGeneral.qml:190
+#: ConfigGeneral.qml:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Підсвічувати нововстановлені програми"
 
-#: ConfigGeneral.qml:195
+#: ConfigGeneral.qml:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Перемикати категорії бічної панелі, якщо на них наведено вказівник"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:133
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Налаштувати додатки пошуку…"
 
-#: ConfigGeneral.qml:211
+#: ConfigGeneral.qml:143
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Розташування бічної панелі:"
 
-#: ConfigGeneral.qml:212 ConfigGeneral.qml:220
+#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Праворуч"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Ліворуч"
 
-#: ConfigGeneral.qml:220
+#: ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Ліворуч"
 
-#: ConfigGeneral.qml:228
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Показувати «Улюблені»:"
 
-#: ConfigGeneral.qml:229
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "У таблиці"
 
-#: ConfigGeneral.qml:237
+#: ConfigGeneral.qml:169
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "У списку"
 
-#: ConfigGeneral.qml:245
+#: ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Показати інші програми:"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:178
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "У таблиці"
 
-#: ConfigGeneral.qml:254
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "У списку"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:198
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Показати кнопки:"
 
-#: ConfigGeneral.qml:267
+#: ConfigGeneral.qml:199
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Живлення"
 
-#: ConfigGeneral.qml:276
+#: ConfigGeneral.qml:208
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Сеанс"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
 msgstr "Живлення і сеансу"
 
-#: ConfigGeneral.qml:294
+#: ConfigGeneral.qml:226
 #, kde-format
 msgctxt "@option:check"
 msgid "Show action button captions"
@@ -406,6 +368,34 @@ msgstr "Журнал"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Часто використовувані"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "Current icon is %1. Click to open menu to change the current icon or "
+#~ "reset to the default icon."
+#~ msgstr ""
+#~ "Поточною піктограмою є %1. Натисніть, щоб відкрити меню для зміни "
+#~ "поточної піктограми або відновлення типової піктограми."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Icon name is \"%1\""
+#~ msgstr "Назвою піктограми є «%1»"
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Вибрати…"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid "Choose an icon for Application Launcher"
+#~ msgstr "Виберіть піктограму засобу запуску програм"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Повернутися до типової піктограми"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Вилучити піктограму"
 
 #~ msgctxt "Newly installed app, badge, keep short"
 #~ msgid "New!"

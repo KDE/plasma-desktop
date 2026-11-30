@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2024-03-16 23:09+0100\n"
 "Last-Translator: Enol P. <enolp@softastur.org>\n"
 "Language-Team: Assamese <alministradores@softastur.org>\n"
@@ -17,27 +17,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 24.02.0\n"
 
-#: code/tools.js:32
+#: code/tools.js:23
 #, kde-format
 msgid "Remove from Favorites"
 msgstr ""
 
-#: code/tools.js:36
+#: code/tools.js:27
 #, kde-format
 msgid "Add to Favorites"
 msgstr ""
 
-#: code/tools.js:60
+#: code/tools.js:51
 #, kde-format
 msgid "On All Activities"
 msgstr "En toles actividaes"
 
-#: code/tools.js:110
+#: code/tools.js:101
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Na actividá actual"
 
-#: code/tools.js:124
+#: code/tools.js:115
 #, kde-format
 msgid "Show in Favorites"
 msgstr ""
@@ -49,126 +49,89 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Xeneral"
 
-#: ConfigGeneral.qml:48
+#: ConfigGeneral.qml:43
 #, fuzzy, kde-format
 #| msgid "Icon:"
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Iconu:"
 
-#: ConfigGeneral.qml:54
-#, kde-format
-msgctxt "@action:button"
-msgid "Change Application Launcher's icon"
-msgstr ""
+#: ConfigGeneral.qml:45
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt "@label match translation with Kickoff's metadata.json"
+msgid "Application Launcher"
+msgstr "Aplicaciones"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"Current icon is %1. Click to open menu to change the current icon or reset "
-"to the default icon."
-msgstr ""
-
-#: ConfigGeneral.qml:59
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Icon name is \"%1\""
-msgstr ""
-
-#: ConfigGeneral.qml:96
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Escoyer…"
-
-#: ConfigGeneral.qml:98
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid "Choose an icon for Application Launcher"
-msgstr ""
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr ""
-
-#: ConfigGeneral.qml:108
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr ""
-
-#: ConfigGeneral.qml:119
+#: ConfigGeneral.qml:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Etiqueta de testu:"
 
-#: ConfigGeneral.qml:121
+#: ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Escribi equí p'amestar una etiqueta de testu"
 
-#: ConfigGeneral.qml:135
+#: ConfigGeneral.qml:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr ""
 
-#: ConfigGeneral.qml:148
+#: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
 msgstr ""
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:92
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Amosar otres aplicaciones:"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr ""
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr ""
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr ""
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr ""
 
-#: ConfigGeneral.qml:170
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "General options"
 msgid "General:"
 msgstr "Xeneral:"
 
-#: ConfigGeneral.qml:174
+#: ConfigGeneral.qml:106
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Amosar otres aplicaciones:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -176,26 +139,26 @@ msgid ""
 "the favorites page."
 msgstr ""
 
-#: ConfigGeneral.qml:184
+#: ConfigGeneral.qml:116
 #, kde-format
 msgctxt "@option:check"
 msgid "Use compact list item style"
 msgstr ""
 
-#: ConfigGeneral.qml:190
+#: ConfigGeneral.qml:122
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Amosar otres aplicaciones:"
 
-#: ConfigGeneral.qml:195
+#: ConfigGeneral.qml:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr ""
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:133
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Configure Enabled Search Plugins…"
@@ -203,41 +166,41 @@ msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Configurar los plugins de busca activos…"
 
-#: ConfigGeneral.qml:211
+#: ConfigGeneral.qml:143
 #, fuzzy, kde-format
 #| msgid "Sidebar position:"
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Posición de la barra llateral:"
 
-#: ConfigGeneral.qml:212 ConfigGeneral.qml:220
+#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
 #, fuzzy, kde-format
 #| msgid "Right"
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Derecha"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:144
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Esquierda"
 
-#: ConfigGeneral.qml:220
+#: ConfigGeneral.qml:152
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Esquierda"
 
-#: ConfigGeneral.qml:228
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr ""
 
-#: ConfigGeneral.qml:229
+#: ConfigGeneral.qml:161
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -245,7 +208,7 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "Nun rexáu"
 
-#: ConfigGeneral.qml:237
+#: ConfigGeneral.qml:169
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -253,14 +216,14 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "Nuna llista"
 
-#: ConfigGeneral.qml:245
+#: ConfigGeneral.qml:177
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Amosar otres aplicaciones:"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:178
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -268,7 +231,7 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "Nun rexáu"
 
-#: ConfigGeneral.qml:254
+#: ConfigGeneral.qml:186
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -276,31 +239,31 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "Nuna llista"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:198
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr ""
 
-#: ConfigGeneral.qml:267
+#: ConfigGeneral.qml:199
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr ""
 
-#: ConfigGeneral.qml:276
+#: ConfigGeneral.qml:208
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr ""
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
 msgstr ""
 
-#: ConfigGeneral.qml:294
+#: ConfigGeneral.qml:226
 #, kde-format
 msgctxt "@option:check"
 msgid "Show action button captions"
@@ -426,6 +389,10 @@ msgstr "Historial"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "D'usu frecuente"
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Escoyer…"
 
 #, fuzzy
 #~| msgid "Show other applications:"

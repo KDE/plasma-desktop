@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_pager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2024-12-15 19:31+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Hindi <kde-i18n-doc@kde.org>\n"
@@ -28,26 +28,26 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "सामान्य"
 
-#: qml/configGeneral.qml:39
+#: qml/configGeneral.qml:30
 #, fuzzy, kde-format
 #| msgid "General"
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
 msgstr "सामान्य"
 
-#: qml/configGeneral.qml:41
+#: qml/configGeneral.qml:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Show window outlines"
 msgstr ""
 
-#: qml/configGeneral.qml:46
+#: qml/configGeneral.qml:43
 #, kde-format
 msgctxt "@option:check"
-msgid "Show application icons on window outlines"
+msgid "Show application icons"
 msgstr ""
 
-#: qml/configGeneral.qml:52
+#: qml/configGeneral.qml:50
 #, kde-format
 msgctxt "@option:check"
 msgid "Show only current screen"
@@ -59,71 +59,71 @@ msgctxt "@option:check"
 msgid "Navigation wraps around"
 msgstr ""
 
-#: qml/configGeneral.qml:69
+#: qml/configGeneral.qml:65
 #, kde-format
 msgctxt "@title:listbox"
 msgid "Layout:"
 msgstr ""
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Default"
 msgstr ""
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Horizontal"
 msgstr ""
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, kde-format
 msgctxt "@item:inlistbox The pager layout"
 msgid "Vertical"
 msgstr ""
 
-#: qml/configGeneral.qml:85
+#: qml/configGeneral.qml:78
 #, fuzzy, kde-format
 #| msgid "Display text:"
 msgctxt "@title:group prefix for radiobutton group"
 msgid "Text display:"
 msgstr "प्रदर्शक पाठ:"
 
-#: qml/configGeneral.qml:88
+#: qml/configGeneral.qml:82
 #, fuzzy, kde-format
 #| msgid "No text"
 msgctxt "@option:radio text display"
 msgid "No text"
 msgstr "कोई पाठ नहीं"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity number"
 msgstr ""
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, fuzzy, kde-format
 #| msgid "Desktop number"
 msgctxt "@option:radio text display"
 msgid "Desktop number"
 msgstr "डेस्कटॉप संख्या"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, kde-format
 msgctxt "@option:radio text display"
 msgid "Activity name"
 msgstr ""
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, fuzzy, kde-format
 #| msgid "Desktop name"
 msgctxt "@option:radio text display"
 msgid "Desktop name"
 msgstr "डेस्कटॉप नाम"
 
-#: qml/configGeneral.qml:119
+#: qml/configGeneral.qml:114
 #, fuzzy, kde-format
 #| msgid "&Configure Desktops..."
 msgctxt ""
@@ -132,7 +132,7 @@ msgctxt ""
 msgid "Selecting current Activity:"
 msgstr "डेस्कटॉप कॉन्फ़िगर करें... (&C)"
 
-#: qml/configGeneral.qml:120
+#: qml/configGeneral.qml:115
 #, fuzzy, kde-format
 #| msgid "&Configure Desktops..."
 msgctxt ""
@@ -141,7 +141,7 @@ msgctxt ""
 msgid "Selecting current virtual desktop:"
 msgstr "डेस्कटॉप कॉन्फ़िगर करें... (&C)"
 
-#: qml/configGeneral.qml:123
+#: qml/configGeneral.qml:119
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "
@@ -149,7 +149,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr ""
 
-#: qml/configGeneral.qml:131
+#: qml/configGeneral.qml:129
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "

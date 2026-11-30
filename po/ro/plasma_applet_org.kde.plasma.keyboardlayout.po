@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-13 08:43+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2026-02-04 17:12+0000\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -24,29 +24,29 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Generale"
 
-#: qml/configGeneral.qml:31
+#: qml/configGeneral.qml:32
 #, kde-format
 msgctxt "@title:group of radio buttons, options are language codes or images"
 msgid "Display style:"
 msgstr "Stilul afișării:"
 
-#: qml/configGeneral.qml:65
+#: qml/configGeneral.qml:73
 #, kde-format
 msgctxt "@info:placeholder Make this translation as short as possible"
 msgid "No flag available"
 msgstr "Niciun drapel disponibil"
 
-#: qml/configGeneral.qml:102
-#, kde-format
-msgctxt "@label prefixed to button, as in 'keyboard layouts'"
-msgid "Layouts:"
-msgstr "Aranjamente:"
-
-#: qml/configGeneral.qml:103
-#, kde-format
+#: qml/configGeneral.qml:113
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens kcm_keyboard"
+#| msgid "Configure…"
 msgctxt "@action:button opens kcm_keyboard"
-msgid "Configure…"
+msgid "Configure Layouts…"
 msgstr "Configurează…"
+
+#~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
+#~ msgid "Layouts:"
+#~ msgstr "Aranjamente:"
 
 #, fuzzy
 #~| msgid "Show flag"

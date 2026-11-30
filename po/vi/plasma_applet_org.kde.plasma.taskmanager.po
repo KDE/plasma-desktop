@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-24 14:08+0000\n"
+"POT-Creation-Date: 2026-11-29 18:11+0000\n"
 "PO-Revision-Date: 2023-01-08 16:15+0100\n"
 "Last-Translator: Phu Hung Nguyen <phu.nguyen@kdemail.net>\n"
 "Language-Team: Vietnamese <kde-l10n-vi@kde.org>\n"
@@ -132,86 +132,126 @@ msgctxt "@title:group for configuration dialog page"
 msgid "Behavior"
 msgstr "Ứng xử"
 
-#: qml/ConfigAppearance.qml:51
+#: qml/ConfigAppearance.qml:50
 #, fuzzy, kde-format
-#| msgid "General:"
-msgctxt "@label for several checkboxes"
-msgid "General:"
-msgstr "Chung:"
+#| msgid "Show tooltips"
+msgctxt "@title:group for several checkboxes"
+msgid "In task tooltips:"
+msgstr "Hiện chú giải"
 
-#: qml/ConfigAppearance.qml:52
+#: qml/ConfigAppearance.qml:54
 #, fuzzy, kde-format
-#| msgid "Show small window previews when hovering over Tasks"
+#| msgctxt ""
+#| "Completes the sentence 'Clicking grouped task shows tooltip window "
+#| "thumbnails' "
+#| msgid "Shows small window previews"
 msgctxt "@option:check section General"
-msgid "Show small window previews when hovering over tasks"
-msgstr "Hiện ô xem thử nhỏ cho cửa sổ khi đảo chuột trên các tác vụ"
+msgid "Show small window previews"
+msgstr "Hiện ô xem thử nhỏ cho cửa sổ"
 
-#: qml/ConfigAppearance.qml:58
+#: qml/ConfigAppearance.qml:62
 #, fuzzy, kde-format
 #| msgid "Hide other windows when hovering over previews"
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over previews"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over preview"
 msgstr "Ẩn các cửa sổ khác khi đảo chuột trên ô xem thử"
 
-#: qml/ConfigAppearance.qml:58
+#: qml/ConfigAppearance.qml:63
 #, fuzzy, kde-format
 #| msgid "Hide other windows when hovering over previews"
-msgctxt "@option:check section General"
-msgid "Hide other windows when hovering over tooltips"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Hide other windows when hovering over task"
 msgstr "Ẩn các cửa sổ khác khi đảo chuột trên ô xem thử"
 
-#: qml/ConfigAppearance.qml:64
+#: qml/ConfigAppearance.qml:71
 #, kde-format
-msgctxt "@option:check section General"
-msgid "Show an indicator when a task is playing audio"
+msgctxt "@option:check completes In task tooltips …"
+msgid "Show media and volume controls"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:75
+#: qml/ConfigAppearance.qml:80
 #, kde-format
-msgctxt "@option:check section General"
+msgctxt "@title:group for pair of checkboxes"
+msgid "On tasks playing audio:"
+msgstr ""
+
+#: qml/ConfigAppearance.qml:85
+#, kde-format
+msgctxt "@option:check On tasks playing audio…"
+msgid "Show an indicator on task icon"
+msgstr ""
+
+#: qml/ConfigAppearance.qml:97
+#, kde-format
+msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:84
+#: qml/ConfigAppearance.qml:105
 #, kde-format
-msgctxt "@option:check section General"
-msgid "Show media and volume controls in tooltip"
+msgctxt "@option:check prefix, completes … Fill free space"
+msgid "In panel:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:93
+#: qml/ConfigAppearance.qml:109
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Fill free space on Panel"
-msgctxt "@option:check section General"
-msgid "Fill free space on panel"
+msgctxt "@option:check completes In panel …"
+msgid "Fill available free space"
 msgstr "Lấp đầy chỗ trống trong bảng"
 
-#: qml/ConfigAppearance.qml:105
+#: qml/ConfigAppearance.qml:113
 #, fuzzy, kde-format
 #| msgid "Maximum rows:"
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
 msgstr "Số hàng tối đa:"
 
-#: qml/ConfigAppearance.qml:108
+#: qml/ConfigAppearance.qml:120
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Narrow"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:109
+#: qml/ConfigAppearance.qml:121
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Medium"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:110
+#: qml/ConfigAppearance.qml:122
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Wide"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:122
+#: qml/ConfigAppearance.qml:127
+#, fuzzy, kde-format
+#| msgid "Spacing between icons:"
+msgctxt "@label:listbox"
+msgid "Spacing between icons:"
+msgstr "Khoảng cách giữa các biểu tượng:"
+
+#: qml/ConfigAppearance.qml:133
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Small"
+msgstr "Nhỏ"
+
+#: qml/ConfigAppearance.qml:137
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Normal"
+msgstr "Trung bình"
+
+#: qml/ConfigAppearance.qml:141
+#, kde-format
+msgctxt "@item:inlistbox Icon spacing"
+msgid "Large"
+msgstr "Lớn"
+
+#: qml/ConfigAppearance.qml:163
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -219,7 +259,7 @@ msgctxt ""
 msgid "Use multi-column view:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:123
+#: qml/ConfigAppearance.qml:164
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -227,63 +267,38 @@ msgctxt ""
 msgid "Use multi-row view:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:129
+#: qml/ConfigAppearance.qml:174
 #, kde-format
 msgctxt "@option:radio Never use multi-column view for Task Manager"
 msgid "Never"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:140
+#: qml/ConfigAppearance.qml:188
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "When panel is low on space and thick enough"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:151
+#: qml/ConfigAppearance.qml:202
 #, fuzzy, kde-format
 #| msgid "When panel is hidden:"
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "Always when panel is thick enough"
 msgstr "Khi bảng bị ẩn:"
 
-#: qml/ConfigAppearance.qml:158
+#: qml/ConfigAppearance.qml:207
 #, fuzzy, kde-format
 #| msgid "Maximum columns:"
 msgctxt "@label:spinbox maximum number of columns for tasks"
 msgid "Maximum columns:"
 msgstr "Số cột tối đa:"
 
-#: qml/ConfigAppearance.qml:159
+#: qml/ConfigAppearance.qml:208
 #, fuzzy, kde-format
 #| msgid "Maximum rows:"
 msgctxt "@label:spinbox maximum number of rows for tasks"
 msgid "Maximum rows:"
 msgstr "Số hàng tối đa:"
-
-#: qml/ConfigAppearance.qml:169
-#, fuzzy, kde-format
-#| msgid "Spacing between icons:"
-msgctxt "@label:listbox"
-msgid "Spacing between icons:"
-msgstr "Khoảng cách giữa các biểu tượng:"
-
-#: qml/ConfigAppearance.qml:173
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Small"
-msgstr "Nhỏ"
-
-#: qml/ConfigAppearance.qml:177
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Normal"
-msgstr "Trung bình"
-
-#: qml/ConfigAppearance.qml:181
-#, kde-format
-msgctxt "@item:inlistbox Icon spacing"
-msgid "Large"
-msgstr "Lớn"
 
 #: qml/ConfigBehavior.qml:50
 #, kde-format
@@ -295,79 +310,7 @@ msgid ""
 "app's developer."
 msgstr ""
 
-#: qml/ConfigBehavior.qml:66
-#, fuzzy, kde-format
-#| msgid "Group:"
-msgctxt "@label:listbox how to group tasks"
-msgid "Group:"
-msgstr "Nhóm:"
-
-#: qml/ConfigBehavior.qml:70
-#, fuzzy, kde-format
-#| msgid "Do not group"
-msgctxt "@item:inlistbox how to group tasks"
-msgid "Do not group"
-msgstr "Không nhóm"
-
-#: qml/ConfigBehavior.qml:71
-#, fuzzy, kde-format
-#| msgid "By program name"
-msgctxt "@item:inlistbox how to group tasks"
-msgid "By program name"
-msgstr "Theo tên chương trình"
-
-#: qml/ConfigBehavior.qml:77
-#, fuzzy, kde-format
-#| msgid "Clicking grouped task:"
-msgctxt "@label:listbox completes sentence like: … cycles through tasks"
-msgid "Clicking grouped task:"
-msgstr "Bấm vào tác vụ được nhóm:"
-
-#: qml/ConfigBehavior.qml:84
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Completes the sentence 'Clicking grouped task cycles through tasks' "
-#| msgid "Cycles through tasks"
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
-"tasks' "
-msgid "Cycles through tasks"
-msgstr "Xoay vòng qua các tác vụ"
-
-#: qml/ConfigBehavior.qml:85
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Completes the sentence 'Clicking grouped task shows tooltip window "
-#| "thumbnails' "
-#| msgid "Shows small window previews"
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-"window previews' "
-msgid "Shows small window previews"
-msgstr "Hiện ô xem thử nhỏ cho cửa sổ"
-
-#: qml/ConfigBehavior.qml:86
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "Completes the sentence 'Clicking grouped task shows windows side by side' "
-#| msgid "Shows large window previews"
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
-"window previews' "
-msgid "Shows large window previews"
-msgstr "Hiện ô xem thử lớn cho cửa sổ"
-
-#: qml/ConfigBehavior.qml:87
-#, fuzzy, kde-format
-#| msgctxt "Completes the sentence 'Clicking grouped task shows textual list' "
-#| msgid "Shows textual list"
-msgctxt ""
-"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
-"list' "
-msgid "Shows textual list"
-msgstr "Hiện danh sách bằng chữ"
-
-#: qml/ConfigBehavior.qml:98
+#: qml/ConfigBehavior.qml:58
 #, fuzzy, kde-format
 #| msgid ""
 #| "The compositor does not support displaying windows side by side, so a "
@@ -380,63 +323,135 @@ msgstr ""
 "Trình kết hợp không hỗ trợ hiển thị các cửa sổ ở cạnh nhau, nên một danh "
 "sách bằng chữ sẽ được hiển thị để thay thế."
 
-#: qml/ConfigBehavior.qml:108
+#: qml/ConfigBehavior.qml:71
+#, fuzzy, kde-format
+#| msgid "Group:"
+msgctxt "@label:listbox how to group tasks"
+msgid "Group:"
+msgstr "Nhóm:"
+
+#: qml/ConfigBehavior.qml:77
+#, fuzzy, kde-format
+#| msgid "Do not group"
+msgctxt "@item:inlistbox how to group tasks"
+msgid "Do not group"
+msgstr "Không nhóm"
+
+#: qml/ConfigBehavior.qml:78
+#, fuzzy, kde-format
+#| msgid "By program name"
+msgctxt "@item:inlistbox how to group tasks"
+msgid "By program name"
+msgstr "Theo tên chương trình"
+
+#: qml/ConfigBehavior.qml:86
 #, fuzzy, kde-format
 #| msgid "Combine into single button"
 msgctxt "@option:check grouped task"
 msgid "Combine into single button"
 msgstr "Kết hợp thành nút đơn"
 
-#: qml/ConfigBehavior.qml:115
+#: qml/ConfigBehavior.qml:94
 #, fuzzy, kde-format
 #| msgid "Group only when the Task Manager is full"
 msgctxt "@option:check grouped task"
 msgid "Group only when the Task Manager is full"
 msgstr "Chỉ nhóm khi Trình quản lí tác vụ đã kín"
 
-#: qml/ConfigBehavior.qml:127
+#: qml/ConfigBehavior.qml:101
+#, fuzzy, kde-format
+#| msgid "Clicking grouped task:"
+msgctxt "@label:listbox completes sentence like: … cycles through tasks"
+msgid "Clicking grouped task:"
+msgstr "Bấm vào tác vụ được nhóm:"
+
+#: qml/ConfigBehavior.qml:110
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "Completes the sentence 'Clicking grouped task cycles through tasks' "
+#| msgid "Cycles through tasks"
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task cycles through "
+"tasks' "
+msgid "Cycles through tasks"
+msgstr "Xoay vòng qua các tác vụ"
+
+#: qml/ConfigBehavior.qml:111
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "Completes the sentence 'Clicking grouped task shows tooltip window "
+#| "thumbnails' "
+#| msgid "Shows small window previews"
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
+"window previews' "
+msgid "Shows small window previews"
+msgstr "Hiện ô xem thử nhỏ cho cửa sổ"
+
+#: qml/ConfigBehavior.qml:112
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "Completes the sentence 'Clicking grouped task shows windows side by side' "
+#| msgid "Shows large window previews"
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
+"window previews' "
+msgid "Shows large window previews"
+msgstr "Hiện ô xem thử lớn cho cửa sổ"
+
+#: qml/ConfigBehavior.qml:113
+#, fuzzy, kde-format
+#| msgctxt "Completes the sentence 'Clicking grouped task shows textual list' "
+#| msgid "Shows textual list"
+msgctxt ""
+"@item:inlistbox Completes the sentence 'Clicking grouped task shows textual "
+"list' "
+msgid "Shows textual list"
+msgstr "Hiện danh sách bằng chữ"
+
+#: qml/ConfigBehavior.qml:123
 #, fuzzy, kde-format
 #| msgid "Sort:"
 msgctxt "@label:listbox sort tasks in grouped task"
 msgid "Sort:"
 msgstr "Sắp xếp:"
 
-#: qml/ConfigBehavior.qml:134
+#: qml/ConfigBehavior.qml:132
 #, fuzzy, kde-format
 #| msgid "Do not sort"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Do not sort"
 msgstr "Không sắp xếp"
 
-#: qml/ConfigBehavior.qml:138
+#: qml/ConfigBehavior.qml:136
 #, fuzzy, kde-format
 #| msgid "Manually"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Manually"
 msgstr "Thủ công"
 
-#: qml/ConfigBehavior.qml:142
+#: qml/ConfigBehavior.qml:140
 #, fuzzy, kde-format
 #| msgid "Alphabetically"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "Alphabetically"
 msgstr "Theo bảng chữ cái"
 
-#: qml/ConfigBehavior.qml:146
+#: qml/ConfigBehavior.qml:144
 #, fuzzy, kde-format
 #| msgid "By desktop"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By desktop"
 msgstr "Theo bàn làm việc"
 
-#: qml/ConfigBehavior.qml:150
+#: qml/ConfigBehavior.qml:148
 #, fuzzy, kde-format
 #| msgid "By activity"
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By activity"
 msgstr "Theo Hoạt động"
 
-#: qml/ConfigBehavior.qml:154
+#: qml/ConfigBehavior.qml:152
 #, kde-format
 msgctxt "@item:inlistbox sort tasks in grouped task"
 msgid "By horizontal window position"
@@ -449,13 +464,13 @@ msgctxt "@option:check configure task sorting"
 msgid "Keep launchers separate"
 msgstr "Giữ các trình khởi chạy tách riêng"
 
-#: qml/ConfigBehavior.qml:172
+#: qml/ConfigBehavior.qml:174
 #, kde-format
 msgctxt "@option:check for icons-and-text task manager"
 msgid "Hide launchers after application startup"
 msgstr ""
 
-#: qml/ConfigBehavior.qml:182
+#: qml/ConfigBehavior.qml:181
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Clicking active task minimizes the task'"
 #| msgid "Clicking active task:"
@@ -465,7 +480,7 @@ msgctxt ""
 msgid "Clicking active task:"
 msgstr "Bấm vào tác vụ đang hoạt động:"
 
-#: qml/ConfigBehavior.qml:183
+#: qml/ConfigBehavior.qml:184
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Clicking active task minimizes the task'"
 #| msgid "Minimizes the task"
@@ -481,7 +496,7 @@ msgctxt "@label:listbox completes sentence like: … does nothing"
 msgid "Middle-clicking any task:"
 msgstr "Bấm giữa vào tác vụ:"
 
-#: qml/ConfigBehavior.qml:192
+#: qml/ConfigBehavior.qml:194
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task does nothing'"
 #| msgid "Does nothing"
@@ -490,7 +505,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "Không làm gì"
 
-#: qml/ConfigBehavior.qml:193
+#: qml/ConfigBehavior.qml:195
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Part of a sentence: 'Middle-clicking any task closes window or group'"
@@ -501,7 +516,7 @@ msgctxt ""
 msgid "Closes window or group"
 msgstr "Đóng cửa sổ hoặc nhóm"
 
-#: qml/ConfigBehavior.qml:194
+#: qml/ConfigBehavior.qml:196
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task opens a new window'"
 #| msgid "Opens a new window"
@@ -511,7 +526,7 @@ msgctxt ""
 msgid "Opens a new window"
 msgstr "Mở một cửa sổ mới"
 
-#: qml/ConfigBehavior.qml:195
+#: qml/ConfigBehavior.qml:197
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Part of a sentence: 'Middle-clicking any task minimizes/restores window "
@@ -523,7 +538,7 @@ msgctxt ""
 msgid "Minimizes/Restores window or group"
 msgstr "Thu nhỏ / Khôi phục cửa sổ hoặc nhóm"
 
-#: qml/ConfigBehavior.qml:196
+#: qml/ConfigBehavior.qml:198
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task toggles grouping'"
 #| msgid "Toggles grouping"
@@ -533,7 +548,7 @@ msgctxt ""
 msgid "Toggles grouping"
 msgstr "Bật/tắt việc nhóm"
 
-#: qml/ConfigBehavior.qml:197
+#: qml/ConfigBehavior.qml:199
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Part of a sentence: 'Middle-clicking any task brings it to the current "
@@ -545,7 +560,7 @@ msgctxt ""
 msgid "Brings it to the current virtual desktop"
 msgstr "Đưa nó đến bàn làm việc ảo hiện tại"
 
-#: qml/ConfigBehavior.qml:207
+#: qml/ConfigBehavior.qml:204
 #, fuzzy, kde-format
 #| msgid "Show only tasks:"
 msgctxt ""
@@ -555,7 +570,7 @@ msgctxt ""
 msgid "Scrolling behavior:"
 msgstr "Chỉ hiện các tác vụ:"
 
-#: qml/ConfigBehavior.qml:211
+#: qml/ConfigBehavior.qml:210
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Middle-clicking any task does nothing'"
 #| msgid "Does nothing"
@@ -563,7 +578,7 @@ msgctxt "@item:inlistbox Part of a sentence: 'Scrolling behavior does nothing'"
 msgid "Does nothing"
 msgstr "Không làm gì"
 
-#: qml/ConfigBehavior.qml:212
+#: qml/ConfigBehavior.qml:211
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Completes the sentence 'Clicking grouped task cycles through tasks' "
@@ -574,7 +589,7 @@ msgctxt ""
 msgid "Cycles through all tasks"
 msgstr "Xoay vòng qua các tác vụ"
 
-#: qml/ConfigBehavior.qml:213
+#: qml/ConfigBehavior.qml:212
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Completes the sentence 'Clicking grouped task cycles through tasks' "
@@ -585,7 +600,7 @@ msgctxt ""
 msgid "Cycles through the hovered task’s windows"
 msgstr "Xoay vòng qua các tác vụ"
 
-#: qml/ConfigBehavior.qml:214
+#: qml/ConfigBehavior.qml:213
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "Completes the sentence 'Clicking grouped task cycles through tasks' "
@@ -596,14 +611,14 @@ msgctxt ""
 msgid "Adjusts the hovered task’s volume"
 msgstr "Xoay vòng qua các tác vụ"
 
-#: qml/ConfigBehavior.qml:222
+#: qml/ConfigBehavior.qml:223
 #, fuzzy, kde-format
 #| msgid "Skip minimized tasks"
 msgctxt "@option:check mouse wheel task cycling"
 msgid "Skip minimized tasks"
 msgstr "Bỏ qua các tác vụ bị thu nhỏ"
 
-#: qml/ConfigBehavior.qml:232
+#: qml/ConfigBehavior.qml:230
 #, fuzzy, kde-format
 #| msgid "Show only tasks:"
 msgctxt ""
@@ -618,21 +633,21 @@ msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current desktop"
 msgstr "Ở bàn làm việc hiện tại"
 
-#: qml/ConfigBehavior.qml:238
+#: qml/ConfigBehavior.qml:239
 #, fuzzy, kde-format
 #| msgid "From current activity"
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current activity"
 msgstr "Ở Hoạt động hiện tại"
 
-#: qml/ConfigBehavior.qml:243
+#: qml/ConfigBehavior.qml:245
 #, fuzzy, kde-format
 #| msgid "From current screen"
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current screen"
 msgstr "Ở màn hình hiện tại"
 
-#: qml/ConfigBehavior.qml:248
+#: qml/ConfigBehavior.qml:251
 #, fuzzy, kde-format
 #| msgid "That are minimized"
 msgctxt "@option:check completes sentence: show only tasks"
@@ -647,42 +662,42 @@ msgctxt ""
 msgid "When panel is hidden:"
 msgstr "Khi bảng bị ẩn:"
 
-#: qml/ConfigBehavior.qml:258
+#: qml/ConfigBehavior.qml:260
 #, fuzzy, kde-format
 #| msgid "Unhide when a window wants attention"
 msgctxt "@option:check completes sentence: When panel is hidden"
 msgid "Unhide when a window wants attention"
 msgstr "Ngừng ẩn khi một cửa sổ cần sự chú ý"
 
-#: qml/ConfigBehavior.qml:273
+#: qml/ConfigBehavior.qml:270
 #, fuzzy, kde-format
 #| msgid "New tasks appear:"
 msgctxt "@label for radiobutton group completes sentence like: … on the bottom"
 msgid "New tasks appear:"
 msgstr "Tác vụ mới hiện ra:"
 
-#: qml/ConfigBehavior.qml:277
+#: qml/ConfigBehavior.qml:275
 #, fuzzy, kde-format
 #| msgid "On the bottom"
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "On the bottom"
 msgstr "Ở đáy"
 
-#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:300
+#: qml/ConfigBehavior.qml:279 qml/ConfigBehavior.qml:299
 #, fuzzy, kde-format
 #| msgid "To the right"
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the right"
 msgstr "Ở bên phải"
 
-#: qml/ConfigBehavior.qml:283 qml/ConfigBehavior.qml:298
+#: qml/ConfigBehavior.qml:281 qml/ConfigBehavior.qml:297
 #, fuzzy, kde-format
 #| msgid "To the left"
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the left"
 msgstr "Ở bên trái"
 
-#: qml/ConfigBehavior.qml:294
+#: qml/ConfigBehavior.qml:293
 #, fuzzy, kde-format
 #| msgid "On the Top"
 msgctxt "@option:check completes sentence: New tasks appear"
@@ -1088,6 +1103,18 @@ msgid "Available on %1"
 msgstr "Hiện có ở %1"
 
 #, fuzzy
+#~| msgid "General:"
+#~ msgctxt "@label for several checkboxes"
+#~ msgid "General:"
+#~ msgstr "Chung:"
+
+#, fuzzy
+#~| msgid "Show small window previews when hovering over Tasks"
+#~ msgctxt "@option:check section General"
+#~ msgid "Show small window previews when hovering over tasks"
+#~ msgstr "Hiện ô xem thử nhỏ cho cửa sổ khi đảo chuột trên các tác vụ"
+
+#, fuzzy
 #~| msgid "&Shade"
 #~ msgctxt "action:inmenu"
 #~ msgid "&Shade"
@@ -1161,9 +1188,6 @@ msgstr "Hiện có ở %1"
 #~ msgstr ""
 #~ "Chú giải bị tắt, và trình kết hợp không hỗ trợ hiển thị các cửa sổ ở cạnh "
 #~ "nhau, nên một danh sách bằng chữ sẽ được hiển thị để thay thế"
-
-#~ msgid "Show tooltips"
-#~ msgstr "Hiện chú giải"
 
 #~ msgctxt ""
 #~ "Completes the sentence 'Clicking grouped task shows tooltip window "

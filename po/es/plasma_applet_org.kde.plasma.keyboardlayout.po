@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.keyboardlayout\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-13 08:43+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2026-01-14 12:09+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -25,26 +25,26 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "General"
 
-#: qml/configGeneral.qml:31
+#: qml/configGeneral.qml:32
 #, kde-format
 msgctxt "@title:group of radio buttons, options are language codes or images"
 msgid "Display style:"
 msgstr "Estilo del visor:"
 
-#: qml/configGeneral.qml:65
+#: qml/configGeneral.qml:73
 #, kde-format
 msgctxt "@info:placeholder Make this translation as short as possible"
 msgid "No flag available"
 msgstr "No dispone de bandera"
 
-#: qml/configGeneral.qml:102
-#, kde-format
-msgctxt "@label prefixed to button, as in 'keyboard layouts'"
-msgid "Layouts:"
-msgstr "Distribuciones:"
-
-#: qml/configGeneral.qml:103
-#, kde-format
+#: qml/configGeneral.qml:113
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens kcm_keyboard"
+#| msgid "Configure…"
 msgctxt "@action:button opens kcm_keyboard"
-msgid "Configure…"
+msgid "Configure Layouts…"
 msgstr "Configurar…"
+
+#~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
+#~ msgid "Layouts:"
+#~ msgstr "Distribuciones:"

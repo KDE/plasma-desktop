@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-01-13 08:43+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2026-01-16 18:23+0200\n"
 "Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -24,26 +24,26 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Pamata"
 
-#: qml/configGeneral.qml:31
+#: qml/configGeneral.qml:32
 #, kde-format
 msgctxt "@title:group of radio buttons, options are language codes or images"
 msgid "Display style:"
 msgstr "Parādīšanas stils:"
 
-#: qml/configGeneral.qml:65
+#: qml/configGeneral.qml:73
 #, kde-format
 msgctxt "@info:placeholder Make this translation as short as possible"
 msgid "No flag available"
 msgstr "Nav pieejams karodziņš"
 
-#: qml/configGeneral.qml:102
-#, kde-format
-msgctxt "@label prefixed to button, as in 'keyboard layouts'"
-msgid "Layouts:"
-msgstr "Izkārtojumi:"
-
-#: qml/configGeneral.qml:103
-#, kde-format
+#: qml/configGeneral.qml:113
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens kcm_keyboard"
+#| msgid "Configure…"
 msgctxt "@action:button opens kcm_keyboard"
-msgid "Configure…"
+msgid "Configure Layouts…"
 msgstr "Pārvaldīt…"
+
+#~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
+#~ msgid "Layouts:"
+#~ msgstr "Izkārtojumi:"

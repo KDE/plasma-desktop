@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-04-23 06:37+0200\n"
+"PO-Revision-Date: 2026-11-29 20:06+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:25
 #, kde-format
@@ -240,22 +240,19 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Text Cursor"
-msgstr ""
+msgstr "Besedilni kazalec"
 
 #: ui/main.qml:314
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Double-click interval:"
+#, kde-format
 msgctxt "@option:check followed by a spinbox"
 msgid "Blink with interval:"
-msgstr "Interval dvojnega klika:"
+msgstr "Utripaj s časovnim intervalom:"
 
 #: ui/main.qml:347
-#, fuzzy, kde-format
-#| msgid "Double click interval"
+#, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Text cursor blink interval"
-msgstr "Interval dvojnega klika"
+msgstr "Interval utripanja besedilnega kazalca"
 
 #: ui/main.qml:358
 #, kde-format
@@ -265,6 +262,10 @@ msgid ""
 "browsers. May be ignored by apps with their own cursor settings, such as "
 "some terminals and code editors."
 msgstr ""
+"Velja za aplikacije KDE, Qt in GTK, vključno s Firefoxom in brskalniki, ki "
+"temeljijo na Chromiumu. Aplikacije z lastnimi nastavitvami kazalca – na "
+"primer nekateri terminali in urejevalniki kode – lahko to nastavitev "
+"prezrejo."
 
 #: ui/main.qml:364
 #, kde-format
@@ -404,7 +405,7 @@ msgstr "Interval dvojnega klika"
 #: workspaceoptions_kdeglobalssettings.kcfg:35
 #, kde-format
 msgid "Text cursor blink rate, 0 disables blinking"
-msgstr ""
+msgstr "Hitrost utripanja kazalca besedila, 0 onemogoči utripanje"
 
 #. i18n: ectx: label, entry (tabletMode), group (Input)
 #: workspaceoptions_kwinsettings.kcfg:9

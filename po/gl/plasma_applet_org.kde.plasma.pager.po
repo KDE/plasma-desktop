@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_pager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-03 00:56+0000\n"
+"POT-Creation-Date: 2026-11-29 15:24+0000\n"
 "PO-Revision-Date: 2025-06-19 09:53+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -29,27 +29,27 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Xeral"
 
-#: qml/configGeneral.qml:39
+#: qml/configGeneral.qml:30
 #, fuzzy, kde-format
 #| msgid "General:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
 msgstr "Xeral:"
 
-#: qml/configGeneral.qml:41
+#: qml/configGeneral.qml:33
 #, kde-format
 msgctxt "@option:check"
 msgid "Show window outlines"
 msgstr "Amosar o contorno das xanelas."
 
-#: qml/configGeneral.qml:46
+#: qml/configGeneral.qml:43
 #, fuzzy, kde-format
 #| msgid "Show application icons on window outlines"
 msgctxt "@option:check"
-msgid "Show application icons on window outlines"
+msgid "Show application icons"
 msgstr "Amosar as iconas das aplicacións no contorno das xanelas"
 
-#: qml/configGeneral.qml:52
+#: qml/configGeneral.qml:50
 #, fuzzy, kde-format
 #| msgid "Show only current screen"
 msgctxt "@option:check"
@@ -63,14 +63,14 @@ msgctxt "@option:check"
 msgid "Navigation wraps around"
 msgstr "A navegación continúa polo principio"
 
-#: qml/configGeneral.qml:69
+#: qml/configGeneral.qml:65
 #, fuzzy, kde-format
 #| msgid "Layout:"
 msgctxt "@title:listbox"
 msgid "Layout:"
 msgstr "Disposición:"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, fuzzy, kde-format
 #| msgctxt "The pager layout"
 #| msgid "Default"
@@ -78,63 +78,63 @@ msgctxt "@item:inlistbox The pager layout"
 msgid "Default"
 msgstr "Predeterminada"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, fuzzy, kde-format
 #| msgid "Horizontal"
 msgctxt "@item:inlistbox The pager layout"
 msgid "Horizontal"
 msgstr "Horizontal"
 
-#: qml/configGeneral.qml:71
+#: qml/configGeneral.qml:69
 #, fuzzy, kde-format
 #| msgid "Vertical"
 msgctxt "@item:inlistbox The pager layout"
 msgid "Vertical"
 msgstr "Vertical"
 
-#: qml/configGeneral.qml:85
+#: qml/configGeneral.qml:78
 #, fuzzy, kde-format
 #| msgid "Text display:"
 msgctxt "@title:group prefix for radiobutton group"
 msgid "Text display:"
 msgstr "Aparencia do texto:"
 
-#: qml/configGeneral.qml:88
+#: qml/configGeneral.qml:82
 #, fuzzy, kde-format
 #| msgid "No text"
 msgctxt "@option:radio text display"
 msgid "No text"
 msgstr "Ningún texto"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, fuzzy, kde-format
 #| msgid "Activity number"
 msgctxt "@option:radio text display"
 msgid "Activity number"
 msgstr "Número da actividade"
 
-#: qml/configGeneral.qml:96
+#: qml/configGeneral.qml:93
 #, fuzzy, kde-format
 #| msgid "Desktop number"
 msgctxt "@option:radio text display"
 msgid "Desktop number"
 msgstr "O número do escritorio"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, fuzzy, kde-format
 #| msgid "Activity name"
 msgctxt "@option:radio text display"
 msgid "Activity name"
 msgstr "Nome da actividade"
 
-#: qml/configGeneral.qml:104
+#: qml/configGeneral.qml:103
 #, fuzzy, kde-format
 #| msgid "Desktop name"
 msgctxt "@option:radio text display"
 msgid "Desktop name"
 msgstr "O nome do escritorio"
 
-#: qml/configGeneral.qml:119
+#: qml/configGeneral.qml:114
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current activity does nothing/shows "
@@ -142,7 +142,7 @@ msgctxt ""
 msgid "Selecting current Activity:"
 msgstr "Seleccionando a actividade actual:"
 
-#: qml/configGeneral.qml:120
+#: qml/configGeneral.qml:115
 #, kde-format
 msgctxt ""
 "@label Start of the sentence 'Selecting current virtual desktop does nothing/"
@@ -150,7 +150,7 @@ msgctxt ""
 msgid "Selecting current virtual desktop:"
 msgstr "Seleccionando o escritorio virtual actual:"
 
-#: qml/configGeneral.qml:123
+#: qml/configGeneral.qml:119
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "
@@ -158,7 +158,7 @@ msgctxt ""
 msgid "Does nothing"
 msgstr "Non fai nada"
 
-#: qml/configGeneral.qml:131
+#: qml/configGeneral.qml:129
 #, kde-format
 msgctxt ""
 "option:check completes the sentence 'Selecting current activity/virtual "

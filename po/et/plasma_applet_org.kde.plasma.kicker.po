@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2020-10-08 11:46+0200\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -18,27 +18,27 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 20.08.1\n"
 
-#: code/tools.js:62
+#: code/tools.js:53
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Eemalda lemmikute seast"
 
-#: code/tools.js:66
+#: code/tools.js:57
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Lisa lemmikute sekka"
 
-#: code/tools.js:92
+#: code/tools.js:83
 #, kde-format
 msgid "On All Activities"
 msgstr "Kõigis tegevustes"
 
-#: code/tools.js:142
+#: code/tools.js:133
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Aktiivses tegevuses"
 
-#: code/tools.js:156
+#: code/tools.js:147
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Näidatakse lemmikutes"
@@ -50,186 +50,181 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Üldine"
 
-#: ConfigGeneral.qml:52
+#: ConfigGeneral.qml:45
 #, fuzzy, kde-format
 #| msgid "Icon:"
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Ikoon:"
 
-#: ConfigGeneral.qml:139
+#: ConfigGeneral.qml:49
 #, fuzzy, kde-format
-#| msgctxt "@item:inmenu Open icon chooser dialog"
-#| msgid "Choose..."
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Vali ..."
+#| msgid "Applications"
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "Rakendused"
 
-#: ConfigGeneral.qml:144
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr ""
+#: ConfigGeneral.qml:50
+#, fuzzy, kde-format
+#| msgid "Applications"
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "Rakendused"
 
-#: ConfigGeneral.qml:153
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr ""
-
-#: ConfigGeneral.qml:166
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Tab Label:"
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Kaardi pealdis:"
 
-#: ConfigGeneral.qml:167
+#: ConfigGeneral.qml:56
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr ""
 
-#: ConfigGeneral.qml:179
+#: ConfigGeneral.qml:69
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr ""
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:87
 #, fuzzy, kde-format
 #| msgid "Show applications as:"
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Rakenduste kuvamine:"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, fuzzy, kde-format
 #| msgid "Name only"
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Ainult nimi"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:89
 #, fuzzy, kde-format
 #| msgid "Description only"
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Ainult kirjeldus"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, fuzzy, kde-format
 #| msgid "Name (Description)"
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Nimi (kirjeldus)"
 
-#: ConfigGeneral.qml:202
+#: ConfigGeneral.qml:90
 #, fuzzy, kde-format
 #| msgid "Description (Name)"
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Kirjeldus (nimi)"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:100
 #, fuzzy, kde-format
 #| msgid "Behavior:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Behavior:"
 msgstr "Käitumine:"
 
-#: ConfigGeneral.qml:214
+#: ConfigGeneral.qml:102
 #, fuzzy, kde-format
 #| msgid "Sort applications alphabetically"
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Rakenduste sortimine tähestiku järgi"
 
-#: ConfigGeneral.qml:222
+#: ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Flatten sub-menus to a single level"
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Alammenüüde ahendamine ühele tasandile"
 
-#: ConfigGeneral.qml:230
+#: ConfigGeneral.qml:118
 #, fuzzy, kde-format
 #| msgid "Show icons on the root level of the menu"
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Ikoonide näitamine menüü juurtasemel"
 
-#: ConfigGeneral.qml:236
+#: ConfigGeneral.qml:124
 #, fuzzy, kde-format
 #| msgid "All Installed Applications"
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Kõik paigaldatud rakendused"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:134
 #, fuzzy, kde-format
 #| msgid "Show categories:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Show categories:"
 msgstr "Kategooriate näitamine:"
 
-#: ConfigGeneral.qml:249
+#: ConfigGeneral.qml:137
 #, fuzzy, kde-format
 #| msgid "Recent applications"
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Viimati kasutatud rakendused"
 
-#: ConfigGeneral.qml:250
+#: ConfigGeneral.qml:138
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Sageli kasutatud rakendused"
 
-#: ConfigGeneral.qml:257
+#: ConfigGeneral.qml:145
 #, fuzzy, kde-format
 #| msgid "Recent files"
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Viimati kasutatud failid"
 
-#: ConfigGeneral.qml:258
+#: ConfigGeneral.qml:146
 #, fuzzy, kde-format
 #| msgid "Often used files"
 msgctxt "@option:check"
 msgid "Often used files"
 msgstr "Sageli kasutatud failid"
 
-#: ConfigGeneral.qml:265
+#: ConfigGeneral.qml:153
 #, fuzzy, kde-format
 #| msgid "Recent files"
 msgctxt "@option:check"
 msgid "Recent places"
 msgstr "Viimati kasutatud failid"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Often used files"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Sageli kasutatud failid"
 
-#: ConfigGeneral.qml:272
+#: ConfigGeneral.qml:160
 #, fuzzy, kde-format
 #| msgid "Sort items in categories by:"
 msgctxt "@label:listbox"
 msgid "Sort items in categories by:"
 msgstr "Kategooriates sortimise alus:"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt ""
 "@item:inlistbox Sort items in categories by [Recently used | Often used]"
 msgid "Recently used"
 msgstr "Viimati kasutatud"
 
-#: ConfigGeneral.qml:273
+#: ConfigGeneral.qml:161
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
@@ -239,40 +234,40 @@ msgctxt ""
 msgid "Often used"
 msgstr "Sageli kasutatud"
 
-#: ConfigGeneral.qml:283
+#: ConfigGeneral.qml:171
 #, fuzzy, kde-format
 #| msgid "Search:"
 msgctxt "@title:group prefix for checkbox group"
 msgid "Search:"
 msgstr "Otsing:"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:173
 #, fuzzy, kde-format
 #| msgid "Expand search to bookmarks, files and emails"
 msgctxt "@option:check"
 msgid "Expand search to bookmarks, files and emails"
 msgstr "Otsingu laiendamine järjehoidjatele, failidele ja kirjadele"
 
-#: ConfigGeneral.qml:293
+#: ConfigGeneral.qml:181
 #, fuzzy, kde-format
 #| msgid "Align search results to bottom"
 msgctxt "@option:check"
 msgid "Align search results to bottom"
 msgstr "Otsingutulemuste joondamine alla"
 
-#: ConfigGeneral.qml:298
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@label prefix for a checkbox toggling Dark Mode"
 msgid "Appearance:"
 msgstr ""
 
-#: ConfigGeneral.qml:303
+#: ConfigGeneral.qml:191
 #, kde-format
 msgctxt "@option:check"
 msgid "Prefer Dark Mode when available"
 msgstr ""
 
-#: ConfigGeneral.qml:307
+#: ConfigGeneral.qml:195
 #, kde-kuit-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -352,6 +347,13 @@ msgctxt "@info:status"
 msgid "No matches"
 msgstr ""
 
+#, fuzzy
+#~| msgctxt "@item:inmenu Open icon chooser dialog"
+#~| msgid "Choose..."
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Vali ..."
+
 #~ msgctxt "@item:inmenu Reset icon to default"
 #~ msgid "Clear Icon"
 #~ msgstr "Puhasta ikoon"
@@ -421,9 +423,6 @@ msgstr ""
 #~ msgctxt "Generic name (App name)"
 #~ msgid "%1 (%2)"
 #~ msgstr "%1 (%2)"
-
-#~ msgid "Applications"
-#~ msgstr "Rakendused"
 
 #~ msgid "Unhide Applications in this Submenu"
 #~ msgstr "Näita taas alammenüü peidetud rakendusi"

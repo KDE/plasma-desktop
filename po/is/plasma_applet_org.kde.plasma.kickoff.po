@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-04-13 18:35+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -18,27 +18,27 @@ msgstr ""
 "Plural-Forms: Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 23.08.5\n"
 
-#: code/tools.js:32
+#: code/tools.js:23
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Fjarlægja úr eftirlætum"
 
-#: code/tools.js:36
+#: code/tools.js:27
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Bæta við eftirlæti"
 
-#: code/tools.js:60
+#: code/tools.js:51
 #, kde-format
 msgid "On All Activities"
 msgstr "Í öllum athöfnum"
 
-#: code/tools.js:110
+#: code/tools.js:101
 #, kde-format
 msgid "On the Current Activity"
 msgstr "Í núverandi athöfn"
 
-#: code/tools.js:124
+#: code/tools.js:115
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Sýna í eftirlætum"
@@ -49,125 +49,87 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Almennt"
 
-#: ConfigGeneral.qml:48
+#: ConfigGeneral.qml:43
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Tákn:"
 
-#: ConfigGeneral.qml:54
-#, kde-format
-msgctxt "@action:button"
-msgid "Change Application Launcher's icon"
+#: ConfigGeneral.qml:45
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Change Application Launcher's icon"
+msgctxt "@label match translation with Kickoff's metadata.json"
+msgid "Application Launcher"
 msgstr "Breyta tákni fyrir forritið"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"Current icon is %1. Click to open menu to change the current icon or reset "
-"to the default icon."
-msgstr ""
-"Núverandi tákn er %1. Smelltu til að opna valmynd og breyta núverandi tákni "
-"eða stilla aftur á sjálfgefna táknið."
-
-#: ConfigGeneral.qml:59
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Icon name is \"%1\""
-msgstr "Heiti tákns er \"%1\""
-
-#: ConfigGeneral.qml:96
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Velja…"
-
-#: ConfigGeneral.qml:98
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid "Choose an icon for Application Launcher"
-msgstr "Velja tákn fyrir forritaræsirinn"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "Endurstilla á sjálfgefið tákn"
-
-#: ConfigGeneral.qml:108
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr "Fjarlægja tákn"
-
-#: ConfigGeneral.qml:119
+#: ConfigGeneral.qml:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Textamerki:"
 
-#: ConfigGeneral.qml:121
+#: ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Sláðu inn hér til að bæta við textamerki"
 
-#: ConfigGeneral.qml:135
+#: ConfigGeneral.qml:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Endurstilla valmyndarmerki"
 
-#: ConfigGeneral.qml:148
+#: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
 msgstr "Ekki er hægt að velja textamerki þegar skjáborðsstikan er lóðrétt"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:92
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Sýna forrit sem:"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Heiti eingöngu"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Lýsing eingöngu"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Heiti (lýsing)"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Lýsing (heiti)"
 
-#: ConfigGeneral.qml:170
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "General options"
 msgid "General:"
 msgstr "Almennt:"
 
-#: ConfigGeneral.qml:174
+#: ConfigGeneral.qml:106
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Raða forritum í stafrófsröð"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -177,115 +139,115 @@ msgstr ""
 "Þetta breytir því ekki hvernig forritum er raðað annað hvort í "
 "leitarniðurstöðum eða á síðu yfir eftirlæti."
 
-#: ConfigGeneral.qml:184
+#: ConfigGeneral.qml:116
 #, kde-format
 msgctxt "@option:check"
 msgid "Use compact list item style"
 msgstr "Nota þéttan listastíl"
 
-#: ConfigGeneral.qml:190
+#: ConfigGeneral.qml:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Auðkenna nýlega uppsett forrit"
 
-#: ConfigGeneral.qml:195
+#: ConfigGeneral.qml:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Skipta um flokka á hliðarstiku þegar bendill sveimar yfir þeim"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:133
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Grunnstilla leitarviðbætur..."
 
-#: ConfigGeneral.qml:211
+#: ConfigGeneral.qml:143
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Staðsetning hliðarstiku:"
 
-#: ConfigGeneral.qml:212 ConfigGeneral.qml:220
+#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Hægra megin"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Vinstra megin"
 
-#: ConfigGeneral.qml:220
+#: ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Vinstra megin"
 
-#: ConfigGeneral.qml:228
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Sýna eftirlæti:"
 
-#: ConfigGeneral.qml:229
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "í reitum"
 
-#: ConfigGeneral.qml:237
+#: ConfigGeneral.qml:169
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "í lista"
 
-#: ConfigGeneral.qml:245
+#: ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Sýna önnur forrit:"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:178
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "í reitum"
 
-#: ConfigGeneral.qml:254
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "í lista"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:198
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Sýna hnappa fyrir:"
 
-#: ConfigGeneral.qml:267
+#: ConfigGeneral.qml:199
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Frágang - Slökkva"
 
-#: ConfigGeneral.qml:276
+#: ConfigGeneral.qml:208
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Setu"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
 msgstr "Frágang og setu"
 
-#: ConfigGeneral.qml:294
+#: ConfigGeneral.qml:226
 #, kde-format
 msgctxt "@option:check"
 msgid "Show action button captions"
@@ -404,6 +366,34 @@ msgstr "Ferill"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Oft notað"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "Current icon is %1. Click to open menu to change the current icon or "
+#~ "reset to the default icon."
+#~ msgstr ""
+#~ "Núverandi tákn er %1. Smelltu til að opna valmynd og breyta núverandi "
+#~ "tákni eða stilla aftur á sjálfgefna táknið."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Icon name is \"%1\""
+#~ msgstr "Heiti tákns er \"%1\""
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Velja…"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid "Choose an icon for Application Launcher"
+#~ msgstr "Velja tákn fyrir forritaræsirinn"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Endurstilla á sjálfgefið tákn"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Fjarlægja tákn"
 
 #~ msgctxt "Newly installed app, badge, keep short"
 #~ msgid "New!"

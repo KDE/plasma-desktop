@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 04:01+0000\n"
+"POT-Creation-Date: 2026-11-29 19:44+0000\n"
 "PO-Revision-Date: 2026-04-12 21:34+0200\n"
 "Last-Translator: Libor Filípek <filipek.libor@protonmail.com>\n"
 "Language-Team: \n"
@@ -21,27 +21,27 @@ msgstr ""
 "X-Language: cs_CZ\n"
 "X-Source-Language: en_US\n"
 
-#: code/tools.js:32
+#: code/tools.js:23
 #, kde-format
 msgid "Remove from Favorites"
 msgstr "Odstranit z oblíbených"
 
-#: code/tools.js:36
+#: code/tools.js:27
 #, kde-format
 msgid "Add to Favorites"
 msgstr "Přidat do oblíbených"
 
-#: code/tools.js:60
+#: code/tools.js:51
 #, kde-format
 msgid "On All Activities"
 msgstr "Ve všech aktivitách"
 
-#: code/tools.js:110
+#: code/tools.js:101
 #, kde-format
 msgid "On the Current Activity"
 msgstr "V současné aktivitě"
 
-#: code/tools.js:124
+#: code/tools.js:115
 #, kde-format
 msgid "Show in Favorites"
 msgstr "Zobrazit v oblíbených"
@@ -52,125 +52,87 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Obecné"
 
-#: ConfigGeneral.qml:48
+#: ConfigGeneral.qml:43
 #, kde-format
 msgctxt "@label prefix for icon-only button"
 msgid "Icon:"
 msgstr "Ikona:"
 
-#: ConfigGeneral.qml:54
-#, kde-format
-msgctxt "@action:button"
-msgid "Change Application Launcher's icon"
+#: ConfigGeneral.qml:45
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Change Application Launcher's icon"
+msgctxt "@label match translation with Kickoff's metadata.json"
+msgid "Application Launcher"
 msgstr "Změnit ikonu spouštěče aplikace"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"Current icon is %1. Click to open menu to change the current icon or reset "
-"to the default icon."
-msgstr ""
-"Současná ikona je %1. Klikněte pro otevření nabídky pro změnu současné ikony "
-"nebo vrácení původní ikony."
-
-#: ConfigGeneral.qml:59
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Icon name is \"%1\""
-msgstr "Název ikony je \"%1\""
-
-#: ConfigGeneral.qml:96
-#, kde-format
-msgctxt "@item:inmenu Open icon chooser dialog"
-msgid "Choose…"
-msgstr "Vybrat…"
-
-#: ConfigGeneral.qml:98
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid "Choose an icon for Application Launcher"
-msgstr "Vyberte ikonu spouštěče aplikace"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@item:inmenu Reset icon to default"
-msgid "Reset to default icon"
-msgstr "Obnovit výchozí ikonu"
-
-#: ConfigGeneral.qml:108
-#, kde-format
-msgctxt "@action:inmenu"
-msgid "Remove icon"
-msgstr "Odstranit ikonu"
-
-#: ConfigGeneral.qml:119
+#: ConfigGeneral.qml:51
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Text label:"
 msgstr "Textový popisek:"
 
-#: ConfigGeneral.qml:121
+#: ConfigGeneral.qml:53
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to add a text label"
 msgstr "Pro přidání textového popisku pište zde"
 
-#: ConfigGeneral.qml:135
+#: ConfigGeneral.qml:67
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset menu label"
 msgstr "Resetovat popisek nabídky"
 
-#: ConfigGeneral.qml:148
+#: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@info"
 msgid "A text label cannot be set when the Panel is vertical."
 msgstr "Pokud je panel svislý, nelze nastavit textový popisek."
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:92
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show applications as:"
 msgstr "Zobrazit aplikace jako:"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name only"
 msgstr "Pouze název"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description only"
 msgstr "Pouze popis"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Name (Description)"
 msgstr "Název (popis)"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:94
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Description (Name)"
 msgstr "Popis (název)"
 
-#: ConfigGeneral.qml:170
+#: ConfigGeneral.qml:102
 #, kde-format
 msgctxt "General options"
 msgid "General:"
 msgstr "Obecné:"
 
-#: ConfigGeneral.qml:174
+#: ConfigGeneral.qml:106
 #, kde-format
 msgctxt "@option:check"
 msgid "Sort applications alphabetically"
 msgstr "Řadit aplikace podle abecedy"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -180,115 +142,115 @@ msgstr ""
 "Tímto nebude ovlivněno řazení aplikací ve výsledcích vyhledávání nebo na "
 "stránce oblíbených."
 
-#: ConfigGeneral.qml:184
+#: ConfigGeneral.qml:116
 #, kde-format
 msgctxt "@option:check"
 msgid "Use compact list item style"
 msgstr "Použít kompaktní styl seznamu položek"
 
-#: ConfigGeneral.qml:190
+#: ConfigGeneral.qml:122
 #, kde-format
 msgctxt "@option:check"
 msgid "Highlight newly-installed applications"
 msgstr "Zvýraznit nově nainstalované aplikace"
 
-#: ConfigGeneral.qml:195
+#: ConfigGeneral.qml:127
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Přepínání kategorií postranního panelu při najetí myší"
 
-#: ConfigGeneral.qml:201
+#: ConfigGeneral.qml:133
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Nastavit pro vyhledávání…"
 
-#: ConfigGeneral.qml:211
+#: ConfigGeneral.qml:143
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Pozice postranní lišty:"
 
-#: ConfigGeneral.qml:212 ConfigGeneral.qml:220
+#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Vpravo"
 
-#: ConfigGeneral.qml:212
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Vlevo"
 
-#: ConfigGeneral.qml:220
+#: ConfigGeneral.qml:152
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Vlevo"
 
-#: ConfigGeneral.qml:228
+#: ConfigGeneral.qml:160
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Zobrazit oblíbené:"
 
-#: ConfigGeneral.qml:229
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "V mřížce"
 
-#: ConfigGeneral.qml:237
+#: ConfigGeneral.qml:169
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "V seznamu"
 
-#: ConfigGeneral.qml:245
+#: ConfigGeneral.qml:177
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Zobrazit ostatní aplikace:"
 
-#: ConfigGeneral.qml:246
+#: ConfigGeneral.qml:178
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "V mřížce"
 
-#: ConfigGeneral.qml:254
+#: ConfigGeneral.qml:186
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "V seznamu"
 
-#: ConfigGeneral.qml:266
+#: ConfigGeneral.qml:198
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Zobrazit tlačítka pro:"
 
-#: ConfigGeneral.qml:267
+#: ConfigGeneral.qml:199
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Napájení"
 
-#: ConfigGeneral.qml:276
+#: ConfigGeneral.qml:208
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Sezení"
 
-#: ConfigGeneral.qml:285
+#: ConfigGeneral.qml:217
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
 msgstr "Napájení a sezení"
 
-#: ConfigGeneral.qml:294
+#: ConfigGeneral.qml:226
 #, kde-format
 msgctxt "@option:check"
 msgid "Show action button captions"
@@ -407,6 +369,34 @@ msgstr "Historie"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Často používané"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "Current icon is %1. Click to open menu to change the current icon or "
+#~ "reset to the default icon."
+#~ msgstr ""
+#~ "Současná ikona je %1. Klikněte pro otevření nabídky pro změnu současné "
+#~ "ikony nebo vrácení původní ikony."
+
+#~ msgctxt "@info:tooltip"
+#~ msgid "Icon name is \"%1\""
+#~ msgstr "Název ikony je \"%1\""
+
+#~ msgctxt "@item:inmenu Open icon chooser dialog"
+#~ msgid "Choose…"
+#~ msgstr "Vybrat…"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid "Choose an icon for Application Launcher"
+#~ msgstr "Vyberte ikonu spouštěče aplikace"
+
+#~ msgctxt "@item:inmenu Reset icon to default"
+#~ msgid "Reset to default icon"
+#~ msgstr "Obnovit výchozí ikonu"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Remove icon"
+#~ msgstr "Odstranit ikonu"
 
 #~ msgctxt "Newly installed app, badge, keep short"
 #~ msgid "New!"

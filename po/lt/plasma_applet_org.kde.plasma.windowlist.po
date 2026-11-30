@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_windowlist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-13 09:46+0000\n"
+"POT-Creation-Date: 2026-11-29 18:03+0000\n"
 "PO-Revision-Date: 2026-02-06 01:25+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -25,58 +25,60 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Bendra"
 
-#: ConfigGeneral.qml:37
+#: ConfigGeneral.qml:33
 #, kde-format
 msgctxt "@label:listbox"
 msgid "For active application, show:"
 msgstr "Aktyvios programos bus rodomos kaip:"
 
-#: ConfigGeneral.qml:42
+#: ConfigGeneral.qml:40
 #, kde-format
 msgctxt ""
 "@item:inlistbox what to show for active application in horizontal panel"
 msgid "Icon and name"
 msgstr "Piktograma ir pavadinimas"
 
-#: ConfigGeneral.qml:43
+#: ConfigGeneral.qml:41
 #, kde-format
 msgctxt ""
 "@item:inlistbox what to show for active application in horizontal panel"
 msgid "Icon"
 msgstr "Piktograma"
 
-#: ConfigGeneral.qml:44
+#: ConfigGeneral.qml:42
 #, kde-format
 msgctxt ""
 "@item:inlistbox what to show for active application in horizontal panel"
 msgid "Name"
 msgstr "Pavadinimas"
 
-#: ConfigGeneral.qml:91
+#: ConfigGeneral.qml:67
 #, kde-format
 msgctxt "@info:usagetip display mode for active application"
 msgid "Only icons can be shown when the Panel is vertical."
 msgstr "Kai skydelis vertikalioje padėtyje, gali būti rodomos tik piktogramos."
 
-#: ConfigGeneral.qml:93
+#: ConfigGeneral.qml:70
 #, kde-format
 msgctxt "@info:usagetip display mode for active application"
 msgid "Not applicable when the widget is on the Desktop."
 msgstr "Netaikoma, kai valdiklis yra darbalaukyje."
 
-#: ConfigGeneral.qml:106
-#, kde-format
-msgctxt "@label:checkbox"
-msgid "Open on hover:"
+#: ConfigGeneral.qml:77
+#, fuzzy, kde-format
+#| msgctxt "@label:checkbox"
+#| msgid "Open on hover:"
+msgctxt "@label:checkbox completes … open afer (configurable delay)"
+msgid "When hovered:"
 msgstr "Atverti užvedus pelę:"
 
-#: ConfigGeneral.qml:111
+#: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
-msgid "Enabled, with delay:"
-msgstr "Įjungta, su delsa:"
+msgid "Open after"
+msgstr ""
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:93
 #, kde-format
 msgctxt "@item:valuesuffix, %1 is hover activation delay in ms"
 msgid "%1 ms"
@@ -86,9 +88,12 @@ msgstr[1] "%1 ms"
 msgstr[2] "%1 ms"
 msgstr[3] "%1 ms"
 
-#: ConfigGeneral.qml:133
-#, kde-format
-msgctxt "short for millisecond(s)"
+#: ConfigGeneral.qml:102
+#, fuzzy, kde-format
+#| msgctxt "short for millisecond(s)"
+#| msgid "ms"
+#| msgid_plural "ms"
+msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
 msgstr[0] "ms"
@@ -96,80 +101,82 @@ msgstr[1] "ms"
 msgstr[2] "ms"
 msgstr[3] "ms"
 
-#: ConfigGeneral.qml:136
-#, kde-format
-msgctxt "@label:spinbox accessible %1 is milliseconds"
-msgid "Hover open delay %1 ms"
+#: ConfigGeneral.qml:105
+#, fuzzy, kde-format
+#| msgctxt "@label:spinbox accessible %1 is milliseconds"
+#| msgid "Hover open delay %1 ms"
+msgctxt "@label:spinbox accessible name"
+msgid "Hover open delay"
 msgstr "Atvėrimo užvedus pelę delsa yra %1 ms"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:113
 #, kde-format
 msgctxt ""
 "@label for checkbox group, completes sentence like: … from current screen"
 msgid "Show only windows:"
 msgstr "Rodyti tik langus:"
 
-#: ConfigGeneral.qml:147
+#: ConfigGeneral.qml:116
 #, kde-format
 msgctxt "@option:check completes sentence: show only windows"
 msgid "From the current desktop"
 msgstr "Iš dabartinio darbalaukio"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:123
 #, kde-format
 msgctxt "@option:check completes sentence: show only windows"
 msgid "From the current activity"
 msgstr "Iš dabartinės veiklos"
 
-#: ConfigGeneral.qml:157
+#: ConfigGeneral.qml:130
 #, kde-format
 msgctxt "@option:check completes sentence: show only windows"
 msgid "From the current screen"
 msgstr "Iš dabartinio ekrano"
 
-#: ConfigGeneral.qml:162
+#: ConfigGeneral.qml:137
 #, kde-format
 msgctxt "@option:check completes sentence: show only windows"
 msgid "That are minimized"
 msgstr "Tuos, kurie suskleisti"
 
-#: ConfigGeneral.qml:171
+#: ConfigGeneral.qml:146
 #, kde-format
 msgctxt "@label:listbox sort windows is list"
 msgid "Sort:"
 msgstr "Rikiuoti:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:153
 #, kde-format
 msgctxt "@item:inlistbox sort windows in list"
 msgid "By time opened"
 msgstr "Pagal atvėrimo laiką"
 
-#: ConfigGeneral.qml:182
+#: ConfigGeneral.qml:157
 #, kde-format
 msgctxt "@item:inlistbox sort windows in list"
 msgid "Alphabetically"
 msgstr "Pagal abėcėlę"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:161
 #, kde-format
 msgctxt "@item:inlistbox sort windows in list"
 msgid "Alphabetically, grouped by virtual desktop"
 msgstr "Pagal abėcėlę, grupuojant pagal virtualų darbalaukį"
 
-#: ConfigGeneral.qml:190
+#: ConfigGeneral.qml:165
 #, kde-format
 msgctxt "@item:inlistbox sort windows in list"
 msgid "Alphabetically, grouped by activity"
 msgstr "Pagal abėcėlę, grupuojant pagal veiklą"
 
-#: ConfigGeneral.qml:194
+#: ConfigGeneral.qml:169
 #, kde-format
 msgctxt "@item:inlistbox sort windows in list"
 msgid "By last activated time"
 msgstr "Pagal paskutinio aktyvavimo laiką"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:173
 #, kde-format
 msgctxt "@item:inlistbox sort windows in list"
 msgid "By horizontal window position"
@@ -186,6 +193,10 @@ msgstr "Nėra atvertų langų"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
 msgid "Plasma Desktop"
 msgstr "Plasma darbalaukis"
+
+#~ msgctxt "@option:check open-on-hover is enabled, with the following delay:"
+#~ msgid "Enabled, with delay:"
+#~ msgstr "Įjungta, su delsa:"
 
 #~ msgid "Show active application's name on Panel button"
 #~ msgstr "Rodyti skydelio mygtuke aktyvios programos pavadinimą"
