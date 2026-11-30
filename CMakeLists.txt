@@ -252,6 +252,10 @@ add_definitions(
     -DQT_NO_CONTEXTLESS_CONNECT
 )
 
+if(KF6_VERSION VERSION_GREATER_EQUAL "6.33.0")
+    add_definitions(-DQT_NO_QPAIR)
+endif()
+
 configure_file(config-workspace.h.cmake ${CMAKE_CURRENT_BINARY_DIR}/config-workspace.h)
 
 plasma_install_package(desktoppackage org.kde.plasma.desktop shells shell)

@@ -162,7 +162,7 @@ private:
     QString loadConfigData() const;
     void loadChangedPositions();
     QByteArray prepareAndGetChangedPositionsJson();
-    QPair<bool, bool> restoreChangedPositions();
+    std::pair<bool, bool> restoreChangedPositions();
     void maybeRestoreAndApplyChangedPositions(bool forceConvertAndSave);
     QString convertDesktopPath(const QString &path);
 
