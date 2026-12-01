@@ -22,14 +22,17 @@ KCM.SimpleKCM {
         unsavedChanges = false
     }
 
-    Kirigami.FormLayout {
-
-        KeySequenceItem {
-            id: button
-            Kirigami.FormData.label: i18ndc("plasma_shell_org.kde.plasma.desktop", "@action:button set keyboard shortcut for", "Activate widget as if clicked:")
-            keySequence: Plasmoid.globalShortcut
-            patterns: ShortcutPattern.Modifier | ShortcutPattern.ModifierAndKey
-            onKeySequenceModified: root.unsavedChanges = keySequence !== Plasmoid.globalShortcut
+    Kirigami.Form {
+        Kirigami.FormGroup {
+            Kirigami.FormEntry {
+                title: i18ndc("plasma_shell_org.kde.plasma.desktop", "@action:button set keyboard shortcut for", "Activate widget as if clicked:")
+                contentItem: KeySequenceItem {
+                    id: button
+                    keySequence: Plasmoid.globalShortcut
+                    patterns: ShortcutPattern.Modifier | ShortcutPattern.ModifierAndKey
+                    onKeySequenceModified: root.unsavedChanges = keySequence !== Plasmoid.globalShortcut
+                }
+            }
         }
     }
 }
