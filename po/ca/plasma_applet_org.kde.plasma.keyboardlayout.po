@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 15:24+0000\n"
-"PO-Revision-Date: 2026-01-13 13:00+0100\n"
+"PO-Revision-Date: 2026-11-30 09:24+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -39,12 +39,10 @@ msgid "No flag available"
 msgstr "No hi ha cap bandera disponible"
 
 #: qml/configGeneral.qml:113
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens kcm_keyboard"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button opens kcm_keyboard"
 msgid "Configure Layouts…"
-msgstr "Configura…"
+msgstr "Configura les disposicions…"
 
 #~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
 #~ msgid "Layouts:"

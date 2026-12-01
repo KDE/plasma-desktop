@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 19:44+0000\n"
-"PO-Revision-Date: 2026-11-17 05:45-0300\n"
+"PO-Revision-Date: 2026-11-30 08:30-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: code/tools.js:53
 #, kde-format
@@ -59,19 +59,17 @@ msgid "Icon:"
 msgstr "Ícone:"
 
 #: ConfigGeneral.qml:49
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
-msgstr "Aplicativos"
+msgstr "Menu do aplicativo"
 
 #: ConfigGeneral.qml:50
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt ""
 "@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
 msgid "Application Dashboard"
-msgstr "Aplicativos"
+msgstr "Painel do aplicativo"
 
 #: ConfigGeneral.qml:55
 #, kde-format

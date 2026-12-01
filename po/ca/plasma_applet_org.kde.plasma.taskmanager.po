@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:11+0000\n"
-"PO-Revision-Date: 2026-11-22 20:25+0100\n"
+"PO-Revision-Date: 2026-11-30 09:36+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -134,62 +134,46 @@ msgstr "Comportament"
 #, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr ""
+msgstr "En els consells d'eines de les tasques:"
 
 #: qml/ConfigAppearance.qml:54
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
 msgstr "Mostra vistes prèvies petites de les finestres"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
-msgstr "Oculta les altres finestres en passar per sobre de les vistes prèvies"
+msgstr "Oculta les altres finestres en passar per sobre de la vista prèvia"
 
 #: qml/ConfigAppearance.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr "Oculta les altres finestres en passar per sobre dels consells d'eines"
+msgstr "Oculta les altres finestres en passar per sobre de la tasca"
 
 #: qml/ConfigAppearance.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "Mostra els controls multimèdia i del volum al consell d'eina"
+msgstr "Mostra els controls multimèdia i del volum"
 
 #: qml/ConfigAppearance.qml:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "Mostra un indicador quan una tasca està reproduint àudio"
+msgstr "Quan una tasca està reproduint àudio:"
 
 #: qml/ConfigAppearance.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "Mostra un indicador quan una tasca està reproduint àudio"
+msgstr "Mostra un indicador en la icona de la tasca"
 
 #: qml/ConfigAppearance.qml:97
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Silencia la tasca en fer clic a l'indicador"
@@ -198,15 +182,13 @@ msgstr "Silencia la tasca en fer clic a l'indicador"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "En el plafó:"
 
 #: qml/ConfigAppearance.qml:109
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "Omple l'espai lliure en el plafó"
+msgstr "Omple l'espai lliure disponible"
 
 #: qml/ConfigAppearance.qml:113
 #, kde-format

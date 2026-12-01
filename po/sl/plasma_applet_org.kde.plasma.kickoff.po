@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 19:44+0000\n"
-"PO-Revision-Date: 2026-04-10 06:41+0200\n"
+"PO-Revision-Date: 2026-11-30 07:43+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: LUGOS\n"
 "Language: sl\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: code/tools.js:23
 #, kde-format
@@ -59,12 +59,10 @@ msgid "Icon:"
 msgstr "Ikona:"
 
 #: ConfigGeneral.qml:45
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Change Application Launcher's icon"
+#, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "Spremeni ikono zaganjalnika aplikacij"
+msgstr "Zaganjalnik aplikacij"
 
 #: ConfigGeneral.qml:51
 #, kde-format

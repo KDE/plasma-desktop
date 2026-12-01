@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:11+0000\n"
-"PO-Revision-Date: 2026-11-11 23:01+0200\n"
+"PO-Revision-Date: 2026-11-30 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -142,69 +142,49 @@ msgid "Behavior"
 msgstr "Поведение"
 
 #: qml/ConfigAppearance.qml:50
-#, fuzzy, kde-format
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr "Показывать всплывающие подсказки"
+msgstr "Во всплывающих подсказках:"
 
 #: qml/ConfigAppearance.qml:54
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
-msgstr "Показывать небольшие миниатюры"
+msgstr "Показывать миниатюры окон"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
 msgstr "Скрывать другие окна при наведении указателя мыши на миниатюру"
 
 #: qml/ConfigAppearance.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr ""
-"Скрывать другие окна при наведении указателя мыши на всплывающие подсказки"
+msgstr "Скрывать другие окна при наведении указателя мыши на приложение"
 
 #: qml/ConfigAppearance.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr ""
-"Показывать во всплывающей подсказке сведения об источнике звука и кнопки "
-"управления громкостью"
+msgstr "Показывать кнопки управления воспроизведением и громкостью"
 
 #: qml/ConfigAppearance.qml:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "Показывать индикатор при воспроизведении звука"
+msgstr "Если приложение воспроизводит звук:"
 
 #: qml/ConfigAppearance.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "Показывать индикатор при воспроизведении звука"
+msgstr "Показывать индикатор на значке приложения"
 
 #: qml/ConfigAppearance.qml:97
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Отключать звук щелчком по индикатору"
@@ -213,15 +193,13 @@ msgstr "Отключать звук щелчком по индикатору"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "На панели:"
 
 #: qml/ConfigAppearance.qml:109
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "Занимать всё свободное место на панели"
+msgstr "Занимать всё свободное место"
 
 #: qml/ConfigAppearance.qml:113
 #, kde-format

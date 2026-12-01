@@ -17,8 +17,8 @@ msgstr ""
 "Project-Id-Version: plasma_applet_launcher\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 19:44+0000\n"
-"PO-Revision-Date: 2026-10-04 08:28+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-11-30 07:49+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -69,11 +69,10 @@ msgid "Icon:"
 msgstr "Значок:"
 
 #: ConfigGeneral.qml:45
-#, fuzzy, kde-format
-#| msgid "Application Launcher"
+#, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "Запуск приложений"
+msgstr "Меню запуска приложений"
 
 #: ConfigGeneral.qml:51
 #, kde-format

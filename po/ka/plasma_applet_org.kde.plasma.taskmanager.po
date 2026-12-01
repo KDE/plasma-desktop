@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:11+0000\n"
-"PO-Revision-Date: 2026-10-02 03:08+0200\n"
+"PO-Revision-Date: 2026-11-30 07:32+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: backend.cpp:339
 #, kde-format
@@ -127,66 +127,49 @@ msgid "Behavior"
 msgstr "ქცევა"
 
 #: qml/ConfigAppearance.qml:50
-#, fuzzy, kde-format
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr "მინიშნებების ჩვენება"
+msgstr "ამოცანის მინიშნებებში:"
 
 #: qml/ConfigAppearance.qml:54
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
-msgstr "ფანჯრების პატარა გადახედვების ჩვენება"
+msgstr "ფანჯრების პატარა მინიატურების ჩვენება"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
 msgstr "სხვა ფანჯრების დამალვა მინიატურებზე თაგუნას გაჩერებისას"
 
 #: qml/ConfigAppearance.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr "სხვა ფანჯრების დამალვა მინიშნებებზე თაგუნას გაჩერებისას"
+msgstr "სხვა ფანჯრების დამალვა ამოცანაზე თაგუნას გაჩერებისას"
 
 #: qml/ConfigAppearance.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "მედიის და ხმის კონტროლის მართვის ელემენტების ჩვენება მინიშნებაზე"
+msgstr "მედიის და ხმის კონტროლის მართვის ელემენტების ჩვენება"
 
 #: qml/ConfigAppearance.qml:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "მაჩვენებელი, როცა ამოცანა ხმას უკრავს"
+msgstr "ამოცანებზე, რომლებიც ხმას უკრავენ:"
 
 #: qml/ConfigAppearance.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "მაჩვენებელი, როცა ამოცანა ხმას უკრავს"
+msgstr "მაჩვენებლის ჩვენება ამოცანის ხატულაზე"
 
 #: qml/ConfigAppearance.qml:97
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "ამოცანის დადუმება მაჩვენებელზე დაწკაპუნებისას"
@@ -195,15 +178,13 @@ msgstr "ამოცანის დადუმება მაჩვენე�
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "პანელზე:"
 
 #: qml/ConfigAppearance.qml:109
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "პანელზე თავისუფალი სივრცის შევსება"
+msgstr "ხელმისაწვდომი თავისუფალი სივრცის შევსება"
 
 #: qml/ConfigAppearance.qml:113
 #, kde-format
@@ -373,7 +354,7 @@ msgctxt ""
 "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
 "window previews' "
 msgid "Shows small window previews"
-msgstr "ფანჯრების პატარა გადახედვების ჩვენება"
+msgstr "აჩვენებს ფანჯრის პატარა მინაიტურებს"
 
 #: qml/ConfigBehavior.qml:112
 #, kde-format
@@ -381,7 +362,7 @@ msgctxt ""
 "@item:inlistbox Completes the sentence 'Clicking grouped task shows large "
 "window previews' "
 msgid "Shows large window previews"
-msgstr "ფანჯრების დიდი გადახედვების ჩვენება"
+msgstr "ფანჯრების დიდი მინიატურების ჩვენება"
 
 #: qml/ConfigBehavior.qml:113
 #, kde-format

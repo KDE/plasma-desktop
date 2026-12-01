@@ -3,21 +3,21 @@
 #
 # Serdar Soytetir <tulliana@gmail.com>, 2009.
 # Volkan Gezer <volkangezer@gmail.com>, 2013.
-# SPDX-FileCopyrightText: 2022, 2024, 2025, 2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022, 2024-2026 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_windowlist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:03+0000\n"
-"PO-Revision-Date: 2026-02-02 21:25+0300\n"
-"Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
+"PO-Revision-Date: 2026-11-30 21:58+0300\n"
+"Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: config.qml:13
 #, kde-format
@@ -65,18 +65,16 @@ msgid "Not applicable when the widget is on the Desktop."
 msgstr "Araç takımı Masaüstü’ndeyken kullanılabilir değildir."
 
 #: ConfigGeneral.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:checkbox"
-#| msgid "Open on hover:"
+#, kde-format
 msgctxt "@label:checkbox completes … open afer (configurable delay)"
 msgid "When hovered:"
-msgstr "Üzerine gelindiğinde aç:"
+msgstr "Üzerine gelindiğinde:"
 
 #: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
 msgid "Open after"
-msgstr ""
+msgstr "Sonrasında aç"
 
 #: ConfigGeneral.qml:93
 #, kde-format
@@ -87,23 +85,18 @@ msgstr[0] "%1 ms"
 msgstr[1] "%1 ms"
 
 #: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgctxt "short for millisecond(s)"
-#| msgid "ms"
-#| msgid_plural "ms"
+#, kde-format
 msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
-msgstr[0] "ms"
-msgstr[1] "ms"
+msgstr[0] " ms"
+msgstr[1] " ms"
 
 #: ConfigGeneral.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox accessible %1 is milliseconds"
-#| msgid "Hover open delay %1 ms"
+#, kde-format
 msgctxt "@label:spinbox accessible name"
 msgid "Hover open delay"
-msgstr "Üzerine gelindiğinde açma gecikmesi %1 ms"
+msgstr "Üzerine gelindiğinde açma gecikmesi"
 
 #: ConfigGeneral.qml:113
 #, kde-format

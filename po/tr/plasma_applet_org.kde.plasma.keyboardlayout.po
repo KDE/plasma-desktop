@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 15:24+0000\n"
-"PO-Revision-Date: 2026-11-10 21:39+0300\n"
+"PO-Revision-Date: 2026-11-30 21:58+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -37,12 +37,10 @@ msgid "No flag available"
 msgstr "Kullanılabilir bayrak yok"
 
 #: qml/configGeneral.qml:113
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens kcm_keyboard"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button opens kcm_keyboard"
 msgid "Configure Layouts…"
-msgstr "Yapılandır…"
+msgstr "Yerleşimleri Yapılandır…"
 
 #~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
 #~ msgid "Layouts:"

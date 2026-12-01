@@ -1,7 +1,7 @@
 # translation of kcmaccess.po to Slovenian
 # Translation of kcmaccess.po to Slovenian
 # SLOVENIAN TRANSLATION OF KCMACCESS.
-# $Id: kcm_access.po 1754906 2026-11-30 01:46:14Z scripty $
+# $Id: kcm_access.po 1754949 2026-12-01 01:45:20Z scripty $
 # $Source$
 #
 # Copyright (C) 2001, 2003, 2005, 2006 Free Software Foundation, Inc.
@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kcmaccess\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:03+0000\n"
-"PO-Revision-Date: 2026-09-03 07:35+0200\n"
+"PO-Revision-Date: 2026-11-30 07:40+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -25,7 +25,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
 "Translator: Andrej Mernik <andrejm@ubuntu.si>\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcmaccess.cpp:117 kcmaccess.cpp:145
 #, kde-format
@@ -737,7 +737,7 @@ msgstr "Zoom in povečevalo"
 #, kde-format
 msgctxt "@title Category name in sidebar"
 msgid "Text Size"
-msgstr ""
+msgstr "Velikost besedila"
 
 #: ui/main.qml:39
 #, kde-format
@@ -1032,14 +1032,15 @@ msgid ""
 "keeps their proportions; on low-resolution screens, some small graphics may "
 "look slightly blurry."
 msgstr ""
+"Priporočljivo v večini primerov. Poveča besedilo in vse ostalo, pri čemer "
+"ohrani razmerja; na zaslonih z nizko ločljivostjo so lahko nekateri manjši "
+"grafični elementi videti nekoliko zamegljeni."
 
 #: ui/TextSize.qml:18
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Shortcuts…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Display Scale…"
-msgstr "Konfiguriraj bližnjice…"
+msgstr "Konfiguriraj merilo prikaza …"
 
 #: ui/TextSize.qml:25
 #, kde-format
@@ -1049,14 +1050,15 @@ msgid ""
 "changes can make text no longer fit or look good next to icons and other "
 "elements."
 msgstr ""
+"Primerno le za manjše spremembe velikosti. Spremeni se zgolj besedilo, zato "
+"lahko zaradi večjih sprememb besedilo ne ustreza več ali pa ob ikonah in "
+"drugih elementih ni videti dobro."
 
 #: ui/TextSize.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Shortcuts…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Fonts…"
-msgstr "Konfiguriraj bližnjice…"
+msgstr "Konfiguriraj pisave…"
 
 #: ui/ZoomMagnifier.qml:24
 #, kde-format
