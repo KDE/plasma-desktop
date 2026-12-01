@@ -11,10 +11,10 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import QtQuick.Layouts
+import QtQuick.Templates as T
 import org.kde.plasma.components as PC3
 import org.kde.plasma.extras as PlasmaExtras
 import org.kde.kirigami as Kirigami
-import org.kde.kirigamiaddons.components as KirigamiComponents
 import org.kde.coreaddons as KCoreAddons
 import org.kde.kcmutils as KCM
 import org.kde.config as KConfig
@@ -26,7 +26,7 @@ PlasmaExtras.PlasmoidHeading {
     property alias searchText: searchField.text
     property Item configureButton: configureButton
     property Item pinButton: pinButton
-    property Item avatar: avatar
+    property Item avatar: avatarButton
     property real preferredNameAndIconWidth: 0
 
     contentHeight: layoutContainer.height
@@ -75,22 +75,46 @@ PlasmaExtras.PlasmoidHeading {
                 height: parent.height
                 width: root.preferredNameAndIconWidth - layoutContainer.anchors.leftMargin
 
-                KirigamiComponents.AvatarButton {
-                    id: avatar
-                    visible: KConfig.KAuthorized.authorizeControlModule("kcm_users")
-
+                T.ToolButton {
+                    id: avatarButton
                     Layout.fillHeight: true
                     Layout.minimumWidth: height
                     Layout.maximumWidth: height
 
+                    display: PC3.AbstractButton.IconOnly
                     text: i18nc("@action:button icon-only, for tooltip/Accessible", "Open user settings")
-                    name: kuser.fullName
 
-                    // The icon property emits two signals in a row during which it
-                    // changes to an empty URL and probably back to the same
-                    // static file path, so we need QtQuick.Image not to cache it.
-                    cache: false
-                    source: kuser.faceIconUrl
+                    PC3.ToolTip.text: text
+                    PC3.ToolTip.delay: Kirigami.Units.toolTipDelay
+                    PC3.ToolTip.visible: hovered
+                    enabled: KConfig.KAuthorized.authorizeControlModule("kcm_users")
+                    hoverEnabled: enabled
+
+                    HoverHandler {
+                        cursorShape: Qt.PointingHandCursor
+                    }
+
+                    contentItem: Kirigami.Avatar {
+                        id: avatar
+
+                        name: kuser.fullName
+
+                        // The icon property emits two signals in a row during which it
+                        // changes to an empty URL and probably back to the same
+                        // static file path, so we need QtQuick.Image not to cache it.
+                        cache: false
+                        source: kuser.faceIconUrl
+
+                    }
+                    leftInset: down ? -2 : -1
+                    topInset: leftInset
+                    rightInset: leftInset
+                    bottomInset: leftInset
+                    background: Rectangle {
+                        radius: width
+                        color: Kirigami.Theme.highlightColor
+                        visible: avatarButton.hovered || avatarButton.visualFocus
+                    }
 
                     Keys.onTabPressed: event => {
                         root.tabSetFocus(event, kickoff.firstCentralPane);
@@ -237,11 +261,11 @@ PlasmaExtras.PlasmoidHeading {
                     Keys.onPressed: event => {
                         switch (KickoffSingleton.navigationKey(event)) {
                             case Qt.Key_Left: if (activeFocus) {
-                                (sideBarOnRight ? configureButton : avatar).forceActiveFocus(
+                                (sideBarOnRight ? configureButton : avatarButton).forceActiveFocus(
                                     Application.layoutDirection === Qt.RightToLeft ? Qt.TabFocusReason : Qt.BacktabFocusReason)
                             } break
                             case Qt.Key_Right: if (activeFocus) {
-                                (sideBarOnRight ? avatar : configureButton).forceActiveFocus(
+                                (sideBarOnRight ? avatarButton : configureButton).forceActiveFocus(
                                     Application.layoutDirection === Qt.RightToLeft ? Qt.BacktabFocusReason : Qt.TabFocusReason)
                             } break
                             default:
