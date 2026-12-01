@@ -57,29 +57,36 @@ KCM.ScrollViewKCM {
         }
     }
 
-    header: Kirigami.FormLayout {
-        ComboBox {
-            id: filterMode
-            Kirigami.FormData.label: i18nc("@label:listbox filter mode", "Files:")
-            model: [i18nc("@item:inlistbox filter mode", "Show all"), i18nc("@item:inlistbox filter mode", "Show matching"), i18nc("@item:inlistbox filter mode", "Hide matching")]
-        }
-
-        TextField {
-            id: filterPattern
-            Kirigami.FormData.label: i18nc("@label:textbox", "File name pattern:")
-            enabled: (filterMode.currentIndex > 0)
-            inputMethodHints: Qt.ImhNoPredictiveText
-        }
-
-        Kirigami.SearchField {
-            id: mimeFilter
-            Kirigami.FormData.label: i18nc("@label:textbox filter list by", "File types:")
-            enabled: (filterMode.currentIndex > 0)
-        }
-
-        CheckBox {
-            id: showHiddenFiles
-            Kirigami.FormData.label: i18nc("@option:check prefix", "Show hidden files:")
+    header: Kirigami.Form {
+        Kirigami.FormGroup {
+            Kirigami.FormEntry {
+                title: i18nc("@label:listbox filter mode", "Files:")
+                contentItem: ComboBox {
+                    id: filterMode
+                    model: [i18nc("@item:inlistbox filter mode", "Show all"), i18nc("@item:inlistbox filter mode", "Show matching"), i18nc("@item:inlistbox filter mode", "Hide matching")]
+                }
+            }
+            Kirigami.FormEntry {
+                contentItem: CheckBox {
+                    id: showHiddenFiles
+                    text: i18nc("@option:check prefix", "Show hidden files")
+                }
+            }
+            Kirigami.FormEntry {
+                enabled: (filterMode.currentIndex > 0)
+                title: i18nc("@label:textbox", "File name pattern:")
+                contentItem: TextField {
+                    id: filterPattern
+                    inputMethodHints: Qt.ImhNoPredictiveText
+                }
+            }
+            Kirigami.FormEntry {
+                enabled: (filterMode.currentIndex > 0)
+                title: i18nc("@label:textbox filter list by", "File types:")
+                contentItem: Kirigami.SearchField {
+                    id: mimeFilter
+                }
+            }
         }
     }
 
