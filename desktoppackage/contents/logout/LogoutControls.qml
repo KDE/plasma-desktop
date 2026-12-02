@@ -23,6 +23,7 @@ Item {
 
     readonly property Item hostRoot: parent
     readonly property bool showAllOptions: sdtype === ShutdownType.ShutdownTypeDefault
+    readonly property bool shutdownInhibited: maysd && shutdownInhibitors.length > 0
 
     opacity: 0
     onHostRootChanged: fadeIn.restart()
@@ -120,7 +121,21 @@ Item {
                          "%1 other users are currently logged in. If the computer is shut down or restarted, those users may lose work.",
                          otherSessionsModel.count)
             textFormat: Text.PlainText
-            visible: otherSessionsModel.count > 0 && (sdtype !== ShutdownType.ShutdownTypeNone || controls.showAllOptions)
+            visible: otherSessionsModel.count > 0 && !controls.shutdownInhibited && (sdtype !== ShutdownType.ShutdownTypeNone || controls.showAllOptions)
+        }
+
+        PlasmaComponents.Label {
+            font.pointSize: Kirigami.Theme.defaultFont.pointSize + 1
+            Layout.maximumWidth: Math.max(Kirigami.Units.gridUnit * 16, logoutButtonsRow.implicitWidth)
+            Layout.alignment: Qt.AlignHCenter
+            Layout.fillWidth: true
+            horizontalAlignment: Text.AlignHCenter
+            wrapMode: Text.WordWrap
+            font.italic: true
+            // Context property provided by the logout greeter.
+            text: shutdownInhibitorsText
+            textFormat: Text.PlainText
+            visible: controls.shutdownInhibited && (sdtype !== ShutdownType.ShutdownTypeNone || controls.showAllOptions)
         }
 
         PlasmaComponents.Label {
@@ -139,7 +154,7 @@ Item {
                 }
             }
             textFormat: Text.PlainText
-            visible: rebootToFirmwareSetup
+            visible: rebootToFirmwareSetup && !controls.shutdownInhibited
         }
 
         PlasmaComponents.Label {
@@ -152,7 +167,7 @@ Item {
             font.italic: true
             text: i18nd("plasma_shell_org.kde.plasma.desktop", "When restarted, the computer will enter the boot loader menu.")
             textFormat: Text.PlainText
-            visible: rebootToBootLoaderMenu
+            visible: rebootToBootLoaderMenu && !controls.shutdownInhibited
         }
 
         PlasmaComponents.Label {
@@ -165,7 +180,7 @@ Item {
             font.italic: true
             text: i18ndc("plasma_shell_org.kde.plasma.desktop", "%1 is a boot loader entry", "When restarted, the computer will switch to %1.", rebootToBootLoaderEntry)
             textFormat: Text.PlainText
-            visible: rebootToBootLoaderEntry != ""
+            visible: rebootToBootLoaderEntry != "" && !controls.shutdownInhibited
         }
 
         GridLayout {
@@ -225,8 +240,8 @@ Item {
                 }
                 KeyNavigation.left: hibernateButton
                 KeyNavigation.right: rebootWithoutUpdatesButton
-                focus: sdtype === ShutdownType.ShutdownTypeReboot
-                visible: maysd && (sdtype === ShutdownType.ShutdownTypeReboot || controls.showAllOptions)
+                focus: sdtype === ShutdownType.ShutdownTypeReboot && !controls.shutdownInhibited
+                visible: maysd && !controls.shutdownInhibited && (sdtype === ShutdownType.ShutdownTypeReboot || controls.showAllOptions)
             }
             LogoutButton {
                 id: rebootWithoutUpdatesButton
@@ -239,7 +254,7 @@ Item {
                 }
                 KeyNavigation.left: rebootButton
                 KeyNavigation.right: shutdownButton
-                visible: maysd && softwareUpdatePending && (sdtype === ShutdownType.ShutdownTypeReboot || controls.showAllOptions)
+                visible: maysd && !controls.shutdownInhibited && softwareUpdatePending && (sdtype === ShutdownType.ShutdownTypeReboot || controls.showAllOptions)
             }
             LogoutButton {
                 id: shutdownButton
@@ -262,8 +277,8 @@ Item {
                 }
                 KeyNavigation.left: rebootWithoutUpdatesButton
                 KeyNavigation.right: shutdownWithoutUpdatesButton
-                focus: sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions
-                visible: maysd && (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions)
+                focus: (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions) && !controls.shutdownInhibited
+                visible: maysd && !controls.shutdownInhibited && (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions)
             }
             LogoutButton {
                 id: shutdownWithoutUpdatesButton
@@ -276,8 +291,8 @@ Item {
                 }
                 KeyNavigation.left: shutdownButton
                 KeyNavigation.right: logoutButton
-                focus: sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions
-                visible: maysd && softwareUpdatePending && (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions)
+                focus: (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions) && !controls.shutdownInhibited
+                visible: maysd && !controls.shutdownInhibited && softwareUpdatePending && (sdtype === ShutdownType.ShutdownTypeHalt || controls.showAllOptions)
             }
             LogoutButton {
                 id: logoutButton
@@ -288,7 +303,7 @@ Item {
                 onClicked: controls.hostRoot.logoutRequested()
                 KeyNavigation.left: shutdownWithoutUpdatesButton
                 KeyNavigation.right: cancelButton
-                focus: sdtype === ShutdownType.ShutdownTypeNone
+                focus: sdtype === ShutdownType.ShutdownTypeNone || (controls.showAllOptions && controls.shutdownInhibited)
                 visible: canLogout && (sdtype === ShutdownType.ShutdownTypeNone || controls.showAllOptions)
             }
             LogoutButton {
@@ -299,6 +314,7 @@ Item {
                 onClicked: controls.hostRoot.cancelRequested()
                 KeyNavigation.left: logoutButton
                 KeyNavigation.right: suspendButton
+                focus: controls.shutdownInhibited && (sdtype === ShutdownType.ShutdownTypeHalt || sdtype === ShutdownType.ShutdownTypeReboot)
             }
         }
     }

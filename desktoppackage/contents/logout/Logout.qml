@@ -39,7 +39,7 @@ Item {
 
     property real timeout: 30
     property real remainingTime: root.timeout
-    readonly property bool countingDown: countDownTimer.running
+    readonly property bool countingDown: countDownTimer.running && !shutdownBlocked
 
     property var currentAction: {
         switch (sdtype) {
@@ -53,6 +53,14 @@ Item {
     }
 
     readonly property bool showAllOptions: sdtype === ShutdownType.ShutdownTypeDefault
+    readonly property bool shutdownBlocked: maysd && shutdownInhibitors.length > 0
+        && (sdtype === ShutdownType.ShutdownTypeHalt || sdtype === ShutdownType.ShutdownTypeReboot)
+
+    onShutdownBlockedChanged: {
+        if (shutdownBlocked) {
+            AutoTriggerTimer.cancelAutoTrigger();
+        }
+    }
 
     Component {
         id: controlsComponent
@@ -65,7 +73,12 @@ Item {
         }
     }
 
-    Component.onCompleted: ensureControlsExist()
+    Component.onCompleted: {
+        if (shutdownBlocked) {
+            countDownTimer.running = false;
+        }
+        ensureControlsExist();
+    }
 
     // Not MouseArea: hovering a LogoutButton steals
     // the pointer from it, so containsMouse would flicker and the row would
