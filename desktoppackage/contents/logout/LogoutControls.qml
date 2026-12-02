@@ -10,6 +10,7 @@ import QtQuick.Layouts
 import org.kde.plasma.components as PlasmaComponents
 import org.kde.coreaddons as KCoreAddons
 import org.kde.kirigami as Kirigami
+import org.kde.kirigami.delegates as KirigamiDelegates
 import org.kde.plasma.private.logoutgreeter
 
 import org.kde.breeze.components
@@ -167,6 +168,31 @@ Item {
             text: i18ndc("plasma_shell_org.kde.plasma.desktop", "%1 is a boot loader entry", "When restarted, the computer will switch to %1.", Logind.rebootToBootLoaderEntry)
             textFormat: Text.PlainText
             visible: Logind.rebootToBootLoaderEntry !== ""
+        }
+
+        PlasmaComponents.Label {
+            font.pointSize: Kirigami.Theme.defaultFont.pointSize + 1
+            Layout.maximumWidth: Math.max(Kirigami.Units.gridUnit * 16, logoutButtonsRow.implicitWidth)
+            Layout.alignment: Qt.AlignHCenter
+            Layout.fillWidth: true
+            horizontalAlignment: Text.AlignHCenter
+            wrapMode: Text.WordWrap
+            font.italic: true
+            text: i18nd("plasma_shell_org.kde.plasma.desktop", "The following apps are busy or have unsaved changes.");
+            visible: logoutPromptRepeater.count > 0
+        }
+
+        Repeater {
+            id: logoutPromptRepeater
+            model: LogoutInhibitionsModel
+            delegate: KirigamiDelegates.IconTitleSubtitle {
+                required property string appName
+                required property string appIcon
+                required property string reason
+                icon.name: appIcon
+                title: appName
+                subtitle: reason
+            }
         }
 
         GridLayout {
