@@ -47,352 +47,315 @@ KCM.SimpleKCM {
 
     readonly property bool lockedByKiosk: !KAuthorized.authorize("editable_desktop_icons")
 
-    KIconThemes.IconDialog {
-        id: iconDialog
-        onIconNameChanged: iconName => configIcons.cfg_icon = iconName || "folder-symbolic";
-    }
-
-    Kirigami.FormLayout {
-        // Panel button
-        RowLayout {
-            spacing: Kirigami.Units.smallSpacing
-            visible: configIcons.inPanel
-
-            Kirigami.FormData.label: i18nc("@title:group prefix for checkbox + button", "Panel button:")
-
-            CheckBox {
-                id: useCustomIcon
+    Kirigami.Form {
+        Kirigami.FormGroup {
+            Kirigami.FormEntry {
+                title: i18nc("@title:group prefix for checkbox + button", "Panel button:")
                 visible: configIcons.inPanel
-                checked: configIcons.cfg_useCustomIcon
-                text: i18nc("@option:check", "Use a custom icon")
+                contentItem: CheckBox {
+                    id: useCustomIcon
+                    checked: configIcons.cfg_useCustomIcon
+                    text: i18nc("@option:check", "Use a custom icon")
+                }
+                trailingItems: [
+                    Button {
+                        id: iconButton
+                        Layout.minimumWidth: Kirigami.Units.iconSizes.large + Kirigami.Units.smallSpacing * 2
+                        Layout.maximumWidth: Layout.minimumWidth
+                        Layout.minimumHeight: Layout.minimumWidth
+                        Layout.maximumHeight: Layout.minimumWidth
+
+                        checkable: true
+                        enabled: useCustomIcon.checked
+
+                        onClicked: {
+                            checked = Qt.binding(() =>
+                            iconMenu.status === PlasmaExtras.Menu.Open);
+
+                            iconMenu.open(0, height);
+                        }
+
+                        Kirigami.Icon {
+                            anchors.centerIn: parent
+                            width: Kirigami.Units.iconSizes.large
+                            height: width
+                            source: configIcons.cfg_icon
+                        }
+
+                        PlasmaExtras.Menu {
+                            id: iconMenu
+                            visualParent: iconButton
+
+                            PlasmaExtras.MenuItem {
+                                text: i18nc("@item:inmenu Open icon chooser dialog", "Choose…")
+                                icon: "document-open-folder"
+                                onClicked: iconDialog.open()
+                            }
+
+                            PlasmaExtras.MenuItem {
+                                text: i18nc("@item:inmenu Reset icon to default", "Clear Icon")
+                                icon: "edit-clear"
+                                onClicked: configIcons.cfg_icon = "folder-symbolic";
+                            }
+                        }
+
+                        KIconThemes.IconDialog {
+                            id: iconDialog
+                            onIconNameChanged: iconName => configIcons.cfg_icon = iconName || "folder-symbolic";
+                        }
+                    }
+                ]
             }
-
-            Button {
-                id: iconButton
-                Layout.minimumWidth: Kirigami.Units.iconSizes.large + Kirigami.Units.smallSpacing * 2
-                Layout.maximumWidth: Layout.minimumWidth
-                Layout.minimumHeight: Layout.minimumWidth
-                Layout.maximumHeight: Layout.minimumWidth
-
-                checkable: true
-                enabled: useCustomIcon.checked
-
-                onClicked: {
-                    checked = Qt.binding(() =>
-                        iconMenu.status === PlasmaExtras.Menu.Open);
-
-                    iconMenu.open(0, height);
-                }
-
-                Kirigami.Icon {
-                    anchors.centerIn: parent
-                    width: Kirigami.Units.iconSizes.large
-                    height: width
-                    source: configIcons.cfg_icon
-                }
-            }
-
-            PlasmaExtras.Menu {
-                id: iconMenu
-                visualParent: iconButton
-
-                PlasmaExtras.MenuItem {
-                    text: i18nc("@item:inmenu Open icon chooser dialog", "Choose…")
-                    icon: "document-open-folder"
-                    onClicked: iconDialog.open()
-                }
-
-                PlasmaExtras.MenuItem {
-                    text: i18nc("@item:inmenu Reset icon to default", "Clear Icon")
-                    icon: "edit-clear"
-                    onClicked: configIcons.cfg_icon = "folder-symbolic";
-                }
-            }
-        }
-
-        Item {
-            visible: configIcons.inPanel
-            Kirigami.FormData.isSection: true
-        }
-
-
-
-        // Arrangement section
-        ComboBox {
-            id: arrangement
-            Layout.fillWidth: true
-            visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
-
-            Kirigami.FormData.label: i18nc("@label:listbox rows/columns", "Arrangement:")
-
-            model: [
-                i18nc("@item:inlistbox arrangement of icons", "In Rows"),
-                i18nc("@item:inlistbox arrangement of icons", "In Columns"),
-            ]
-        }
-
-        ComboBox {
-            id: alignment
-            Layout.fillWidth: true
-            visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
-
-            Kirigami.FormData.label: i18nc("@label:listbox, LtR/RtL", "Sort Alignment:")
-
-            model: {
-                const ltrText = i18nc("@item:inlistbox alignment of icons", "Left-to-Right");
-                const rtlText = i18nc("@item:inlistbox alignment of icons", "Right-to-Left");
-                if (Application.layoutDirection === Qt.LeftToRight) {
-                    return [ltrText, rtlText];
-                }
-                else {
-                    return [rtlText, ltrText];
-                }
-            }
-        }
-
-        CheckBox {
-            id: locked
-            visible: ("containmentType" in Plasmoid)
-            checked: configIcons.cfg_locked || configIcons.lockedByKiosk
-            enabled: !configIcons.lockedByKiosk
-
-            onCheckedChanged: {
-                if (!configIcons.lockedByKiosk) {
-                    configIcons.cfg_locked = checked;
-                }
-            }
-
-            text: i18nc("@option:check lock icon positions", "Lock in place")
-        }
-
-        Item {
-            Kirigami.FormData.isSection: true
-            visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
-        }
-
-
-        // Sorting section
-        ComboBox {
-            id: sortMode
-            Layout.fillWidth: true
-
-            Kirigami.FormData.label: i18nc("@label:listbox sort items by field", "Sort by:")
-
-            property int mode
-            // Manual arrangement is only supported on the desktop itself, not in Folder View widgets
-            readonly property bool manualAvailable: Plasmoid.isContainment
-            // FIXME TODO HACK: This maps the combo box list model to the KDirModel::ModelColumns
-            // enum, which should be done in C++.
-            readonly property var indexToMode: manualAvailable ? [-1, 0, 1, 6, 2] : [0, 1, 6, 2]
-            readonly property bool manual: indexToMode[currentIndex] === -1
-
-            model: (manualAvailable ? [i18nc("@item:inlistbox sort icons manually", "Manual")] : []).concat([
-                    i18nc("@item:inlistbox sort icons by name", "Name"),
-                    i18nc("@item:inlistbox sort icons by size", "Size"),
-                    i18nc("@item:inlistbox sort icons by file type", "Type"),
-                    i18nc("@item:inlistbox sort icons by date", "Date")])
-
-            Component.onCompleted: {
-                if (!manualAvailable && mode === -1) {
-                    mode = 0;
-                }
-                currentIndex = indexToMode.indexOf(mode);
-            }
-            onActivated: index => mode = indexToMode[index]
-        }
-
-        CheckBox {
-            id: sortDesc
-
-            enabled: !sortMode.manual
-
-            text: i18nc("@option:check sort icons in descending order", "Descending")
-        }
-
-        CheckBox {
-            id: sortDirsFirst
-
-            enabled: !sortMode.manual
-
-            text: i18nc("@option:check sort icons with folders first", "Folders first")
-        }
-
-        Item {
-            Kirigami.FormData.isSection: true
-        }
-
-
-        // View Mode section (only if we're a pop-up)
-        ComboBox {
-            id: viewMode
-            visible: configIcons.inPanel
-            Layout.fillWidth: true
-
-            Kirigami.FormData.label: i18nc("whether to use icon or list view", "View mode:")
-
-            model: [i18nc("@item:inlistbox show icons in a list", "List"),
+            Kirigami.FormSeparator { visible: configIcons.inPanel }
+            Kirigami.FormEntry {
+                visible: configIcons.inPanel
+                title: i18nc("whether to use icon or list view", "View mode:")
+                contentItem: ComboBox {
+                    id: viewMode
+                    Layout.fillWidth: true
+                    model: [i18nc("@item:inlistbox show icons in a list", "List"),
                     i18nc("@item:inlistbox show icons in a grid", "Grid")]
-        }
-
-
-        // Size section
-        Slider {
-            id: iconSize
-
-            Layout.fillWidth: true
-            visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
-
-            Kirigami.FormData.label: i18nc("@label:slider", "Icon size:")
-
-            from: 0
-            to: 9
-            stepSize: 1
-            snapMode: Slider.SnapAlways
-        }
-
-        RowLayout {
-            Layout.fillWidth: true
-
-            Label {
-                Layout.alignment: Qt.AlignLeft
+                }
+            }
+            Kirigami.FormEntry {
+                title: i18nc("@label:listbox rows/columns", "Arrangement:")
                 visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
+                contentItem: ComboBox {
+                    id: arrangement
+                    Layout.fillWidth: true
 
-                text: i18nc("@item:inrange smallest icon size", "Small")
+
+                    model: [
+                        i18nc("@item:inlistbox arrangement of icons", "In Rows"),
+                        i18nc("@item:inlistbox arrangement of icons", "In Columns"),
+                    ]
+                }
             }
-            Item {
-                Layout.fillWidth: true
-            }
-            Label {
-                Layout.alignment: Qt.AlignRight
+            Kirigami.FormEntry {
                 visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
+                contentItem: ComboBox {
+                    id: alignment
+                    Layout.fillWidth: true
 
-                text: i18nc("@item:inrange largest icon size", "Large")
+                    Kirigami.FormData.label: i18nc("@label:listbox, LtR/RtL", "Sort Alignment:")
+
+                    model: {
+                        const ltrText = i18nc("@item:inlistbox alignment of icons", "Left-to-Right");
+                        const rtlText = i18nc("@item:inlistbox alignment of icons", "Right-to-Left");
+                        if (Application.layoutDirection === Qt.LeftToRight) {
+                            return [ltrText, rtlText];
+                        }
+                        else {
+                            return [rtlText, ltrText];
+                        }
+                    }
+                }
+            }
+            Kirigami.FormSeparator { }
+            Kirigami.FormEntry {
+                title: i18nc("@label:listbox sort items by field", "Sort by:")
+                contentItem: ComboBox {
+                    id: sortMode
+                    Layout.fillWidth: true
+
+
+                    property int mode
+                    // Manual arrangement is only supported on the desktop itself, not in Folder View widgets
+                    readonly property bool manualAvailable: Plasmoid.isContainment
+                    // FIXME TODO HACK: This maps the combo box list model to the KDirModel::ModelColumns
+                    // enum, which should be done in C++.
+                    readonly property var indexToMode: manualAvailable ? [-1, 0, 1, 6, 2] : [0, 1, 6, 2]
+                    readonly property bool manual: indexToMode[currentIndex] === -1
+
+                    model: (manualAvailable ? [i18nc("@item:inlistbox sort icons manually", "Manual")] : []).concat([
+                        i18nc("@item:inlistbox sort icons by name", "Name"),
+                        i18nc("@item:inlistbox sort icons by size", "Size"),
+                        i18nc("@item:inlistbox sort icons by file type", "Type"),
+                        i18nc("@item:inlistbox sort icons by date", "Date")])
+
+                    Component.onCompleted: {
+                        if (!manualAvailable && mode === -1) {
+                            mode = 0;
+                        }
+                        currentIndex = indexToMode.indexOf(mode);
+                    }
+                    onActivated: index => mode = indexToMode[index]
+                }
+            }
+            Kirigami.FormEntry {
+                visible: Plasmoid.isContainment
+                enabled: !configIcons.lockedByKiosk
+                contentItem: CheckBox {
+                    id: locked
+                    checked: configIcons.cfg_locked || configIcons.lockedByKiosk
+
+                    onCheckedChanged: {
+                        if (!configIcons.lockedByKiosk) {
+                            configIcons.cfg_locked = checked;
+                        }
+                    }
+
+                    text: i18nc("@option:check lock icon positions", "Lock in place")
+                }
+            }
+            Kirigami.FormEntry {
+                contentItem: CheckBox {
+                    id: sortDesc
+
+                    enabled: !sortMode.manual
+
+                    text: i18nc("@option:check sort icons in descending order", "Descending")
+                }
+            }
+            Kirigami.FormEntry {
+                contentItem: CheckBox {
+                    id: sortDirsFirst
+                    enabled: !sortMode.manual
+                    text: i18nc("@option:check sort icons with folders first", "Folders first")
+                }
             }
         }
-
-        ComboBox {
-            id: labelWidth
+        Kirigami.FormGroup {
             visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
-            Layout.fillWidth: true
+            Kirigami.FormEntry {
+                title: i18nc("@label:slider", "Icon size:")
+                contentItem: ColumnLayout {
+                    Layout.fillWidth: true
+                    Slider {
+                        id: iconSize
 
-            Kirigami.FormData.label: i18nc("@label:listbox", "Label width:")
+                        Layout.fillWidth: true
 
-            model: [
-                i18nc("@item:inlistbox how long a text label should be", "Narrow"),
-                i18nc("@item:inlistbox how long a text label should be", "Medium"),
-                i18nc("@item:inlistbox how long a text label should be", "Wide"),
-            ]
-        }
+                        from: 0
+                        to: 9
+                        stepSize: 1
+                        snapMode: Slider.SnapAlways
+                    }
+                    RowLayout {
+                        Layout.fillWidth: true
 
-        SpinBox {
-            id: textLines
-            visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
+                        Label {
+                            Layout.alignment: Qt.AlignLeft
+                            Layout.fillWidth: true
+                            text: i18nc("@item:inrange smallest icon size", "Small")
+                        }
+                        Label {
+                            Layout.alignment: Qt.AlignRight
+                            visible: !configIcons.inPanel || viewMode.currentIndex === 1 /* Icons mode */
 
-            Kirigami.FormData.label: i18nc("@label:spinbox", "Text lines:")
-
-            from: 1
-            to: 10
-            stepSize: 1
-        }
-
-        Item {
-            Kirigami.FormData.isSection: true
-        }
-
-
-        // Features section
-        CheckBox {
-            id: toolTips
-
-            Kirigami.FormData.label: i18nc("@title:group prefix for checkbox group", "When hovering over icons:")
-
-            text: i18nc("@option:check When hovering over icons…", "Show tooltips")
-        }
-
-        CheckBox {
-            id: selectionMarkers
-            visible: Application.styleHints.singleClickActivation
-
-            text: i18nc("@option:check When hovering over icons…", "Show selection markers")
-        }
-
-        CheckBox {
-            id: popups
-            visible: !configIcons.inPanel
-
-            text: i18nc("@option:check When hovering over icons…", "Show folder preview popups")
-        }
-
-        Item {
-            Kirigami.FormData.isSection: true
-        }
-
-
-        ColumnLayout {
-            // Only show if it's the desktop (not a popup) AND KRunner is present/running
-            visible: !configIcons.inPanel && configIcons.krunnerAvailable
-
-            Kirigami.FormData.label: i18nc("@title:group", "Typing on the desktop:")
-            Kirigami.FormData.buddyFor: typeAheadRadioButton
-            spacing: Kirigami.Units.smallSpacing
-
-            RadioButton {
-                id: typeAheadRadioButton
-                text: i18nc("@option:radio Typing on the desktop selects items", "Selects items")
-                checked: configIcons.cfg_useTypeAhead
-                onToggled: if (checked) configIcons.cfg_useTypeAhead = true
+                            text: i18nc("@item:inrange largest icon size", "Large")
+                        }
+                    }
+                }
             }
+            Kirigami.FormEntry {
+                title: i18nc("@label:listbox", "Label width:")
+                contentItem: ComboBox {
+                    id: labelWidth
+                    Layout.fillWidth: true
 
-            RadioButton {
-                text: i18nc("@option:radio Typing on the desktop activates KRunner", "Activates KRunner")
-                checked: !configIcons.cfg_useTypeAhead
-                onToggled: if (checked) configIcons.cfg_useTypeAhead = false
+
+                    model: [
+                        i18nc("@item:inlistbox how long a text label should be", "Narrow"),
+                        i18nc("@item:inlistbox how long a text label should be", "Medium"),
+                        i18nc("@item:inlistbox how long a text label should be", "Wide"),
+                    ]
+                }
+            }
+            Kirigami.FormEntry {
+                contentItem: SpinBox {
+                    id: textLines
+
+                    Kirigami.FormData.label: i18nc("@label:spinbox", "Text lines:")
+
+                    from: 1
+                    to: 10
+                    stepSize: 1
+                }
             }
         }
+        Kirigami.FormGroup {
+            Kirigami.FormEntry {
+                contentItem: CheckBox {
+                    id: toolTips
 
-        Item {
-            Kirigami.FormData.isSection: true
-            visible: !configIcons.inPanel && configIcons.krunnerAvailable
-            implicitHeight: Kirigami.Units.smallSpacing
-        }
+                    Kirigami.FormData.label: i18nc("@title:group prefix for checkbox group", "When hovering over icons:")
 
+                    text: i18nc("@option:check When hovering over icons…", "Show details in tooltip")
+                }
+            }
+            Kirigami.FormEntry {
+                visible: Application.styleHints.singleClickActivation
+                contentItem: CheckBox {
+                    id: selectionMarkers
 
-        CheckBox {
-            id: renameInline
+                    text: i18nc("@option:check When hovering over icons…", "Show selection markers")
+                }
+            }
+            Kirigami.FormEntry {
+                visible: !configIcons.inPanel
+                contentItem: CheckBox {
+                    id: popups
 
-            Kirigami.FormData.label: i18nc("@label prefix for checkbox", "Rename:")
+                    text: i18nc("@option:check When hovering over icons…", "Show folder preview popups")
+                }
+            }
 
-            visible: !selectionMarkers.visible
+            Kirigami.FormSeparator { }
 
-            text: i18nc("@option:check", "Rename inline by clicking selected item's text")
-        }
+            ButtonGroup { id: desktopTypingGroup }
 
-        Item {
-            Kirigami.FormData.isSection: true
-            visible: renameInline.visible
-        }
+            Kirigami.FormEntry {
+                title: i18nc("@title:group", "Typing on the desktop:")
+                visible: !configIcons.inPanel && configIcons.krunnerAvailable
+                contentItem: RadioButton {
+                    id: typeAheadRadioButton
+                    ButtonGroup.group: desktopTypingGroup
+                    text: i18nc("@option:radio Typing on the desktop selects items", "Selects items")
+                    checked: configIcons.cfg_useTypeAhead
+                    onToggled: if (checked) configIcons.cfg_useTypeAhead = true
+                }
+            }
+            Kirigami.FormEntry {
+                visible: !configIcons.inPanel && configIcons.krunnerAvailable
+                contentItem: RadioButton {
+                    ButtonGroup.group: desktopTypingGroup
+                    text: i18nc("@option:radio Typing on the desktop activates KRunner", "Activates KRunner")
+                    checked: !configIcons.cfg_useTypeAhead
+                    onToggled: if (checked) configIcons.cfg_useTypeAhead = false
+                }
+            }
+            Kirigami.FormSeparator { visible: !configIcons.inPanel && configIcons.krunnerAvailable }
+            Kirigami.FormEntry {
+                visible: !selectionMarkers.visible
+                title: i18nc("@label prefix for checkbox", "Rename:")
+                contentItem: CheckBox {
+                    id: renameInline
+                    text: i18nc("@option:check", "Rename inline by clicking selected item's text")
+                }
+            }
+            Kirigami.FormEntry {
+                title: i18nc("@title:group prefix for checkbox and button", "Previews:")
+                contentItem: CheckBox {
+                    id: previews
+                    text: i18nc("@option:check", "Show thumbnails")
+                }
+                trailingItems: [
+                    Button {
+                        id: previewSettings
 
-        CheckBox {
-            id: previews
+                        icon.name: "configure"
+                        text: i18nc("@action:button opens dialog", "Configure…")
 
-            Kirigami.FormData.label: i18nc("@title:group prefix for checkbox and button", "Previews:")
-
-            text: i18nc("@option:check", "Show preview thumbnails")
-        }
-
-        Button {
-            id: previewSettings
-            Layout.fillWidth: true
-
-            icon.name: "configure"
-            text: i18nc("@action:button opens dialog", "Configure Preview Plugins…")
-
-            onClicked: {
-                const component = Qt.createComponent(Qt.resolvedUrl("FolderItemPreviewPluginsDialog.qml"));
-                component.incubateObject(configIcons.Window.window.contentItem, {
-                    "previewPlugins": configIcons.cfg_previewPlugins,
-                }, Qt.Asynchronous);
-                component.destroy();
+                        onClicked: {
+                            const component = Qt.createComponent(Qt.resolvedUrl("FolderItemPreviewPluginsDialog.qml"));
+                            component.incubateObject(configIcons.Window.window.contentItem, {
+                                "previewPlugins": configIcons.cfg_previewPlugins,
+                            }, Qt.Asynchronous);
+                            component.destroy();
+                        }
+                    }
+                ]
             }
         }
     }
