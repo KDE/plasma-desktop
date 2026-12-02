@@ -27,13 +27,19 @@ KCMUtils.SimpleKCM {
 
     Kirigami.Form {
         Kirigami.FormGroup {
+            title: i18nc("@title:group for light/dark quick switch", "Theme")
             Kirigami.FormEntry {
-                title: i18nc("@title:group for light/dark quick switch", "Theme:")
+               fullWidth: true
                 contentItem: RowLayout {
                     Layout.alignment: Qt.AlignCenter
                     spacing: Kirigami.Units.largeSpacing
 
                     QQC2.ButtonGroup { id: themeGroup }
+
+                    Item {
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                    }
 
                     LookAndFeelBox {
                         id: lightLookAndFeelBox
@@ -124,12 +130,17 @@ KCMUtils.SimpleKCM {
                         QQC2.ToolTip.visible: automaticLookAndFeelBox.hovered
                         QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
                     }
+
+                    Item {
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                    }
                 }
             }
         }
 
         Kirigami.GridFormGroup {
-            title: i18nc("@title:group translate as short as possible", "More appearance settings:")
+            title: i18nc("@title:group translate as short as possible", "More appearance settings")
 
             MostUsedIcon {
                 id: wallpaperKCMButton
@@ -145,6 +156,7 @@ KCMUtils.SimpleKCM {
         }
 
         Kirigami.FormGroup {
+            title: i18nc("@title:group translate as short as possible", "Behavior")
             Kirigami.FormEntry {
                 title: slider.Accessible.name
                 contentItem: ColumnLayout {
@@ -266,7 +278,7 @@ KCMUtils.SimpleKCM {
         }
 
         Kirigami.GridFormGroup {
-            title: i18nc("@title:group for grid of buttons opening kcms", "Most used pages:")
+            title: i18nc("@title:group for grid of buttons opening kcms", "Most used pages")
             Repeater {
                 model: kcm.mostUsedModel
 
