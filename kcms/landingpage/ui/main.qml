@@ -27,18 +27,13 @@ KCMUtils.SimpleKCM {
 
     Kirigami.Form {
         Kirigami.FormGroup {
-            title: i18nc("@title:group for light/dark quick switch", "Theme:")
             Kirigami.FormEntry {
-                fullWidth: true
+                title: i18nc("@title:group for light/dark quick switch", "Theme:")
                 contentItem: RowLayout {
                     Layout.alignment: Qt.AlignCenter
                     spacing: Kirigami.Units.largeSpacing
 
                     QQC2.ButtonGroup { id: themeGroup }
-
-                    Rectangle {
-                        Layout.fillWidth: true
-                    }
 
                     LookAndFeelBox {
                         id: lightLookAndFeelBox
@@ -129,10 +124,6 @@ KCMUtils.SimpleKCM {
                         QQC2.ToolTip.visible: automaticLookAndFeelBox.hovered
                         QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
                     }
-
-                    Rectangle {
-                        Layout.fillWidth: true
-                    }
                 }
             }
         }
@@ -154,7 +145,6 @@ KCMUtils.SimpleKCM {
         }
 
         Kirigami.FormGroup {
-            title: i18nc("@title:Various behavior senttings such as animation speed and double click", "Behavior:")
             Kirigami.FormEntry {
                 title: slider.Accessible.name
                 contentItem: ColumnLayout {
@@ -276,13 +266,19 @@ KCMUtils.SimpleKCM {
         }
 
         Kirigami.GridFormGroup {
-            id: mostUsedGroup
             title: i18nc("@title:group for grid of buttons opening kcms", "Most used pages:")
             Repeater {
                 model: kcm.mostUsedModel
-                delegate: MostUsedIcon {
-                    required property string kcmPlugin
-                    kcmId: kcmPlugin
+
+                delegate: Kirigami.FormAction {
+                    required property var model
+                    action: Kirigami.Action {
+                        icon.source: model.decoration
+                        text: model.display
+                        onTriggered: {
+                            kcm.openKCM(model.kcmPlugin)
+                        }
+                    }
                 }
             }
         }
