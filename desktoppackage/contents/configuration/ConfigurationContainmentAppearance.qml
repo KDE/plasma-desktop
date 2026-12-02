@@ -23,17 +23,19 @@ SimpleKCM {
     rightPadding: 0
     bottomPadding: 0
 
-    property int formAlignment: wallpaperComboBox.Kirigami.ScenePosition.x - appearanceRoot.Kirigami.ScenePosition.x + Kirigami.Units.smallSpacing
     property string originalWallpaper: ""
     property alias parentLayout: parentLayout
     property bool unsavedChanges: false
+
+    Binding {
+        app.pageStack.globalToolBar.separatorVisible: true
+    }
 
     function saveConfig() {
         if (main.currentItem.saveConfig) {
             main.currentItem.saveConfig()
         }
-        configDialog.currentWallpaper = wallpaperComboBox.currentValue
-        appearanceRoot.originalWallpaper = wallpaperComboBox.currentValue
+        appearanceRoot.originalWallpaper = configDialog.currentWallpaper
         configDialog.wallpaperConfiguration.keys().forEach(key => {
             if (main.currentItem["cfg_"+key] !== undefined) {
                 configDialog.wallpaperConfiguration[key] = main.currentItem["cfg_"+key]
@@ -48,13 +50,65 @@ SimpleKCM {
         appearanceRoot.unsavedChanges = configDialog.currentWallpaper != appearanceRoot.originalWallpaper ||
                                         wallpaperConfig.keys().some(key => {
             const cfgKey = "cfg_" + key
-            if (!(cfgKey in main.currentItem) || key.startsWith("PreviewImage") || key.endsWith("Default")) {
+            if (!(cfgKey in main.currentItem) || key.startsWith("PreviewImage") || key.endsWith("Default") || (main.currentItem[cfgKey] == null) || (wallpaperConfig[cfgKey] == null)) {
                 return false
             }
             return main.currentItem[cfgKey] != wallpaperConfig[key] &&
                    main.currentItem[cfgKey].toString() != wallpaperConfig[key].toString()
         })
     }
+
+    actions: [
+        Kirigami.Action {
+            displayComponent: QQC2.ComboBox {
+                id: wallpaperComboBox
+
+                function selectCurrentWallpaperPlugin() {
+                    currentIndex = indexOfValue(configDialog.currentWallpaper)
+                    appearanceRoot.originalWallpaper = currentValue
+                    activated(currentIndex)
+                }
+
+                model: configDialog.wallpaperConfigModel
+                flat: true
+                textRole: "name"
+                valueRole: "pluginName"
+                displayText: i18nc("@label:listbox Wallpaper plugin type, %1 is plugin name, keep short", "Type: %1", currentText)
+                // HACK: desktop-style does not give us implicitIndicatorWidth, so guess a gridUnit
+                // drop once we no longer care about desktop-style compatibility
+                implicitWidth: comboBoxTextMetrics.advanceWidth + Math.round (Math.max(implicitIndicatorWidth, Kirigami.Units.gridUnit * 1.5)) + spacing + leftPadding + rightPadding
+                onActivated: {
+                    var idx = configDialog.wallpaperConfigModel.index(currentIndex, 0)
+                    if (configDialog.currentWallpaper === currentValue && main.sourceFile !== "tbd") {
+                        return;
+                    }
+                    configDialog.currentWallpaper = currentValue
+                    main.sourceFile = idx.data(ConfigModel.SourceRole)
+                    appearanceRoot.checkUnsavedChanges()
+                }
+                Component.onCompleted: {
+                    selectCurrentWallpaperPlugin();
+                }
+
+                Connections {
+                    enabled: true
+                    target: configDialog.wallpaperConfigModel
+                    function onWallpaperPluginsChanged() {
+                        wallpaperComboBox.selectCurrentWallpaperPlugin();
+                    }
+                }
+
+                TextMetrics {
+                    id: comboBoxTextMetrics
+                    text: wallpaperComboBox.displayText
+                }
+            }
+        },
+        NewStuff.Action {
+            configFile: "wallpaperplugin.knsrc"
+            text: i18ndc("plasma_shell_org.kde.plasma.desktop", "@action:button", "Get New Plugins…")
+        }
+    ]
 
     ColumnLayout {
         width: appearanceRoot.availableWidth
@@ -71,55 +125,10 @@ SimpleKCM {
             Layout.bottomMargin: Kirigami.Units.smallSpacing * 2 // we need this because ColumnLayout's spacing is 0
         }
 
-        Kirigami.FormLayout {
+        Kirigami.FormLayout { // kept for backward compatibility with plugins
             id: parentLayout // needed for twinFormLayouts to work in wallpaper plugins
             twinFormLayouts: main.currentItem.formLayout || []
             Layout.fillWidth: true
-            RowLayout {
-                Layout.fillWidth: true
-                Kirigami.FormData.label: i18ndc("plasma_shell_org.kde.plasma.desktop", "@label:listbox", "Wallpaper type:")
-                Kirigami.FormData.buddyFor: wallpaperComboBox
-
-                QQC2.ComboBox {
-                    id: wallpaperComboBox
-
-                    function selectCurrentWallpaperPlugin() {
-                        currentIndex = indexOfValue(configDialog.currentWallpaper)
-                        appearanceRoot.originalWallpaper = currentValue
-                        activated(currentIndex)
-                    }
-
-                    model: configDialog.wallpaperConfigModel
-                    textRole: "name"
-                    valueRole: "pluginName"
-                    onActivated: {
-                        var idx = configDialog.wallpaperConfigModel.index(currentIndex, 0)
-                        if (configDialog.currentWallpaper === currentValue && main.sourceFile !== "tbd") {
-                            return;
-                        }
-                        configDialog.currentWallpaper = currentValue
-                        main.sourceFile = idx.data(ConfigModel.SourceRole)
-                        appearanceRoot.checkUnsavedChanges()
-                    }
-                    Component.onCompleted: {
-                        selectCurrentWallpaperPlugin();
-                    }
-
-                    Connections {
-                        enabled: true
-                        target: configDialog.wallpaperConfigModel
-                        function onWallpaperPluginsChanged() {
-                            wallpaperComboBox.selectCurrentWallpaperPlugin();
-                        }
-                    }
-                }
-                NewStuff.Button {
-                    configFile: "wallpaperplugin.knsrc"
-                    text: i18ndc("plasma_shell_org.kde.plasma.desktop", "@action:button", "Get New Plugins…")
-                    visibleWhenDisabled: true // don't hide on disabled
-                    Layout.preferredHeight: wallpaperComboBox.height
-                }
-            }
         }
 
         Item {

@@ -163,7 +163,7 @@ class DesktopTest(unittest.TestCase):
 
     def _open_containment_config_dialog(self) -> None:
         ActionChains(self.driver).key_down(Keys.CONTROL).key_down(Keys.SHIFT).send_keys("d").key_up(Keys.CONTROL).key_up(Keys.SHIFT).perform()
-        WebDriverWait(self.driver, 30).until(EC.presence_of_element_located((AppiumBy.NAME, "Wallpaper type:")))
+        WebDriverWait(self.driver, 30).until(EC.presence_of_element_located((AppiumBy.NAME, "Type: Image")))
 
     def test_0_panel_ready(self) -> None:
         """
