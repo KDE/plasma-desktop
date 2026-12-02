@@ -768,7 +768,11 @@ QStringList FolderModel::filterMimeTypes() const
 
 void FolderModel::setFilterMimeTypes(const QStringList &mimeList)
 {
-    const QSet<QString> set(mimeList.constBegin(), mimeList.constEnd());
+    QSet<QString> set(mimeList.constBegin(), mimeList.constEnd());
+
+    if (mimeList.count() == 1 && mimeList.first() == QString()) {
+        set.clear();
+    }
 
     if (m_mimeSet != set) {
         m_mimeSet = set;
@@ -1807,7 +1811,7 @@ Qt::DropActions FolderModel::supportedDropActions() const
 inline bool FolderModel::matchMimeType(const KFileItem &item) const
 {
     if (m_mimeSet.isEmpty()) {
-        return false;
+        return m_filterMode == FilterShowMatches;
     }
 
     if (m_mimeSet.contains(QLatin1String("all/all")) || m_mimeSet.contains(QLatin1String("all/allfiles"))) {
