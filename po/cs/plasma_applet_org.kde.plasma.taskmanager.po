@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-18 14:20+0000\n"
-"PO-Revision-Date: 2026-07-14 11:31+0200\n"
+"PO-Revision-Date: 2026-12-01 13:46+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Language: cs_CZ\n"
 "X-Source-Language: en_US\n"
 
@@ -159,13 +159,13 @@ msgstr "Skrýt ostatní okna při najetí myší na popisky"
 #, kde-format
 msgctxt "@option:check section General"
 msgid "Show an indicator when a task is playing audio"
-msgstr "Zobrazit indikátor, když úkol přehrává zvuk"
+msgstr "Zobrazit indikátor, když úloha přehrává zvuk"
 
 #: qml/ConfigAppearance.qml:75
 #, kde-format
 msgctxt "@option:check section General"
 msgid "Mute task when clicking indicator"
-msgstr "Ztlumit úkol při kliknutí na indikátor"
+msgstr "Ztlumit úlohu při kliknutí na indikátor"
 
 #: qml/ConfigAppearance.qml:84
 #, kde-format
@@ -183,7 +183,7 @@ msgstr "Vyplnit na panelu volné místo"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
-msgstr "Maximální šířka úkolu:"
+msgstr "Maximální šířka úlohy:"
 
 #: qml/ConfigAppearance.qml:108
 #, kde-format
@@ -580,7 +580,7 @@ msgstr "Zobrazit, když okno vyžaduje pozornost"
 #, kde-format
 msgctxt "@label for radiobutton group completes sentence like: … on the bottom"
 msgid "New tasks appear:"
-msgstr "Objeví se nové úkoly:"
+msgstr "Objeví se nové úlohy:"
 
 #: qml/ConfigBehavior.qml:277
 #, kde-format
