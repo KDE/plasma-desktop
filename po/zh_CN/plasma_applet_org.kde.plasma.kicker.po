@@ -56,21 +56,17 @@ msgid "Icon:"
 msgstr "图标："
 
 #: ConfigGeneral.qml:49
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu launches kmenuedit"
-#| msgid "Edit Applications…"
+#, kde-format
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
-msgstr "编辑应用程序…"
+msgstr "应用程序菜单"
 
 #: ConfigGeneral.qml:50
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt ""
 "@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
 msgid "Application Dashboard"
-msgstr "应用程序显示方式："
+msgstr "应用程序面板"
 
 #: ConfigGeneral.qml:55
 #, kde-format
@@ -315,15 +311,3 @@ msgstr "常用程序"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "没有匹配的内容"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose…"
-#~ msgstr "选择…"
-
-#~ msgctxt "@item:inmenu Reset icon to default"
-#~ msgid "Reset to default icon"
-#~ msgstr "重置为默认图标"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Remove icon"
-#~ msgstr "移除图标"

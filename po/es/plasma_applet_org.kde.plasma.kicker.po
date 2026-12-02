@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 19:44+0000\n"
-"PO-Revision-Date: 2026-11-17 20:44+0100\n"
+"PO-Revision-Date: 2026-12-01 22:12+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -57,21 +57,17 @@ msgid "Icon:"
 msgstr "Icono:"
 
 #: ConfigGeneral.qml:49
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu launches kmenuedit"
-#| msgid "Edit Applications…"
+#, kde-format
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
-msgstr "Editar aplicaciones…"
+msgstr "Menú de aplicaciones"
 
 #: ConfigGeneral.qml:50
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt ""
 "@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
 msgid "Application Dashboard"
-msgstr "Mostrar aplicaciones como:"
+msgstr "Tablero de aplicaciones"
 
 #: ConfigGeneral.qml:55
 #, kde-format
@@ -318,15 +314,3 @@ msgstr "Favoritos"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "Sin coincidencias"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose…"
-#~ msgstr "Escoger…"
-
-#~ msgctxt "@item:inmenu Reset icon to default"
-#~ msgid "Reset to default icon"
-#~ msgstr "Restaurar el icono predeterminado"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Remove icon"
-#~ msgstr "Eliminar icono"

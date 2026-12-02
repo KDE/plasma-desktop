@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.taskmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:11+0000\n"
-"PO-Revision-Date: 2026-10-02 01:47+0100\n"
+"PO-Revision-Date: 2026-12-01 22:15+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: backend.cpp:339
 #, kde-format
@@ -130,63 +130,46 @@ msgstr "Comportamiento"
 #, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr ""
+msgstr "En las ayudas emergentes de tareas:"
 
 #: qml/ConfigAppearance.qml:54
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
 msgstr "Mostrar vistas previas pequeñas de las ventanas"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
-msgstr "Ocultar otras ventanas al situar el puntero sobre las vistas previas"
+msgstr "Ocultar otras ventanas al situar el puntero sobre la vista previa"
 
 #: qml/ConfigAppearance.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr ""
-"Ocultar otras ventanas al situar el puntero sobre las ayudas emergentes"
+msgstr "Ocultar otras ventanas al situar el puntero sobre una tarea"
 
 #: qml/ConfigAppearance.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "Mostrar controles multimedia y de volumen en la ayuda emergente"
+msgstr "Mostrar controles multimedia y de volumen"
 
 #: qml/ConfigAppearance.qml:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "Mostrar un indicador cuando una tarea reproduce sonido"
+msgstr "En las tareas que reproducen sonido:"
 
 #: qml/ConfigAppearance.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "Mostrar un indicador cuando una tarea reproduce sonido"
+msgstr "Mostrar un indicador en el icono de la tarea"
 
 #: qml/ConfigAppearance.qml:97
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Silenciar la tarea al pulsar el indicador"
@@ -195,15 +178,13 @@ msgstr "Silenciar la tarea al pulsar el indicador"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "En el panel:"
 
 #: qml/ConfigAppearance.qml:109
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "Rellenar el espacio libre del panel"
+msgstr "Llenar el espacio libre disponible"
 
 #: qml/ConfigAppearance.qml:113
 #, kde-format
@@ -993,13 +974,3 @@ msgstr "También disponible en %1"
 msgctxt "Which activities a window is currently on"
 msgid "Available on %1"
 msgstr "También en %1"
-
-#~ msgctxt "@label for several checkboxes"
-#~ msgid "General:"
-#~ msgstr "General:"
-
-#~ msgctxt "@option:check section General"
-#~ msgid "Show small window previews when hovering over tasks"
-#~ msgstr ""
-#~ "Mostrar vistas previas pequeñas de las ventanas al situar el puntero "
-#~ "sobre las tareas"

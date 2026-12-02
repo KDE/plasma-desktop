@@ -8,16 +8,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
-"PO-Revision-Date: 2026-04-12 21:34+0200\n"
-"Last-Translator: Libor Filípek <filipek.libor@protonmail.com>\n"
-"Language-Team: \n"
+"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"PO-Revision-Date: 2026-12-01 13:40+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
+"Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Language: cs_CZ\n"
 "X-Source-Language: en_US\n"
 
@@ -59,12 +59,10 @@ msgid "Icon:"
 msgstr "Ikona:"
 
 #: ConfigGeneral.qml:45
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Change Application Launcher's icon"
+#, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "Změnit ikonu spouštěče aplikace"
+msgstr "Spouštěč aplikací"
 
 #: ConfigGeneral.qml:51
 #, kde-format
@@ -274,13 +272,13 @@ msgctxt "@info:status"
 msgid "No matches"
 msgstr "Žádné shody"
 
-#: Header.qml:86
+#: Header.qml:85
 #, kde-format
 msgctxt "@action:button icon-only, for tooltip/Accessible"
 msgid "Open user settings"
 msgstr "Otevřít nastavení uživatele"
 
-#: Header.qml:294
+#: Header.qml:318
 #, kde-format
 msgctxt ""
 "@action:button Pin widget open if it loses focus, icon-only button, for "

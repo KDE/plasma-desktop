@@ -3,13 +3,13 @@
 # This file is distributed under the same license as the plasma-desktop package.
 # Automatically generated, 2014.
 #
-# SPDX-FileCopyrightText: 2014, 2016, 2022, 2025, 2026 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2014, 2016, 2022, 2025-2026 Eloy Cuadra <ecuadra@eloihr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.windowlist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:03+0000\n"
-"PO-Revision-Date: 2026-02-02 11:47+0100\n"
+"PO-Revision-Date: 2026-12-01 22:16+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: config.qml:13
 #, kde-format
@@ -65,18 +65,16 @@ msgid "Not applicable when the widget is on the Desktop."
 msgstr "No se aplica cuando el elemento gráfico está en el escritorio."
 
 #: ConfigGeneral.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:checkbox"
-#| msgid "Open on hover:"
+#, kde-format
 msgctxt "@label:checkbox completes … open afer (configurable delay)"
 msgid "When hovered:"
-msgstr "Abrir al situar el cursor encima:"
+msgstr "Al situar el cursor encima:"
 
 #: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
 msgid "Open after"
-msgstr ""
+msgstr "Abrir tras"
 
 #: ConfigGeneral.qml:93
 #, kde-format
@@ -87,10 +85,7 @@ msgstr[0] "%1 ms"
 msgstr[1] "%1 ms"
 
 #: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgctxt "short for millisecond(s)"
-#| msgid "ms"
-#| msgid_plural "ms"
+#, kde-format
 msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
@@ -98,12 +93,10 @@ msgstr[0] "ms"
 msgstr[1] "ms"
 
 #: ConfigGeneral.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox accessible %1 is milliseconds"
-#| msgid "Hover open delay %1 ms"
+#, kde-format
 msgctxt "@label:spinbox accessible name"
 msgid "Hover open delay"
-msgstr "Demora de apertura al situar el cursor de %1 ms"
+msgstr "Demora de apertura al situar el cursor"
 
 #: ConfigGeneral.qml:113
 #, kde-format
@@ -189,7 +182,3 @@ msgstr "No hay ventanas abiertas"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
 msgid "Plasma Desktop"
 msgstr "Escritorio Plasma"
-
-#~ msgctxt "@option:check open-on-hover is enabled, with the following delay:"
-#~ msgid "Enabled, with delay:"
-#~ msgstr "Activado, con demora:"

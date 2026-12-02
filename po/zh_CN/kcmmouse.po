@@ -253,19 +253,19 @@ msgstr ""
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Angle adjustment:"
-msgstr ""
+msgstr "角度调整："
 
 #: ui/main.qml:446
 #, kde-format
 msgctxt "@label:valuesuffix %1 is an angle in degrees"
 msgid "%1°"
-msgstr ""
+msgstr "%1°"
 
 #: ui/main.qml:466
 #, kde-format
 msgctxt "@action:button Measure angle adjustment"
 msgid "Measure…"
-msgstr ""
+msgstr "测量："
 
 #: ui/main.qml:473
 #, kde-format
@@ -273,25 +273,25 @@ msgctxt "@info:whatsthis ContextualHelpButton tooltip for angle adjustment"
 msgid ""
 "Rotates the direction of pointer movement clockwise by the given angle. This "
 "is useful for devices that are held or mounted at an angle."
-msgstr ""
+msgstr "按给定角度顺时针旋转指针移动方向。用于适配以一定角度握持或固定的设备。"
 
 #: ui/RotationCalibrationWindow.qml:40
 #, kde-format
 msgctxt "@title:window"
 msgid "Measure Angle Adjustment"
-msgstr ""
+msgstr "测量角度调整"
 
 #: ui/RotationCalibrationWindow.qml:152
 #, kde-format
 msgctxt "@info %1 is the name of a pointing device"
 msgid "Please make sure you are using the device “%1”."
-msgstr ""
+msgstr "请确保您正在使用设备“%1”。"
 
 #: ui/RotationCalibrationWindow.qml:161
 #, kde-format
 msgctxt "@info %1 is an angle in degrees"
 msgid "The measured angle is %1°."
-msgstr ""
+msgstr "测得角度是 %1°。"
 
 #: ui/RotationCalibrationWindow.qml:162
 #, kde-format
@@ -300,28 +300,28 @@ msgid ""
 "Move the mouse back and forth a few times, in the direction that feels like "
 "left and right to you. Don't watch the pointer: it doesn't matter which way "
 "it moves on the screen."
-msgstr ""
+msgstr "按您感觉的左右方向来回移动几次鼠标。不要关注屏幕上指针的实际移动方向。"
 
 #: ui/RotationCalibrationWindow.qml:179
 #, kde-format
 msgctxt "@action:button Use the measured angle adjustment"
 msgid "&OK"
-msgstr ""
+msgstr "确定(&O)"
 
 #: ui/RotationCalibrationWindow.qml:189
 #, kde-format
 msgctxt "@action:button Angle adjustment calibration"
 msgid "&Measure Again"
-msgstr ""
+msgstr "重新测量(&M)"
 
 #: ui/RotationCalibrationWindow.qml:196
 #, kde-format
 msgctxt "@action:button Discard the measured angle adjustment"
 msgid "&Discard"
-msgstr ""
+msgstr "丢弃(&D)"
 
 #: ui/RotationCalibrationWindow.qml:197
 #, kde-format
 msgctxt "@action:button Angle adjustment calibration"
 msgid "&Cancel"
-msgstr ""
+msgstr "取消(&C)"

@@ -113,13 +113,13 @@ msgstr "会话恢复"
 #, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
-msgstr ""
+msgstr "登录时："
 
 #: ui/main.qml:82
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
-msgstr ""
+msgstr "恢复上次会话的应用"
 
 #: ui/main.qml:93
 #, kde-format
@@ -128,12 +128,13 @@ msgid ""
 "When you log back in, Plasma will automatically reopen applications and "
 "windows that were running when you last logged out."
 msgstr ""
+"当您重新登录时，Plasma 会自动重新打开上次注销时正在运行的应用程序和窗口。"
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
-msgstr ""
+msgstr "恢复手动保存的会话"
 
 #: ui/main.qml:112
 #, kde-kuit-format
@@ -144,6 +145,9 @@ msgid ""
 "will remember the open apps and restore them on the next login. Click it "
 "again to replace the set of remembered apps."
 msgstr ""
+"添加 <interface>保存会话</interface> 按钮到 <interface>应用程序启动器</"
+"interface> 菜单。当您点击该按钮时，Plasma 将记住当前打开的应用，并在下次登录"
+"时恢复它们。再次点击该按钮可刷新记住的应用程序。"
 
 #: ui/main.qml:121
 #, kde-format
@@ -155,7 +159,7 @@ msgstr "启动为空会话"
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
-msgstr ""
+msgstr "配置忽略的应用程序…"
 
 #: ui/main.qml:148
 #, kde-format
@@ -165,45 +169,47 @@ msgid ""
 "apps. Use each application's desktop file identifier (e.g. org.kde.kate."
 "desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgstr ""
+"防止指定应用在恢复会话时自动启动。请使用应用的桌面文件标识符 (例如 org.kde."
+"kate.desktop)，对于 XWayland 应用，请使用其可执行文件名 (例如 xterm)。"
 
 #: ui/main.qml:158
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
-msgstr ""
+msgstr "忽略的应用程序"
 
 #: ui/main.qml:171
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr ""
+msgstr "输入应用程序 (如 org.kde.kate.desktop 或 xterm)"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
-msgstr ""
+msgstr "忽略此应用程序"
 
 #: ui/main.qml:179
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
-msgstr ""
+msgstr "添加 %1 到忽略的应用程序列表"
 
 #: ui/main.qml:180
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
-msgstr ""
+msgstr "添加一款应用程序到忽略的应用程序列表"
 
 #: ui/main.qml:214
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "移除"
 
 #: ui/main.qml:215
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
-msgstr ""
+msgstr "从忽略的应用程序列表中移除 %1"
