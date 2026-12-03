@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-05-02 18:42+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -48,13 +48,7 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "பொதுவானவை"
 
-#: ConfigGeneral.qml:45
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "சின்னம்:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu launches kmenuedit"
 #| msgid "Edit Applications…"
@@ -62,7 +56,7 @@ msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "செயலிகளை திருத்து…"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, fuzzy, kde-format
 #| msgctxt "@label:listbox"
 #| msgid "Show applications as:"
@@ -71,109 +65,117 @@ msgctxt ""
 msgid "Application Dashboard"
 msgstr "செயலிகளை இவ்வாறு காட்டு:"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr ""
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:87
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "செயலிகளை இவ்வாறு காட்டு:"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "பெயர் மட்டும்"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "விவரணம் மட்டும்"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "பெயர் (விவரணம்)"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "விவரணம் (பெயர்)"
-
-#: ConfigGeneral.qml:100
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
+#: ConfigGeneral.qml:65
+#, fuzzy, kde-format
+#| msgctxt "@title:group prefix for checkbox group"
+#| msgid "Behavior:"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "நடத்தை:"
 
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "செயலிகளை அகரவரிசைப்படுத்து"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "துணை பட்டிகளை ஒரே மட்டத்தில் காட்டு"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "தேடல்:"
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "தேடலில் நினைவுக்குறிகள், கோப்புகள் மற்றும் அஞ்சல்களை உட்படுத்து"
+
+#: ConfigGeneral.qml:94
+#, fuzzy, kde-format
+#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
+#| msgid "Appearance:"
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "தோற்றம்:"
+
+#: ConfigGeneral.qml:97
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "பட்டியின் மேல் மட்டத்தில் சின்னங்களை காட்டு"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, kde-format
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "புதியதாக நிறுவியுள்ள செயலிகளை முன்னிலைப்படுத்து"
+msgid "Align search results to bottom"
+msgstr "தேடலின் முடிவுகளை கீழே சீரமை"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
 #, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "பகுப்புகளை காட்டு:"
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "தோற்றம்:"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "முடிந்தால் கருத்த நிறத்திட்டத்தைப் பயன்படுத்து"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+"உங்கள் நிறத்திட்டத்திலுள்ள எதிர்முறை நிறங்களை இது பயன்படுத்தும். பெரும்பாலான "
+"நிறத்திட்டங்களில், எதிர்முறை நிறங்கள் கருத்தவையாக இருக்கும்."
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "சமீபத்தில் பயன்படுத்தியவை"
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "அடிக்கடி பயன்படுத்தப்படுபவை"
+
+#: ConfigGeneral.qml:135
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "சமீப செயலிகள்"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "அடிக்கடி பயன்படுத்தப்படும் செயலிகள்"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "சமீப கோப்புகள்"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
@@ -190,66 +192,6 @@ msgstr "சமீப இடங்கள்"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "அடிக்கடி அணுகப்படும் இடங்கள்"
-
-#: ConfigGeneral.qml:160
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "பகுப்புகளின் உருப்படிகளை இவ்வாறு வரிசைப்படுத்து:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "சமீபத்தில் பயன்படுத்தியவை"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "அடிக்கடி பயன்படுத்தப்படுபவை"
-
-#: ConfigGeneral.qml:171
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "தேடல்:"
-
-#: ConfigGeneral.qml:173
-#, kde-format
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "தேடலில் நினைவுக்குறிகள், கோப்புகள் மற்றும் அஞ்சல்களை உட்படுத்து"
-
-#: ConfigGeneral.qml:181
-#, kde-format
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "தேடலின் முடிவுகளை கீழே சீரமை"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr "தோற்றம்:"
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr "முடிந்தால் கருத்த நிறத்திட்டத்தைப் பயன்படுத்து"
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
-"உங்கள் நிறத்திட்டத்திலுள்ள எதிர்முறை நிறங்களை இது பயன்படுத்தும். பெரும்பாலான "
-"நிறத்திட்டங்களில், எதிர்முறை நிறங்கள் கருத்தவையாக இருக்கும்."
 
 #: DashboardRepresentation.qml:425
 #, kde-format
@@ -316,6 +258,46 @@ msgstr "பிடித்தவை"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "பொருத்தங்கள் இல்லை"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "சின்னம்:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "செயலிகளை இவ்வாறு காட்டு:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "பெயர் மட்டும்"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "விவரணம் மட்டும்"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "பெயர் (விவரணம்)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "விவரணம் (பெயர்)"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "செயலிகளை அகரவரிசைப்படுத்து"
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "புதியதாக நிறுவியுள்ள செயலிகளை முன்னிலைப்படுத்து"
+
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "பகுப்புகளை காட்டு:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "பகுப்புகளின் உருப்படிகளை இவ்வாறு வரிசைப்படுத்து:"
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

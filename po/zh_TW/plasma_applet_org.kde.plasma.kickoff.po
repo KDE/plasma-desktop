@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
-"PO-Revision-Date: 2026-04-17 19:39+0900\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
+"PO-Revision-Date: 2026-12-02 18:58+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.07.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #: code/tools.js:23
 #, kde-format
@@ -52,197 +52,123 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "一般"
 
-#: ConfigGeneral.qml:43
+#: ConfigGeneral.qml:55
 #, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "圖示："
-
-#: ConfigGeneral.qml:45
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Change Application Launcher's icon"
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "變更應用程式啟動器的圖示"
+msgstr "應用程式啟動器"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "文字標籤："
+msgctxt "@title:group"
+msgid "Behavior:"
+msgstr ""
 
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "在此打字來新增文字標籤"
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "重設選單標籤"
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr "面板垂直時無法設定文字標籤。"
-
-#: ConfigGeneral.qml:92
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "應用程式顯示方式："
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "僅顯示名稱"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "僅顯示描述"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "名稱（描述）"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "描述（名稱）"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "General options"
-msgid "General:"
-msgstr "一般："
-
-#: ConfigGeneral.qml:106
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "依字母排序應用程式"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
-msgstr "這不會影響搜尋結果或最愛頁面中應用程式的排序。"
-
-#: ConfigGeneral.qml:116
-#, kde-format
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr "使用簡潔列表項目風格"
-
-#: ConfigGeneral.qml:122
-#, kde-format
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "突顯新安裝的應用程式"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "游標停留在側邊欄分類上時切換分類"
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "設定搜尋外掛…"
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "側邊欄位置："
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "右側"
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "左側"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "左側"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "「我的最愛」項目顯示方式："
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "圖示網格"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "清單列表"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "其他應用程式顯示方式："
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "圖示網格"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "清單列表"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, kde-format
+msgctxt "@option"
+msgid "List items:"
+msgstr ""
+
+#: ConfigGeneral.qml:177
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Use compact list item style"
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "使用簡潔列表項目風格"
+
+#: ConfigGeneral.qml:193
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "要顯示的按鈕："
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "電源選項"
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "工作階段"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
@@ -371,6 +297,64 @@ msgstr "歷史紀錄"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "經常使用"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "圖示："
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "文字標籤："
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "在此打字來新增文字標籤"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "重設選單標籤"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr "面板垂直時無法設定文字標籤。"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "應用程式顯示方式："
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "僅顯示名稱"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "僅顯示描述"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "名稱（描述）"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "描述（名稱）"
+
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "一般："
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "依字母排序應用程式"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "This doesn't affect how applications are sorted in either search results "
+#~ "or the favorites page."
+#~ msgstr "這不會影響搜尋結果或最愛頁面中應用程式的排序。"
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "突顯新安裝的應用程式"
 
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""

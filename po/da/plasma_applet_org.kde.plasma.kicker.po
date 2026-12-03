@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2025-11-04 22:05+0100\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -50,21 +50,14 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Generelt"
 
-#: ConfigGeneral.qml:45
-#, fuzzy, kde-format
-#| msgid "Icon:"
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Ikon:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "Programmer"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt ""
@@ -72,124 +65,123 @@ msgctxt ""
 msgid "Application Dashboard"
 msgstr "Programmer"
 
-#: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgid "Tab Label:"
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Fanebladsetiket:"
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:87
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Vis programmer som:"
-
-#: ConfigGeneral.qml:89
-#, fuzzy, kde-format
-#| msgid "Name only"
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Kun navn"
-
-#: ConfigGeneral.qml:89
-#, fuzzy, kde-format
-#| msgid "Description only"
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Kun beskrivelse"
-
-#: ConfigGeneral.qml:90
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Navn (beskrivelse)"
-
-#: ConfigGeneral.qml:90
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Beskrivelse (navn)"
-
-#: ConfigGeneral.qml:100
+#: ConfigGeneral.qml:65
 #, fuzzy, kde-format
 #| msgid "Behavior:"
-msgctxt "@title:group prefix for checkbox group"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Opførsel:"
 
-#: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgid "Sort applications alphabetically"
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Sortér programmer alfabetisk"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, fuzzy, kde-format
 #| msgid "Flatten sub-menus to a single level"
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Gør undermenuer flade til et enkelt niveau"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, fuzzy, kde-format
+#| msgid "Search:"
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Søg:"
+
+#: ConfigGeneral.qml:84
+#, fuzzy, kde-format
+#| msgid "Expand search to bookmarks, files and emails"
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "Udvid søgning til bogmærker, filer og e-mails"
+
+#: ConfigGeneral.qml:94
+#, fuzzy, kde-format
+#| msgid "Appearance"
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "Udseende"
+
+#: ConfigGeneral.qml:97
 #, fuzzy, kde-format
 #| msgid "Show icons on the root level of the menu"
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Vis ikoner i bunden af menuen"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, fuzzy, kde-format
-#| msgid "All Installed Applications"
+#| msgid "Align search results to bottom"
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Alle installerede programmer"
+msgid "Align search results to bottom"
+msgstr "Justér søgeresultater nederst"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
 #, fuzzy, kde-format
-#| msgid "Show categories:"
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "Vis kategorier"
+#| msgid "Appearance"
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "Udseende"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:112
+#, fuzzy, kde-format
+#| msgid "Prefer Dark Mode when available"
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "Foretræk mørk tilstand, når den er tilgængelig"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "Nyligt anvendt"
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "Ofte anvendt"
+
+#: ConfigGeneral.qml:135
 #, fuzzy, kde-format
 #| msgid "Recent applications"
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Nylige programmer"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Ofte anvendte programmer"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, fuzzy, kde-format
 #| msgid "Recent files"
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Nylige filer"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, fuzzy, kde-format
 #| msgid "Often used files"
 msgctxt "@option:check"
@@ -209,73 +201,6 @@ msgstr "Nylige filer"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Ofte anvendte filer"
-
-#: ConfigGeneral.qml:160
-#, fuzzy, kde-format
-#| msgid "Sort items in categories by:"
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "Sortér elementer i kategorier efter:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "Nyligt anvendt"
-
-#: ConfigGeneral.qml:161
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
-#| msgid "Often used"
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "Ofte anvendt"
-
-#: ConfigGeneral.qml:171
-#, fuzzy, kde-format
-#| msgid "Search:"
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "Søg:"
-
-#: ConfigGeneral.qml:173
-#, fuzzy, kde-format
-#| msgid "Expand search to bookmarks, files and emails"
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "Udvid søgning til bogmærker, filer og e-mails"
-
-#: ConfigGeneral.qml:181
-#, fuzzy, kde-format
-#| msgid "Align search results to bottom"
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "Justér søgeresultater nederst"
-
-#: ConfigGeneral.qml:186
-#, fuzzy, kde-format
-#| msgid "Appearance"
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr "Udseende"
-
-#: ConfigGeneral.qml:191
-#, fuzzy, kde-format
-#| msgid "Prefer Dark Mode when available"
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr "Foretræk mørk tilstand, når den er tilgængelig"
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
 
 #: DashboardRepresentation.qml:425
 #, fuzzy, kde-format
@@ -348,6 +273,72 @@ msgstr "Favoritter"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "Ingen fund"
+
+#, fuzzy
+#~| msgid "Icon:"
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Ikon:"
+
+#, fuzzy
+#~| msgid "Tab Label:"
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Fanebladsetiket:"
+
+#, fuzzy
+#~| msgid "Show applications as:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Vis programmer som:"
+
+#, fuzzy
+#~| msgid "Name only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Kun navn"
+
+#, fuzzy
+#~| msgid "Description only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Kun beskrivelse"
+
+#, fuzzy
+#~| msgid "Name (Description)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Navn (beskrivelse)"
+
+#, fuzzy
+#~| msgid "Description (Name)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Beskrivelse (navn)"
+
+#, fuzzy
+#~| msgid "Sort applications alphabetically"
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Sortér programmer alfabetisk"
+
+#, fuzzy
+#~| msgid "All Installed Applications"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Alle installerede programmer"
+
+#, fuzzy
+#~| msgid "Show categories:"
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "Vis kategorier"
+
+#, fuzzy
+#~| msgid "Sort items in categories by:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "Sortér elementer i kategorier efter:"
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

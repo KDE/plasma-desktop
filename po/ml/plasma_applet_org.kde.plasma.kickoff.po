@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeplasma-addons\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2019-11-17 15:50+0530\n"
 "Last-Translator: Subin Siby <subins2000@gmail.com>\n"
 "Language-Team: SMC <smc.org.in>\n"
@@ -44,201 +44,123 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "സാധാരണ"
 
-#: ConfigGeneral.qml:43
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr ""
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "പ്രയോഗങ്ങൾ"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
 
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
-
-#: ConfigGeneral.qml:92
-#, fuzzy, kde-format
-#| msgid "Show applications by name"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "പേരുകൾ പ്രകാരം പ്രയോഗങ്ങൾ കാണിക്കുക"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr ""
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr ""
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr ""
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr ""
-
-#: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgid "General"
-msgctxt "General options"
-msgid "General:"
-msgstr "സാധാരണ"
-
-#: ConfigGeneral.qml:106
-#, fuzzy, kde-format
-#| msgid "Sort alphabetically"
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "അക്ഷരമാലാക്രമത്തിൽ അടുക്കുക"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
-msgstr ""
-
-#: ConfigGeneral.qml:116
-#, kde-format
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr ""
-
-#: ConfigGeneral.qml:122
-#, fuzzy, kde-format
-#| msgid "Show applications by name"
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "പേരുകൾ പ്രകാരം പ്രയോഗങ്ങൾ കാണിക്കുക"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr ""
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr ""
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr ""
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr ""
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr ""
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr ""
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, fuzzy, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "ഇഷ്ടപെട്ടവയിൽ കാണിക്കുക"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr ""
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr ""
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Show applications by name"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "പേരുകൾ പ്രകാരം പ്രയോഗങ്ങൾ കാണിക്കുക"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr ""
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr ""
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, kde-format
+msgctxt "@option"
+msgid "List items:"
+msgstr ""
+
+#: ConfigGeneral.qml:177
+#, kde-format
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr ""
+
+#: ConfigGeneral.qml:193
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr ""
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr ""
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr ""
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
@@ -370,6 +292,30 @@ msgstr "ചരിത്രം"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Show applications by name"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "പേരുകൾ പ്രകാരം പ്രയോഗങ്ങൾ കാണിക്കുക"
+
+#, fuzzy
+#~| msgid "General"
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "സാധാരണ"
+
+#, fuzzy
+#~| msgid "Sort alphabetically"
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "അക്ഷരമാലാക്രമത്തിൽ അടുക്കുക"
+
+#, fuzzy
+#~| msgid "Show applications by name"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "പേരുകൾ പ്രകാരം പ്രയോഗങ്ങൾ കാണിക്കുക"
 
 #, fuzzy
 #~| msgid "Show applications by name"

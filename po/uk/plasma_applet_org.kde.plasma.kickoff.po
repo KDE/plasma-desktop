@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kickoff\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-11-30 09:18+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -51,197 +51,125 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Загальне"
 
-#: ConfigGeneral.qml:43
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Піктограма:"
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "Інструмент запуску програм"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Текстова мітка:"
-
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "Тут ви можете додати текстову мітку"
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "Відновити мітку меню"
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr "Не можна встановлювати текстову мітку, якщо панель є вертикальною."
-
-#: ConfigGeneral.qml:92
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Показ програм:"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "лише назви"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "лише описи"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "назва (опис)"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "опис (назва)"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "General options"
-msgid "General:"
-msgstr "Загальне:"
-
-#: ConfigGeneral.qml:106
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Впорядкувати програми за абеткою"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
-"Це не стосуватимуться упорядковування програм у результатах пошуку або на "
-"сторінці улюблених програм."
 
-#: ConfigGeneral.qml:116
-#, kde-format
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr "Компактний стиль пунктів списку"
-
-#: ConfigGeneral.qml:122
-#, kde-format
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Підсвічувати нововстановлені програми"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Перемикати категорії бічної панелі, якщо на них наведено вказівник"
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Налаштувати додатки пошуку…"
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Розташування бічної панелі:"
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Праворуч"
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Ліворуч"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Ліворуч"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Показувати «Улюблені»:"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "У таблиці"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "У списку"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Показати інші програми:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "У таблиці"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "У списку"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, fuzzy, kde-format
+#| msgid "List with 1 item"
+#| msgid_plural "List with %1 items"
+msgctxt "@option"
+msgid "List items:"
+msgstr "Список із %1 пункту"
+
+#: ConfigGeneral.qml:177
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Use compact list item style"
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "Компактний стиль пунктів списку"
+
+#: ConfigGeneral.qml:193
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Показати кнопки:"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Живлення"
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Сеанс"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
@@ -367,6 +295,66 @@ msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Часто використовувані"
 
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Піктограма:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Текстова мітка:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "Тут ви можете додати текстову мітку"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "Відновити мітку меню"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr "Не можна встановлювати текстову мітку, якщо панель є вертикальною."
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Показ програм:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "лише назви"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "лише описи"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "назва (опис)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "опис (назва)"
+
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "Загальне:"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Впорядкувати програми за абеткою"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "This doesn't affect how applications are sorted in either search results "
+#~ "or the favorites page."
+#~ msgstr ""
+#~ "Це не стосуватимуться упорядковування програм у результатах пошуку або на "
+#~ "сторінці улюблених програм."
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Підсвічувати нововстановлені програми"
+
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Current icon is %1. Click to open menu to change the current icon or "
@@ -451,13 +439,6 @@ msgstr "Часто використовувані"
 
 #~ msgid "%1@%2"
 #~ msgstr "%1@%2"
-
-#~ msgid "List with 1 item"
-#~ msgid_plural "List with %1 items"
-#~ msgstr[0] "Список із %1 пункту"
-#~ msgstr[1] "Список із %1 пунктів"
-#~ msgstr[2] "Список із %1 пунктів"
-#~ msgstr[3] "Список із одного пункту"
 
 #~ msgid "%1 submenu"
 #~ msgstr "Підменю %1"

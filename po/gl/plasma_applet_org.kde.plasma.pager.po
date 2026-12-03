@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_pager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 15:24+0000\n"
+"POT-Creation-Date: 2026-12-02 23:05+0000\n"
 "PO-Revision-Date: 2025-06-19 09:53+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -166,7 +166,7 @@ msgctxt ""
 msgid "Shows the desktop"
 msgstr "Amosa o escritorio"
 
-#: qml/main.qml:87
+#: qml/main.qml:88
 #, fuzzy, kde-format
 #| msgid "…and %1 other window"
 #| msgid_plural "…and %1 other windows"
@@ -176,7 +176,7 @@ msgid_plural "…and %1 other windows"
 msgstr[0] "…e outra xanela"
 msgstr[1] "…e outras %1 xanelas"
 
-#: qml/main.qml:356
+#: qml/main.qml:357
 #, fuzzy, kde-format
 #| msgid "%1 Window:"
 #| msgid_plural "%1 Windows:"
@@ -186,7 +186,7 @@ msgid_plural "%1 Windows:"
 msgstr[0] "%1 xanela:"
 msgstr[1] "%1 xanelas:"
 
-#: qml/main.qml:368
+#: qml/main.qml:369
 #, fuzzy, kde-format
 #| msgid "%1 Minimized Window:"
 #| msgid_plural "%1 Minimized Windows:"
@@ -196,44 +196,44 @@ msgid_plural "%1 Minimized Windows:"
 msgstr[0] "%1 xanela minimizada:"
 msgstr[1] "%1 xanelas minimizadas:"
 
-#: qml/main.qml:444
+#: qml/main.qml:445
 #, fuzzy, kde-format
 #| msgid "Desktop %1"
 msgctxt "@info:whatsthis Accessible name for pager section"
 msgid "Desktop %1"
 msgstr "Escritorio %1"
 
-#: qml/main.qml:445
+#: qml/main.qml:446
 #, kde-format
 msgctxt "@info:tooltip %1 is the name of a virtual desktop or an activity"
 msgid "Switch to %1"
 msgstr "Ir a %1"
 
-#: qml/main.qml:601
+#: qml/main.qml:602
 #, kde-format
 msgctxt "@action:inmenu widget context menu"
 msgid "Show Activity Manager"
 msgstr "Amosar o xestor de actividades"
 
-#: qml/main.qml:607
+#: qml/main.qml:608
 #, kde-format
 msgctxt "@action:inmenu widget context menu"
 msgid "Add Virtual Desktop"
 msgstr "Engadir un escritorio virtual"
 
-#: qml/main.qml:613
+#: qml/main.qml:614
 #, kde-format
 msgctxt "@action:inmenu widget context menu"
 msgid "Remove Virtual Desktop"
 msgstr "Retirar o escritorio virtual"
 
-#: qml/main.qml:620
+#: qml/main.qml:621
 #, kde-format
 msgctxt "@action:inmenu widget context menu"
 msgid "&Configure Activities…"
 msgstr "&Configurar as actividades…"
 
-#: qml/main.qml:625
+#: qml/main.qml:626
 #, kde-format
 msgctxt "@action:inmenu widget context menu"
 msgid "Configure Virtual Desktops…"

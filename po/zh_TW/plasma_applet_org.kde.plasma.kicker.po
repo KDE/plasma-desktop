@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
-"PO-Revision-Date: 2026-11-19 22:32+0900\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
+"PO-Revision-Date: 2026-12-02 18:58+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -52,132 +52,128 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "一般"
 
-#: ConfigGeneral.qml:45
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "圖示："
-
-#: ConfigGeneral.qml:49
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu launches kmenuedit"
-#| msgid "Edit Applications…"
-msgctxt "@label match translation with Kicker's metadata.json"
-msgid "Application Menu"
-msgstr "編輯應用程式…"
-
-#: ConfigGeneral.qml:50
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Show applications as:"
-msgctxt ""
-"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
-msgid "Application Dashboard"
-msgstr "顯示應用程式方式："
-
 #: ConfigGeneral.qml:55
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "文字標籤："
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "應用程式選單"
 
 #: ConfigGeneral.qml:56
 #, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "在此輸入文字來新增文字標籤"
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "應用程式儀表板"
 
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "重設選單標籤"
-
-#: ConfigGeneral.qml:87
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "顯示應用程式方式："
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "只有名稱"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "只有描述"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "名稱（描述）"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "描述（名稱）"
-
-#: ConfigGeneral.qml:100
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
+#: ConfigGeneral.qml:65
+#, fuzzy, kde-format
+#| msgctxt "@title:group prefix for checkbox group"
+#| msgid "Behavior:"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "行為："
 
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "依應用程式字母排序"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "將子選單攤平成一個階級"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "搜尋："
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "將搜尋擴展到書籤、檔案與電子郵件"
+
+#: ConfigGeneral.qml:94
+#, fuzzy, kde-format
+#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
+#| msgid "Appearance:"
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "外觀："
+
+#: ConfigGeneral.qml:97
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "在選單最上層顯示圖示"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, kde-format
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "突顯新安裝的應用程式"
+msgid "Align search results to bottom"
+msgstr "將搜尋結果置於底部"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
 #, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "顯示類別："
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "外觀："
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "可用時偏好使用暗色模式"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr "這個功能會使用您的配色方案的補色，通常會使用暗色背景。"
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "最近使用"
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "經常使用"
+
+#: ConfigGeneral.qml:135
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "最近使用的應用程式"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "經常使用的應用程式"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "最近使用的文件"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
@@ -194,64 +190,6 @@ msgstr "最近的位置"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "經常使用的位置"
-
-#: ConfigGeneral.qml:160
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "類別項目排序方式："
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "最近使用"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "經常使用"
-
-#: ConfigGeneral.qml:171
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "搜尋："
-
-#: ConfigGeneral.qml:173
-#, kde-format
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "將搜尋擴展到書籤、檔案與電子郵件"
-
-#: ConfigGeneral.qml:181
-#, kde-format
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "將搜尋結果置於底部"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr "外觀："
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr "可用時偏好使用暗色模式"
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr "這個功能會使用您的配色方案的補色，通常會使用暗色背景。"
 
 #: DashboardRepresentation.qml:425
 #, kde-format
@@ -318,6 +256,58 @@ msgstr "我的最愛"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "無相符項目"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "圖示："
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "文字標籤："
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "在此輸入文字來新增文字標籤"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "重設選單標籤"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "顯示應用程式方式："
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "只有名稱"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "只有描述"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "名稱（描述）"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "描述（名稱）"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "依應用程式字母排序"
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "突顯新安裝的應用程式"
+
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "顯示類別："
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "類別項目排序方式："
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

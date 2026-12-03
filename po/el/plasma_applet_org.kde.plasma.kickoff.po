@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-11-14 15:27+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -51,13 +51,7 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Γενικά"
 
-#: ConfigGeneral.qml:43
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Εικονίδιο:"
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Change Application Launcher's icon"
@@ -65,186 +59,117 @@ msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "Αλλαγή εικονιδίου εκκινητή εφαρμογών"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Ετικέτα κειμένου:"
-
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "Πληκτρολογήστε εδώ για να προσθέσετε μια ετικέτα κειμένου"
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "Επαναφορά ετικέτας μενού"
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
-"Η ετικέτα κειμένου δεν μπορεί να οριστεί όταν ο πίνακας είναι κατακόρυφος."
 
-#: ConfigGeneral.qml:92
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Εμφάνιση εφαρμογών ως:"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Μόνο όνομα"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Μόνο περιγραφή"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Όνομα (Περιγραφή)"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Περιγραφή (Όνομα)"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "General options"
-msgid "General:"
-msgstr "Γενικά:"
-
-#: ConfigGeneral.qml:106
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Ταξινόμηση των εφαρμογών πάντα με αλφαβητική σειρά"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
-msgstr ""
-"Δεν επηρεάζει την ταξινόμηση στα αποτελέσματα αναζήτησης ούτε στη σελίδα "
-"αγαπημένων."
-
-#: ConfigGeneral.qml:116
-#, kde-format
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr "Χρήση συμπαγούς στυλ στοιχείων λίστας"
-
-#: ConfigGeneral.qml:122
-#, kde-format
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Επισήμανση νεοεγκατεστημένων εφαρμογών"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Εναλλαγή κατηγοριών της πλευρικής μπάρας με το πέρασμα του δείκτη"
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Ρύθμιση ενεργών πρόσθετων αναζήτησης…"
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Θέση πλευρικής μπάρας:"
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Δεξιά"
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Αριστερά"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Αριστερά"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Εμφάνιση αγαπημένων:"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "Σε ένα πλέγμα"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "Σε μια λίστα"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Εμφάνιση άλλων εφαρμογών:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "Σε ένα πλέγμα"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "Σε μια λίστα"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, kde-format
+msgctxt "@option"
+msgid "List items:"
+msgstr ""
+
+#: ConfigGeneral.qml:177
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Use compact list item style"
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "Χρήση συμπαγούς στυλ στοιχείων λίστας"
+
+#: ConfigGeneral.qml:193
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Εμφάνιση κουμπιών για:"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Επιλογές τροφοδοσίας"
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Συνεδρία"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
@@ -369,6 +294,67 @@ msgstr "Ιστορικό"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Συχνά χρησιμοποιούμενα"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Εικονίδιο:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Ετικέτα κειμένου:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "Πληκτρολογήστε εδώ για να προσθέσετε μια ετικέτα κειμένου"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "Επαναφορά ετικέτας μενού"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr ""
+#~ "Η ετικέτα κειμένου δεν μπορεί να οριστεί όταν ο πίνακας είναι κατακόρυφος."
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Εμφάνιση εφαρμογών ως:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Μόνο όνομα"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Μόνο περιγραφή"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Όνομα (Περιγραφή)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Περιγραφή (Όνομα)"
+
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "Γενικά:"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Ταξινόμηση των εφαρμογών πάντα με αλφαβητική σειρά"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "This doesn't affect how applications are sorted in either search results "
+#~ "or the favorites page."
+#~ msgstr ""
+#~ "Δεν επηρεάζει την ταξινόμηση στα αποτελέσματα αναζήτησης ούτε στη σελίδα "
+#~ "αγαπημένων."
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Επισήμανση νεοεγκατεστημένων εφαρμογών"
 
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""

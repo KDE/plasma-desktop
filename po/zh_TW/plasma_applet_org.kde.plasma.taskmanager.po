@@ -14,14 +14,14 @@ msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:11+0000\n"
-"PO-Revision-Date: 2026-11-03 20:42+0900\n"
+"PO-Revision-Date: 2026-12-02 19:00+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: backend.cpp:339
@@ -132,66 +132,49 @@ msgid "Behavior"
 msgstr "行為"
 
 #: qml/ConfigAppearance.qml:50
-#, fuzzy, kde-format
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr "顯示工具提示"
+msgstr "在工作項目的工具提示中："
 
 #: qml/ConfigAppearance.qml:54
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
-msgstr "顯示小的視窗預覽"
+msgstr "顯示視窗小預覽"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
 msgstr "當游標停留在預覽上時隱藏其他視窗"
 
 #: qml/ConfigAppearance.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr "當游標停留在工具提示上時隱藏其他視窗"
+msgstr "當游標停留在工作項目上時隱藏其他視窗"
 
 #: qml/ConfigAppearance.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "在工作提示中顯示媒體與音量控制"
+msgstr "顯示媒體與音量控制"
 
 #: qml/ConfigAppearance.qml:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "工作項目播放音訊時顯示指示器"
+msgstr "在正在播放音訊的工作項目上："
 
 #: qml/ConfigAppearance.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "工作項目播放音訊時顯示指示器"
+msgstr "在圖示上顯示正在播放音訊的指示器"
 
 #: qml/ConfigAppearance.qml:97
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "點擊指示器時將該工作項目靜音"
@@ -200,15 +183,13 @@ msgstr "點擊指示器時將該工作項目靜音"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "在面板中："
 
 #: qml/ConfigAppearance.qml:109
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "填滿面板上的可用空間"
+msgstr "填滿可用空間"
 
 #: qml/ConfigAppearance.qml:113
 #, kde-format

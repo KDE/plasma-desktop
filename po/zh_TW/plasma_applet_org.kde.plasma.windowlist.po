@@ -2,13 +2,13 @@
 # This file is distributed under the same license as the PACKAGE package.
 #
 # Frank Weng (a.k.a. Franklin) <franklin at goodhorse dot idv dot tw>, 2009, 2013.
-# SPDX-FileCopyrightText: 2023, 2025, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2023, 2025-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_windowlist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:03+0000\n"
-"PO-Revision-Date: 2026-02-12 16:22+0900\n"
+"PO-Revision-Date: 2026-12-02 19:00+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "dot tw>\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: config.qml:13
@@ -65,18 +65,16 @@ msgid "Not applicable when the widget is on the Desktop."
 msgstr "元件在桌面上時不適用。"
 
 #: ConfigGeneral.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:checkbox"
-#| msgid "Open on hover:"
+#, kde-format
 msgctxt "@label:checkbox completes … open afer (configurable delay)"
 msgid "When hovered:"
-msgstr "滑鼠懸停時開啟："
+msgstr "懸停時："
 
 #: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
 msgid "Open after"
-msgstr ""
+msgstr "多久之後開啟"
 
 #: ConfigGeneral.qml:93
 #, kde-format
@@ -86,22 +84,17 @@ msgid_plural "%1 ms"
 msgstr[0] "%1 毫秒"
 
 #: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgctxt "short for millisecond(s)"
-#| msgid "ms"
-#| msgid_plural "ms"
+#, kde-format
 msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
 msgstr[0] "毫秒"
 
 #: ConfigGeneral.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox accessible %1 is milliseconds"
-#| msgid "Hover open delay %1 ms"
+#, kde-format
 msgctxt "@label:spinbox accessible name"
 msgid "Hover open delay"
-msgstr "游標停駐開啟延遲 %1 毫秒"
+msgstr "懸停開啟延遲"
 
 #: ConfigGeneral.qml:113
 #, kde-format

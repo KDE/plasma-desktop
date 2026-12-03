@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-04-26 21:12+0200\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -49,13 +49,7 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "일반"
 
-#: ConfigGeneral.qml:43
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "아이콘:"
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Change Application Launcher's icon"
@@ -63,184 +57,119 @@ msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "앱 실행기 아이콘 변경"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "텍스트 이름표:"
-
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "텍스트 이름표를 추가하려면 입력"
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "메뉴 이름표 초기화"
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr "패널이 수직 방향일 때에는 텍스트 이름표를 설정할 수 없습니다."
-
-#: ConfigGeneral.qml:92
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "앱 표시 형식:"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "이름만"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "설명만"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "이름(설명)"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "설명(이름)"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "General options"
-msgid "General:"
-msgstr "일반:"
-
-#: ConfigGeneral.qml:106
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "가나다순으로 앱 정렬"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
-"검색 결과나 책갈피 페이지에 앱이 표시되는 순서에는 영향을 주지 않습니다."
 
-#: ConfigGeneral.qml:116
-#, kde-format
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr "간략한 목록 항목 스타일 사용"
-
-#: ConfigGeneral.qml:122
-#, kde-format
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "새로 설치한 앱 강조"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "사이드바 위를 지나다닐 때 분류를 전환하기"
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "검색 플러그인 설정…"
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "사이드바 위치:"
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "오른쪽"
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "왼쪽"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "왼쪽"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "책갈피 표시:"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "격자로"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "목록으로"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "다른 앱 표시:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "격자로"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, kde-format
 msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "목록으로"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, fuzzy, kde-format
+#| msgid "List with 1 item"
+#| msgid_plural "List with %1 items"
+msgctxt "@option"
+msgid "List items:"
+msgstr "항목 %1개가 있는 목록"
+
+#: ConfigGeneral.qml:177
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Use compact list item style"
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "간략한 목록 항목 스타일 사용"
+
+#: ConfigGeneral.qml:193
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "다음 단추 표시:"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "전원"
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "세션"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
@@ -366,6 +295,65 @@ msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "자주 사용함"
 
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "아이콘:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "텍스트 이름표:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "텍스트 이름표를 추가하려면 입력"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "메뉴 이름표 초기화"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr "패널이 수직 방향일 때에는 텍스트 이름표를 설정할 수 없습니다."
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "앱 표시 형식:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "이름만"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "설명만"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "이름(설명)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "설명(이름)"
+
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "일반:"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "가나다순으로 앱 정렬"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "This doesn't affect how applications are sorted in either search results "
+#~ "or the favorites page."
+#~ msgstr ""
+#~ "검색 결과나 책갈피 페이지에 앱이 표시되는 순서에는 영향을 주지 않습니다."
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "새로 설치한 앱 강조"
+
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Current icon is %1. Click to open menu to change the current icon or "
@@ -450,10 +438,6 @@ msgstr "자주 사용함"
 
 #~ msgid "%1@%2"
 #~ msgstr "%1@%2"
-
-#~ msgid "List with 1 item"
-#~ msgid_plural "List with %1 items"
-#~ msgstr[0] "항목 %1개가 있는 목록"
 
 #~ msgid "%1 submenu"
 #~ msgstr "%1 하위 메뉴"

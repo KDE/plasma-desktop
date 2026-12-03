@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -49,20 +49,14 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "ئادەتتىكى"
 
-#: ConfigGeneral.qml:45
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "سىنبەلگە:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "پروگراممىلار"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt ""
@@ -70,110 +64,117 @@ msgctxt ""
 msgid "Application Dashboard"
 msgstr "پروگراممىلار"
 
-#: ConfigGeneral.qml:55
+#: ConfigGeneral.qml:65
 #, fuzzy, kde-format
-#| msgid "Text Color:"
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "تېكىست رەڭگى:"
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:87
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "پىروگراممىنى كۆرسىتىدۇ:"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "ئاتىلا"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "چۈشەندۈرۈشىلا"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "ئاتى (چۈشەندۈرۈش)"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "چۈشەندۈرۈش(ئات)"
-
-#: ConfigGeneral.qml:100
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
+#| msgctxt "@title:group prefix for checkbox group"
+#| msgid "Behavior:"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "قىلمىش:"
 
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "پىروگراممىنى ئېلىپبە تەرتىپىدە تەرتىپلەيدۇ"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "تارماق تىزىملىكنى يەككە دەرىجىگە تۈزلەيدۇ"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "ئىزدە:"
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "ئىزدە دائىرىسىنى خەتكۈش، ھۆججەت ۋە ئېلخەتكە كېڭەيتىدۇ"
+
+#: ConfigGeneral.qml:94
+#, fuzzy, kde-format
+#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
+#| msgid "Appearance:"
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "قىياپەت:"
+
+#: ConfigGeneral.qml:97
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "غول تىزىملىك دەرىجىسىدە سىنبەلگە كۆرسىتىدۇ"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, kde-format
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "يېڭى ئورنىتىلغان پىروگراممىنى يورۇتىدۇ"
+msgid "Align search results to bottom"
+msgstr "ئىزدەش نەتىجىسىنى ئاستىغا توغرىلايدۇ"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
 #, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "سەھىپە كۆرسەت:"
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "قىياپەت:"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "ئىشلەتكىلى بولسا قاراڭغۇ ھالەتنى تاللايدۇ"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+"بۇ ئىقتىدار رەڭ لايىھەڭىزگە قوشۇمچە رەڭنى ئىشلىتىدۇ، بۇ ئادەتتە قاراڭغۇ "
+"تەگلىكنى كۆرسىتىدۇ."
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "يېقىندا ئىشلەتكەن"
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "دائىم ئىشلىتىدىغان"
+
+#: ConfigGeneral.qml:135
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "يېقىنقى پىروگرامما"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "دائىم ئىشلىتىدىغان پىروگرامما"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "يېقىنقى ھۆججەت"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
@@ -190,66 +191,6 @@ msgstr "يېقىنقى ئورۇن"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "دائىم ئىشلىتىدىغان ئورۇن"
-
-#: ConfigGeneral.qml:160
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "سەھىپىدىكى تۈرنىڭ تەرتىپى:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "يېقىندا ئىشلەتكەن"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "دائىم ئىشلىتىدىغان"
-
-#: ConfigGeneral.qml:171
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "ئىزدە:"
-
-#: ConfigGeneral.qml:173
-#, kde-format
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "ئىزدە دائىرىسىنى خەتكۈش، ھۆججەت ۋە ئېلخەتكە كېڭەيتىدۇ"
-
-#: ConfigGeneral.qml:181
-#, kde-format
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "ئىزدەش نەتىجىسىنى ئاستىغا توغرىلايدۇ"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr "قىياپەت:"
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr "ئىشلەتكىلى بولسا قاراڭغۇ ھالەتنى تاللايدۇ"
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
-"بۇ ئىقتىدار رەڭ لايىھەڭىزگە قوشۇمچە رەڭنى ئىشلىتىدۇ، بۇ ئادەتتە قاراڭغۇ "
-"تەگلىكنى كۆرسىتىدۇ."
 
 #: DashboardRepresentation.qml:425
 #, kde-format
@@ -316,6 +257,52 @@ msgstr "يىغقۇچ"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "ماس كەلگىنى يوق"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "سىنبەلگە:"
+
+#, fuzzy
+#~| msgid "Text Color:"
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "تېكىست رەڭگى:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "پىروگراممىنى كۆرسىتىدۇ:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "ئاتىلا"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "چۈشەندۈرۈشىلا"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "ئاتى (چۈشەندۈرۈش)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "چۈشەندۈرۈش(ئات)"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "پىروگراممىنى ئېلىپبە تەرتىپىدە تەرتىپلەيدۇ"
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "يېڭى ئورنىتىلغان پىروگراممىنى يورۇتىدۇ"
+
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "سەھىپە كۆرسەت:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "سەھىپىدىكى تۈرنىڭ تەرتىپى:"
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

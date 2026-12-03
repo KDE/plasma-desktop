@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-11-30 21:56+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -50,128 +50,130 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Genel"
 
-#: ConfigGeneral.qml:45
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Simge:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, kde-format
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "Uygulama Menüsü"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, kde-format
 msgctxt ""
 "@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
 msgid "Application Dashboard"
 msgstr "Uygulama Gösterge Tablosu"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Metin etiketi:"
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "Bir metin etiketi eklemek için buraya yaz…"
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "Menü Etiketini Sıfırla"
-
-#: ConfigGeneral.qml:87
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Uygulamaları şöyle göster:"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Yalnızca ad"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Yalnızca açıklama"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Ad (açıklama)"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Açıklama (ad)"
-
-#: ConfigGeneral.qml:100
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
+#: ConfigGeneral.qml:65
+#, fuzzy, kde-format
+#| msgctxt "@title:group prefix for checkbox group"
+#| msgid "Behavior:"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Davranış:"
 
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Uygulamaları abecesel olarak sırala"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Tek bir düzeyde düzleştirilmiş alt menüler"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Ara:"
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "Aramayı yer imlerine, dosyalara ve e-postalara genişlet"
+
+#: ConfigGeneral.qml:94
+#, fuzzy, kde-format
+#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
+#| msgid "Appearance:"
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "Görünüş:"
+
+#: ConfigGeneral.qml:97
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Menünün kök düzeyindeki simgeleri göster"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, kde-format
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Yeni kurulan uygulamaları vurgula"
+msgid "Align search results to bottom"
+msgstr "Arama sonuçlarını aşağıya hizala"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
 #, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "Kategorileri göster:"
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "Görünüş:"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "Kullanılabildiği durumlarda Koyu Kip’i yeğle"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+"Bu özellik, renk şemanızdaki genelde bir koyu bir arka plana sahip yardımcı "
+"renkleri kullanır."
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "Son kullanılanlar"
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "Sıkça kullanılanlar"
+
+#: ConfigGeneral.qml:135
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Son kullanılan uygulamalar"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Sık kullanılan uygulamalar"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Son kullanılan dosyalar"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
@@ -188,66 +190,6 @@ msgstr "Son gidilen yerler"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Sık kullanılan yerler"
-
-#: ConfigGeneral.qml:160
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "Ögeleri kategorilerde şuna göre sırala:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "Son kullanılanlar"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "Sıkça kullanılanlar"
-
-#: ConfigGeneral.qml:171
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "Ara:"
-
-#: ConfigGeneral.qml:173
-#, kde-format
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "Aramayı yer imlerine, dosyalara ve e-postalara genişlet"
-
-#: ConfigGeneral.qml:181
-#, kde-format
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "Arama sonuçlarını aşağıya hizala"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr "Görünüş:"
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr "Kullanılabildiği durumlarda Koyu Kip’i yeğle"
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
-"Bu özellik, renk şemanızdaki genelde bir koyu bir arka plana sahip yardımcı "
-"renkleri kullanır."
 
 #: DashboardRepresentation.qml:425
 #, kde-format
@@ -314,6 +256,58 @@ msgstr "Sık Kullanılanlar"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "Eşleşme yok"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Simge:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Metin etiketi:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "Bir metin etiketi eklemek için buraya yaz…"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "Menü Etiketini Sıfırla"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Uygulamaları şöyle göster:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Yalnızca ad"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Yalnızca açıklama"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Ad (açıklama)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Açıklama (ad)"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Uygulamaları abecesel olarak sırala"
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Yeni kurulan uygulamaları vurgula"
+
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "Kategorileri göster:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "Ögeleri kategorilerde şuna göre sırala:"
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

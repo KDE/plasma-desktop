@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-11-19 09:51+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
@@ -51,20 +51,14 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "כללי"
 
-#: ConfigGeneral.qml:45
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "סמל:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "יישומים"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt ""
@@ -72,109 +66,117 @@ msgctxt ""
 msgid "Application Dashboard"
 msgstr "יישומים"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "תווית טקסט:"
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "נא להקליד כאן כדי להוסיף תווית טקסט"
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "איפוס תווית תפריט"
-
-#: ConfigGeneral.qml:87
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "הצגת יישומים:"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "כשם בלבד"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "כתיאור בלבד"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "כשם (תיאור)"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "כתיאור (שם)"
-
-#: ConfigGeneral.qml:100
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
+#: ConfigGeneral.qml:65
+#, fuzzy, kde-format
+#| msgctxt "@title:group prefix for checkbox group"
+#| msgid "Behavior:"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "התנהגות:"
 
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "סידור יישומים לפי אלפבית"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "שיטוח תת־תפריטים לרמה אחידה"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "חיפוש:"
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "הרחבת החיפוש לסימניות, קבצים והודעות דוא״ל"
+
+#: ConfigGeneral.qml:94
+#, fuzzy, kde-format
+#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
+#| msgid "Appearance:"
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "מראה:"
+
+#: ConfigGeneral.qml:97
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "הצגת סמלים ברמה העליונה של התפריט"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, kde-format
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "הדגשת יישומים חדשים שהותקנו"
+msgid "Align search results to bottom"
+msgstr "יישור תוצאות חיפוש לתחתית"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
 #, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "הצגת קטגוריות:"
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "מראה:"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "להעדיף מצב כהה כשאפשר"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+"היכולת הזאת משתמשת בצבעים המשלימים מערכת הצבעים שלך, מה שבדרך כלל מוביל "
+"לשימוש ברקע כהה."
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "בשימוש לאחרונה"
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "בשימוש לעיתים קרובות"
+
+#: ConfigGeneral.qml:135
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "יישומים אחרונים"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "יישומים בשימוש תדיר"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "קבצים אחרונים"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
@@ -191,66 +193,6 @@ msgstr "מקומות אחרונים"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "מקומות בשימוש לעיתים קרובות"
-
-#: ConfigGeneral.qml:160
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "מיון פריטים בקטגוריות לפי:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "בשימוש לאחרונה"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "בשימוש לעיתים קרובות"
-
-#: ConfigGeneral.qml:171
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "חיפוש:"
-
-#: ConfigGeneral.qml:173
-#, kde-format
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "הרחבת החיפוש לסימניות, קבצים והודעות דוא״ל"
-
-#: ConfigGeneral.qml:181
-#, kde-format
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "יישור תוצאות חיפוש לתחתית"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr "מראה:"
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr "להעדיף מצב כהה כשאפשר"
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
-"היכולת הזאת משתמשת בצבעים המשלימים מערכת הצבעים שלך, מה שבדרך כלל מוביל "
-"לשימוש ברקע כהה."
 
 #: DashboardRepresentation.qml:425
 #, kde-format
@@ -317,6 +259,58 @@ msgstr "מועדפים"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "אין תוצאות"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "סמל:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "תווית טקסט:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "נא להקליד כאן כדי להוסיף תווית טקסט"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "איפוס תווית תפריט"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "הצגת יישומים:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "כשם בלבד"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "כתיאור בלבד"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "כשם (תיאור)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "כתיאור (שם)"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "סידור יישומים לפי אלפבית"
+
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "הדגשת יישומים חדשים שהותקנו"
+
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "הצגת קטגוריות:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "מיון פריטים בקטגוריות לפי:"
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

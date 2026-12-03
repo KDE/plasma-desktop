@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.homerun\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2026-01-21 11:04+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish <http://weblate.amgelocalnet.duckdns.org/projects/kde-"
@@ -50,13 +50,7 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Ginearálta"
 
-#: ConfigGeneral.qml:45
-#, kde-format
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Deilbhín:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu launches kmenuedit"
 #| msgid "Edit Applications…"
@@ -64,7 +58,7 @@ msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "Cuir Feidhmchláir in Eagar…"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, fuzzy, kde-format
 #| msgctxt "@label:listbox"
 #| msgid "Show applications as:"
@@ -73,111 +67,118 @@ msgctxt ""
 msgid "Application Dashboard"
 msgstr "Taispeáin feidhmchláir mar:"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr ""
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:87
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Taispeáin feidhmchláir mar:"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Ainm amháin"
-
-#: ConfigGeneral.qml:89
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Cur síos amháin"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Ainm (Cur Síos)"
-
-#: ConfigGeneral.qml:90
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Cur Síos (Ainm)"
-
-#: ConfigGeneral.qml:100
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
+#: ConfigGeneral.qml:65
+#, fuzzy, kde-format
+#| msgctxt "@title:group prefix for checkbox group"
+#| msgid "Behavior:"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Iompar:"
 
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Sórtáil iarratais in ord aibítre"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, kde-format
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Fo-roghchláir a leacú go leibhéal amháin"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Cuardaigh:"
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr ""
+"Leathnaigh an cuardach chuig leabharmharcanna, comhaid agus ríomhphoist"
+
+#: ConfigGeneral.qml:94
+#, fuzzy, kde-format
+#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
+#| msgid "Appearance:"
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "Dealramh:"
+
+#: ConfigGeneral.qml:97
 #, kde-format
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Taispeáin deilbhíní ar fhréamhleibhéal an roghchláir"
 
-#: ConfigGeneral.qml:124
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Often used applications"
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Feidhmchláir a úsáidtear go minic"
-
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:104
 #, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "Taispeáin catagóirí:"
+msgctxt "@option:check"
+msgid "Align search results to bottom"
+msgstr "Ailínigh torthaí cuardaigh go bun"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:109
+#, kde-format
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "Dealramh:"
+
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "Is fearr Mód Dorcha nuair atá sé ar fáil"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+"Úsáideann an ghné seo na dathanna comhlántacha ó do scéim dathanna, a mbíonn "
+"cúlra dorcha iontu de ghnáth."
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "Úsáidte le déanaí"
+
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "Úsáidtear go minic"
+
+#: ConfigGeneral.qml:135
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Iarratais le déanaí"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Feidhmchláir a úsáidtear go minic"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Comhaid le déanaí"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used files"
@@ -198,67 +199,6 @@ msgstr "Comhaid le déanaí"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Comhaid a úsáidtear go minic"
-
-#: ConfigGeneral.qml:160
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "Sórtáil míreanna i gcatagóirí de réir:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "Úsáidte le déanaí"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "Úsáidtear go minic"
-
-#: ConfigGeneral.qml:171
-#, kde-format
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "Cuardaigh:"
-
-#: ConfigGeneral.qml:173
-#, kde-format
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr ""
-"Leathnaigh an cuardach chuig leabharmharcanna, comhaid agus ríomhphoist"
-
-#: ConfigGeneral.qml:181
-#, kde-format
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "Ailínigh torthaí cuardaigh go bun"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr "Dealramh:"
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr "Is fearr Mód Dorcha nuair atá sé ar fáil"
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
-"Úsáideann an ghné seo na dathanna comhlántacha ó do scéim dathanna, a mbíonn "
-"cúlra dorcha iontu de ghnáth."
 
 #: DashboardRepresentation.qml:425
 #, kde-format
@@ -329,6 +269,49 @@ msgstr "Ceanáin"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "Gan aon mheaitseálacha"
+
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Deilbhín:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Taispeáin feidhmchláir mar:"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Ainm amháin"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Cur síos amháin"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Ainm (Cur Síos)"
+
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Cur Síos (Ainm)"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Sórtáil iarratais in ord aibítre"
+
+#, fuzzy
+#~| msgctxt "@option:check"
+#~| msgid "Often used applications"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Feidhmchláir a úsáidtear go minic"
+
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "Taispeáin catagóirí:"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "Sórtáil míreanna i gcatagóirí de réir:"
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

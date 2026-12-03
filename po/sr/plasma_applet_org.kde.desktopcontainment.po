@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.desktopcontainment\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 23:19+0000\n"
+"POT-Creation-Date: 2026-12-02 20:40+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -538,12 +538,12 @@ msgstr "Избор фасцикле"
 msgid "&Refresh Desktop"
 msgstr "&Освежи површ"
 
-#: plugins/folder/foldermodel.cpp:549 plugins/folder/foldermodel.cpp:1890
+#: plugins/folder/foldermodel.cpp:549 plugins/folder/foldermodel.cpp:1894
 #, kde-format
 msgid "&Refresh View"
 msgstr "&Освежи приказ"
 
-#: plugins/folder/foldermodel.cpp:913
+#: plugins/folder/foldermodel.cpp:917
 #, kde-format
 msgctxt ""
 "@title:notifications Here 'link' refers to a symbolic link to another file "
@@ -551,7 +551,7 @@ msgctxt ""
 msgid "Link Target Not Found"
 msgstr "Циљ везе није нађен"
 
-#: plugins/folder/foldermodel.cpp:915
+#: plugins/folder/foldermodel.cpp:919
 #, kde-kuit-format
 msgctxt "@info Body text of a system notification"
 msgid ""
@@ -561,24 +561,24 @@ msgstr ""
 "<filename>%1</filename> показује на <filename>%2</filename>, али тај циљ "
 "није нађен. Можда је премештен или обрисан."
 
-#: plugins/folder/foldermodel.cpp:1899
+#: plugins/folder/foldermodel.cpp:1903
 #, kde-format
 msgid "&Empty Trash"
 msgstr "&Испразни смеће"
 
-#: plugins/folder/foldermodel.cpp:1902
+#: plugins/folder/foldermodel.cpp:1906
 #, kde-format
 msgctxt "Restore from trash"
 msgid "Restore to Former Location"
 msgstr "Врати на пређашњу локацију"
 
-#: plugins/folder/foldermodel.cpp:1905
+#: plugins/folder/foldermodel.cpp:1909
 #, kde-format
 msgid "&Open"
 msgstr "&Отвори"
 
 # >> @option:radio
-#: plugins/folder/foldermodel.cpp:1909
+#: plugins/folder/foldermodel.cpp:1913
 #, kde-format
 msgctxt ""
 "@action:inmenu open file manager showing the target file or folder that this "
@@ -586,23 +586,23 @@ msgctxt ""
 msgid "Show Target"
 msgstr "Прикажи циљ"
 
-#: plugins/folder/foldermodel.cpp:2025
+#: plugins/folder/foldermodel.cpp:2029
 #, kde-format
 msgctxt "@action:inmenu Removes the trash icon on the desktop"
 msgid "Remove Trash Icon"
 msgstr "Уклони иконицу смећа"
 
-#: plugins/folder/foldermodel.cpp:2028
+#: plugins/folder/foldermodel.cpp:2032
 #, kde-format
 msgid "&Move to Trash"
 msgstr "Премести у &смеће"
 
-#: plugins/folder/foldermodel.cpp:2061
+#: plugins/folder/foldermodel.cpp:2065
 #, kde-format
 msgid "&Paste"
 msgstr "&Налепи"
 
-#: plugins/folder/foldermodel.cpp:2220
+#: plugins/folder/foldermodel.cpp:2224
 #, kde-format
 msgid "&Properties"
 msgstr "&Својства"

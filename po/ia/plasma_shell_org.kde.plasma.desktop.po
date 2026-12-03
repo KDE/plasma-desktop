@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-28 13:19+0000\n"
+"POT-Creation-Date: 2026-12-02 10:16+0000\n"
 "PO-Revision-Date: 2026-09-14 17:07+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -1053,7 +1053,7 @@ msgctxt "@action:button no-password unlock"
 msgid "Unlock"
 msgstr "Disbloca"
 
-#: contents/logout/LogoutControls.qml:97
+#: contents/logout/LogoutControls.qml:98
 #, kde-format
 msgid "Installing software updates and restarting in 1 second"
 msgid_plural "Installing software updates and restarting in %1 seconds"
@@ -1061,35 +1061,35 @@ msgstr[0] "Installante actualisationes de software e reinitiante in 1 secunda"
 msgstr[1] ""
 "Installante actualisationes de software e reinitiante in %1 secundas"
 
-#: contents/logout/LogoutControls.qml:98
+#: contents/logout/LogoutControls.qml:99
 #, kde-format
 msgid "Restarting in 1 second"
 msgid_plural "Restarting in %1 seconds"
 msgstr[0] "Arresta (shut down) in 1 secunda"
 msgstr[1] "Reinitiante in %1 secundas"
 
-#: contents/logout/LogoutControls.qml:100
+#: contents/logout/LogoutControls.qml:101
 #, kde-format
 msgid "Logging out in 1 second"
 msgid_plural "Logging out in %1 seconds"
 msgstr[0] "Clausura de session in 1 secunda"
 msgstr[1] "Clausura de session in%1 secundas"
 
-#: contents/logout/LogoutControls.qml:103
+#: contents/logout/LogoutControls.qml:104
 #, kde-format
 msgid "Installing software updates and shutting down in 1 second"
 msgid_plural "Installing software updates and shutting down in %1 seconds"
 msgstr[0] "Installante actualisationes de software e arrestante in 1 secunda"
 msgstr[1] "Installante actualisationes de software e arrestante in %1 secundas"
 
-#: contents/logout/LogoutControls.qml:104
+#: contents/logout/LogoutControls.qml:105
 #, kde-format
 msgid "Shutting down in 1 second"
 msgid_plural "Shutting down in %1 seconds"
 msgstr[0] "Arresta (shut down) in 1 secunda"
 msgstr[1] "Arresta (shut down) in %1 secundas"
 
-#: contents/logout/LogoutControls.qml:119
+#: contents/logout/LogoutControls.qml:120
 #, kde-format
 msgid ""
 "One other user is currently logged in. If the computer is shut down or "
@@ -1104,101 +1104,101 @@ msgstr[1] ""
 "%1  altere usatores es currentemente connectite. Si le computator es "
 "claudite o reinitialisate, celle usatores poterea perder su labor."
 
-#: contents/logout/LogoutControls.qml:136
+#: contents/logout/LogoutControls.qml:151
 #, kde-format
 msgid "When restarted, the computer will enter UEFI firmware settings."
 msgstr ""
 "Quando reinitialisate, le computator entrara in le prefrentias del firmware "
 "UEFI"
 
-#: contents/logout/LogoutControls.qml:138
+#: contents/logout/LogoutControls.qml:153
 #, kde-format
 msgid "When restarted, the computer will enter the firmware setup screen."
 msgstr ""
 "Quando reinitialisate, le computator monstrara le schermo de configuration "
 "del firmware."
 
-#: contents/logout/LogoutControls.qml:153
+#: contents/logout/LogoutControls.qml:168
 #, kde-format
 msgid "When restarted, the computer will enter the boot loader menu."
 msgstr ""
 "Quando reinitialisate, le computator monstrara le menu de cargator de boot."
 
-#: contents/logout/LogoutControls.qml:166
+#: contents/logout/LogoutControls.qml:181
 #, kde-format
 msgctxt "%1 is a boot loader entry"
 msgid "When restarted, the computer will switch to %1."
 msgstr "Quando reinitialisate, le computator commutara a %1"
 
-#: contents/logout/LogoutControls.qml:189
+#: contents/logout/LogoutControls.qml:204
 #, kde-format
 msgctxt "Suspend to RAM"
 msgid "Slee&p"
 msgstr "D&ormi"
 
-#: contents/logout/LogoutControls.qml:190
+#: contents/logout/LogoutControls.qml:205
 #, kde-format
 msgctxt "Suspend to RAM"
 msgid "Slee&p Now"
 msgstr "D&ormi Nunc"
 
-#: contents/logout/LogoutControls.qml:200
+#: contents/logout/LogoutControls.qml:215
 #, kde-format
 msgid "&Hibernate"
 msgstr "&Hiberna"
 
-#: contents/logout/LogoutControls.qml:201
+#: contents/logout/LogoutControls.qml:216
 #, kde-format
 msgid "&Hibernate Now"
 msgstr "&Hiberna Nunc"
 
-#: contents/logout/LogoutControls.qml:213
+#: contents/logout/LogoutControls.qml:228
 #, kde-format
 msgctxt "@action:button Keep short"
 msgid "Install Updates and Restart"
 msgstr "Installa actualisationes e Restarta"
 
-#: contents/logout/LogoutControls.qml:215
-#: contents/logout/LogoutControls.qml:235
+#: contents/logout/LogoutControls.qml:230
+#: contents/logout/LogoutControls.qml:250
 #, kde-format
 msgid "&Restart"
 msgstr "&Re-Initia"
 
-#: contents/logout/LogoutControls.qml:216
-#: contents/logout/LogoutControls.qml:236
+#: contents/logout/LogoutControls.qml:231
+#: contents/logout/LogoutControls.qml:251
 #, kde-format
 msgid "&Restart Now"
 msgstr "&Re-Initia nunc"
 
-#: contents/logout/LogoutControls.qml:250
+#: contents/logout/LogoutControls.qml:265
 #, kde-format
 msgctxt "@action:button Keep short"
 msgid "Install Updates and Shut Down"
 msgstr "Installa actualisationes e Arresta (shutdown)"
 
-#: contents/logout/LogoutControls.qml:252
-#: contents/logout/LogoutControls.qml:272
+#: contents/logout/LogoutControls.qml:267
+#: contents/logout/LogoutControls.qml:287
 #, kde-format
 msgid "&Shut Down"
 msgstr "&Stoppa (shut down)"
 
-#: contents/logout/LogoutControls.qml:253
-#: contents/logout/LogoutControls.qml:273
+#: contents/logout/LogoutControls.qml:268
+#: contents/logout/LogoutControls.qml:288
 #, kde-format
 msgid "&Shut Down Now"
 msgstr "&Stoppa (shut down) Nunc"
 
-#: contents/logout/LogoutControls.qml:286
+#: contents/logout/LogoutControls.qml:301
 #, kde-format
 msgid "&Log Out"
 msgstr "C&laude session"
 
-#: contents/logout/LogoutControls.qml:287
+#: contents/logout/LogoutControls.qml:302
 #, kde-format
 msgid "&Log Out Now"
 msgstr "C&laude session Nunc"
 
-#: contents/logout/LogoutControls.qml:298
+#: contents/logout/LogoutControls.qml:313
 #, kde-format
 msgid "&Cancel"
 msgstr "&Cancella"

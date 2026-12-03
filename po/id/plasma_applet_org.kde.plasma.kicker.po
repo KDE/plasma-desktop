@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2024-10-29 20:54+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -50,21 +50,14 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Umum"
 
-#: ConfigGeneral.qml:45
-#, fuzzy, kde-format
-#| msgid "Icon:"
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Ikon:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "Aplikasi"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt ""
@@ -72,123 +65,120 @@ msgctxt ""
 msgid "Application Dashboard"
 msgstr "Aplikasi"
 
-#: ConfigGeneral.qml:55
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr ""
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:87
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Tampilkan aplikasi sebagai:"
-
-#: ConfigGeneral.qml:89
-#, fuzzy, kde-format
-#| msgid "Name only"
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Hanya nama"
-
-#: ConfigGeneral.qml:89
-#, fuzzy, kde-format
-#| msgid "Description only"
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Hanya deskripsi"
-
-#: ConfigGeneral.qml:90
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Nama (deskripsi)"
-
-#: ConfigGeneral.qml:90
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Deskripsi (nama)"
-
-#: ConfigGeneral.qml:100
+#: ConfigGeneral.qml:65
 #, fuzzy, kde-format
 #| msgid "Behavior:"
-msgctxt "@title:group prefix for checkbox group"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Perilaku:"
 
-#: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgid "Sort applications alphabetically"
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Urutkan aplikasi secara alfabet"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, fuzzy, kde-format
 #| msgid "Flatten sub-menus to a single level"
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Ratakan sub-menu ke satu level"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, fuzzy, kde-format
+#| msgid "Search:"
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Cari:"
+
+#: ConfigGeneral.qml:84
+#, fuzzy, kde-format
+#| msgid "Expand search to bookmarks, files and emails"
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "Perluas pencarian untuk markah, berkas, dan surel"
+
+#: ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr ""
+
+#: ConfigGeneral.qml:97
 #, fuzzy, kde-format
 #| msgid "Show icons on the root level of the menu"
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Tampilkan ikon di level root-nya menu"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, fuzzy, kde-format
-#| msgid "Often used applications"
+#| msgid "Align search results to bottom"
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Aplikasi yang sering digunakan"
+msgid "Align search results to bottom"
+msgstr "Sejajarkan hasil pencarian ke bagian bawah"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
+#, kde-format
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr ""
+
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr ""
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
 #, fuzzy, kde-format
-#| msgid "Show categories:"
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "Tampilkan kategori:"
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "Barusan digunakan"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "Sering  digunakan"
+
+#: ConfigGeneral.qml:135
 #, fuzzy, kde-format
 #| msgid "Recent applications"
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Aplikasi Baru-baru ini"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Aplikasi yang sering digunakan"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, fuzzy, kde-format
 #| msgid "Recent files"
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "File baru-baru ini"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, fuzzy, kde-format
 #| msgid "Often used files"
 msgctxt "@option:check"
@@ -208,71 +198,6 @@ msgstr "File baru-baru ini"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "File-file yang sering digunakan"
-
-#: ConfigGeneral.qml:160
-#, fuzzy, kde-format
-#| msgid "Sort items in categories by:"
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "Urutkan butir-butir dalam kategori berdasarkan:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "Barusan digunakan"
-
-#: ConfigGeneral.qml:161
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
-#| msgid "Often used"
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "Sering  digunakan"
-
-#: ConfigGeneral.qml:171
-#, fuzzy, kde-format
-#| msgid "Search:"
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "Cari:"
-
-#: ConfigGeneral.qml:173
-#, fuzzy, kde-format
-#| msgid "Expand search to bookmarks, files and emails"
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "Perluas pencarian untuk markah, berkas, dan surel"
-
-#: ConfigGeneral.qml:181
-#, fuzzy, kde-format
-#| msgid "Align search results to bottom"
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "Sejajarkan hasil pencarian ke bagian bawah"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr ""
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr ""
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
 
 #: DashboardRepresentation.qml:425
 #, fuzzy, kde-format
@@ -344,6 +269,66 @@ msgstr "Favorit"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Icon:"
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Ikon:"
+
+#, fuzzy
+#~| msgid "Show applications as:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Tampilkan aplikasi sebagai:"
+
+#, fuzzy
+#~| msgid "Name only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Hanya nama"
+
+#, fuzzy
+#~| msgid "Description only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Hanya deskripsi"
+
+#, fuzzy
+#~| msgid "Name (Description)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Nama (deskripsi)"
+
+#, fuzzy
+#~| msgid "Description (Name)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Deskripsi (nama)"
+
+#, fuzzy
+#~| msgid "Sort applications alphabetically"
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Urutkan aplikasi secara alfabet"
+
+#, fuzzy
+#~| msgid "Often used applications"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Aplikasi yang sering digunakan"
+
+#, fuzzy
+#~| msgid "Show categories:"
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "Tampilkan kategori:"
+
+#, fuzzy
+#~| msgid "Sort items in categories by:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "Urutkan butir-butir dalam kategori berdasarkan:"
 
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"

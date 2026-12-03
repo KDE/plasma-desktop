@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2025-03-15 10:38+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -50,14 +50,7 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Generalo"
 
-#: ConfigGeneral.qml:43
-#, fuzzy, kde-format
-#| msgid "Icon:"
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Piktogramo:"
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Change Application Launcher's icon"
@@ -65,150 +58,61 @@ msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "Ŝanĝi la piktogramon de Apliko-Lanĉilo"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Teksta etikedo:"
-
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "Tajpu ĉi tie por aldoni tekstan etikedon"
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "Restarigi menuetikedon"
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr "Teksta etikedo ne povas esti agordita kiam la Panelo estas vertikala."
-
-#: ConfigGeneral.qml:92
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Montri aplikaĵojn kiel:"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Name only"
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Nur nomo"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Description only"
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Nur priskribo"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Nomo (Priskribo)"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Priskribo (Nomo)"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "General options"
-msgid "General:"
-msgstr "Ĝenerala:"
-
-#: ConfigGeneral.qml:106
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Ordigi aplikojn alfabete"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
-"Ĉi tio ne influas kiel aplikoj estas ordigitaj aŭ en serĉrezultoj aŭ en la "
-"ŝatpaĝo."
 
-#: ConfigGeneral.qml:116
-#, fuzzy, kde-format
-#| msgid "Use compact list item style"
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr "Uzi kompaktan listostilon"
-
-#: ConfigGeneral.qml:122
-#, fuzzy, kde-format
-#| msgid "Show other applications:"
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Montri aliajn aplikaĵojn:"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, fuzzy, kde-format
 #| msgid "Switch sidebar categories when hovering over them"
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Baskuligi flankbretajn kategoriojn ŝvebante super ili"
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Agordi Serĉon de Kromaĵoj…"
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, fuzzy, kde-format
 #| msgid "Sidebar position:"
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Flankbreta pozicio:"
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Right"
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Dekstre"
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Maldekstre"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Maldekstre"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, fuzzy, kde-format
 #| msgid "Show favorites:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Montri plej ŝatatajn:"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -216,7 +120,7 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "En krado"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -224,14 +128,14 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "En listo"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Montri aliajn aplikaĵojn:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -239,7 +143,7 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "En krado"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -247,28 +151,41 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "En listo"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, kde-format
+msgctxt "@option"
+msgid "List items:"
+msgstr ""
+
+#: ConfigGeneral.qml:177
+#, fuzzy, kde-format
+#| msgid "Use compact list item style"
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "Uzi kompaktan listostilon"
+
+#: ConfigGeneral.qml:193
 #, fuzzy, kde-format
 #| msgid "Show buttons for:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Montri butonojn por:"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, fuzzy, kde-format
 #| msgid "Power"
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Potenco"
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, fuzzy, kde-format
 #| msgid "Session"
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Seanco"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, fuzzy, kde-format
 #| msgid "Power and session"
 msgctxt "@option:radio Show buttons for"
@@ -407,6 +324,81 @@ msgstr "Historio"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Ofte Uzata"
+
+#, fuzzy
+#~| msgid "Icon:"
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Piktogramo:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Teksta etikedo:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "Tajpu ĉi tie por aldoni tekstan etikedon"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "Restarigi menuetikedon"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr ""
+#~ "Teksta etikedo ne povas esti agordita kiam la Panelo estas vertikala."
+
+#, fuzzy
+#~| msgid "Show applications as:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Montri aplikaĵojn kiel:"
+
+#, fuzzy
+#~| msgid "Name only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Nur nomo"
+
+#, fuzzy
+#~| msgid "Description only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Nur priskribo"
+
+#, fuzzy
+#~| msgid "Name (Description)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Nomo (Priskribo)"
+
+#, fuzzy
+#~| msgid "Description (Name)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Priskribo (Nomo)"
+
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "Ĝenerala:"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Ordigi aplikojn alfabete"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "This doesn't affect how applications are sorted in either search results "
+#~ "or the favorites page."
+#~ msgstr ""
+#~ "Ĉi tio ne influas kiel aplikoj estas ordigitaj aŭ en serĉrezultoj aŭ en "
+#~ "la ŝatpaĝo."
+
+#, fuzzy
+#~| msgid "Show other applications:"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Montri aliajn aplikaĵojn:"
 
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""

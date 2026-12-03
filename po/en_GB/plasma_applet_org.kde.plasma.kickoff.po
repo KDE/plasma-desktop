@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2024-10-18 17:01+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -49,14 +49,7 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "General"
 
-#: ConfigGeneral.qml:43
-#, fuzzy, kde-format
-#| msgid "Icon:"
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Icon:"
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Change Application Launcher's icon"
@@ -64,148 +57,60 @@ msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "Change Application Launcher's icon"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Text label:"
-
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "Type here to add a text label"
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "Reset menu label"
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr "A text label cannot be set when the Panel is vertical."
-
-#: ConfigGeneral.qml:92
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Show applications as:"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Name only"
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Name only"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Description only"
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Description only"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Name (Description)"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Description (Name)"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "General options"
-msgid "General:"
-msgstr "General:"
-
-#: ConfigGeneral.qml:106
-#, fuzzy, kde-format
-#| msgid "Always sort applications alphabetically"
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Always sort applications alphabetically"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
 
-#: ConfigGeneral.qml:116
-#, fuzzy, kde-format
-#| msgid "Use compact list item style"
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr "Use compact list item style"
-
-#: ConfigGeneral.qml:122
-#, fuzzy, kde-format
-#| msgid "Recently Used Applications"
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Recently Used Applications"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr ""
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Configure Search Plugins…"
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, fuzzy, kde-format
 #| msgid "Sidebar position:"
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Sidebar position:"
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Right"
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Right"
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Left"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Left"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, fuzzy, kde-format
 #| msgid "Show favorites:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Show favourites:"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -213,7 +118,7 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "In a grid"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -221,14 +126,14 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "In a list"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Show other applications:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -236,7 +141,7 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "In a grid"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -244,28 +149,43 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "In a list"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, fuzzy, kde-format
+#| msgid "List with 1 item"
+#| msgid_plural "List with %1 items"
+msgctxt "@option"
+msgid "List items:"
+msgstr "List with 1 item"
+
+#: ConfigGeneral.qml:177
+#, fuzzy, kde-format
+#| msgid "Use compact list item style"
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "Use compact list item style"
+
+#: ConfigGeneral.qml:193
 #, fuzzy, kde-format
 #| msgid "Show buttons for:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Show buttons for:"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, fuzzy, kde-format
 #| msgid "Power"
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Power"
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, fuzzy, kde-format
 #| msgid "Session"
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Session"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, fuzzy, kde-format
 #| msgid "Power and session"
 msgctxt "@option:radio Show buttons for"
@@ -406,6 +326,74 @@ msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Frequently Used"
 
+#, fuzzy
+#~| msgid "Icon:"
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Icon:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Text label:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "Type here to add a text label"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "Reset menu label"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr "A text label cannot be set when the Panel is vertical."
+
+#, fuzzy
+#~| msgid "Show applications as:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Show applications as:"
+
+#, fuzzy
+#~| msgid "Name only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Name only"
+
+#, fuzzy
+#~| msgid "Description only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Description only"
+
+#, fuzzy
+#~| msgid "Name (Description)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Name (Description)"
+
+#, fuzzy
+#~| msgid "Description (Name)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Description (Name)"
+
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "General:"
+
+#, fuzzy
+#~| msgid "Always sort applications alphabetically"
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Always sort applications alphabetically"
+
+#, fuzzy
+#~| msgid "Recently Used Applications"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Recently Used Applications"
+
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Current icon is %1. Click to open menu to change the current icon or "
@@ -488,11 +476,6 @@ msgstr "Frequently Used"
 
 #~ msgid "%1@%2"
 #~ msgstr "%1@%2"
-
-#~ msgid "List with 1 item"
-#~ msgid_plural "List with %1 items"
-#~ msgstr[0] "List with 1 item"
-#~ msgstr[1] "List with %1 items"
 
 #~ msgid "%1 submenu"
 #~ msgstr "%1 submenu"

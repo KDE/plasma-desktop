@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2021-10-11 11:33+0530\n"
 "Last-Translator: Raghavendra Kamath <raghu@raghukamath.com>\n"
 "Language-Team: kde-hindi\n"
@@ -49,155 +49,64 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "सामान्य"
 
-#: ConfigGeneral.qml:43
-#, fuzzy, kde-format
-#| msgid "Icon:"
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "प्रतीकः"
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "अनुप्रयोग"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
 
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr ""
-
-#: ConfigGeneral.qml:92
-#, fuzzy, kde-format
-#| msgid "Show other applications:"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "अन्य अनुप्रयोगों को दिखाएँ :"
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr ""
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr ""
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr ""
-
-#: ConfigGeneral.qml:94
-#, kde-format
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr ""
-
-#: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgid "General"
-msgctxt "General options"
-msgid "General:"
-msgstr "सामान्य"
-
-#: ConfigGeneral.qml:106
-#, fuzzy, kde-format
-#| msgid "Always sort applications alphabetically"
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "अनुप्रयोगों को हमेशा वर्णानुक्रम में क्रमबद्ध करें"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
-msgstr ""
-
-#: ConfigGeneral.qml:116
-#, kde-format
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr ""
-
-#: ConfigGeneral.qml:122
-#, fuzzy, kde-format
-#| msgid "Show other applications:"
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "अन्य अनुप्रयोगों को दिखाएँ :"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, kde-format
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr ""
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, fuzzy, kde-format
 #| msgid "Configure enabled search plugins"
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "सक्षम खोज प्लग इन विन्यस्त करें"
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, kde-format
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr ""
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr ""
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, kde-format
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr ""
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, kde-format
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr ""
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, fuzzy, kde-format
 #| msgid "Show favorites:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "पसंदीदा दिखाएँ :"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -205,7 +114,7 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "ग्रिड में दिखाएँ"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -213,14 +122,14 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "सूची में दिखाएँ"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "अन्य अनुप्रयोगों को दिखाएँ :"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -228,7 +137,7 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "ग्रिड में दिखाएँ"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -236,28 +145,42 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "सूची में दिखाएँ"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, fuzzy, kde-format
+#| msgid "List with 1 item"
+#| msgid_plural "List with %1 items"
+msgctxt "@option"
+msgid "List items:"
+msgstr "१ वस्तु के साथ सूची"
+
+#: ConfigGeneral.qml:177
+#, kde-format
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr ""
+
+#: ConfigGeneral.qml:193
 #, fuzzy, kde-format
 #| msgid "Show buttons for:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "इनके लिए बटन दिखाएँ :"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, fuzzy, kde-format
 #| msgid "Power"
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "शक्ती..."
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, fuzzy, kde-format
 #| msgid "Session"
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "सत्र"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, fuzzy, kde-format
 #| msgid "Power and session"
 msgctxt "@option:radio Show buttons for"
@@ -397,6 +320,36 @@ msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "प्राय‍ः उपयोग किए जाने वाले"
 
+#, fuzzy
+#~| msgid "Icon:"
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "प्रतीकः"
+
+#, fuzzy
+#~| msgid "Show other applications:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "अन्य अनुप्रयोगों को दिखाएँ :"
+
+#, fuzzy
+#~| msgid "General"
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "सामान्य"
+
+#, fuzzy
+#~| msgid "Always sort applications alphabetically"
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "अनुप्रयोगों को हमेशा वर्णानुक्रम में क्रमबद्ध करें"
+
+#, fuzzy
+#~| msgid "Show other applications:"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "अन्य अनुप्रयोगों को दिखाएँ :"
+
 #~ msgctxt "@item:inmenu Open icon chooser dialog"
 #~ msgid "Choose…"
 #~ msgstr "चुनें…"
@@ -448,11 +401,6 @@ msgstr "प्राय‍ः उपयोग किए जाने वाल�
 
 #~ msgid "%1@%2"
 #~ msgstr "%1@%2"
-
-#~ msgid "List with 1 item"
-#~ msgid_plural "List with %1 items"
-#~ msgstr[0] "१ वस्तु के साथ सूची"
-#~ msgstr[1] "%1 वस्तुओं के साथ सूची"
 
 #~ msgid "%1 submenu"
 #~ msgstr "%1 उप मेनू"

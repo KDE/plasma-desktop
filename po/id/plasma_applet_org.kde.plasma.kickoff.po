@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-01 15:57+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2025-03-15 06:51+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -51,14 +51,7 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Umum"
 
-#: ConfigGeneral.qml:43
-#, fuzzy, kde-format
-#| msgid "Icon:"
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Ikon:"
-
-#: ConfigGeneral.qml:45
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgctxt "@action:button"
 #| msgid "Change Application Launcher's icon"
@@ -66,150 +59,61 @@ msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
 msgstr "Ubah ikon Peluncur Aplikasi"
 
-#: ConfigGeneral.qml:51
+#: ConfigGeneral.qml:64
 #, kde-format
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Label teks:"
-
-#: ConfigGeneral.qml:53
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr "Ketik di sini untuk menambahkan sebuah label teks"
-
-#: ConfigGeneral.qml:67
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr "Atur ulang label menu"
-
-#: ConfigGeneral.qml:80
-#, kde-format
-msgctxt "@info"
-msgid "A text label cannot be set when the Panel is vertical."
-msgstr "Teks tidak dapat ditetapkan ketika Panel berada di posisi vertikal."
-
-#: ConfigGeneral.qml:92
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Tampilkan aplikasi sebagai:"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Name only"
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Hanya nama"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Description only"
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Hanya deskripsi"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Nama (deskripsi)"
-
-#: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Deskripsi (nama)"
-
-#: ConfigGeneral.qml:102
-#, kde-format
-msgctxt "General options"
-msgid "General:"
-msgstr "Umum:"
-
-#: ConfigGeneral.qml:106
-#, kde-format
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Urutkan aplikasi secara alfabet"
-
-#: ConfigGeneral.qml:110
-#, kde-format
-msgctxt "@info:whatsthis"
-msgid ""
-"This doesn't affect how applications are sorted in either search results or "
-"the favorites page."
+msgctxt "@title:group"
+msgid "Behavior:"
 msgstr ""
-"Ini tidak memengaruhi cara aplikasi diurutkan dalam hasil pencarian atau "
-"halaman favorit."
 
-#: ConfigGeneral.qml:116
-#, fuzzy, kde-format
-#| msgid "Use compact list item style"
-msgctxt "@option:check"
-msgid "Use compact list item style"
-msgstr "Gunakan gaya item daftar kecil"
-
-#: ConfigGeneral.qml:122
-#, fuzzy, kde-format
-#| msgid "Show other applications:"
-msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Tampilkan aplikasi lainnya:"
-
-#: ConfigGeneral.qml:127
+#: ConfigGeneral.qml:72
 #, fuzzy, kde-format
 #| msgid "Switch sidebar categories when hovering over them"
 msgctxt "@option:check"
 msgid "Switch sidebar categories when hovering over them"
 msgstr "Alihkan kategori bilah sisi ketika melintasi di atasnya"
 
-#: ConfigGeneral.qml:133
+#: ConfigGeneral.qml:79
 #, kde-format
 msgctxt "@action:button opens plasmasearch kcm"
 msgid "Configure Search Plugins…"
 msgstr "Konfigurasi Plugin Pencarian..."
 
-#: ConfigGeneral.qml:143
+#: ConfigGeneral.qml:98
 #, fuzzy, kde-format
 #| msgid "Sidebar position:"
 msgctxt "@label:group prefix for radio button group"
 msgid "Sidebar position:"
 msgstr "Posisi bilah sisi:"
 
-#: ConfigGeneral.qml:144 ConfigGeneral.qml:152
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Right"
 msgctxt "@option:radio sidebar position"
 msgid "Right"
 msgstr "Kanan"
 
-#: ConfigGeneral.qml:144
+#: ConfigGeneral.qml:101
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "option:radio sidebar position"
 msgid "Left"
 msgstr "Kiri"
 
-#: ConfigGeneral.qml:152
+#: ConfigGeneral.qml:110
 #, fuzzy, kde-format
 #| msgid "Left"
 msgctxt "@option:radio sidebar position"
 msgid "Left"
 msgstr "Kiri"
 
-#: ConfigGeneral.qml:160
+#: ConfigGeneral.qml:126
 #, fuzzy, kde-format
 #| msgid "Show favorites:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show favorites:"
 msgstr "Tampilkan favorit:"
 
-#: ConfigGeneral.qml:161
+#: ConfigGeneral.qml:129
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -217,7 +121,7 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
 msgid "In a grid"
 msgstr "Dalam sebuah kisi"
 
-#: ConfigGeneral.qml:169
+#: ConfigGeneral.qml:138
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -225,14 +129,14 @@ msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
 msgid "In a list"
 msgstr "Dalam sebuah daftar"
 
-#: ConfigGeneral.qml:177
+#: ConfigGeneral.qml:154
 #, fuzzy, kde-format
 #| msgid "Show other applications:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
 msgstr "Tampilkan aplikasi lainnya:"
 
-#: ConfigGeneral.qml:178
+#: ConfigGeneral.qml:157
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a grid'"
 #| msgid "In a grid"
@@ -240,7 +144,7 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
 msgid "In a grid"
 msgstr "Dalam sebuah kisi"
 
-#: ConfigGeneral.qml:186
+#: ConfigGeneral.qml:166
 #, fuzzy, kde-format
 #| msgctxt "Part of a sentence: 'Show favorites in a list'"
 #| msgid "In a list"
@@ -248,28 +152,43 @@ msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
 msgid "In a list"
 msgstr "Dalam sebuah daftar"
 
-#: ConfigGeneral.qml:198
+#: ConfigGeneral.qml:174
+#, fuzzy, kde-format
+#| msgid "List with 1 item"
+#| msgid_plural "List with %1 items"
+msgctxt "@option"
+msgid "List items:"
+msgstr "Daftarkan dengan 1 item"
+
+#: ConfigGeneral.qml:177
+#, fuzzy, kde-format
+#| msgid "Use compact list item style"
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "Gunakan gaya item daftar kecil"
+
+#: ConfigGeneral.qml:193
 #, fuzzy, kde-format
 #| msgid "Show buttons for:"
 msgctxt "@title:group prefix for radio button group"
 msgid "Show buttons for:"
 msgstr "Tampilkan tombol untuk:"
 
-#: ConfigGeneral.qml:199
+#: ConfigGeneral.qml:196
 #, fuzzy, kde-format
 #| msgid "Power"
 msgctxt "@option:radio Show buttons for"
 msgid "Power"
 msgstr "Daya"
 
-#: ConfigGeneral.qml:208
+#: ConfigGeneral.qml:206
 #, fuzzy, kde-format
 #| msgid "Session"
 msgctxt "@option:radio Show buttons for"
 msgid "Session"
 msgstr "Sesi"
 
-#: ConfigGeneral.qml:217
+#: ConfigGeneral.qml:216
 #, fuzzy, kde-format
 #| msgid "Power and session"
 msgctxt "@option:radio Show buttons for"
@@ -409,6 +328,80 @@ msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Sering Digunakan"
 
+#, fuzzy
+#~| msgid "Icon:"
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Ikon:"
+
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Label teks:"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Type here to add a text label"
+#~ msgstr "Ketik di sini untuk menambahkan sebuah label teks"
+
+#~ msgctxt "@action:button"
+#~ msgid "Reset menu label"
+#~ msgstr "Atur ulang label menu"
+
+#~ msgctxt "@info"
+#~ msgid "A text label cannot be set when the Panel is vertical."
+#~ msgstr "Teks tidak dapat ditetapkan ketika Panel berada di posisi vertikal."
+
+#, fuzzy
+#~| msgid "Show applications as:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Tampilkan aplikasi sebagai:"
+
+#, fuzzy
+#~| msgid "Name only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Hanya nama"
+
+#, fuzzy
+#~| msgid "Description only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Hanya deskripsi"
+
+#, fuzzy
+#~| msgid "Name (Description)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Nama (deskripsi)"
+
+#, fuzzy
+#~| msgid "Description (Name)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Deskripsi (nama)"
+
+#~ msgctxt "General options"
+#~ msgid "General:"
+#~ msgstr "Umum:"
+
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Urutkan aplikasi secara alfabet"
+
+#~ msgctxt "@info:whatsthis"
+#~ msgid ""
+#~ "This doesn't affect how applications are sorted in either search results "
+#~ "or the favorites page."
+#~ msgstr ""
+#~ "Ini tidak memengaruhi cara aplikasi diurutkan dalam hasil pencarian atau "
+#~ "halaman favorit."
+
+#, fuzzy
+#~| msgid "Show other applications:"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Tampilkan aplikasi lainnya:"
+
 #~ msgctxt "@info:whatsthis"
 #~ msgid ""
 #~ "Current icon is %1. Click to open menu to change the current icon or "
@@ -498,11 +491,6 @@ msgstr "Sering Digunakan"
 
 #~ msgid "%1@%2"
 #~ msgstr "%1@%2"
-
-#~ msgid "List with 1 item"
-#~ msgid_plural "List with %1 items"
-#~ msgstr[0] "Daftarkan dengan 1 item"
-#~ msgstr[1] "Daftarkan dengan %1 item"
 
 #~ msgid "%1 submenu"
 #~ msgstr "%1 submenu"

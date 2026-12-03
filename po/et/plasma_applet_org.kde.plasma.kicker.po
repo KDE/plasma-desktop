@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 19:44+0000\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
 "PO-Revision-Date: 2020-10-08 11:46+0200\n"
 "Last-Translator: Mihkel Tõnnov <mihhkel@gmail.com>\n"
 "Language-Team: Estonian <>\n"
@@ -50,21 +50,14 @@ msgctxt "@title:group for configuration dialog page"
 msgid "General"
 msgstr "Üldine"
 
-#: ConfigGeneral.qml:45
-#, fuzzy, kde-format
-#| msgid "Icon:"
-msgctxt "@label prefix for icon-only button"
-msgid "Icon:"
-msgstr "Ikoon:"
-
-#: ConfigGeneral.qml:49
+#: ConfigGeneral.qml:55
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
 msgstr "Rakendused"
 
-#: ConfigGeneral.qml:50
+#: ConfigGeneral.qml:56
 #, fuzzy, kde-format
 #| msgid "Applications"
 msgctxt ""
@@ -72,124 +65,120 @@ msgctxt ""
 msgid "Application Dashboard"
 msgstr "Rakendused"
 
-#: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgid "Tab Label:"
-msgctxt "@label:textbox"
-msgid "Text label:"
-msgstr "Kaardi pealdis:"
-
-#: ConfigGeneral.qml:56
-#, kde-format
-msgctxt "@info:placeholder"
-msgid "Type here to add a text label"
-msgstr ""
-
-#: ConfigGeneral.qml:69
-#, kde-format
-msgctxt "@action:button"
-msgid "Reset menu label"
-msgstr ""
-
-#: ConfigGeneral.qml:87
-#, fuzzy, kde-format
-#| msgid "Show applications as:"
-msgctxt "@label:listbox"
-msgid "Show applications as:"
-msgstr "Rakenduste kuvamine:"
-
-#: ConfigGeneral.qml:89
-#, fuzzy, kde-format
-#| msgid "Name only"
-msgctxt "@item:inlistbox"
-msgid "Name only"
-msgstr "Ainult nimi"
-
-#: ConfigGeneral.qml:89
-#, fuzzy, kde-format
-#| msgid "Description only"
-msgctxt "@item:inlistbox"
-msgid "Description only"
-msgstr "Ainult kirjeldus"
-
-#: ConfigGeneral.qml:90
-#, fuzzy, kde-format
-#| msgid "Name (Description)"
-msgctxt "@item:inlistbox"
-msgid "Name (Description)"
-msgstr "Nimi (kirjeldus)"
-
-#: ConfigGeneral.qml:90
-#, fuzzy, kde-format
-#| msgid "Description (Name)"
-msgctxt "@item:inlistbox"
-msgid "Description (Name)"
-msgstr "Kirjeldus (nimi)"
-
-#: ConfigGeneral.qml:100
+#: ConfigGeneral.qml:65
 #, fuzzy, kde-format
 #| msgid "Behavior:"
-msgctxt "@title:group prefix for checkbox group"
+msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Käitumine:"
 
-#: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgid "Sort applications alphabetically"
-msgctxt "@option:check"
-msgid "Sort applications alphabetically"
-msgstr "Rakenduste sortimine tähestiku järgi"
-
-#: ConfigGeneral.qml:110
+#: ConfigGeneral.qml:75
 #, fuzzy, kde-format
 #| msgid "Flatten sub-menus to a single level"
 msgctxt "@option:check"
 msgid "Flatten sub-menus to a single level"
 msgstr "Alammenüüde ahendamine ühele tasandile"
 
-#: ConfigGeneral.qml:118
+#: ConfigGeneral.qml:80
+#, fuzzy, kde-format
+#| msgid "Search:"
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Otsing:"
+
+#: ConfigGeneral.qml:84
+#, fuzzy, kde-format
+#| msgid "Expand search to bookmarks, files and emails"
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "Otsingu laiendamine järjehoidjatele, failidele ja kirjadele"
+
+#: ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr ""
+
+#: ConfigGeneral.qml:97
 #, fuzzy, kde-format
 #| msgid "Show icons on the root level of the menu"
 msgctxt "@option:check"
 msgid "Show icons on the root level of the menu"
 msgstr "Ikoonide näitamine menüü juurtasemel"
 
-#: ConfigGeneral.qml:124
+#: ConfigGeneral.qml:104
 #, fuzzy, kde-format
-#| msgid "All Installed Applications"
+#| msgid "Align search results to bottom"
 msgctxt "@option:check"
-msgid "Highlight newly-installed applications"
-msgstr "Kõik paigaldatud rakendused"
+msgid "Align search results to bottom"
+msgstr "Otsingutulemuste joondamine alla"
 
-#: ConfigGeneral.qml:134
+#: ConfigGeneral.qml:109
+#, kde-format
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr ""
+
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr ""
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr ""
+
+#: ConfigGeneral.qml:127
 #, fuzzy, kde-format
-#| msgid "Show categories:"
-msgctxt "@title:group prefix for checkbox group"
-msgid "Show categories:"
-msgstr "Kategooriate näitamine:"
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
+#| msgid "Recently used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "Viimati kasutatud"
 
-#: ConfigGeneral.qml:137
+#: ConfigGeneral.qml:127
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
+#| msgid "Often used"
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "Sageli kasutatud"
+
+#: ConfigGeneral.qml:135
 #, fuzzy, kde-format
 #| msgid "Recent applications"
 msgctxt "@option:check"
 msgid "Recent applications"
 msgstr "Viimati kasutatud rakendused"
 
-#: ConfigGeneral.qml:138
+#: ConfigGeneral.qml:136
 #, fuzzy, kde-format
 #| msgid "Often used applications"
 msgctxt "@option:check"
 msgid "Often used applications"
 msgstr "Sageli kasutatud rakendused"
 
-#: ConfigGeneral.qml:145
+#: ConfigGeneral.qml:144
 #, fuzzy, kde-format
 #| msgid "Recent files"
 msgctxt "@option:check"
 msgid "Recent files"
 msgstr "Viimati kasutatud failid"
 
-#: ConfigGeneral.qml:146
+#: ConfigGeneral.qml:145
 #, fuzzy, kde-format
 #| msgid "Often used files"
 msgctxt "@option:check"
@@ -209,71 +198,6 @@ msgstr "Viimati kasutatud failid"
 msgctxt "@option:check"
 msgid "Often used places"
 msgstr "Sageli kasutatud failid"
-
-#: ConfigGeneral.qml:160
-#, fuzzy, kde-format
-#| msgid "Sort items in categories by:"
-msgctxt "@label:listbox"
-msgid "Sort items in categories by:"
-msgstr "Kategooriates sortimise alus:"
-
-#: ConfigGeneral.qml:161
-#, kde-format
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Recently used"
-msgstr "Viimati kasutatud"
-
-#: ConfigGeneral.qml:161
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Ofetn used]"
-#| msgid "Often used"
-msgctxt ""
-"@item:inlistbox Sort items in categories by [Recently used | Often used]"
-msgid "Often used"
-msgstr "Sageli kasutatud"
-
-#: ConfigGeneral.qml:171
-#, fuzzy, kde-format
-#| msgid "Search:"
-msgctxt "@title:group prefix for checkbox group"
-msgid "Search:"
-msgstr "Otsing:"
-
-#: ConfigGeneral.qml:173
-#, fuzzy, kde-format
-#| msgid "Expand search to bookmarks, files and emails"
-msgctxt "@option:check"
-msgid "Expand search to bookmarks, files and emails"
-msgstr "Otsingu laiendamine järjehoidjatele, failidele ja kirjadele"
-
-#: ConfigGeneral.qml:181
-#, fuzzy, kde-format
-#| msgid "Align search results to bottom"
-msgctxt "@option:check"
-msgid "Align search results to bottom"
-msgstr "Otsingutulemuste joondamine alla"
-
-#: ConfigGeneral.qml:186
-#, kde-format
-msgctxt "@label prefix for a checkbox toggling Dark Mode"
-msgid "Appearance:"
-msgstr ""
-
-#: ConfigGeneral.qml:191
-#, kde-format
-msgctxt "@option:check"
-msgid "Prefer Dark Mode when available"
-msgstr ""
-
-#: ConfigGeneral.qml:195
-#, kde-kuit-format
-msgctxt "@info:tooltip"
-msgid ""
-"This feature uses the complementary colors from your colorscheme, which "
-"usually feature a dark background."
-msgstr ""
 
 #: DashboardRepresentation.qml:425
 #, fuzzy, kde-format
@@ -346,6 +270,72 @@ msgstr "Lemmikud"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Icon:"
+#~ msgctxt "@label prefix for icon-only button"
+#~ msgid "Icon:"
+#~ msgstr "Ikoon:"
+
+#, fuzzy
+#~| msgid "Tab Label:"
+#~ msgctxt "@label:textbox"
+#~ msgid "Text label:"
+#~ msgstr "Kaardi pealdis:"
+
+#, fuzzy
+#~| msgid "Show applications as:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Show applications as:"
+#~ msgstr "Rakenduste kuvamine:"
+
+#, fuzzy
+#~| msgid "Name only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name only"
+#~ msgstr "Ainult nimi"
+
+#, fuzzy
+#~| msgid "Description only"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description only"
+#~ msgstr "Ainult kirjeldus"
+
+#, fuzzy
+#~| msgid "Name (Description)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Name (Description)"
+#~ msgstr "Nimi (kirjeldus)"
+
+#, fuzzy
+#~| msgid "Description (Name)"
+#~ msgctxt "@item:inlistbox"
+#~ msgid "Description (Name)"
+#~ msgstr "Kirjeldus (nimi)"
+
+#, fuzzy
+#~| msgid "Sort applications alphabetically"
+#~ msgctxt "@option:check"
+#~ msgid "Sort applications alphabetically"
+#~ msgstr "Rakenduste sortimine tähestiku järgi"
+
+#, fuzzy
+#~| msgid "All Installed Applications"
+#~ msgctxt "@option:check"
+#~ msgid "Highlight newly-installed applications"
+#~ msgstr "Kõik paigaldatud rakendused"
+
+#, fuzzy
+#~| msgid "Show categories:"
+#~ msgctxt "@title:group prefix for checkbox group"
+#~ msgid "Show categories:"
+#~ msgstr "Kategooriate näitamine:"
+
+#, fuzzy
+#~| msgid "Sort items in categories by:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Sort items in categories by:"
+#~ msgstr "Kategooriates sortimise alus:"
 
 #, fuzzy
 #~| msgctxt "@item:inmenu Open icon chooser dialog"
