@@ -49,6 +49,7 @@ Q_SIGNALS:
     void adapterModelChanged() const;
     void adapterIconSizeChanged() const;
     void adapterVisibleAreaChanged() const;
+    void adapterPaletteChanged() const;
 
 private:
     QObject *m_adapterView;

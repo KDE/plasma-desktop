@@ -53,6 +53,8 @@ void ItemViewAdapter::connect(Signal signal, QObject *receiver, const char *slot
         QObject::connect(this, SIGNAL(viewScrolled()), receiver, slot);
     } else if (signal == IconSizeChanged) {
         QObject::connect(this, SIGNAL(adapterIconSizeChanged()), receiver, slot);
+    } else if (signal == PaletteChanged) {
+        QObject::connect(this, SIGNAL(adapterPaletteChanged()), receiver, slot);
     }
 }
 

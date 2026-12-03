@@ -1357,6 +1357,7 @@ FocusScope {
 
             Component.onCompleted: {
                 gridView.movementStarted.connect(viewAdapter.viewScrolled);
+                Kirigami.Theme.colorsChanged.connect(viewAdapter.adapterPaletteChanged);
                 dir.viewAdapter = viewAdapter;
             }
         }
