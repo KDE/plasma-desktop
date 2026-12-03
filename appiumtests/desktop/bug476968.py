@@ -60,7 +60,7 @@ class Bug476968Test(unittest.TestCase):
         wait = WebDriverWait(self.driver, 30)
         wait.until(EC.presence_of_element_located((AppiumBy.NAME, "Show hidden icons"))).click()  # plasma-workspace/applets/systemtray/package/contents/ui/ExpanderArrow.qml
         wait.until(EC.presence_of_element_located((AppiumBy.NAME, "Configure System Tray..."))).click()
-        entries = wait.until(EC.presence_of_element_located((AppiumBy.NAME, "Entries")))
+        entries = wait.until(EC.presence_of_element_located((AppiumBy.NAME, "Icons")))
         entries.click()
         wait.until(EC.presence_of_element_located((AppiumBy.NAME, "Configure Camera Indicator..."))).click()
         wait.until_not(lambda _: entries.is_displayed())  # Wait until the old window closes
