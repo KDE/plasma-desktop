@@ -51,6 +51,62 @@ ContainmentLayoutManager.ItemContainer {
 
     editModeCondition: ContainmentLayoutManager.ItemContainer.Manual
 
+    activeFocusOnTab:true
+
+    Keys.onPressed: (event) => {
+        let candidate = null;
+        let distanceHoriz = (x, y, x1, y1) => {
+            return Math.abs(x - x1) + Math.abs(y - y1) * 100;
+        };
+        let distanceVert = (x, y, x1, y1) => {
+            return Math.abs(x - x1) * 100 + Math.abs(y - y1);
+        };
+
+        if (event.key === Qt.Key_Left) {
+            for (let sibling of main.parent.visibleChildren) {
+                if (sibling == main || sibling.x >= main.x) {
+                    continue;
+                }
+                if (!candidate || distanceHoriz(sibling.x, sibling.y, main.x, main.y) < distanceHoriz(candidate.x, candidate.y, main.x, main.y)) {
+                    candidate = sibling;
+                }
+            }
+        } else if (event.key === Qt.Key_Up) {
+            for (let sibling of main.parent.visibleChildren) {
+                if (sibling == main || sibling.y >= main.y) {
+                    continue;
+                }
+                if (!candidate || distanceVert(sibling.x, sibling.y, main.x, main.y) < distanceVert(candidate.x, candidate.y, main.x, main.y)) {
+                    candidate = sibling;
+                }
+            }
+        } else if (event.key === Qt.Key_Right) {
+            for (let sibling of main.parent.visibleChildren) {
+                if (sibling == main || sibling.x <= main.x) {
+                    continue;
+                }
+                if (!candidate || distanceHoriz(sibling.x, sibling.y, main.x, main.y) < distanceHoriz(candidate.x, candidate.y, main.x, main.y)) {
+                    candidate = sibling;
+                }
+            }
+        } else if (event.key === Qt.Key_Down) {
+            for (let sibling of main.parent.visibleChildren) {
+                if (sibling == main || sibling.y <= main.y) {
+                    continue;
+                }
+                if (!candidate || distanceVert(sibling.x, sibling.y, main.x, main.y) < distanceVert(candidate.x, candidate.y, main.x, main.y)) {
+                    candidate = sibling;
+                }
+            }
+        } else if (event.key === Qt.Key_Enter || event.key === Qt.Key_Return) {
+            dir.run(index);
+        }
+
+        if (candidate) {
+            candidate.forceActiveFocus();
+        }
+    }
+
     function cancelDrag() {
         if (layout.draggingItems.indexOf(main) === -1) {
             return;
@@ -161,6 +217,7 @@ ContainmentLayoutManager.ItemContainer {
             property point scenePressPos
             acceptedButtons: Qt.LeftButton | Qt.RightButton
             onPressed: {
+                main.forceActiveFocus();
                 scenePressPos = mapToItem(null, mouse.x, mouse.y);
                 if (!dir.isSelected(main.index)) {
                     if (mouse.modifiers === Qt.ControlModifier) {
@@ -292,7 +349,7 @@ ContainmentLayoutManager.ItemContainer {
                 property Item iconShadow: null
 
                 sourceComponent: frameComponent
-                active: impl.hovered || main.selected
+                active: main.activeFocus || impl.hovered || main.selected
                 asynchronous: true
 
                 width: parent.width - (Kirigami.Units.smallSpacing * 2);
@@ -373,9 +430,9 @@ ContainmentLayoutManager.ItemContainer {
                         // Workaround for a bug where the frameComponent does not
                         // get unloaded when items are dragged to a different
                         // place on the desktop.
-                        visible: this === frameLoader.item
-                        hovered: impl.hovered
-                        pressed: main.selected
+                        visible: main.activeFocus || this === frameLoader.item
+                        hovered: main.activeFocus || impl.hovered
+                        pressed: main.activeFocus || main.selected
                         active: Window.active
                     }
                 }
