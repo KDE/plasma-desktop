@@ -61,6 +61,7 @@ PlasmoidItem {
     readonly property color windowActiveBorderColor: Kirigami.Theme.textColor
     readonly property color windowInactiveColor: colorWithAlpha(Kirigami.Theme.textColor, 0.17)
     readonly property color windowInactiveBorderColor: colorWithAlpha(Kirigami.Theme.textColor, 0.5)
+    readonly property color windowAttentionBorderColor: Kirigami.Theme.neutralTextColor
 
     function sanitize(input: string): string {
         // Based on QQuickStyledTextPrivate::parseEntity
@@ -484,6 +485,7 @@ PlasmoidItem {
                             readonly property bool minimized: model.IsMinimized
                             readonly property bool isActive: model.IsActive
                             readonly property int stackingOrder: model.StackingOrder
+                            readonly property bool demandsAttention: model.IsDemandingAttention
                         }
 
                         delegate: WindowDelegate {
@@ -515,10 +517,13 @@ PlasmoidItem {
                                 }
                             }
 
-                            border.width: 1
-                            border.color: isActive
-                                ? root.windowActiveBorderColor
-                                : root.windowInactiveBorderColor
+                            border.width: demandsAttention ? 2 : 1
+                            border.color: {
+                                if (demandsAttention) {
+                                    return root.windowAttentionBorderColor;
+                                }
+                                return isActive ? root.windowActiveBorderColor : root.windowInactiveBorderColor;
+                            }
 
                             MouseArea {
                                 id: windowMouseArea
