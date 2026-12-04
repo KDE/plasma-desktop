@@ -113,6 +113,7 @@ PlasmoidItem {
 
             font.pointSize: height || Kirigami.Theme.defaultFont.pointSize
             fontSizeMode: Text.Fit
+            minimumPointSize: 1
             horizontalAlignment: Text.AlignHCenter
             verticalAlignment: Text.AlignVCenter
             text: switcher.layoutNames.displayName || switcher.layoutNames.shortName
