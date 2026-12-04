@@ -37,6 +37,7 @@ Folder.SubDialog {
 
     property alias url: folderView.url
 
+    type: PlasmaCore.Dialog.AppletPopup
     location: PlasmaCore.Types.Floating
     hideOnWindowDeactivate: (allowClosing && (childDialog === null))
 
