@@ -12,6 +12,7 @@ import QtQuick.Layouts
 
 import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
+import org.kde.plasma.extras as PlasmaExtras
 import org.kde.ksvg as KSvg
 import org.kde.kirigami as Kirigami
 
@@ -237,23 +238,67 @@ ContainmentItem {
             }
         }
 
+        Repeater {
+            id: iconsPalaceHolders
+            ContainmentLayoutManager.ItemContainer {
+                editModeCondition: ContainmentLayoutManager.ItemContainer.Manual
+                preferredLayoutDirection: ContainmentLayoutManager.AppletsLayout.LeftToRight
+
+                leftPadding: Kirigami.Units.smallSpacing
+                topPadding: leftPadding
+                rightPadding: leftPadding
+                bottomPadding: leftPadding
+
+                contentItem: PlasmaExtras.Highlight {
+                    hovered: true
+                }
+            }
+        }
+
         onDragMove: event => {
             // TODO: We should reject drag moves onto file items that don't accept drops
             // (cf. QAbstractItemModel::flags() here, but DeclarativeDropArea currently
             // is currently incapable of rejecting drag events.
 
-            // Trigger autoscroll.
             if (root.isFolder && FolderTools.isFileDrag(event)) {
                 /*for(const item of folderViewLayer.item.draggingItems) {
                     item.x = item.dragStartPosition.x + event.x - dragStartPosition.x;
                     item.y = item.dragStartPosition.y + event.y - dragStartPosition.y;
                 }*/
                 const firstItem = folderViewLayer.item.draggingItems[0];
-                const firstItemPos = Qt.point(firstItem.x, firstItem.y);
-                for(const item of folderViewLayer.item.draggingItems) {
-                    item.x = event.x + (item.x - firstItemPos.x) - dragOffset.x;
-                    item.y = event.y + (item.y - firstItemPos.y) - dragOffset.y;
+                if (firstItem) {
+                    iconsPalaceHolders.model = folderViewLayer.item.draggingItems.length;
+                    const firstItemPos = Qt.point(firstItem.x, firstItem.y);
+                    let i = 0;
+                    for (const item of folderViewLayer.item.draggingItems) {
+                       // folderViewLayer.item.releaseSpace (item);
+                        item.x = event.x + (item.x - firstItemPos.x) - dragOffset.x;
+                        item.y = event.y + (item.y - firstItemPos.y) - dragOffset.y;
+                        let holder = iconsPalaceHolders.itemAt(i);
+                        folderViewLayer.item.releaseSpace(holder);
+                        holder.x = item.x;
+                        holder.y = item.y;
+                        holder.width = item.width;
+                        holder.height = item.height;
+                        ++i;
+                    }
+                } else {
+                    let rects = [];
+                    iconsPalaceHolders.model = event.mimeData.urls.length;
+                    for (let i = 0; i < event.mimeData.urls.length; ++i) {
+                        let holder = iconsPalaceHolders.itemAt(i);
+                        folderViewLayer.item.releaseSpace(holder);
+                        holder.x = event.x - folderViewLayer.item.cellWidth / 2 + folderViewLayer.item.cellWidth * i;
+                        holder.y = event.y - folderViewLayer.item.cellHeight / 2;
+                        holder.width = folderViewLayer.item.cellWidth;
+                        holder.height = folderViewLayer.item.cellHeight;
+                    }
                 }
+
+                for (let i = 0; i < iconsPalaceHolders.count; ++i) {
+                    folderViewLayer.item.positionItem(iconsPalaceHolders.itemAt(i));
+                }
+
                 //handleDragMove(folderViewLayer.view, mapToItem(folderViewLayer.view, event.x, event.y));
             } else if (root.isContainment) {
                 appletsLayout.showPlaceHolderAt(
@@ -266,6 +311,10 @@ ContainmentItem {
         }
 
         onDragLeave: event => {
+            for (let i = 0; i < iconsPalaceHolders.count; ++i) {
+                folderViewLayer.item.releaseSpace(iconsPalaceHolders.itemAt(i));
+            }
+            iconsPalaceHolders.model = 0;
             if (root.isFolder) {
                 for(const item of folderViewLayer.item.draggingItems) {
                     item.cancelDrag();
@@ -282,9 +331,17 @@ ContainmentItem {
         }
 
         onDrop: event => {
+            for (let i = 0; i < iconsPalaceHolders.count; ++i) {
+                folderViewLayer.item.releaseSpace(iconsPalaceHolders.itemAt(i));
+            }
+            iconsPalaceHolders.model = 0;
             if (root.isFolder && FolderTools.isFileDrag(event)) {
                // handleDragEnd(folderViewLayer.view);
-                folderViewLayer.item.drop(root, event, mapToItem(folderViewLayer.item, event.x, event.y));
+                folderViewLayer.item.drop(root,
+                                          event,
+                                          mapToItem(folderViewLayer.item,
+                                                    event.x - folderViewLayer.item.cellWidth / 2,
+                                                    event.y - folderViewLayer.item.cellHeight / 2));
             } else if (root.isContainment) {
                 root.processMimeData(event.mimeData,
                     event.x - appletsLayout.placeHolder.width / 2,
