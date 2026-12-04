@@ -17,7 +17,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_launcher\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-11-30 07:49+0200\n"
+"PO-Revision-Date: 2026-12-03 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -72,7 +72,7 @@ msgstr "Меню запуска приложений"
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Поведение:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -147,20 +147,16 @@ msgid "In a list"
 msgstr "Списком"
 
 #: ConfigGeneral.qml:174
-#, fuzzy, kde-format
-#| msgid "List with 1 item"
-#| msgid_plural "List with %1 items"
+#, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr "Список с %1 объектом"
+msgstr "Элементы списков:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Компактные элементы в списках"
+msgstr "Компактный вид"
 
 #: ConfigGeneral.qml:193
 #, kde-format

@@ -1,6 +1,6 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
-# SPDX-FileCopyrightText: 2021, 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2021, 2024-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 # Safa Alfulaij <safa1996alfulaij@gmail.com>, 2015, 2015.
 # Zayed Al-Saidi <zayed.alsaidi@gmail.com>, 2024.
 #
@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-10-03 16:15+0400\n"
+"PO-Revision-Date: 2026-12-03 11:21+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: kcm.cpp:57
 #, kde-format
@@ -111,26 +111,22 @@ msgid "Enable device"
 msgstr "مكّن الجهاز"
 
 #: ui/main.qml:128
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Disable while typing"
+#, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Disable while:"
-msgstr "عطّل أثناء الكتابة"
+msgstr "عطّل عند:"
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Disable while mouse is connected"
+#, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Mouse is connected"
-msgstr "عطّل عند وصل الفأرة"
+msgstr "وصل الفأرة"
 
 #: ui/main.qml:149
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Typing; re-enable after:"
-msgstr ""
+msgstr "الكتابة، مكّن بعد:"
 
 #: ui/main.qml:150
 #, kde-format
@@ -143,25 +139,24 @@ msgstr "قد يتعارض هذا مع ألعاب الفيديو."
 msgctxt "short for millisecond(s)"
 msgid "%1 ms"
 msgid_plural "%1 ms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
-msgstr[4] ""
-msgstr[5] ""
+msgstr[0] "%1 م‌ث"
+msgstr[1] "%1 م‌ث"
+msgstr[2] "%1 م‌ث"
+msgstr[3] "%1 م‌ث"
+msgstr[4] "%1 م‌ث"
+msgstr[5] "%1 م‌ث"
 
 #: ui/main.qml:181 ui/main.qml:235
-#, fuzzy, kde-format
-#| msgid " ms"
+#, kde-format
 msgctxt "short for millisecond(s)"
 msgid "ms"
-msgstr " مث"
+msgstr "م‌ث"
 
 #: ui/main.qml:204
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Using trackpoint; re-enable after:"
-msgstr ""
+msgstr "استخدام مؤشر التتبع؛ إعادة التفعيل بعد:"
 
 #: ui/main.qml:254
 #, kde-format

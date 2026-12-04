@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-11-30 09:25+0100\n"
+"PO-Revision-Date: 2026-12-03 12:56+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -63,7 +63,7 @@ msgstr "Llançador d'aplicacions"
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Comportament:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -141,15 +141,13 @@ msgstr "En una llista"
 #, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr ""
+msgstr "Elements de la llista:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Usa un estil compacte d'elements de llista"
+msgstr "Usa un estil compacte"
 
 #: ConfigGeneral.qml:193
 #, kde-format

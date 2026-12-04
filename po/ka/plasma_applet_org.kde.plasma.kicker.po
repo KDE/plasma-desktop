@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-11-30 07:29+0100\n"
+"PO-Revision-Date: 2026-12-03 05:31+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -63,9 +63,7 @@ msgid "Application Dashboard"
 msgstr "აპლიკაციის სამუშაო დაფა"
 
 #: ConfigGeneral.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@title:group prefix for checkbox group"
-#| msgid "Behavior:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "ქცევა:"
@@ -89,9 +87,7 @@ msgid "Expand search to bookmarks, files and emails"
 msgstr "ძებნის გავრცელება სანიშნეებზე, ფაილებზე და ელფოსტაზე"
 
 #: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
-#| msgid "Appearance:"
+#, kde-format
 msgctxt "@title:group pair of checkboxes"
 msgid "Appearance:"
 msgstr "გარეგნობა:"
@@ -134,22 +130,16 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show menu entries for:"
-msgstr ""
+msgstr "მენიუს ჩანაწერების ჩვენება:"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Recently used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Recently used"
-msgstr "ახლახანს გამოყენებული"
+msgstr "ახლახან გამოყენებული"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Often used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Often used"
 msgstr "ხშირად გამოყენებული"

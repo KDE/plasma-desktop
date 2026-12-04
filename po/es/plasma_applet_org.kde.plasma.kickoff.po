@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kickoff\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-12-01 22:12+0100\n"
+"PO-Revision-Date: 2026-12-03 23:57+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -60,7 +60,7 @@ msgstr "Lanzador de aplicaciones"
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Comportamiento:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -139,15 +139,13 @@ msgstr "En una lista"
 #, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr ""
+msgstr "Lista de elementos:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Usar estilo de elementos de lista compacta"
+msgstr "Usar estilo compacto"
 
 #: ConfigGeneral.qml:193
 #, kde-format
@@ -292,64 +290,3 @@ msgstr "Historial"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Usadas frecuentemente"
-
-#~ msgctxt "@label prefix for icon-only button"
-#~ msgid "Icon:"
-#~ msgstr "Icono:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Text label:"
-#~ msgstr "Etiqueta de texto:"
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Type here to add a text label"
-#~ msgstr "Escriba aquí para añadir una etiqueta de texto"
-
-#~ msgctxt "@action:button"
-#~ msgid "Reset menu label"
-#~ msgstr "Reiniciar etiqueta de menú"
-
-#~ msgctxt "@info"
-#~ msgid "A text label cannot be set when the Panel is vertical."
-#~ msgstr ""
-#~ "No se puede definir una etiqueta de texto cuando el panel es vertical."
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Show applications as:"
-#~ msgstr "Mostrar aplicaciones como:"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name only"
-#~ msgstr "Solo el nombre"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description only"
-#~ msgstr "Solo la descripción"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name (Description)"
-#~ msgstr "Nombre (Descripción)"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description (Name)"
-#~ msgstr "Descripción (Nombre)"
-
-#~ msgctxt "General options"
-#~ msgid "General:"
-#~ msgstr "General:"
-
-#~ msgctxt "@option:check"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Ordenar aplicaciones alfabéticamente"
-
-#~ msgctxt "@info:whatsthis"
-#~ msgid ""
-#~ "This doesn't affect how applications are sorted in either search results "
-#~ "or the favorites page."
-#~ msgstr ""
-#~ "Esto no afecta a cómo se ordenan las aplicaciones en los resultados de "
-#~ "búsqueda ni en la página de favoritos."
-
-#~ msgctxt "@option:check"
-#~ msgid "Highlight newly-installed applications"
-#~ msgstr "Resaltar aplicaciones instaladas recientemente"

@@ -1,14 +1,14 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 # Safa Alfulaij <safa1996alfulaij@gmail.com>, 2014.
-# SPDX-FileCopyrightText: 2022, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2022, 2025-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:03+0000\n"
-"PO-Revision-Date: 2026-02-05 11:14+0400\n"
+"PO-Revision-Date: 2026-12-03 11:18+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: config.qml:13
 #, kde-format
@@ -65,9 +65,7 @@ msgid "Not applicable when the widget is on the Desktop."
 msgstr "لا ينطبق عندما تكون الأداة على سطح المكتب."
 
 #: ConfigGeneral.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:checkbox"
-#| msgid "Open on hover:"
+#, kde-format
 msgctxt "@label:checkbox completes … open afer (configurable delay)"
 msgid "When hovered:"
 msgstr "عند التحويم:"
@@ -76,7 +74,7 @@ msgstr "عند التحويم:"
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
 msgid "Open after"
-msgstr ""
+msgstr "افتح بعد"
 
 #: ConfigGeneral.qml:93
 #, kde-format
@@ -91,10 +89,7 @@ msgstr[4] "%1 م‌ث"
 msgstr[5] "%1 م‌ث"
 
 #: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgctxt "short for millisecond(s)"
-#| msgid "ms"
-#| msgid_plural "ms"
+#, kde-format
 msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
@@ -106,12 +101,10 @@ msgstr[4] "م‌ث"
 msgstr[5] "م‌ث"
 
 #: ConfigGeneral.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox accessible %1 is milliseconds"
-#| msgid "Hover open delay %1 ms"
+#, kde-format
 msgctxt "@label:spinbox accessible name"
 msgid "Hover open delay"
-msgstr "الفتح عند التحويم يتأخر %1 ملّي ثانية"
+msgstr "مدة التأخير عند الفتح بالتحويم"
 
 #: ConfigGeneral.qml:113
 #, kde-format

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kickoff\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-11-30 09:18+0200\n"
+"PO-Revision-Date: 2026-12-03 09:17+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -61,7 +61,7 @@ msgstr "Інструмент запуску програм"
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Поведінка:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -136,20 +136,16 @@ msgid "In a list"
 msgstr "У списку"
 
 #: ConfigGeneral.qml:174
-#, fuzzy, kde-format
-#| msgid "List with 1 item"
-#| msgid_plural "List with %1 items"
+#, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr "Список із %1 пункту"
+msgstr "Пункти списку:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Компактний стиль пунктів списку"
+msgstr "Компактний стиль"
 
 #: ConfigGeneral.qml:193
 #, kde-format
