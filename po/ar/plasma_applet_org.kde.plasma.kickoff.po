@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-12-03 11:17+0400\n"
+"PO-Revision-Date: 2026-12-04 14:45+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -60,7 +60,7 @@ msgstr "تطبيق المُطلق"
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "السّلوك:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -135,20 +135,16 @@ msgid "In a list"
 msgstr "في قائمة"
 
 #: ConfigGeneral.qml:174
-#, fuzzy, kde-format
-#| msgid "List with 1 item"
-#| msgid_plural "List with %1 items"
+#, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr "اعرض بـ 0 عنصر"
+msgstr "قائمة العناصر:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "استخدم قائمة العناصر المتراصة"
+msgstr "استخدم النمط المرصوص"
 
 #: ConfigGeneral.qml:193
 #, kde-format
