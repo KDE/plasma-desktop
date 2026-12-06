@@ -1,0 +1,272 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.plasma.emojier\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 00:57+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: app/emojier.cpp:43 app/emojier.cpp:45
+#, kde-format
+msgid "Emoji Selector"
+msgstr "Emoji tanlagiç"
+
+#: app/emojier.cpp:47
+#, kde-format
+msgid "(C) 2019 Aleix Pol i Gonzalez"
+msgstr "(C) 2019 Aleix Pol i Gonzalez"
+
+#: app/emojier.cpp:49
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: app/emojier.cpp:49
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: app/emojier.cpp:58
+#, kde-format
+msgid "Replace an existing instance"
+msgstr "Mavjud nusxani almaştiriş"
+
+#: app/ui/CategoryPage.qml:41
+#, kde-format
+msgctxt "@action Search field action"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: app/ui/CategoryPage.qml:102
+#, kde-format
+msgctxt "@action:button clear emoji history"
+msgid "Clear History"
+msgstr "Tarixni tozalaş"
+
+#: app/ui/CategoryPage.qml:133
+#, kde-format
+msgctxt "@action:button Button to open a menu that lets you choose a skin tone"
+msgid "Skin tone: %1"
+msgstr "Teri rangi: %1"
+
+#: app/ui/CategoryPage.qml:139
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "🖐️ Neutral"
+msgstr "🖐️ Neytral"
+
+#: app/ui/CategoryPage.qml:140
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "Neutral"
+msgstr "Neytral"
+
+#: app/ui/CategoryPage.qml:148
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "🖐🏻 Light"
+msgstr "🖐🏻 Oç"
+
+#: app/ui/CategoryPage.qml:149
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "Light"
+msgstr "Oç"
+
+#: app/ui/CategoryPage.qml:157
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "🖐🏼 Medium Light"
+msgstr "🖐🏼 Örtaça oç"
+
+#: app/ui/CategoryPage.qml:158
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "Medium Light"
+msgstr "Örtaça oç"
+
+#: app/ui/CategoryPage.qml:166
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "🖐🏽 Medium"
+msgstr "🖐🏽 Örtaça"
+
+#: app/ui/CategoryPage.qml:167
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "Medium"
+msgstr "Örtaça"
+
+#: app/ui/CategoryPage.qml:175
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "🖐🏾 Medium Dark"
+msgstr "🖐🏾 Örtaça qoronği"
+
+#: app/ui/CategoryPage.qml:176
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "Medium Dark"
+msgstr "Örtaça qoronği"
+
+#: app/ui/CategoryPage.qml:184
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "🖐🏿 Dark"
+msgstr "🖐🏿 Qoronği"
+
+#: app/ui/CategoryPage.qml:185
+#, kde-format
+msgctxt "@action:inmenu Skin Tone"
+msgid "Dark"
+msgstr "Qoronği"
+
+#: app/ui/CategoryPage.qml:196
+#, kde-format
+msgctxt "@action:button zoom the emoji grid out"
+msgid "Zoom Out"
+msgstr "Kiçraytiriş"
+
+#: app/ui/CategoryPage.qml:200
+#, kde-format
+msgctxt "@info:status label for the current zoom-level indicator"
+msgid "Zoom level"
+msgstr "Masştab darajasi"
+
+#: app/ui/CategoryPage.qml:202
+#, kde-format
+msgctxt "@info:status current emoji zoom level as a percentage, %1 is a number"
+msgid "%1%"
+msgstr "%1%"
+
+#: app/ui/CategoryPage.qml:215
+#, kde-format
+msgctxt "@action:button zoom the emoji grid in"
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: app/ui/CategoryPage.qml:222
+#, kde-format
+msgctxt "@action:button reset the emoji grid zoom to 100%"
+msgid "Reset Zoom"
+msgstr "Masştabni tiklaş"
+
+#: app/ui/CategoryPage.qml:229
+#, kde-format
+msgctxt "@title:window A two-tone skin variant can be selected here"
+msgid "Select Variant"
+msgstr "Variantni tanlaş"
+
+#: app/ui/CategoryPage.qml:294
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Copy Character"
+msgstr "Belgini nusxalaş"
+
+#: app/ui/CategoryPage.qml:302
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Copy Description"
+msgstr "Tavsifni nusxalaş"
+
+#: app/ui/CategoryPage.qml:395
+#, kde-format
+msgctxt "@label placeholder for empty recent emoji list"
+msgid "No recent emojis"
+msgstr "Yaqinda işlatilgan emojilar yöq"
+
+#: app/ui/CategoryPage.qml:395
+#, kde-format
+msgctxt "@label placeholder for no emoji found in category"
+msgid "No matching emoji found"
+msgstr "Mos keluvçi emoji topilmadi"
+
+#: app/ui/CategoryPage.qml:442
+#, kde-format
+msgctxt ""
+"@action:button Opens a window where a two-tone skin variant can be selected. "
+"%1 is the emoji's name"
+msgid "Select Variant of \"%1\""
+msgstr "\"%1\" variantini tanlaş"
+
+#: app/ui/Emojier.qml:44
+#, kde-format
+msgctxt "@info:status passive notification as action feedback, %1 is an emoji"
+msgid "%1 copied to the clipboard"
+msgstr "%1 almaşiş buferiga nusxalandi"
+
+#: app/ui/Emojier.qml:58
+#, kde-format
+msgctxt "@title page title for Recent Emoji view, and sidebar label for it"
+msgid "Recent"
+msgstr "Yaqinda işlatilgan"
+
+#: app/ui/Emojier.qml:74
+#, kde-format
+msgctxt "@title:page All emojis"
+msgid "All"
+msgstr "Hammasi"
+
+#: emojicategory.cpp:14
+msgctxt "Emoji Category"
+msgid "Smileys and Emotion"
+msgstr "Kulgiçlar va hissiyotlar"
+
+#: emojicategory.cpp:15
+msgctxt "Emoji Category"
+msgid "People and Body"
+msgstr "Odamlar va tana"
+
+#: emojicategory.cpp:16
+msgctxt "Emoji Category"
+msgid "Component"
+msgstr "Tarkibiy qismlar"
+
+#: emojicategory.cpp:17
+msgctxt "Emoji Category"
+msgid "Animals and Nature"
+msgstr "Hayvonlar va tabiat"
+
+#: emojicategory.cpp:18
+msgctxt "Emoji Category"
+msgid "Food and Drink"
+msgstr "Taomlar va içimliklar"
+
+#: emojicategory.cpp:19
+msgctxt "Emoji Category"
+msgid "Travel and Places"
+msgstr "Sayohat va joylar"
+
+#: emojicategory.cpp:20
+msgctxt "Emoji Category"
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: emojicategory.cpp:21
+msgctxt "Emoji Category"
+msgid "Objects"
+msgstr "Buyumlar"
+
+#: emojicategory.cpp:22
+msgctxt "Emoji Category"
+msgid "Symbols"
+msgstr "Belgilar"
+
+#: emojicategory.cpp:23
+msgctxt "Emoji Category"
+msgid "Flags"
+msgstr "Bayroqlar"

@@ -1,0 +1,245 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
+"PO-Revision-Date: 2026-11-20 15:35+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: code/tools.js:53
+#, kde-format
+msgid "Remove from Favorites"
+msgstr "Saralanganlardan olib taşlaş"
+
+#: code/tools.js:57
+#, kde-format
+msgid "Add to Favorites"
+msgstr "Saralanganlarga qöşiş"
+
+#: code/tools.js:83
+#, kde-format
+msgid "On All Activities"
+msgstr "Barça faoliyatlarda"
+
+#: code/tools.js:133
+#, kde-format
+msgid "On the Current Activity"
+msgstr "Joriy faoliyatda"
+
+#: code/tools.js:147
+#, kde-format
+msgid "Show in Favorites"
+msgstr "Saralanganlarda körsatiş"
+
+#: config.qml:13
+#, kde-format
+msgctxt "@title:group for configuration dialog page"
+msgid "General"
+msgstr "Umumiy"
+
+#: ConfigGeneral.qml:55
+#, kde-format
+msgctxt "@label match translation with Kicker's metadata.json"
+msgid "Application Menu"
+msgstr "Ilovalar menyusi"
+
+#: ConfigGeneral.qml:56
+#, kde-format
+msgctxt ""
+"@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
+msgid "Application Dashboard"
+msgstr "Ilovalar boşqaruv paneli"
+
+#: ConfigGeneral.qml:65
+#, kde-format
+msgctxt "@title:group"
+msgid "Behavior:"
+msgstr "Xatti-harakat:"
+
+#: ConfigGeneral.qml:75
+#, kde-format
+msgctxt "@option:check"
+msgid "Flatten sub-menus to a single level"
+msgstr "Quyi menyularni bitta darajaga tekislaş"
+
+#: ConfigGeneral.qml:80
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Qidiruv:"
+
+#: ConfigGeneral.qml:84
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "Qidiruvni xatçöplar, fayllar va e-poçtalarga kengaytiriş"
+
+#: ConfigGeneral.qml:94
+#, kde-format
+msgctxt "@title:group pair of checkboxes"
+msgid "Appearance:"
+msgstr "Taşqi köriniş:"
+
+#: ConfigGeneral.qml:97
+#, kde-format
+msgctxt "@option:check"
+msgid "Show icons on the root level of the menu"
+msgstr "Menyu ildiz darajasida belgilarni körsatiş"
+
+#: ConfigGeneral.qml:104
+#, kde-format
+msgctxt "@option:check"
+msgid "Align search results to bottom"
+msgstr "Qidiruv natijalarini pastga tekislaş"
+
+#: ConfigGeneral.qml:109
+#, kde-format
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "Taşqi köriniş:"
+
+#: ConfigGeneral.qml:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "Mavjud bölganda qoronği rejimni afzal köriş"
+
+#: ConfigGeneral.qml:116
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+"Bu xususiyat sizning ranglar sxemangizdagi qöşimça ranglardan foydalanadi, "
+"ular odatda qoronği fonga ega."
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show menu entries for:"
+msgstr "Menyu bandlarini körsatiş:"
+
+#: ConfigGeneral.qml:127
+#, kde-format
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Recently used"
+msgstr "Yaqinda işlatilganlar"
+
+#: ConfigGeneral.qml:127
+#, kde-format
+msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
+msgid "Often used"
+msgstr "Tez-tez işlatiladiganlar"
+
+#: ConfigGeneral.qml:135
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent applications"
+msgstr "Yaqinda işlatilgan ilovalar"
+
+#: ConfigGeneral.qml:136
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used applications"
+msgstr "Tez-tez işlatiladigan ilovalar"
+
+#: ConfigGeneral.qml:144
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent files"
+msgstr "Yaqinda işlatilgan fayllar"
+
+#: ConfigGeneral.qml:145
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used files"
+msgstr "Tez-tez işlatiladigan fayllar"
+
+#: ConfigGeneral.qml:153
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent places"
+msgstr "Yaqinda oçilgan joylar"
+
+#: ConfigGeneral.qml:154
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used places"
+msgstr "Tez-tez oçiladigan joylar"
+
+#: DashboardRepresentation.qml:425
+#, kde-format
+msgctxt "@title:group for column with app and system action grids"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: DashboardRepresentation.qml:951 ItemListDelegate.qml:97
+#, kde-format
+msgctxt "Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Yangi!"
+
+#: DashboardRepresentation.qml:952 ItemListDelegate.qml:98
+#, kde-format
+msgctxt "@info:whatsthis Accessible description for badge"
+msgid "There is a newly-installed application in this category"
+msgstr "Uşbu turkumda yangi örnatilgan ilova mavjud"
+
+#: ItemGridDelegate.qml:85
+#, kde-format
+msgctxt "@label Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Yangi!"
+
+#: ItemGridDelegate.qml:87
+#, kde-format
+msgctxt "@label Accessible name for badge"
+msgid "Newly-installed application"
+msgstr "Yangi örnatilgan ilova"
+
+#: ItemListDelegate.qml:40
+#, kde-format
+msgctxt "@action:inmenu accessible description for opening submenu"
+msgid "Open category"
+msgstr "Turkumni oçiş"
+
+#: ItemListDelegate.qml:41
+#, kde-format
+msgctxt "@action:inmenu accessible description for opening app or file"
+msgid "Launch"
+msgstr "Işga tuşiriş"
+
+#: ItemListDelegate.qml:99
+#, kde-format
+msgctxt "@info:whatsthis Accessible description for badge"
+msgid "Newly-installed application"
+msgstr "Yangi örnatilgan ilova"
+
+#: main.qml:191
+#, kde-format
+msgctxt "@action:inmenu launches kmenuedit"
+msgid "Edit Applications…"
+msgstr "Ilovalarni tahrirlaş…"
+
+#: MenuRepresentation.qml:198
+#, kde-format
+msgctxt "@title:group accessible name for favorite group in sidebar"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: MenuRepresentation.qml:368
+#, kde-format
+msgctxt "@info:status"
+msgid "No matches"
+msgstr "Mos keluvçilar topilmadi"

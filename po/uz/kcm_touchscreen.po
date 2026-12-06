@@ -1,0 +1,64 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_touchscreen\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-26 06:47+0000\n"
+"PO-Revision-Date: 2026-11-20 15:35+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kcmtouchscreen.cpp:48
+#, kde-format
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: kcmtouchscreen.cpp:55
+#, kde-format
+msgctxt "model - (x,y widthxheight)"
+msgid "%1 - (%2,%3 %4×%5)"
+msgstr "%1 - (%2,%3 %4×%5)"
+
+#: ui/main.qml:29
+#, kde-format
+msgctxt "@info:status placeholdermessage text"
+msgid "No touchscreens found"
+msgstr "Sensorli ekranlar topilmadi"
+
+#: ui/main.qml:30
+#, kde-format
+msgctxt "@info:usagetip placeholdermessage explanation"
+msgid "Connect an external touchscreen"
+msgstr "Taşqi sensorli ekranni ulang"
+
+#: ui/main.qml:40
+#, kde-format
+msgctxt "@label:listbox The device we are configuring"
+msgid "Device:"
+msgstr "Qurilma:"
+
+#: ui/main.qml:58
+#, kde-format
+msgctxt "@title:group currently only entry 'Enable device'"
+msgid "General:"
+msgstr "Umumiy:"
+
+#: ui/main.qml:60
+#, kde-format
+msgctxt "@option:check prefix touchscreen device is enabled"
+msgid "Enable device"
+msgstr "Qurilmani yoqiş"
+
+#: ui/main.qml:67
+#, kde-format
+msgctxt "@label:listbox this is a compound noun"
+msgid "Target display:"
+msgstr "Maqsadli displey:"

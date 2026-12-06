@@ -1,0 +1,154 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_landingpage\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-27 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:35+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. i18n: ectx: label, entry (colorScheme), group (General)
+#: landingpage_kdeglobalssettings.kcfg:9
+#, kde-format
+msgid "Color scheme name"
+msgstr "Ranglar sxemasi nomi"
+
+#. i18n: ectx: label, entry (singleClick), group (KDE)
+#: landingpage_kdeglobalssettings.kcfg:15
+#, kde-format
+msgid "Single click to open files"
+msgstr "Fayllarni oçiş uçun bir marta bosiş"
+
+#. i18n: ectx: label, entry (automaticLookAndFeel), group (KDE)
+#: landingpage_kdeglobalssettings.kcfg:19
+#, kde-format
+msgid "Switch the look and feel package depending on time of day"
+msgstr "Kunning vaqtiga qarab taşqi köriniş töplamini almaştiriş"
+
+#. i18n: ectx: label, entry (lookAndFeelPackage), group (KDE)
+#: landingpage_kdeglobalssettings.kcfg:23
+#, kde-format
+msgid "Global Look and Feel package"
+msgstr "Global taşqi köriniş töplami"
+
+#. i18n: ectx: label, entry (defaultLightLookAndFeel), group (KDE)
+#. i18n: ectx: label, entry (defaultDarkLookAndFeel), group (KDE)
+#: landingpage_kdeglobalssettings.kcfg:27
+#: landingpage_kdeglobalssettings.kcfg:31
+#, kde-format
+msgid "Global Look and Feel package, alternate"
+msgstr "Qöşimça global taşqi köriniş töplami"
+
+#. i18n: ectx: label, entry (animationDurationFactor), group (KDE)
+#: landingpage_kdeglobalssettings.kcfg:35
+#, kde-format
+msgid "Animation speed"
+msgstr "Animatsiya tezligi"
+
+#: ui/LookAndFeelBox.qml:106
+#, kde-format
+msgctxt "@action:button"
+msgid "Change global theme"
+msgstr "Umumiy mavzuni özgartiriş"
+
+#: ui/LookAndFeelBox.qml:187
+#, kde-format
+msgctxt "@label accessible"
+msgid "Global theme"
+msgstr "Umumiy mavzu"
+
+#: ui/main.qml:31
+#, kde-format
+msgctxt "@title:group for light/dark quick switch"
+msgid "Theme:"
+msgstr "Mavzu:"
+
+#: ui/main.qml:97
+#, kde-format
+msgctxt "Switch between dark and light look and feel packages automatically"
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: ui/main.qml:123
+#, kde-format
+msgctxt ""
+"@info:tooltip 1 is the name of a light global theme, 2 is the name of a dark "
+"global theme"
+msgid "Use “%1” during the day and “%2” at night"
+msgstr "Kunduzi “%1” va tunda “%2” dan foydalaniş"
+
+#: ui/main.qml:133
+#, kde-format
+msgctxt "@title:group translate as short as possible"
+msgid "More appearance settings:"
+msgstr "Boşqa taşqi köriniş sozlamalari:"
+
+#: ui/main.qml:199
+#, kde-format
+msgctxt "@title:slider"
+msgid "Animation speed:"
+msgstr "Animatsiya tezligi:"
+
+#: ui/main.qml:209
+#, kde-format
+msgctxt "Animation speed"
+msgid "Slow"
+msgstr "Sekin"
+
+#: ui/main.qml:216
+#, kde-format
+msgctxt "Animation speed"
+msgid "Instant"
+msgstr "Darhol"
+
+#: ui/main.qml:226
+#, kde-format
+msgctxt ""
+"part of a sentence: 'Clicking files or folders [opens them/selects them]'"
+msgid "Clicking files or folders:"
+msgstr "Fayl yoki jildlarni bosiş:"
+
+#: ui/main.qml:231
+#, kde-format
+msgctxt "part of a sentence: 'Clicking files or folders selects them'"
+msgid "Selects them"
+msgstr "Ularni tanlaydi"
+
+#: ui/main.qml:237
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Open by double-clicking instead"
+msgstr "Buning örniga ikki marta bosiş orqali oçiş"
+
+#: ui/main.qml:253
+#, kde-format
+msgctxt "part of a sentence: 'Clicking files or folders opens them'"
+msgid "Opens them"
+msgstr "Ularni oçadi"
+
+#: ui/main.qml:258
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Select by clicking on item's selection marker"
+msgstr "Elementning tanlaş belgisini bosiş orqali tanlaş"
+
+#: ui/main.qml:270
+#, kde-format
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings:"
+msgstr "Boşqa xatti-harakat sozlamalari:"
+
+#: ui/main.qml:281
+#, kde-format
+msgctxt "@title:group for grid of buttons opening kcms"
+msgid "Most used pages:"
+msgstr "Eng köp işlatiladigan sahifalar:"

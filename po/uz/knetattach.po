@@ -2,30 +2,31 @@
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2005.
 # Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: knetattach\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-13 01:01+0000\n"
-"PO-Revision-Date: 2005-10-11 21:57+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: knetattach.cpp:79
 #, kde-format
@@ -33,8 +34,8 @@ msgid ""
 "Enter a name for this <i>WebFolder</i> as well as a server address, port and "
 "folder path to use and press the <b>Save & Connect</b> button."
 msgstr ""
-"<i>Veb-jildi</i> uchun nom, serverning manzili, port va jildning yoʻlini "
-"kiriting va <b>Saqlash va ulanish</b> tugmasini bosing."
+"<i>Veb-jildi</i> uçun nom, serverning manzili, port va jildning yölini "
+"kiriting va <b>Saqlaş va ulaniş</b> tugmasini bosing."
 
 #: knetattach.cpp:82
 #, kde-format
@@ -43,8 +44,8 @@ msgid ""
 "address, port and folder path to use and press the <b>Save & Connect</b> "
 "button."
 msgstr ""
-"<i>SSH orqali aloqa</i> uchun nom, serverning manzili, port va jildning "
-"yoʻlini kiriting va <b>Saqlash va ulanish</b> tugmasini bosing."
+"<i>SSH orqali aloqa</i> uçun nom, serverning manzili, port va jildning "
+"yölini kiriting va <b>Saqlaş va ulaniş</b> tugmasini bosing."
 
 #: knetattach.cpp:86
 #, kde-format
@@ -53,8 +54,8 @@ msgid ""
 "server address and folder path to use and press the <b>Save & Connect</b> "
 "button."
 msgstr ""
-"<i>FTP orqali aloqa</i> uchun nom, serverning manzili va jildning yoʻlini "
-"kiriting va <b>Saqlash va ulanish</b> tugmasini bosing."
+"<i>FTP orqali aloqa</i> uçun nom, serverning manzili va jildning yölini "
+"kiriting va <b>Saqlaş va ulaniş</b> tugmasini bosing."
 
 #: knetattach.cpp:90
 #, kde-format
@@ -63,37 +64,37 @@ msgid ""
 "server address and folder path to use and press the <b>Save & Connect</b> "
 "button."
 msgstr ""
-"<i>Microsoft Windows tarmoq jildi</i> uchun nom, serverning manzili va "
-"jildning yoʻlini kiriting va <b>Saqlash va ulanish</b> tugmasini bosing."
+"<i>Microsoft Windows tarmoq jildi</i> uçun nom, serverning manzili va "
+"jildning yölini kiriting va <b>Saqlaş va ulaniş</b> tugmasini bosing."
 
 #: knetattach.cpp:207
 #, kde-format
 msgid "Unable to connect to server.  Please check your settings and try again."
 msgstr ""
-"Serverga ulanib boʻlmadi. Iltimos moslamalarni tekshiring va yana urinib "
-"koʻring."
+"Serverga ulanib bölmadi. Iltimos moslamalarni tekşiring va yana urinib "
+"köring."
 
 #: knetattach.cpp:370
 #, kde-format
 msgid "Save && C&onnect"
-msgstr "Saqlash va &ulanish"
+msgstr "Saqlaş va &ulaniş"
 
 #: knetattach.cpp:372
 #, kde-format
 msgid "C&onnect"
-msgstr "U&lanish"
+msgstr "U&laniş"
 
 #. i18n: ectx: property (windowTitle), widget (QWizard, KNetAttach)
 #: knetattach.ui:14
 #, kde-format
 msgid "Network Folder Wizard"
-msgstr "Tarmoq jildi boʻyicha yordamchi"
+msgstr "Tarmoq jildi böyiça yordamçi"
 
 #. i18n: ectx: property (title), widget (QWizardPage, _folderType)
 #: knetattach.ui:18
 #, kde-format
 msgid "Add Network Folder"
-msgstr "Tarmoq jildini qoʻshish"
+msgstr "Tarmoq jildini qöşiş"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: knetattach.ui:24
@@ -102,7 +103,7 @@ msgid ""
 "Select the type of network folder you wish to connect to and press the Next "
 "button."
 msgstr ""
-"Ulanmoqchi boʻlgan tarmoq jildini tanlang va <b>Keyingi</b> tugmasini bosing."
+"Ulanmoqçi bölgan tarmoq jildi turini tanlang va Keyingi tugmasini bosing."
 
 #. i18n: ectx: property (text), widget (QRadioButton, _recent)
 #: knetattach.ui:65
@@ -132,7 +133,7 @@ msgstr "FT&P"
 #: knetattach.ui:118
 #, kde-format
 msgid "&Microsoft® Windows® network drive"
-msgstr "Microsoft® Windows® &tarmogʻi"
+msgstr "Microsoft® Windows® &tarmoği"
 
 #. i18n: ectx: property (title), widget (QWizardPage, _folderParameters)
 #: knetattach.ui:145
@@ -150,7 +151,7 @@ msgstr "&Nomi:"
 #: knetattach.ui:196
 #, kde-format
 msgid "&User:"
-msgstr "&Foydalanuvchi:"
+msgstr "&Foydalanuvçi:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: knetattach.ui:222
@@ -168,7 +169,7 @@ msgstr "&Port:"
 #: knetattach.ui:283
 #, kde-format
 msgid "&Protocol:"
-msgstr ""
+msgstr "&Protokol:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: knetattach.ui:313
@@ -180,24 +181,24 @@ msgstr "&Jild:"
 #: knetattach.ui:335
 #, kde-format
 msgid "Encoding:"
-msgstr ""
+msgstr "Kodlaş usuli:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, _createIcon)
 #: knetattach.ui:351
 #, kde-format
 msgid "Cr&eate an icon for this remote folder"
-msgstr "Ushbu jild uchun &nishoncha yaratish"
+msgstr "Uşbu jild uçun &nişonça yaratiş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, _useEncryption)
 #: knetattach.ui:361
 #, kde-format
 msgid "&Use encryption"
-msgstr "Shifrlashdan &foydalanish"
+msgstr "Şifrlaşdan &foydalaniş"
 
 #: main.cpp:21 main.cpp:23
 #, kde-format
 msgid "KDE Network Wizard"
-msgstr "KDE tarmoq yordamchisi"
+msgstr "KDE tarmoq yordamçisi"
 
 #: main.cpp:25
 #, kde-format
@@ -205,19 +206,11 @@ msgid "(c) 2004 George Staikos"
 msgstr "(C) 2004, Jorj Staykos (George Staikos)"
 
 #: main.cpp:28
-#, fuzzy, kde-format
-#| msgid "(c) 2004 George Staikos"
+#, kde-format
 msgid "George Staikos"
 msgstr "(C) 2004, Jorj Staykos (George Staikos)"
 
 #: main.cpp:28
 #, kde-format
 msgid "Primary author and maintainer"
-msgstr "Muallif va taʼminlovchi"
-
-#~ msgid ""
-#~ "Enter a name for this <i>%1</i> as well as the server address, port and "
-#~ "folder path to use and press the Next button."
-#~ msgstr ""
-#~ "<i>%1</i> uchun nom, serverning manzili, port va jildning yoʻlini "
-#~ "kiriting va <b>Keyingi</b> tugmasini bosing."
+msgstr "Muallif va taʼminlovçi"

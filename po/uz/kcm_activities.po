@@ -1,0 +1,118 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_activities\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-27 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:35+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: activityconfig.cpp:151
+#, kde-format
+msgid "Activity Manager"
+msgstr "Faoliyatlar boşqaruvçisi"
+
+#: ui/ActivityEditor.qml:22
+#, kde-format
+msgctxt "@title:window"
+msgid "Activity Settings for %1"
+msgstr "%1 uçun faoliyat sozlamalari"
+
+#: ui/ActivityEditor.qml:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Create a New Activity"
+msgstr "Yangi faoliyat yaratiş"
+
+#: ui/ActivityEditor.qml:26
+#, kde-format
+msgctxt "@action:button as in, 'save changes'"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: ui/ActivityEditor.qml:47
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Icon:"
+msgstr "Belgi:"
+
+#: ui/ActivityEditor.qml:63
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: ui/ActivityEditor.qml:70
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: ui/ActivityEditor.qml:79
+#, kde-format
+msgctxt "@title:group for checkbox group"
+msgid "While on this activity, allow:"
+msgstr "Uşbu faoliyatda bölganda ruxsat beriş:"
+
+#: ui/ActivityEditor.qml:81
+#, kde-format
+msgctxt "@option:check While on activity, allow"
+msgid "Tracking file and app use"
+msgstr "Fayl va ilovalardan foydalanişni kuzatiş"
+
+#: ui/ActivityEditor.qml:88
+#, kde-format
+msgctxt "@option:check While on activity, allow"
+msgid "Automatically turning off the screen"
+msgstr "Ekranni avtomatik öçiriş"
+
+#: ui/ActivityEditor.qml:95
+#, kde-format
+msgctxt "@option:check While on activity, allow"
+msgid "Automatically shutting down or sleeping"
+msgstr "Avtomatik öçiriş yoki kutiş rejimiga ötiş"
+
+#: ui/ActivityEditor.qml:103
+#, kde-format
+msgctxt "@label prefix for keyboard shortcut input button"
+msgid "Shortcut for switching:"
+msgstr "Ötiş uçun tezkor tugma:"
+
+#: ui/main.qml:61
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete %1 activity"
+msgstr "%1 faoliyatini öçiriş"
+
+#: ui/main.qml:77
+#, kde-format
+msgctxt "@action:button Create new Activity"
+msgid "Create New…"
+msgstr "Yangi yaratiş…"
+
+#: ui/main.qml:88
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Activity"
+msgstr "Faoliyatni öçiriş"
+
+#: ui/main.qml:90
+#, kde-format
+msgctxt "%1 is an activity name"
+msgid "Do you want to delete activity '%1'?"
+msgstr "Rostdan ham '%1' faoliyatini öçirib taşlamoqçimisiz?"
+
+#: ui/main.qml:97
+#, kde-format
+msgctxt "@action:button in dialog confirms deletion"
+msgid "Delete Activity"
+msgstr "Faoliyatni öçiriş"

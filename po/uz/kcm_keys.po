@@ -1,0 +1,531 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_keys\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:59+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: basemodel.cpp:158
+#, kde-format
+msgctxt "@title:group Launch app"
+msgid "Launch"
+msgstr "Işga tuşiriş"
+
+#: basemodel.cpp:191
+#, kde-format
+msgctxt "@item:intable"
+msgid "Window Management"
+msgstr "Oynalarni boşqariş"
+
+#: basemodel.cpp:194
+#, kde-format
+msgctxt "@item:intable"
+msgid "Plasma Workspace"
+msgstr "Plasma iş maydoni"
+
+#: globalaccelmodel.cpp:281
+#, kde-format
+msgctxt ""
+"%1 is the name of the component, %2 is the action for which saving failed"
+msgid "Error while saving shortcut %1: %2"
+msgstr "%1 tezkor tugmasini saqlaşda xatolik: %2"
+
+#: globalaccelmodel.cpp:395
+#, kde-format
+msgctxt "%1 is the name of an application"
+msgid "Error while adding %1, it seems it has no actions."
+msgstr ""
+"%1 ni qöşişda xatolik yuz berdi, unda heç qanday amallar yöqqa öxşaydi."
+
+#: globalaccelmodel.cpp:469
+#, kde-format
+msgid "Error while communicating with the global shortcuts service"
+msgstr "Global tezkor tugmalar xizmati bilan aloqada xatolik yuz berdi"
+
+#: kcm_keys.cpp:56
+#, kde-format
+msgid "Failed to communicate with global shortcuts daemon"
+msgstr "Global tezkor tugmalar xizmati bilan boğlanib bölmadi"
+
+#: kcm_keys.cpp:380
+#, kde-kuit-format
+msgctxt ""
+"@info %2 is the name of a category inside the 'Common Actions' section"
+msgid ""
+"Shortcut <shortcut>%1</shortcut> is already assigned to the common %2 action "
+"<interface>%3</interface>.<nl/><nl/>Re-assign it to %4?"
+msgstr ""
+"<shortcut>%1</shortcut> tezkor tugmasi allaqaçon umumiy %2 amali <interface>"
+"%3</interface> ga biriktirilgan.<nl/><nl/>Uni %4 ga qayta biriktirilsinmi?"
+
+#: kcm_keys.cpp:386
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Shortcut <shortcut>%1</shortcut> is already assigned to action <interface>"
+"%2</interface> of <application>%3</application>.<nl/><nl/>Reassign it to "
+"action <interface>%4</interface> of <application>%5</application>?"
+msgstr ""
+"<shortcut>%1</shortcut> tezkor tugmasi allaqaçon <application>%3</"
+"application> ilovasining <interface>%2</interface> amaliga biriktirilgan.<nl/"
+"><nl/>Uni <application>%5</application> ilovasining <interface>%4</"
+"interface> amaliga qayta biriktirilsinmi?"
+
+#: kcm_keys.cpp:396
+#, kde-format
+msgctxt "@title:window"
+msgid "Resolve Shortcut Conflict"
+msgstr "Tezkor tugmalar töqnaşuvini hal qiliş"
+
+#: kcm_keys.cpp:406
+#, kde-format
+msgctxt "@action:button"
+msgid "Reassign"
+msgstr "Qayta tayinlaş"
+
+#: standardshortcutsmodel.cpp:34
+#, kde-format
+msgid "File"
+msgstr "Fayl"
+
+#: standardshortcutsmodel.cpp:35
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: standardshortcutsmodel.cpp:37
+#, kde-format
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: standardshortcutsmodel.cpp:38
+#, kde-format
+msgid "View"
+msgstr "Köriniş"
+
+#: standardshortcutsmodel.cpp:39
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: standardshortcutsmodel.cpp:40
+#, kde-format
+msgid "Help"
+msgstr "Yordam"
+
+#: ui/main.qml:27
+#, kde-format
+msgctxt "@title:group list section name"
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: ui/main.qml:27
+#, kde-format
+msgctxt "@title:group list section name"
+msgid "Commands"
+msgstr "Buyruqlar"
+
+#: ui/main.qml:27
+#, kde-format
+msgctxt "@title:group list section name"
+msgid "System Services"
+msgstr "Tizim xizmatlari"
+
+#: ui/main.qml:27
+#, kde-format
+msgctxt "@title:group list section name"
+msgid "Common Actions"
+msgstr "Umumiy amallar"
+
+#: ui/main.qml:43
+#, kde-format
+msgctxt "@action:button Import shortcut scheme"
+msgid "Import…"
+msgstr "Import qiliş…"
+
+#: ui/main.qml:44
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Import shortcut scheme"
+msgstr "Tezkor tugmalar sxemasini import qiliş"
+
+#: ui/main.qml:49
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel Export"
+msgstr "Eksportni bekor qiliş"
+
+#: ui/main.qml:50
+#, kde-format
+msgctxt "@action:button Export shortcut scheme"
+msgid "Export…"
+msgstr "Eksport qiliş…"
+
+#: ui/main.qml:53 ui/main.qml:128
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Export shortcut scheme"
+msgstr "Tezkor tugmalar sxemasini eksport qiliş"
+
+#: ui/main.qml:66
+#, kde-format
+msgctxt "@action:button Add new shortcut"
+msgid "Add New"
+msgstr "Yangi qöşiş"
+
+#: ui/main.qml:74
+#, kde-format
+msgctxt "@action:menu End of the sentence 'Add New Application…'"
+msgid "Application…"
+msgstr "Ilova…"
+
+#: ui/main.qml:75
+#, kde-format
+msgctxt "@action:menu accessible"
+msgid "Add new application"
+msgstr "Yangi ilova qöşiş"
+
+#: ui/main.qml:82
+#, kde-format
+msgctxt "@action:menu End of the sentence 'Add New Command or Script…'"
+msgid "Command or Script…"
+msgstr "Buyruq yoki skript…"
+
+#: ui/main.qml:83
+#, kde-format
+msgctxt "@action:menu accessible"
+msgid "Add new command or script"
+msgstr "Yangi buyruq yoki skript qöşiş"
+
+#: ui/main.qml:107
+#, kde-format
+msgctxt "@info:status inlinemessage"
+msgid "Cannot export scheme while there are unsaved changes"
+msgstr "Saqlanmagan özgarişlar mavjud bölganda sxemani eksport qilib bölmaydi"
+
+#: ui/main.qml:120
+#, kde-format
+msgctxt "@info:usagetip"
+msgid ""
+"Select the components below that should be included in the exported scheme"
+msgstr ""
+"Eksport qilinadigan sxemaga kiritilişi kerak bölgan komponentlarni quyidan "
+"tanlang"
+
+#: ui/main.qml:127
+#, kde-format
+msgctxt "@action:button Export shortcut scheme"
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#: ui/main.qml:229
+#, kde-format
+msgctxt ""
+"@option:check accessible export shortcuts %1 is application/group name"
+msgid "Export %1"
+msgstr "%1 ni eksport qiliş"
+
+#: ui/main.qml:239
+#, kde-format
+msgctxt "@action:button %1 is the name of a custom command"
+msgid "Edit command for %1"
+msgstr "%1 uçun buyruqni tahrirlaş"
+
+#: ui/main.qml:268
+#, kde-format
+msgctxt "@action:button %1 is the name of a shortcut category"
+msgid "Remove all shortcuts for %1"
+msgstr "%1 uçun barça tezkor tugmalarni olib taşlaş"
+
+#: ui/main.qml:290
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo deletion"
+msgstr "Öçirişni bekor qiliş"
+
+#: ui/main.qml:357
+#, kde-format
+msgctxt "@info:status placeholdermessage"
+msgid "No items matched the search terms"
+msgstr "Qidiruv şöroviga mos keladigan elementlar topilmadi"
+
+#: ui/main.qml:374
+#, kde-format
+msgctxt "@info"
+msgid "These shortcuts will be deleted when changes are applied."
+msgstr "Özgarişlar qöllanilganda uşbu tezkor tugmalar öçiriladi."
+
+#: ui/main.qml:378
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: ui/main.qml:379
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo deleting shortcuts"
+msgstr "Tezkor tugmalarni öçirişni bekor qiliş"
+
+#: ui/main.qml:422
+#, kde-format
+msgctxt "@info:usagetip placeholdermessage"
+msgid "Select an item from the list to view its shortcuts here"
+msgstr "Tezkor tugmalarini bu yerda köriş uçun röyxatdan elementni tanlang"
+
+#: ui/main.qml:435
+#, kde-format
+msgctxt "@title:window dialog"
+msgid "Export Shortcut Scheme"
+msgstr "Tezkor tugmalar sxemasini eksport qiliş"
+
+#: ui/main.qml:435 ui/main.qml:567
+#, kde-format
+msgctxt "@title:window dialog"
+msgid "Import Shortcut Scheme"
+msgstr "Tezkor tugmalar sxemasini import qiliş"
+
+#: ui/main.qml:437
+#, kde-format
+msgctxt "Template for file dialog"
+msgid "Shortcut Scheme (*.kksrc)"
+msgstr "Tezkor tugmalar sxemasi (*.kksrc)"
+
+#: ui/main.qml:464
+#, kde-format
+msgctxt "@title:window dialog"
+msgid "Edit Command"
+msgstr "Buyruqni tahrirlaş"
+
+#: ui/main.qml:464
+#, kde-format
+msgctxt "@title:window dialog"
+msgid "Add Command"
+msgstr "Buyruq qöşiş"
+
+#: ui/main.qml:481
+#, kde-format
+msgctxt "@action:button in dialog, save changes to custom command"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: ui/main.qml:481
+#, kde-format
+msgctxt "@action:button in dialog, add entry as new custom command"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: ui/main.qml:483
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Save command"
+msgstr "Buyruqni saqlaş"
+
+#: ui/main.qml:484
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Add command"
+msgstr "Buyruq qöşiş"
+
+#: ui/main.qml:506
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Enter a command or choose a script file:"
+msgstr "Buyruqni kiriting yoki skript faylini tanlang:"
+
+#: ui/main.qml:515
+#, kde-format
+msgctxt "@label:textbox A shell command"
+msgid "Command:"
+msgstr "Buyruq:"
+
+#: ui/main.qml:521
+#, kde-format
+msgctxt "@label:textbox accessible"
+msgid "Command"
+msgstr "Buyruq"
+
+#: ui/main.qml:528
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose…"
+msgstr "Tanlaş…"
+
+#: ui/main.qml:529
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Choose script file"
+msgstr "Skript faylini tanlaş"
+
+#: ui/main.qml:537
+#, kde-format
+msgctxt "@label:textfield Human-readable name given to a shell command"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: ui/main.qml:538
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter name here"
+msgstr "Nomni bu yerga kiriting"
+
+#: ui/main.qml:550
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose Script File"
+msgstr "Skript faylini tanlaş"
+
+#: ui/main.qml:552
+#, kde-format
+msgctxt ""
+"Filename filters for file dialog. Do not translate any of the filename "
+"extensions"
+msgid "Script files (.sh, .bash, .zsh, etc.) (*.*sh)"
+msgstr "Skript fayllari (.sh, .bash, .zsh, va h.k.) (*.*sh)"
+
+#: ui/main.qml:575
+#, kde-format
+msgctxt "@label:listbox regarding 'shortcut schemes'"
+msgid "Select the scheme to import:"
+msgstr "Import qilinadigan sxemani tanlang:"
+
+#: ui/main.qml:594
+#, kde-format
+msgctxt "@item:inlistbox regarding 'shortcut schemes'"
+msgid "Custom Scheme"
+msgstr "Maxsus sxema"
+
+#: ui/main.qml:602
+#, kde-format
+msgctxt "@action:button"
+msgid "Select File…"
+msgstr "Faylni tanlaş…"
+
+#: ui/main.qml:602
+#, kde-format
+msgctxt "@action:button import shortcut scheme"
+msgid "Import"
+msgstr "Import qiliş"
+
+#: ui/main.qml:604
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Select shortcut scheme file"
+msgstr "Tezkor tugmalar sxemasi faylini tanlaş"
+
+#: ui/main.qml:605
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Add shortcut scheme"
+msgstr "Tezkor tugmalar sxemasini qöşiş"
+
+#: ui/ShortcutActionDelegate.qml:31
+#, kde-format
+msgctxt "@action:button Collapse shortcuts view"
+msgid "Collapse"
+msgstr "Yiğiş"
+
+#: ui/ShortcutActionDelegate.qml:32
+#, kde-format
+msgctxt "@action:button"
+msgid "Expand to configure shortcuts"
+msgstr "Tezkor tugmalarni sozlaş uçun yoyiş"
+
+#: ui/ShortcutActionDelegate.qml:38
+#, kde-format
+msgctxt "@info:whatsthis accessible name %1 is shortcut label (not sequence)"
+msgid "Editing shortcut: %1"
+msgstr "Tezkor tugmani tahrirlaş: %1"
+
+#: ui/ShortcutActionDelegate.qml:63
+#, kde-format
+msgctxt ""
+"%1 is the name action that is triggered by the key sequences following "
+"after :"
+msgid "%1:"
+msgstr "%1:"
+
+#: ui/ShortcutActionDelegate.qml:85
+#, kde-format
+msgctxt "@info:status"
+msgid "No active shortcuts"
+msgstr "Faol tezkor tugmalar yöq"
+
+#: ui/ShortcutActionDelegate.qml:136
+#, kde-format
+msgctxt "@title:column %1 decides if singular or plural will be used"
+msgid "Default shortcut"
+msgid_plural "Default shortcuts"
+msgstr[0] "Standart tezkor tugma"
+msgstr[1] "Standart tezkor tugmalar"
+
+#: ui/ShortcutActionDelegate.qml:138
+#, kde-format
+msgctxt "@label for shortcut with no default bindings"
+msgid "No default shortcuts"
+msgstr "Standart tezkor tugmalar yöq"
+
+#: ui/ShortcutActionDelegate.qml:147
+#, kde-format
+msgctxt "@title:column"
+msgid "Custom shortcuts"
+msgstr "Maxsus tezkor tugmalar"
+
+#: ui/ShortcutActionDelegate.qml:172
+#, kde-format
+msgctxt "@info:whatsthis accessible name"
+msgid "Default shortcut %1 is enabled."
+msgstr "Standart %1 tezkor tugmasi yoqilgan."
+
+#: ui/ShortcutActionDelegate.qml:172
+#, kde-format
+msgctxt "@info:whatsthis accessible name"
+msgid "Default shortcut %1 is disabled."
+msgstr "Standart %1 tezkor tugmasi öçirilgan."
+
+#: ui/ShortcutActionDelegate.qml:223
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Delete shortcut"
+msgstr "Tezkor tugmani öçiriş"
+
+#: ui/ShortcutActionDelegate.qml:234
+#, kde-format
+msgctxt "@action:button Add custom shortcut"
+msgid "Add…"
+msgstr "Qöşiş…"
+
+#: ui/ShortcutActionDelegate.qml:235
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Add custom shortcut"
+msgstr "Maxsus tezkor tugma qöşiş"
+
+#: ui/ShortcutActionDelegate.qml:271
+#, kde-format
+msgctxt "@action:button accessible"
+msgid "Cancel capturing shortcut"
+msgstr "Tezkor tugmani yozib olişni bekor qiliş"

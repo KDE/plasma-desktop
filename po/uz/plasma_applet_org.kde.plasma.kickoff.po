@@ -1,0 +1,288 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.kickoff\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-12-02 11:08+0000\n"
+"PO-Revision-Date: 2026-11-20 15:35+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: code/tools.js:23
+#, kde-format
+msgid "Remove from Favorites"
+msgstr "Saralanganlardan olib taşlaş"
+
+#: code/tools.js:27
+#, kde-format
+msgid "Add to Favorites"
+msgstr "Saralanganlarga qöşiş"
+
+#: code/tools.js:51
+#, kde-format
+msgid "On All Activities"
+msgstr "Barça faoliyatlarda"
+
+#: code/tools.js:101
+#, kde-format
+msgid "On the Current Activity"
+msgstr "Joriy faoliyatda"
+
+#: code/tools.js:115
+#, kde-format
+msgid "Show in Favorites"
+msgstr "Saralanganlarda körsatiş"
+
+#: config.qml:13
+#, kde-format
+msgctxt "@title:group for configuration dialog page"
+msgid "General"
+msgstr "Umumiy"
+
+#: ConfigGeneral.qml:55
+#, kde-format
+msgctxt "@label match translation with Kickoff's metadata.json"
+msgid "Application Launcher"
+msgstr "Ilova işga tuşirgiç"
+
+#: ConfigGeneral.qml:64
+#, kde-format
+msgctxt "@title:group"
+msgid "Behavior:"
+msgstr "Xatti-harakat:"
+
+#: ConfigGeneral.qml:72
+#, kde-format
+msgctxt "@option:check"
+msgid "Switch sidebar categories when hovering over them"
+msgstr "Kursor bilan borganda yon panel toifalarini almaştiriş"
+
+#: ConfigGeneral.qml:79
+#, kde-format
+msgctxt "@action:button opens plasmasearch kcm"
+msgid "Configure Search Plugins…"
+msgstr "Qidiruv plaginlarini sozlaş…"
+
+#: ConfigGeneral.qml:98
+#, kde-format
+msgctxt "@label:group prefix for radio button group"
+msgid "Sidebar position:"
+msgstr "Yon panel joylaşuvi:"
+
+#: ConfigGeneral.qml:101 ConfigGeneral.qml:110
+#, kde-format
+msgctxt "@option:radio sidebar position"
+msgid "Right"
+msgstr "Öngda"
+
+#: ConfigGeneral.qml:101
+#, kde-format
+msgctxt "option:radio sidebar position"
+msgid "Left"
+msgstr "Çapda"
+
+#: ConfigGeneral.qml:110
+#, kde-format
+msgctxt "@option:radio sidebar position"
+msgid "Left"
+msgstr "Çapda"
+
+#: ConfigGeneral.qml:126
+#, kde-format
+msgctxt "@title:group prefix for radio button group"
+msgid "Show favorites:"
+msgstr "Sevimlilarni körsatiş:"
+
+#: ConfigGeneral.qml:129
+#, kde-format
+msgctxt "@option:radio Part of a sentence: 'Show favorites in a grid'"
+msgid "In a grid"
+msgstr "Katakçalarda (törda)"
+
+#: ConfigGeneral.qml:138
+#, kde-format
+msgctxt "@option:radio Part of a sentence: 'Show favorites in a list'"
+msgid "In a list"
+msgstr "Röyxatda"
+
+#: ConfigGeneral.qml:154
+#, kde-format
+msgctxt "@title:group prefix for radio button group"
+msgid "Show other applications:"
+msgstr "Boşqa ilovalarni körsatiş:"
+
+#: ConfigGeneral.qml:157
+#, kde-format
+msgctxt "@option:radio Part of a sentence: 'Show other applications in a grid'"
+msgid "In a grid"
+msgstr "Katakçalarda (törda)"
+
+#: ConfigGeneral.qml:166
+#, kde-format
+msgctxt "@option:radio Part of a sentence: 'Show other applications in a list'"
+msgid "In a list"
+msgstr "Röyxatda"
+
+#: ConfigGeneral.qml:174
+#, kde-format
+msgctxt "@option"
+msgid "List items:"
+msgstr "Röyxat elementlari:"
+
+#: ConfigGeneral.qml:177
+#, kde-format
+msgctxt "@option:check"
+msgid "Use compact style"
+msgstr "Ixçam uslubdan foydalaniş"
+
+#: ConfigGeneral.qml:193
+#, kde-format
+msgctxt "@title:group prefix for radio button group"
+msgid "Show buttons for:"
+msgstr "Tugmalarni körsatiş:"
+
+#: ConfigGeneral.qml:196
+#, kde-format
+msgctxt "@option:radio Show buttons for"
+msgid "Power"
+msgstr "Quvvat"
+
+#: ConfigGeneral.qml:206
+#, kde-format
+msgctxt "@option:radio Show buttons for"
+msgid "Session"
+msgstr "Seans"
+
+#: ConfigGeneral.qml:216
+#, kde-format
+msgctxt "@option:radio Show buttons for"
+msgid "Power and session"
+msgstr "Quvvat va seans"
+
+#: ConfigGeneral.qml:226
+#, kde-format
+msgctxt "@option:check"
+msgid "Show action button captions"
+msgstr "Amal tugmalari yozuvlarini körsatiş"
+
+#: Footer.qml:101
+#, kde-format
+msgctxt "@title:tab kickoff sidebar tab"
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: Footer.qml:117
+#, kde-format
+msgctxt "@title:tab kickoff sidebar tab"
+msgid "Places"
+msgstr "Joylar"
+
+#: FullRepresentation.qml:147
+#, kde-format
+msgctxt "@info:status"
+msgid "No matches"
+msgstr "Mos keluvçilar topilmadi"
+
+#: Header.qml:85
+#, kde-format
+msgctxt "@action:button icon-only, for tooltip/Accessible"
+msgid "Open user settings"
+msgstr "Foydalanuvçi sozlamalarini oçiş"
+
+#: Header.qml:318
+#, kde-format
+msgctxt ""
+"@action:button Pin widget open if it loses focus, icon-only button, for "
+"tooltip/Accessible"
+msgid "Keep Open"
+msgstr "Oçiq qoldiriş"
+
+#: KickoffGridDelegate.qml:59
+#, kde-format
+msgctxt "@label Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Yangi!"
+
+#: KickoffGridDelegate.qml:61
+#, kde-format
+msgctxt "@label Accessible name for badge"
+msgid "Newly-installed application"
+msgstr "Yangi örnatilgan ilova"
+
+#: KickoffGridView.qml:107
+#, kde-format
+msgctxt "@info:whatsthis Accessible description"
+msgid "Grid with %1 rows, %2 columns"
+msgstr "%1 qator, %2 ustundan iborat setka"
+
+#: KickoffListDelegate.qml:120
+#, kde-format
+msgctxt "Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Yangi!"
+
+#: KickoffListDelegate.qml:125
+#, kde-format
+msgid "There is a newly-installed application in this category"
+msgstr "Uşbu turkumda yangi örnatilgan ilova mavjud"
+
+#: KickoffListDelegate.qml:126
+#, kde-format
+msgid "Newly-installed application"
+msgstr "Yangi örnatilgan ilova"
+
+#: LeaveButtons.qml:175
+#, kde-format
+msgctxt "@title:menu menubutton"
+msgid "Session"
+msgstr "Seans"
+
+#: LeaveButtons.qml:175
+#, kde-format
+msgctxt "@title:menu menubutton"
+msgid "Power"
+msgstr "Quvvat"
+
+#: LeaveButtons.qml:175
+#, kde-format
+msgctxt "@title:menu menubutton"
+msgid "More"
+msgstr "Köproq"
+
+#: LeaveButtons.qml:175
+#, kde-format
+msgctxt "@title:menu menubutton"
+msgid "Session and Power"
+msgstr "Seans va quvvat"
+
+#: main.qml:358
+#, kde-format
+msgctxt "@action:inmenu launches kmenuedit"
+msgid "Edit Applications…"
+msgstr "Ilovalarni tahrirlaş…"
+
+#: PlacesPage.qml:61
+#, kde-format
+msgctxt "category in Places sidebar"
+msgid "Computer"
+msgstr "Kompyuter"
+
+#: PlacesPage.qml:62
+#, kde-format
+msgctxt "category in Places sidebar"
+msgid "History"
+msgstr "Tarix"
+
+#: PlacesPage.qml:63
+#, kde-format
+msgctxt "category in Places sidebar"
+msgid "Frequently Used"
+msgstr "Köp foydalaniladiganlar"
