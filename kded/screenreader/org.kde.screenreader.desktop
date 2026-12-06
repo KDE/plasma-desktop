@@ -92,7 +92,7 @@ Name[th]=ช่วยการใช้งาน
 Name[tr]=Erişilebilirlik
 Name[ug]=قولايلىق
 Name[uk]=Доступність
-Name[uz]=Qulayliklar
+Name[uz]=Maxsus imkoniyatlar
 Name[uz@cyrillic]=Қулайликлар
 Name[vi]=Hỗ trợ truy cập
 Name[wa]=Accessibilité
@@ -141,6 +141,7 @@ Name[sv]=Stäng av eller sätt på skärmläsare
 Name[tr]=Ekran Okuyucusunu Aç/Kapat
 Name[ug]=ئېكران ئوقۇغۇچنى ئاچ ياكى تاقا
 Name[uk]=Увімкнути чи вимкнути читання з екрана
+Name[uz]=Ekran diktorini yoqiş va öçiriş
 Name[zh_CN]=屏幕阅读器打开/关闭
 Name[zh_TW]=切換螢幕閱讀器開關
 Exec=dbus-send --type=method_call --print-reply --dest=org.kde.kded6 /modules/screenreader org.kde.screenreader.toggle
