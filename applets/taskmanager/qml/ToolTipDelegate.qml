@@ -105,7 +105,7 @@ Loader {
                 // not using bottomPadding; in PC3 it's either 0 or the scrollbar height, and here
                 // this causes binding loops when turning it off - manually computing the width
                 // avoids this.
-                let scrollBarRequired = groupToolTipListView.contentWidth > maximumWidth
+                let scrollBarRequired = groupToolTipListView.contentWidth > groupToolTipListView.width
                 let scrollBarHeight = scrollBarRequired ? PlasmaComponents3.ScrollBar.horizontal.height : 0
                 // currentItem is never unloaded, so we use it for sizing. Default to the same value
                 // that estimatedHeight while it's not available
