@@ -50,7 +50,7 @@ KCMUtils.SimpleKCM {
             Kicker.IconEntry {
                 id: iconEntry
 
-                hasLabelText: menuLabel.text != ""
+                hasLabelText: configGeneral.cfg_menuLabel !== ""
                 widgetName: configGeneral.isDash
                 ? i18nc("@label match translation with Kicker's metadata.json", "Application Menu")
                 : i18nc("@label match translation with Kickerdash's metadata.json in kdeplasma-addons", "Application Dashboard")

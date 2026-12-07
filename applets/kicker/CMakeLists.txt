@@ -5,7 +5,6 @@ plasma_add_applet(org.kde.plasma.kicker
     QML_SOURCES
     config.qml
     ActionMenu.qml
-    CompactRepresentation.qml
     ConfigGeneral.qml
     DashboardRepresentation.qml
     HoverBlocker.qml

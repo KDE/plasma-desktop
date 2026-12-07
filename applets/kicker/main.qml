@@ -51,11 +51,37 @@ PlasmoidItem {
 
     Component {
         id: compactRepresentationComponent
-        CompactRepresentation {
-            dashWindowComponent: dashboardRepresentationComponent
+        Kicker.CompactRepresentation {
+            id: compactRepresentation
+            property bool wasExpanded
+            readonly property Kicker.DashboardWindow dashWindow: kicker.isDash && dashboardRepresentationComponent && dashboardRepresentationComponent.status === Component.Ready
+                ? dashboardRepresentationComponent.createObject(compactRepresentation, { visualParent: compactRepresentation }) as Kicker.DashboardWindow : null
+
             toolTipSubText: kicker.toolTipSubText
-            expanded: kicker.expanded
-            onExpandRequested: expanded => kicker.expanded = expanded
+            hoverEnabled: !dashWindow || !dashWindow.visible
+
+            onPressed: mouse => {
+                if (!kicker.isDash) {
+                    wasExpanded = kicker.expanded
+                }
+            }
+
+            onClicked: mouse => {
+                if (kicker.isDash) {
+                    dashWindow.toggle();
+                } else {
+                    kicker.expanded = !wasExpanded;
+                }
+            }
+
+            Connections {
+                target: Plasmoid
+                enabled: kicker.isDash && compactRepresentation.dashWindow !== null
+
+                function onActivated(): void {
+                    compactRepresentation.dashWindow.toggle();
+                }
+            }
         }
     }
 
