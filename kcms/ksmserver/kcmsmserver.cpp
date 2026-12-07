@@ -17,11 +17,13 @@
 #include <QDBusPendingReply>
 #include <QFileInfo>
 
+#include "qqml.h"
 #include <KDesktopFile>
 #include <KPluginFactory>
 #include <KProcess>
 #include <QDBusInterface>
 
+#include "ignoredapplicationsmodel.h"
 #include "kcmsmserver.h"
 #include "smserverdata.h"
 #include "smserversettings.h"
@@ -42,6 +44,8 @@ SMServerConfig::SMServerConfig(QObject *parent, const KPluginMetaData &metaData)
                                                                this))
     , m_settings(new SMServerSettings(this))
 {
+    qmlRegisterType<IgnoredApplicationsModel>("org.kde.plasma.private.kcm_ksmserver", 1, 0, "IgnoredApplicationsModel");
+
     checkFirmwareSetupRequested();
     m_restartInSetupScreenInitial = m_restartInSetupScreen;
 
