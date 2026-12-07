@@ -54,13 +54,13 @@ PlasmaCore.ToolTipArea {
                 return;
             }
             if (Plasmoid.location === PlasmaCore.Types.TopEdge) {
-                fullRepresentation.anchors.topMargin = separator.height
+                fullRepresentation.anchors.topMargin = Qt.binding(() => separator.visible ? separator.height : 0)
             } else if (Plasmoid.location === PlasmaCore.Types.BottomEdge) {
-                fullRepresentation.anchors.bottomMargin = separator.height
+                fullRepresentation.anchors.bottomMargin = Qt.binding(() => separator.visible ? separator.height : 0)
             } else if (Plasmoid.location === PlasmaCore.Types.LeftEdge) {
-                fullRepresentation.anchors.leftMargin = separator.width
+                fullRepresentation.anchors.leftMargin = Qt.binding(() => separator.visible ? separator.width : 0)
             } else if (Plasmoid.location === PlasmaCore.Types.RightEdge) {
-                fullRepresentation.anchors.rightMargin = separator.width
+                fullRepresentation.anchors.rightMargin = Qt.binding(() => separator.visible ? separator.width : 0)
             }
         }
     }
