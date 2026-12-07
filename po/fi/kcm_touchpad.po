@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-08-30 22:57+0300\n"
+"PO-Revision-Date: 2026-11-05 13:03+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -194,6 +194,8 @@ msgid ""
 "This setting is not available while “Right-click by pressing anywhere with "
 "two fingers” is selected."
 msgstr ""
+"Tämä asetus ei ole käytettävissä, kun on valittu ”Oikean painikkeen "
+"napsautus painamalla kahdella sormella minne vain”."
 
 #: ui/main.qml:298
 #, kde-format
@@ -276,16 +278,12 @@ msgid "Right-click by:"
 msgstr "Oikean painikkeen napsautus:"
 
 #: ui/main.qml:569
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:radio Completes the sentence 'right-click by pressing bottom-"
-#| "right corner'"
-#| msgid "Pressing bottom-right corner"
+#, kde-format
 msgctxt ""
 "@option:radio Completes the sentence 'right-click by pressing bottom-left "
 "corner'"
 msgid "Pressing bottom-left corner"
-msgstr "Paina oikeaa alakulmaa"
+msgstr "painamalla vasenta alakulmaa"
 
 #: ui/main.qml:570
 #, kde-format
@@ -293,7 +291,7 @@ msgctxt ""
 "@option:radio Completes the sentence 'right-click by pressing bottom-right "
 "corner'"
 msgid "Pressing bottom-right corner"
-msgstr "Paina oikeaa alakulmaa"
+msgstr "painamalla oikeaa alakulmaa"
 
 #: ui/main.qml:576
 #, kde-format
@@ -313,7 +311,7 @@ msgctxt ""
 "@option:radio Completes the sentence 'right-click by pressing with two "
 "fingers'"
 msgid "Pressing anywhere with two fingers"
-msgstr "Paina minne vain kahdella sormella"
+msgstr "painamalla minne vain kahdella sormella"
 
 #: ui/main.qml:600
 #, kde-format
@@ -368,12 +366,10 @@ msgid "Right-click"
 msgstr "oikean painikkeen napsautus"
 
 #: ui/main.qml:673
-#, fuzzy, kde-format
-#| msgctxt "@info shown below radio button"
-#| msgid "Middle-click by pressing anywhere with three fingers."
+#, kde-format
 msgctxt "@info:usagetip shown below radio button"
 msgid "Middle-click by tapping anywhere with three fingers."
-msgstr "Keskinapsautus painamalla minne vain kolmella sormella."
+msgstr "Keskipainikkeen napsautus napauttamalla minne vain kolmella sormella."
 
 #: ui/main.qml:695
 #, kde-format
@@ -382,12 +378,11 @@ msgid "Middle-click"
 msgstr "keskipainikkeen napsautus"
 
 #: ui/main.qml:698
-#, fuzzy, kde-format
-#| msgctxt "@info shown below radio button"
-#| msgid "Middle-click by pressing anywhere with three fingers."
+#, kde-format
 msgctxt "@info:usagetip shown below radio button"
 msgid "Right-click by tapping anywhere with three fingers."
-msgstr "Keskinapsautus painamalla minne vain kolmella sormella."
+msgstr ""
+"Oikean painikkeen napsautus napauttamalla minne vain kolmella sormella."
 
 #~ msgctxt ""
 #~ "@label for radiobutton group, begins the sentence 'middle-click by "

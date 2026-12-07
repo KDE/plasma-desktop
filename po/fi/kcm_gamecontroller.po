@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-05 00:46+0000\n"
-"PO-Revision-Date: 2026-01-26 14:54+0200\n"
+"PO-Revision-Date: 2026-11-19 17:55+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -84,7 +84,7 @@ msgstr "Arkadipeliohjain"
 #: device.cpp:26
 #, kde-format
 msgid "Throttle"
-msgstr ""
+msgstr "Kaasu"
 
 #: device.cpp:31
 #, kde-format
@@ -139,17 +139,17 @@ msgstr "NVidia Shield"
 #: device.cpp:41
 #, kde-format
 msgid "Switch Left Joy-Con"
-msgstr ""
+msgstr "Switchin vasemmanpuoleinen Joy-Con"
 
 #: device.cpp:42
 #, kde-format
 msgid "Switch Right Joy-Con"
-msgstr ""
+msgstr "Switchin oikeanpuoleinen Joy-Con"
 
 #: device.cpp:43
 #, kde-format
 msgid "Switch Paired Joy-Con"
-msgstr ""
+msgstr "Switchin parillinen Joy-Con"
 
 #: device.cpp:48
 #, kde-format
@@ -211,37 +211,37 @@ msgstr "Oikeanpuoleinen analoginen tikku"
 #, kde-format
 msgctxt "The game controller's left shoulder button"
 msgid "Left shoulder button"
-msgstr ""
+msgstr "Vasen olkapääpainike"
 
 #: device.cpp:58
 #, kde-format
 msgctxt "The game controller's right shoulder button"
 msgid "Right shoulder button"
-msgstr ""
+msgstr "Oikea olkapääpainike"
 
 #: device.cpp:59
 #, kde-format
 msgctxt "The game controller's d-pad Up button"
 msgid "D-pad up button"
-msgstr ""
+msgstr "Ristikko-ohjaimen ylös-painike"
 
 #: device.cpp:60
 #, kde-format
 msgctxt "The game controller's d-pad down button"
 msgid "D-pad down button"
-msgstr ""
+msgstr "Ristikko-ohjaimen alas-painike"
 
 #: device.cpp:61
 #, kde-format
 msgctxt "The game controller's d-pad left button"
 msgid "D-pad left button"
-msgstr ""
+msgstr "Ristikko-ohjaimen vasemmalle-painike"
 
 #: device.cpp:62
 #, kde-format
 msgctxt "The game controller's d-pad right button"
 msgid "D-pad right button"
-msgstr ""
+msgstr "Ristikko-ohjaimen oikealle-painike"
 
 #: device.cpp:64
 #, kde-format
@@ -321,7 +321,7 @@ msgstr "%1 (%2)"
 #, kde-format
 msgctxt "@option:check Allow using game controllers as a pointer and keyboard"
 msgid "Allow using as pointer and keyboard"
-msgstr ""
+msgstr "Salli käyttö osoitinlaitteena ja näppäimistönä"
 
 #: ui/main.qml:43
 #, kde-kuit-format
@@ -330,17 +330,17 @@ msgid ""
 "Allow game controllers to act like pointer and keyboard devices in Plasma "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
+"Salli peliohjainten toimia osoitinlaitteena ja näppäimistönä Plasmassa ja ei-"
+"pelisovelluksissa.<nl/><nl/>Pelit voivat aina käyttää ohjainta."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "No game controllers found"
+#, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "No game controllers found"
 msgstr "Peliohjaimia ei löytynyt"
 
 #: ui/main.qml:52
-#, fuzzy, kde-format
-#| msgid "Connect a wired or wireless controller"
+#, kde-format
 msgctxt "@info:usagetip placeholdermessage text"
 msgid "Connect a wired or wireless controller"
 msgstr "Liitä langallinen tai langaton ohjain"
@@ -354,6 +354,10 @@ msgid ""
 "controller, or enable automatic blocking by allowing the use as pointer and "
 "keyboard."
 msgstr ""
+"Järjestelmä voi mennä automaattisesti valmiustilaan tai lukita näytön "
+"ohjaimen ollessa käytössä. Harkitse ohjainta käytettäessä näiden toimintojen "
+"estämistä tai ota käyttöön automaattinen esto sallimalla käyttö "
+"osoitinlaitteena ja näppäimistönä."
 
 #: ui/main.qml:97
 #, kde-format
