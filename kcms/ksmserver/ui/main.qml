@@ -3,6 +3,7 @@
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
+pragma ComponentBehavior: Bound
 
 import QtQuick
 import QtQuick.Controls
@@ -10,6 +11,7 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import QtQuick.Dialogs
 import org.kde.kcmutils as KCM
+import org.kde.plasma.private.kcm_ksmserver as KsmServerKCM
 
 KCM.SimpleKCM {
     id: root
@@ -145,7 +147,7 @@ KCM.SimpleKCM {
 
                 trailingItems: [
                     Kirigami.ContextualHelpButton {
-                        toolTipText: i18nc("@info", "Prevent specified applications from autostarting with other session-restored apps. Use each application's desktop file identifier (e.g. org.kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm).")
+                        toolTipText: i18nc("@info", "Prevent specified applications from autostarting with other session-restored apps. For XWayland apps, specify their executable name (e.g. xterm).")
                     }
                 ]
             }
@@ -157,18 +159,22 @@ KCM.SimpleKCM {
                     id: dialog
                     title: i18nc("@title:dialog", "Ignored Applications")
 
-                    width: Kirigami.Units.gridUnit * 24
-
-                    readonly property var excludedApps: kcm.settings.excludeApps
-                        .split(/[:,]/)
-                        .map(app => app.trim())
-                        .filter(app => app.length > 0)
+                    width: Math.max(footer.implicitWidth + Kirigami.Units.smallSpacing, Kirigami.Units.gridUnit * 24)
 
                     onRejected: dialog.close()
 
+                    customFooterActions: [
+                        Kirigami.Action {
+                            text: i18nc("@action:button choose app to exclude, opens dialog", "Choose…")
+                            onTriggered: {
+                                ignoredAppsModel.openAppDialog(dialog.footer)
+                            }
+                        }
+                    ]
+
                     footerLeadingComponent: Kirigami.ActionTextField {
                         id: newAppInput
-                        placeholderText: i18nc("@info:placeholder", "Enter application (e.g. org.kde.kate.desktop or xterm)")
+                        placeholderText: i18nc("@info:placeholder", "Enter XWayland app executable name (e.g. xterm)")
                         Layout.fillWidth: true
                         rightActions: [
                             Kirigami.Action {
@@ -181,11 +187,7 @@ KCM.SimpleKCM {
                                 tooltip: text
                                 icon.name: "list-add"
                                 onTriggered: {
-                                    const appName = newAppInput.text.trim();
-                                    if (appName.length > 0 && !dialog.excludedApps.includes(appName)) {
-                                        kcm.settings.excludeApps = dialog.excludedApps.concat(appName).join(":");
-                                        appsListView.positionViewAtEnd();
-                                    }
+                                    ignoredAppsModel.addId(newAppInput.text.trim())
                                     newAppInput.clear();
                                 }
                             }
@@ -199,27 +201,35 @@ KCM.SimpleKCM {
 
                     ListView {
                         id: appsListView
-                        model: dialog.excludedApps
+                        model: KsmServerKCM.IgnoredApplicationsModel {
+                            id: ignoredAppsModel
+                            ignoredApplications: kcm.settings.excludeApps
+                            onIgnoredApplicationsChanged: kcm.settings.excludeApps = ignoredApplications
+                        }
                         delegate: ItemDelegate {
-                            id: delegate
-                            required property string modelData
+                            id: listDelegate
+                            required property var model
+                            required property string decoration
+                            required property int index
+
+                            Kirigami.StyleHints.useAlternateBackgroundColor: true
 
                             width: ListView.view.width
-                            text: delegate.modelData
+                            text: model.display
+                            icon.name: model.decoration
 
-                            contentItem: Kirigami.TitleSubtitleWithActions {
-                                title: delegate.text
+                            contentItem: Kirigami.IconTitleSubtitleWithActions {
+                                title: listDelegate.text
+                                icon: icon.fromControlsIcon(listDelegate.icon)
                                 actions: [
                                     Kirigami.Action {
                                         text: i18nc("@action:button", "Remove")
-                                        Accessible.description: i18nc("@info:whatsthis", "Remove %1 from the list of ignored applications", delegate.modelData)
+                                        Accessible.description: i18nc("@info:whatsthis", "Remove %1 from the list of ignored applications", listDelegate.text)
                                         tooltip: text
                                         icon.name: "list-remove"
                                         displayHint: Kirigami.DisplayHint.IconOnly
                                         onTriggered: {
-                                            kcm.settings.excludeApps = dialog.excludedApps
-                                                .filter(value => value !== delegate.modelData)
-                                                .join(":");
+                                            ignoredAppsModel.remove(listDelegate.index)
                                         }
                                     }
                                 ]
