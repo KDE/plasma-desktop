@@ -337,6 +337,7 @@ Item {
                 userListModel: ListModel {
                     ListElement {
                         name: ""
+                        realName: ""
                         icon: ""
                     }
                     Component.onCompleted: {
