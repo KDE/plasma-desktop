@@ -67,7 +67,17 @@ KCMMouse::KCMMouse(QObject *parent, const KPluginMetaData &data, [[maybe_unused]
         connect(m_inputBackend.get(), &InputBackend::deviceAdded, this, &KCMMouse::onDeviceAdded);
         connect(m_inputBackend.get(), &InputBackend::deviceRemoved, this, &KCMMouse::onDeviceRemoved);
     }
-    setCurrentDeviceIndex(0);
+    auto lastDevice = KSharedConfig::openStateConfig(QStringLiteral("kcmmousestaterc"))->group("General").readEntry("lastSelectedDevice", "");
+    int index = 0;
+    if (!lastDevice.isEmpty()) {
+        const auto &list = m_inputBackend->inputDevices();
+        for (int i = 0; i < list.count(); i++) {
+            if (list[i]->name() == lastDevice) {
+                index = i;
+            }
+        }
+    }
+    setCurrentDeviceIndex(index);
 }
 
 InputBackend *KCMMouse::inputBackend() const
@@ -88,6 +98,11 @@ void KCMMouse::setCurrentDeviceIndex(int index)
     if (m_currentDeviceIndex != index) {
         m_currentDeviceIndex = index;
         Q_EMIT currentDeviceIndexChanged();
+        auto device = m_inputBackend->inputDevices()[index];
+        if (device) {
+            KSharedConfig::Ptr stateConfig = KSharedConfig::openStateConfig(QStringLiteral("kcmmousestaterc"));
+            stateConfig->group("General").writeEntry("lastSelectedDevice", device->name());
+        }
     }
 }
 
