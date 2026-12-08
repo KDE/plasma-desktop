@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-05-28 13:56+0200\n"
+"PO-Revision-Date: 2026-12-06 14:04+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.1\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: code/tools.js:23
 #, kde-format
@@ -49,18 +49,16 @@ msgid "General"
 msgstr "Общи"
 
 #: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Change Application Launcher's icon"
+#, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "Промяна на иконата на стартера на приложения"
+msgstr "Стартер на приложения"
 
 #: ConfigGeneral.qml:64
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Поведение:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -138,15 +136,13 @@ msgstr "Списък"
 #, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr ""
+msgstr "Показване на елементите:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Компактен стил на списък"
+msgstr "Компактен стил"
 
 #: ConfigGeneral.qml:193
 #, kde-format
@@ -291,63 +287,3 @@ msgstr "История"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Често използвани"
-
-#~ msgctxt "@label prefix for icon-only button"
-#~ msgid "Icon:"
-#~ msgstr "Икона:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Text label:"
-#~ msgstr "Надпис:"
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Type here to add a text label"
-#~ msgstr "Добавете надпис"
-
-#~ msgctxt "@action:button"
-#~ msgid "Reset menu label"
-#~ msgstr "Възстановяване на етикета на менюто"
-
-#~ msgctxt "@info"
-#~ msgid "A text label cannot be set when the Panel is vertical."
-#~ msgstr "Не може да се зададе текстов етикет, когато панелът е вертикален."
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Show applications as:"
-#~ msgstr "Показване на приложения като:"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name only"
-#~ msgstr "Само име"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description only"
-#~ msgstr "Само описание"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name (Description)"
-#~ msgstr "Име (описание)"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description (Name)"
-#~ msgstr "Описание (име)"
-
-#~ msgctxt "General options"
-#~ msgid "General:"
-#~ msgstr "Общи:"
-
-#~ msgctxt "@option:check"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Сортиране на приложенията по азбучен ред"
-
-#~ msgctxt "@info:whatsthis"
-#~ msgid ""
-#~ "This doesn't affect how applications are sorted in either search results "
-#~ "or the favorites page."
-#~ msgstr ""
-#~ "Това не влияе на начина на сортиране на приложенията в резултатите от "
-#~ "търсенето или в страницата с предпочитани."
-
-#~ msgctxt "@option:check"
-#~ msgid "Highlight newly-installed applications"
-#~ msgstr "Маркиране на новоинсталирани приложения"
