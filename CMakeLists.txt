@@ -70,8 +70,8 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     Attica
     Runner
     GlobalAccel
-    CoreAddons # KSharedDataCache required by KImageCache, KStringHandler required by FolderModel
-    GuiAddons # KImageCache
+    CoreAddons
+    GuiAddons
     DBusAddons
     Config
     WidgetsAddons
