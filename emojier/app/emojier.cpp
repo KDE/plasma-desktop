@@ -7,26 +7,14 @@
 #include <KAboutData>
 #include <KCrash>
 #include <KDBusService>
+#include <KLocalizedQmlContext>
 #include <KLocalizedString>
 #include <KSharedConfig>
-#include <KWindowConfig>
 #include <KWindowSystem>
-#include <QAbstractListModel>
 #include <QApplication>
 #include <QCommandLineParser>
-#include <QDBusConnection>
-#include <QDBusConnectionInterface>
-#include <QDBusMessage>
-#include <QDebug>
-#include <QIcon>
-#include <QList>
-#include <QLocale>
-#include <QPainter>
 #include <QQmlApplicationEngine>
-#include <QQmlContext>
-#include <QQuickImageProvider>
 #include <QQuickWindow>
-#include <QSessionManager>
 
 #include "config-workspace.h"
 
@@ -47,7 +35,6 @@ int main(int argc, char **argv)
                      i18n("(C) 2019 Aleix Pol i Gonzalez"));
     about.addAuthor(QStringLiteral("Aleix Pol i Gonzalez"), QString(), QStringLiteral("aleixpol@kde.org"));
     about.setTranslator(i18nc("NAME OF TRANSLATORS", "Your names"), i18nc("EMAIL OF TRANSLATORS", "Your emails"));
-    //     about.setProductName("");
     about.setProgramLogo(app.windowIcon());
     KAboutData::setApplicationData(about);
 
@@ -71,14 +58,9 @@ int main(int argc, char **argv)
     // Clean up old window geometry data from before using WindowStateSaver
     KSharedConfig::openConfig()->deleteGroup(QStringLiteral("Window"));
 
-    // Move old recent emojis to state config
-    KConfigGroup oldStateGroup = KSharedConfig::openConfig()->group(QStringLiteral("Emojier"));
-    KConfigGroup newStateGroup = KSharedConfig::openStateConfig()->group(QStringLiteral("Emojier"));
-    oldStateGroup.moveValuesTo({"recent", "recentDescriptions"}, newStateGroup);
-
     QQmlApplicationEngine engine;
 
-    engine.rootContext()->setContextObject(new KLocalizedContext(&engine));
+    KLocalization::setupLocalizedContext(&engine);
     engine.loadFromModule("org.kde.plasma.emoji.app", "Emojier");
 
     QObject::connect(service, &KDBusService::activateRequested, &engine, [&engine](const QStringList & /*arguments*/, const QString & /*workingDirectory*/) {
