@@ -94,7 +94,7 @@ ContainmentLayoutManager.ConfigOverlayWithHandles {
             ActionButton {
                 id: rotateButton
                 icon.name: "object-rotate-left-symbolic"
-                toolTip: !rotateHandle.pressed ? i18nc("@action:button tooltip rotate widget", "Click and drag to rotate") : ""
+                toolTip: i18nc("@action:button tooltip rotate widget", "Click and drag to rotate")
                 action: applet ? applet.plasmoid.internalAction("rotate") : null
                 down: rotateHandle.pressed
                 Component.onCompleted: {
