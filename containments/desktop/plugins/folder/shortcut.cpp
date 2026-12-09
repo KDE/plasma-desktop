@@ -44,6 +44,10 @@ bool ShortCut::eventFilter(QObject *obj, QEvent *e)
             Q_EMIT createFolder();
             return true;
         }
+        if (QKeySequence(keyInt) == QKeySequence(Qt::CTRL | Qt::Key_D)) {
+            Q_EMIT duplicate();
+            return true;
+        }
     }
 
     return QObject::eventFilter(obj, e);

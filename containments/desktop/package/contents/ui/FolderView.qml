@@ -1001,6 +1001,10 @@ FocusScope {
                     onCreateFolder: {
                         dir.createFolder();
                     }
+
+                    onDuplicate: {
+                        dir.duplicate();
+                    }
                 }
 
                 Timer {

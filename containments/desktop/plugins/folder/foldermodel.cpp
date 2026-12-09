@@ -1882,6 +1882,10 @@ void FolderModel::createActions()
     QAction *cut = KStandardAction::cut(this, &FolderModel::cut, this);
     QAction *copy = KStandardAction::copy(this, &FolderModel::copy, this);
 
+    QAction *duplicate = new QAction(QIcon::fromTheme(QStringLiteral("edit-duplicate")), i18nc("@action:inmenu", "&Duplicate Here"), this);
+    duplicate->setShortcut({Qt::CTRL | Qt::Key_D});
+    connect(duplicate, &QAction::triggered, this, &FolderModel::duplicate);
+
     QAction *undo = KStandardAction::undo(manager, &KIO::FileUndoManager::undo, this);
     undo->setEnabled(manager->isUndoAvailable());
     undo->setShortcutContext(Qt::WidgetShortcut);
@@ -1920,6 +1924,7 @@ void FolderModel::createActions()
     m_actionCollection.addAction(QStringLiteral("cut"), cut);
     m_actionCollection.addAction(QStringLiteral("undo"), undo);
     m_actionCollection.addAction(QStringLiteral("copy"), copy);
+    m_actionCollection.addAction(QStringLiteral("duplicate"), duplicate);
     m_actionCollection.addAction(QStringLiteral("paste"), paste);
     m_actionCollection.addAction(QStringLiteral("pasteto"), pasteTo);
     m_actionCollection.addAction(QStringLiteral("refresh"), refresh);
@@ -2166,6 +2171,7 @@ void FolderModel::openContextMenu(QQuickItem *visualParent, Qt::KeyboardModifier
         if (!isTrashLink) {
             menu->addAction(m_actionCollection.action(QStringLiteral("cut")));
             menu->addAction(m_actionCollection.action(QStringLiteral("copy")));
+            menu->addAction(m_actionCollection.action(QStringLiteral("duplicate")));
         }
 
         if (urls.length() == 1) {
@@ -2309,6 +2315,54 @@ void FolderModel::copy()
     QMimeData *mimeData = QSortFilterProxyModel::mimeData(m_selectionModel->selectedIndexes());
     KUrlMimeData::exportUrlsToPortal(mimeData);
     QApplication::clipboard()->setMimeData(mimeData);
+}
+
+// NOTE: is boring copy-paste of Dolphin's `DolphinView::duplicateSelectedItems`.
+//       It is necessary to sync changes in both codebases.
+void FolderModel::duplicate()
+{
+    const QModelIndexList indexes = m_selectionModel->selectedIndexes();
+    if (indexes.count() == 0) {
+        return;
+    }
+    KFileItemList itemList;
+    for (const QModelIndex &index : indexes) {
+        itemList << itemForIndex(index);
+    }
+
+    const QMimeDatabase db;
+
+    // Duplicate all selected items and append "copy" to the end of the file name
+    // but before the filename extension, if present
+    for (const auto &item : itemList) {
+        const QUrl originalURL = item.url();
+        const QString originalDirectoryPath = originalURL.adjusted(QUrl::RemoveFilename).path();
+        const QString originalFileName = item.name();
+
+        QString extension = db.suffixForFileName(originalFileName);
+
+        QUrl duplicateURL = originalURL;
+
+        // No extension; new filename is "<oldfilename> copy"
+        if (extension.isEmpty()) {
+            duplicateURL.setPath(originalDirectoryPath + i18nc("<filename> copy", "%1 copy", originalFileName));
+            // There's an extension; new filename is "<oldfilename> copy.<extension>"
+        } else {
+            // Need to add a dot since QMimeDatabase::suffixForFileName() doesn't include it
+            extension = QLatin1String(".") + extension;
+            const QString originalFilenameWithoutExtension = originalFileName.chopped(extension.size());
+            // Preserve file's original filename extension in case the casing differs
+            // from what QMimeDatabase::suffixForFileName() returned
+            const QString originalExtension = originalFileName.right(extension.size());
+            duplicateURL.setPath(originalDirectoryPath + i18nc("<filename> copy", "%1 copy", originalFilenameWithoutExtension) + originalExtension);
+        }
+
+        KIO::CopyJob *job = KIO::copyAs(originalURL, duplicateURL);
+        job->setAutoRename(true);
+        auto delegate = new KNotificationJobUiDelegate(KJobUiDelegate::AutoHandlingEnabled);
+        job->setUiDelegate(delegate);
+        KIO::FileUndoManager::self()->recordCopyJob(job);
+    }
 }
 
 void FolderModel::cut()

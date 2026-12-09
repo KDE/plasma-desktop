@@ -36,6 +36,7 @@ Q_SIGNALS:
     void renameFile();
     void moveToTrash();
     void createFolder();
+    void duplicate();
 
 protected:
     bool eventFilter(QObject *obj, QEvent *e) override;
