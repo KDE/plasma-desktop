@@ -11,6 +11,8 @@ import QtQuick.Controls as QQC2
 import org.kde.kirigami as Kirigami
 import org.kde.config as KConfig
 
+import org.kde.kemoji as KEmoji
+
 import org.kde.plasma.emoji
 
 Kirigami.ApplicationWindow {
@@ -25,63 +27,15 @@ Kirigami.ApplicationWindow {
     width: Kirigami.Units.gridUnit * 27
     height: Kirigami.Units.gridUnit * 25
 
-    pageStack.initialPage: Qt.resolvedUrl("CategoryPage.qml")
+    pageStack.initialPage: CategoryPage {}
 
     KConfig.WindowStateSaver {
         configGroupName: "MainWindow"
     }
 
-    EmojiModel {
-        id: emoji
-    }
-
-    RecentEmojiModel {
-        id: recentEmojiModel
-    }
-
-    function copyAndReport(text: string) : void {
-        CopyHelper.copyTextToClipboard(text)
-        window.showPassiveNotification(i18nc("@info:status passive notification as action feedback, %1 is an emoji", "%1 copied to the clipboard", text))
-    }
-
+    //TODO: or does this work automagically
     function addToRecents(text: string, description: string): void {
         recentEmojiModel.includeRecent(text, description);
-    }
-
-    function clearHistory() : void {
-        recentEmojiModel.clearHistory();
-    }
-
-    Kirigami.Action {
-        id: recentAction
-        checked: window.pageStack.get(0).title === text
-        text: i18nc("@title page title for Recent Emoji view, and sidebar label for it", "Recent")
-        displayHint: Kirigami.DisplayHint.IconOnly
-
-        icon.name: "document-open-recent-symbolic"
-        onTriggered: {
-            window.currentPage.category = "Recent";
-            window.currentPage.model = recentEmojiModel;
-            window.currentPage.title = text;
-            window.currentPage.showClearHistoryButton = true;
-            window.currentPage.searchFieldFocusRequested();
-        }
-    }
-
-    Kirigami.Action {
-        id: allAction
-        checked: window.pageStack.get(0).title === text
-        text: i18nc("@title:page All emojis", "All")
-        icon.name: "view-list-icons"
-        displayHint: Kirigami.DisplayHint.IconOnly
-
-        onTriggered: {
-            window.currentPage.category = "All";
-            window.currentPage.model = emoji;
-            window.currentPage.title = text;
-            window.currentPage.showClearHistoryButton = false;
-            window.currentPage.searchFieldFocusRequested();
-        }
     }
 
     globalDrawer: Kirigami.GlobalDrawer {
@@ -92,8 +46,6 @@ Kirigami.ApplicationWindow {
         collapseButtonVisible: false
         collapsed: true
         modal: false
-
-        actions: [recentAction, allAction]
 
         header: Kirigami.AbstractApplicationHeader {
             leftPadding: Kirigami.Units.smallSpacing
@@ -119,70 +71,27 @@ Kirigami.ApplicationWindow {
             }
         }
 
-        function getIcon(category: string): string {
-            switch (category.trim()) {
-                case 'Activities': return 'games-highscores'
-                case 'Animals and Nature': return 'animal'
-                case 'Flags': return 'flag'
-                case 'Food and Drink': return 'food'
-                case 'Objects': return 'object'
-                case 'People and Body': return 'user'
-                case 'Smileys and Emotion': return 'smiley'
-                case 'Symbols': return 'checkmark'
-                case 'Travel and Places': return 'globe'
-                default: return 'folder'
-            }
-        }
-
         Instantiator {
             id: instantiator
 
-            model: emoji.categories
+            model: KEmoji.Dict.categoryModel
             delegate: Kirigami.Action {
-                required property string modelData
+                required property int modelData
 
-                checked: window.pageStack.get(0).title === text
-                icon.name: drawer.getIcon(modelData)
-                text: i18ndc("org.kde.plasma.emojier", "Emoji Category", modelData)
+                checked: window.currentPage.model.currentCategory === modelData
+                KEmoji.Category.category: modelData
+                text: KEmoji.Category.name
+                icon.name: KEmoji.Category.iconName
                 displayHint: Kirigami.DisplayHint.IconOnly
 
-                onTriggered: {
-                    window.currentPage.category = modelData;
-                    window.currentPage.model = emoji;
-                    window.currentPage.title = text
-                    window.currentPage.showClearHistoryButton = false;
-                    window.currentPage.searchFieldFocusRequested();
-                }
+                onTriggered: window.currentPage.model.currentCategory = modelData
             }
 
-            onObjectAdded: (index, object) => {
-                drawer.actions.push(object);
-            }
-        }
-    }
-
-    Connections {
-        target: window.pageStack.currentItem
-        function onCopyRequested(text: string) : void { window.copyAndReport(text) }
-        function onAddToRecentsRequested(text: string, description: string) : void { window.addToRecents(text, description) }
-        function onClearHistoryRequested() : void { window.clearHistory() }
-        function onAllDataRequested() : void {
-            if (window.currentPage.category.length > 0 || window.currentPage.model != emoji) {
-                window.currentPage.category = "All";
-                window.currentPage.model = emoji;
-                window.currentPage.title = allAction.text
-                window.currentPage.showClearHistoryButton = false;
-            }
+            onObjectAdded: (index, object) => drawer.actions.push(object)
         }
     }
 
     Component.onCompleted: {
-        if (recentEmojiModel.count > 0) {
-            recentAction.trigger();
-        } else {
-            allAction.trigger();
-        }
-
         // Correct height required for no scrolling — drawer's header's
         // implicit height is used instead of height, so add the difference
         // rounded up to avoid being too small with fractional explicit sizes.
