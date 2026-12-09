@@ -1035,6 +1035,9 @@ FocusScope {
                     // Start by assuming we might handle it
                     event.accepted = true;
 
+                    // Escape, Tab, Backspace and Delete also carry a one-character text
+                    const printable = event.text.length === 1 && event.text >= " " && event.text !== "\x7f";
+
                     if (event.key === Qt.Key_Control) {
                         ctrlPressed = true;
                     } else if (event.key === Qt.Key_Shift) {
@@ -1061,7 +1064,7 @@ FocusScope {
                         dir.refresh();
                     } else if (event.matches(StandardKey.SelectAll)) {
                         positioner.setRangeSelected(0, count - 1);
-                    } else if ( (root.inPanel || !main.krunnerAvailable || Plasmoid.configuration.useTypeAhead) && event.text.length === 1 && (event.modifiers === Qt.NoModifier || event.modifiers === Qt.ShiftModifier || (event.modifiers & Qt.KeypadModifier)) ) {
+                    } else if ( (root.inPanel || !main.krunnerAvailable || Plasmoid.configuration.useTypeAhead) && printable && (event.modifiers === Qt.NoModifier || event.modifiers === Qt.ShiftModifier || (event.modifiers & Qt.KeypadModifier)) ) {
                         typeAheadTimer.restart();
                         const charPressed = event.text.toLowerCase();
 
