@@ -1965,6 +1965,8 @@ QObject *FolderModel::newMenu() const
 
 void FolderModel::updateActions()
 {
+    m_menuPosition = QCursor::pos();
+
     const QModelIndexList indexes = m_selectionModel->selectedIndexes();
 
     KFileItemList items;
@@ -2014,8 +2016,6 @@ void FolderModel::updateActions()
     if (contextWorkDir) {
         m_newMenu->checkUpToDate();
         m_newMenu->setWorkingDirectory(*contextWorkDir);
-        // we need to set here as well, when the menu is shown via AppletInterface::eventFilter
-        m_menuPosition = QCursor::pos();
 
         m_newMenu->setEnabled(itemProperties.supportsWriting());
         m_newMenu->setVisible(true);
