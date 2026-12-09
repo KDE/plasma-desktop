@@ -310,6 +310,7 @@ void Positioner::setRangeSelected(int anchor, int to)
 
         if (!indices.isEmpty()) {
             m_folderModel->updateSelection(indices, false);
+            Q_EMIT m_folderModel->selectionDone();
         }
     } else {
         m_folderModel->setRangeSelected(anchor, to);
