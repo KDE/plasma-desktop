@@ -696,6 +696,11 @@ FocusScope {
                     id: horizontalScrollBar
                 }
 
+                FontMetrics {
+                    id: labelFontMetrics
+                    font: Kirigami.Theme.defaultFont
+                }
+
                 function calcExtraSpacing(cellSize, containerSize) {
                     const availableColumns = Math.floor(containerSize / cellSize);
                     let extraSpacing = 0;
@@ -729,7 +734,8 @@ FocusScope {
                             listItemSvg.margins.top + listItemSvg.margins.bottom)) / 2) * 2;
                     } else {
                         // the smallSpacings are for padding
-                        const iconHeight = iconSize + (Kirigami.Units.gridUnit * Plasmoid.configuration.textLines) + (Kirigami.Units.smallSpacing * 3);
+                        const lineHeight = Math.ceil(labelFontMetrics.height);
+                        const iconHeight = iconSize + (lineHeight * Plasmoid.configuration.textLines) + (Kirigami.Units.smallSpacing * 3);
                         if (root.isContainment && isRootView && scrollArea.viewportHeight > 0) {
                             let extraHeight = calcExtraSpacing(iconHeight, scrollArea.viewportHeight);
                             return iconHeight + extraHeight;
