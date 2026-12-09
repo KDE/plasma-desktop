@@ -1616,7 +1616,7 @@ QVariant FolderModel::data(const QModelIndex &index, int role) const
         return m_dirModel->data(mapToSource(QSortFilterProxyModel::index(index.row(), 6)), Qt::DisplayRole);
     } else if (role == Qt::DisplayRole || role == FileNameRole || role == FileNameWrappedRole) {
         auto item = itemForIndex(index);
-        auto name = item.name();
+        auto name = item.text();
         if (item.isDesktopFile()) {
             KDesktopFile desktopfile(item.localPath());
             auto desktopname = desktopfile.readName();
