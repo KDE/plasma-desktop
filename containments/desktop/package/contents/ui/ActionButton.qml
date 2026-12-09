@@ -38,7 +38,7 @@ PC3.ToolButton {
         id: toolTip
         text: button.qAction ? button.qAction.text : ""
         delay: 0
-        visible: button.hovered && text.length > 0
+        visible: button.hovered && !button.down && text.length > 0
         Kirigami.Theme.colorSet: Kirigami.Theme.Window
         Kirigami.Theme.inherit: false
     }
