@@ -116,11 +116,11 @@ function preferredMinHeight() {
     return Kirigami.Units.iconSizes.sizeForLabels + 4;
 }
 
-function preferredMaxHeight() {
+function preferredMaxHeight(stripes = maxStripes()) {
     if (tasks.vertical) {
         let taskPreferredSize = 0;
         if (tasks.iconsOnly) {
-            taskPreferredSize = tasks.width / maxStripes();
+            taskPreferredSize = tasks.width / stripes;
         } else {
             taskPreferredSize = Math.max(Kirigami.Units.iconSizes.sizeForLabels,
                                          Kirigami.Units.iconSizes.medium);
@@ -129,7 +129,7 @@ function preferredMaxHeight() {
             Math.min(
                 // Do not allow the preferred icon size to exceed the width of
                 // the vertical task manager.
-                tasks.width / maxStripes(),
+                tasks.width / stripes,
                 taskPreferredSize);
     } else {
         return verticalMargins() +

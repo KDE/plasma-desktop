@@ -45,7 +45,7 @@ PlasmaCore.ToolTipArea {
     Layout.maximumWidth: tasksRoot.vertical
         ? -1
         : ((model.IsLauncher && !tasksRoot.iconsOnly) ? tasksRoot.height / taskList.rows : TaskManagerApplet.LayoutMetrics.preferredMaxWidth())
-    Layout.maximumHeight: tasksRoot.vertical ? TaskManagerApplet.LayoutMetrics.preferredMaxHeight() : -1
+    Layout.maximumHeight: tasksRoot.vertical ? TaskManagerApplet.LayoutMetrics.preferredMaxHeight(taskList.stripeCount) : -1
 
     required property var model
     required property int index
