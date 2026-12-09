@@ -594,7 +594,7 @@ void Positioner::sourceDataChanged(const QModelIndex &topLeft, const QModelIndex
         for (int i = start; i <= end; ++i) {
             if (m_sourceToProxy.contains(i)) {
                 const QModelIndex &idx = index(m_sourceToProxy.value(i), 0);
-                Q_EMIT dataChanged(idx, idx);
+                Q_EMIT dataChanged(idx, idx, roles);
             }
         }
     } else {
