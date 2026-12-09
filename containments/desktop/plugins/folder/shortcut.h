@@ -36,6 +36,7 @@ Q_SIGNALS:
     void renameFile();
     void moveToTrash();
     void createFolder();
+    void copyLocation();
     void duplicate();
 
 protected:

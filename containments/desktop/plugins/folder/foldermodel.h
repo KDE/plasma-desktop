@@ -273,6 +273,7 @@ public:
 
     Q_INVOKABLE void paste();
     Q_INVOKABLE void copy();
+    Q_INVOKABLE void copyLocation();
     Q_INVOKABLE void duplicate();
     Q_INVOKABLE void cut();
     Q_INVOKABLE void deleteSelected();

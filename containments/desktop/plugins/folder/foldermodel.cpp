@@ -1882,6 +1882,10 @@ void FolderModel::createActions()
     QAction *cut = KStandardAction::cut(this, &FolderModel::cut, this);
     QAction *copy = KStandardAction::copy(this, &FolderModel::copy, this);
 
+    QAction *copyLocation = new QAction(QIcon::fromTheme(QStringLiteral("edit-copy-path")), i18nc("@action:inmenu", "&Copy Location"), this);
+    copyLocation->setShortcut({Qt::CTRL | Qt::ALT | Qt::Key_C});
+    connect(copyLocation, &QAction::triggered, this, &FolderModel::copyLocation);
+
     QAction *duplicate = new QAction(QIcon::fromTheme(QStringLiteral("edit-duplicate")), i18nc("@action:inmenu", "&Duplicate Here"), this);
     duplicate->setShortcut({Qt::CTRL | Qt::Key_D});
     connect(duplicate, &QAction::triggered, this, &FolderModel::duplicate);
@@ -1924,6 +1928,7 @@ void FolderModel::createActions()
     m_actionCollection.addAction(QStringLiteral("cut"), cut);
     m_actionCollection.addAction(QStringLiteral("undo"), undo);
     m_actionCollection.addAction(QStringLiteral("copy"), copy);
+    m_actionCollection.addAction(QStringLiteral("copyLocation"), copyLocation);
     m_actionCollection.addAction(QStringLiteral("duplicate"), duplicate);
     m_actionCollection.addAction(QStringLiteral("paste"), paste);
     m_actionCollection.addAction(QStringLiteral("pasteto"), pasteTo);
@@ -2058,6 +2063,11 @@ void FolderModel::updateActions()
         cut->setEnabled(itemProperties.supportsDeleting());
     }
 
+    if (QAction *copyLocation = m_actionCollection.action(QStringLiteral("copyLocation"))) {
+        copyLocation->setEnabled(indexes.count() == 1);
+        copyLocation->setVisible(indexes.count() != 0);
+    }
+
     if (QAction *paste = m_actionCollection.action(QStringLiteral("paste"))) {
         bool enable = false;
 
@@ -2171,6 +2181,7 @@ void FolderModel::openContextMenu(QQuickItem *visualParent, Qt::KeyboardModifier
         if (!isTrashLink) {
             menu->addAction(m_actionCollection.action(QStringLiteral("cut")));
             menu->addAction(m_actionCollection.action(QStringLiteral("copy")));
+            menu->addAction(m_actionCollection.action(QStringLiteral("copyLocation")));
             menu->addAction(m_actionCollection.action(QStringLiteral("duplicate")));
         }
 
@@ -2315,6 +2326,27 @@ void FolderModel::copy()
     QMimeData *mimeData = QSortFilterProxyModel::mimeData(m_selectionModel->selectedIndexes());
     KUrlMimeData::exportUrlsToPortal(mimeData);
     QApplication::clipboard()->setMimeData(mimeData);
+}
+
+// NOTE: is boring copy-paste of Dolphin's `DolphinView::copyPathToClipboard`.
+//       It is necessary to sync changes in both codebases.
+void FolderModel::copyLocation()
+{
+    const QModelIndexList indexes = m_selectionModel->selectedIndexes();
+    if (indexes.count() != 1) {
+        return;
+    }
+    const KFileItem item = itemForIndex(indexes.first());
+    QString path = item.localPath();
+    if (path.isEmpty()) {
+        path = item.url().toDisplayString();
+    }
+
+    QClipboard *clipboard = QApplication::clipboard();
+    if (clipboard == nullptr) {
+        return;
+    }
+    clipboard->setText(QDir::toNativeSeparators(path));
 }
 
 // NOTE: is boring copy-paste of Dolphin's `DolphinView::duplicateSelectedItems`.

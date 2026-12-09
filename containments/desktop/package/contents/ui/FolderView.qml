@@ -1002,6 +1002,10 @@ FocusScope {
                         dir.createFolder();
                     }
 
+                    onCopyLocation: {
+                        dir.copyLocation();
+                    }
+
                     onDuplicate: {
                         dir.duplicate();
                     }
