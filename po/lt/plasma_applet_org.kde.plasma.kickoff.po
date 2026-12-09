@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-04-15 12:56+0300\n"
+"PO-Revision-Date: 2026-12-08 02:16+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: code/tools.js:23
 #, kde-format
@@ -53,18 +53,16 @@ msgid "General"
 msgstr "Bendra"
 
 #: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Change Application Launcher's icon"
+#, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "Keisti programų paleidyklės piktogramą"
+msgstr "Programų paleidyklė"
 
 #: ConfigGeneral.qml:64
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Elgsena:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -139,20 +137,16 @@ msgid "In a list"
 msgstr "Sąrašu"
 
 #: ConfigGeneral.qml:174
-#, fuzzy, kde-format
-#| msgid "List with 1 item"
-#| msgid_plural "List with %1 items"
+#, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr "Sąrašas su 1 elementu"
+msgstr "Išvardyti elementus:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Naudoti glaustą sąrašo elementų stilių"
+msgstr "Naudoti glaustą stilių"
 
 #: ConfigGeneral.qml:193
 #, kde-format

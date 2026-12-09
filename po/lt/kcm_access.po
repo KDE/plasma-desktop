@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kcmaccess\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-30 01:03+0000\n"
-"PO-Revision-Date: 2026-09-05 00:40+0300\n"
+"PO-Revision-Date: 2026-12-07 21:43+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcmaccess.cpp:117 kcmaccess.cpp:145
 #, kde-format
@@ -732,7 +732,7 @@ msgstr "Mastelis ir didinamasis stiklas"
 #, kde-format
 msgctxt "@title Category name in sidebar"
 msgid "Text Size"
-msgstr ""
+msgstr "Teksto dydis"
 
 #: ui/main.qml:39
 #, kde-format
@@ -1029,14 +1029,15 @@ msgid ""
 "keeps their proportions; on low-resolution screens, some small graphics may "
 "look slightly blurry."
 msgstr ""
+"Rekomenduojama daugelyje situacijų. Padaro tekstą ir visus kitus elementus "
+"didesniais ir išlaiko proporcijas; mažos skiriamosios gebos ekranuose kai "
+"kurie maži grafiniai objektai gali atrodyti šiek tiek neryškūs."
 
 #: ui/TextSize.qml:18
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Shortcuts…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Display Scale…"
-msgstr "Konfigūruoti sparčiuosius klavišus…"
+msgstr "Konfigūruoti ekrano mastelį…"
 
 #: ui/TextSize.qml:25
 #, kde-format
@@ -1046,14 +1047,15 @@ msgid ""
 "changes can make text no longer fit or look good next to icons and other "
 "elements."
 msgstr ""
+"Tinkama tik atliekant mažus dydžio pakeitimus. Keičia tik tekstą, todėl "
+"dideli pakeitimai gali padaryti taip, kad tekstas nebetilps arba atrodys "
+"netinkamai šalia piktogramų ir kitų elementų."
 
 #: ui/TextSize.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Shortcuts…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Fonts…"
-msgstr "Konfigūruoti sparčiuosius klavišus…"
+msgstr "Konfigūruoti šriftus…"
 
 #: ui/ZoomMagnifier.qml:24
 #, kde-format

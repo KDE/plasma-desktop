@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:11+0000\n"
-"PO-Revision-Date: 2026-10-02 15:18+0300\n"
+"PO-Revision-Date: 2026-12-08 02:07+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: backend.cpp:339
 #, kde-format
@@ -135,66 +135,49 @@ msgid "Behavior"
 msgstr "Elgsena"
 
 #: qml/ConfigAppearance.qml:50
-#, fuzzy, kde-format
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr "Rodyti paaiškinimus"
+msgstr "Užduočių paaiškinimuose:"
 
 #: qml/ConfigAppearance.qml:54
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
 msgstr "Rodo mažas langų peržiūras"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
-msgstr "Užvedant pelę virš peržiūrų, slėpti kitus langus"
+msgstr "Užvedant pelę ant peržiūros, slėpti kitus langus"
 
 #: qml/ConfigAppearance.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr "Užvedant pelę virš paaiškinimų, slėpti kitus langus"
+msgstr "Užvedant pelę ant užduoties, slėpti kitus langus"
 
 #: qml/ConfigAppearance.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "Rodyti paaiškinime medijos ir garsio valdiklius"
+msgstr "Rodyti paaiškinime medijos ir garsumo valdiklius"
 
 #: qml/ConfigAppearance.qml:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "Rodyti indikatorių, kai užduotis atkuria garsą"
+msgstr "Kai užduotys atkuria garsą:"
 
 #: qml/ConfigAppearance.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "Rodyti indikatorių, kai užduotis atkuria garsą"
+msgstr "Rodyti indikatorių užduoties piktogramoje"
 
 #: qml/ConfigAppearance.qml:97
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Nutildyti užduotį, kai spustelėjama ant indikatoriaus"
@@ -203,15 +186,13 @@ msgstr "Nutildyti užduotį, kai spustelėjama ant indikatoriaus"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "Skydelyje:"
 
 #: qml/ConfigAppearance.qml:109
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "Užpildyti laisvą vietą skydelyje"
+msgstr "Užpildyti prieinamą laisvą vietą"
 
 #: qml/ConfigAppearance.qml:113
 #, kde-format

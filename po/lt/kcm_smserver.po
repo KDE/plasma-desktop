@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:27+0000\n"
-"PO-Revision-Date: 2026-02-21 02:25+0200\n"
+"PO-Revision-Date: 2026-12-08 01:51+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
 #: smserversettings.kcfg:9
@@ -118,18 +118,16 @@ msgid "Session Restore"
 msgstr "Seanso atkūrimas"
 
 #: ui/main.qml:79
-#, fuzzy, kde-format
-#| msgid "On login"
+#, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
-msgstr "Prisijungiant"
+msgstr "Prisijungiant:"
 
 #: ui/main.qml:82
-#, fuzzy, kde-format
-#| msgid "Restore previous saved session"
+#, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
-msgstr "Atkurti ankstesnį įrašytą seansą"
+msgstr "Atkurti programas iš ankstesnio seanso"
 
 #: ui/main.qml:93
 #, kde-format
@@ -138,22 +136,17 @@ msgid ""
 "When you log back in, Plasma will automatically reopen applications and "
 "windows that were running when you last logged out."
 msgstr ""
+"Kai vėl prisijungsite prie paskyros, Plasma automatiškai iš naujo atvers "
+"programas ir langus, kurie buvo atverti paskutinio atsijungimo metu."
 
 #: ui/main.qml:101
-#, fuzzy, kde-format
-#| msgid "Restore previous saved session"
+#, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
-msgstr "Atkurti ankstesnį įrašytą seansą"
+msgstr "Atkurti rankiniu būdu įrašytą seansą"
 
 #: ui/main.qml:112
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <interface>Save Session</interface> button will appear in the "
-#| "<interface>Application Launcher</interface> menu. When you click it, "
-#| "Plasma will remember the apps that are open and restore them on the next "
-#| "login. Click it again to replace the set of remembered apps."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Adds a <interface>Save Session</interface> button to the "
@@ -161,29 +154,23 @@ msgid ""
 "will remember the open apps and restore them on the next login. Click it "
 "again to replace the set of remembered apps."
 msgstr ""
-"Mygtukas <interface>Įrašyti seansą</interface> bus rodomas "
-"<interface>Programų paleidyklės</interface> meniu. Kai ant jo spustelėsite, "
-"Plasma įsimins atvertas programas ir kito prisijungimo metu jas atkurs. "
-"Spustelėkite mygtuką dar kartą, norėdami pakeisti įsimintų programų rinkinį."
+"Į <interface>Programų paleidyklės</interface> meniu prideda mygtuką "
+"<interface>Įrašyti seansą</interface>. Kai ant jo spustelėsite, Plasma "
+"įsimins atvertas programas ir kito prisijungimo prie paskyros metu jas "
+"atkurs. Spustelėkite mygtuką dar kartą norėdami pakeisti įsimintų programų "
+"rinkinį."
 
 #: ui/main.qml:121
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:radio Here 'session' refers to the technical concept of session "
-#| "restoration, whereby the windows that were open on logout are re-opened "
-#| "on the next login"
-#| msgid "Start with an empty session"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
-msgstr "Pradėti tuščią seansą"
+msgstr "Paleisti tuščią seansą"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
-msgstr "Nepaisomos programos:"
+msgstr "Konfigūruoti nepaisomas programas…"
 
 #: ui/main.qml:148
 #, kde-format
@@ -193,54 +180,52 @@ msgid ""
 "apps. Use each application's desktop file identifier (e.g. org.kde.kate."
 "desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgstr ""
+"Neleisti nurodytoms programoms automatiškai pasileisti kartu su kitomis iš "
+"seanso atkurtomis programomis. Naudokite kiekvienos programos darbalaukio "
+"failo identifikatorių (pvz., org.kde.kate.desktop) arba, XWayland programų "
+"atveju, jų vykdomojo failo pavadinimą (pvz., xterm)."
 
 #: ui/main.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
-msgstr "Nepaisomos programos:"
+msgstr "Nepaisomos programos"
 
 #: ui/main.qml:171
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr ""
+msgstr "Įveskite programą (pvz., org.kde.kate.desktop arba xterm)"
 
 #: ui/main.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
-msgstr "Nepaisomos programos:"
+msgstr "Nepaisyti šios programos"
 
 #: ui/main.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
-msgstr "Nepaisomos programos:"
+msgstr "Pridėti %1 į nepaisomų programų sąrašą"
 
 #: ui/main.qml:180
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
-msgstr ""
+msgstr "Pridėti programą į nepaisomų programų sąrašą"
 
 #: ui/main.qml:214
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "Šalinti"
 
 #: ui/main.qml:215
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
-msgstr ""
+msgstr "Šalinti %1 iš nepaisomų programų sąrašo"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"

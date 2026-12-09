@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_windowlist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:03+0000\n"
-"PO-Revision-Date: 2026-02-06 01:25+0200\n"
+"PO-Revision-Date: 2026-12-07 22:07+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #: config.qml:13
 #, kde-format
@@ -65,9 +65,7 @@ msgid "Not applicable when the widget is on the Desktop."
 msgstr "Netaikoma, kai valdiklis yra darbalaukyje."
 
 #: ConfigGeneral.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:checkbox"
-#| msgid "Open on hover:"
+#, kde-format
 msgctxt "@label:checkbox completes … open afer (configurable delay)"
 msgid "When hovered:"
 msgstr "Atverti užvedus pelę:"
@@ -76,7 +74,7 @@ msgstr "Atverti užvedus pelę:"
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
 msgid "Open after"
-msgstr ""
+msgstr "Atverti po"
 
 #: ConfigGeneral.qml:93
 #, kde-format
@@ -89,10 +87,7 @@ msgstr[2] "%1 ms"
 msgstr[3] "%1 ms"
 
 #: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgctxt "short for millisecond(s)"
-#| msgid "ms"
-#| msgid_plural "ms"
+#, kde-format
 msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
@@ -102,12 +97,10 @@ msgstr[2] "ms"
 msgstr[3] "ms"
 
 #: ConfigGeneral.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox accessible %1 is milliseconds"
-#| msgid "Hover open delay %1 ms"
+#, kde-format
 msgctxt "@label:spinbox accessible name"
 msgid "Hover open delay"
-msgstr "Atvėrimo užvedus pelę delsa yra %1 ms"
+msgstr "Atvėrimo užvedus pelę delsa"
 
 #: ConfigGeneral.qml:113
 #, kde-format

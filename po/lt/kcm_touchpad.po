@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: l 10n\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-10-07 00:19+0300\n"
+"PO-Revision-Date: 2026-12-07 21:53+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:57
 #, kde-format
@@ -116,26 +116,22 @@ msgid "Enable device"
 msgstr "Įjungti įrenginį"
 
 #: ui/main.qml:128
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Disable while typing"
+#, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Disable while:"
-msgstr "Išjungti renkant tekstą"
+msgstr "Išjungti, kol:"
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Disable while mouse is connected"
+#, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Mouse is connected"
-msgstr "Išjungti, kol yra prijungta pelė"
+msgstr "Prijungta pelė"
 
 #: ui/main.qml:149
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Typing; re-enable after:"
-msgstr ""
+msgstr "Rašoma; įjungti iš naujo po:"
 
 #: ui/main.qml:150
 #, kde-format
@@ -148,23 +144,22 @@ msgstr "Tai gali trukdyti video žaidimams."
 msgctxt "short for millisecond(s)"
 msgid "%1 ms"
 msgid_plural "%1 ms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
-msgstr[3] ""
+msgstr[0] "%1 ms"
+msgstr[1] "%1 ms"
+msgstr[2] "%1 ms"
+msgstr[3] "%1 ms"
 
 #: ui/main.qml:181 ui/main.qml:235
-#, fuzzy, kde-format
-#| msgid " ms"
+#, kde-format
 msgctxt "short for millisecond(s)"
 msgid "ms"
-msgstr " ms"
+msgstr "ms"
 
 #: ui/main.qml:204
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Using trackpoint; re-enable after:"
-msgstr ""
+msgstr "Naudojamas pelės valdymo taškas; įjungti iš naujo po:"
 
 #: ui/main.qml:254
 #, kde-format
