@@ -110,7 +110,7 @@ PlasmaCore.Dialog {
                     delegate: Item {
                         id: candidateDelegate
                         width: candidate.width + highlight.marginHints.left + highlight.marginHints.right
-                        height: inputpanel.labelHeight + highlight.marginHints.top + highlight.marginHints.bottom
+                        height: Math.max(inputpanel.labelHeight, candidate.height) + highlight.marginHints.top + highlight.marginHints.bottom
                         Layout.minimumWidth: width
                         Layout.minimumHeight: height
                         Layout.maximumWidth: width
