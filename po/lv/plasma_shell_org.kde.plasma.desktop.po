@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2026-10-15 13:00+0300\n"
 "Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -235,24 +235,24 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "Pievienot darbību"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Iegūt jaunus spraudņus…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Sistēmas administrators ir ierobežojis veikt izkārtojuma izmaiņas"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Darbvirsmas tapetes veids:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, kde-format
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "Iegūt jaunus spraudņus…"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1226,6 +1226,10 @@ msgstr "Iziet no rediģēšanas režīma"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Paneļa fokusa indikators"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Darbvirsmas tapetes veids:"
 
 #~ msgctxt "Button to show/hide virtual keyboard"
 #~ msgid "Virtual Keyboard"

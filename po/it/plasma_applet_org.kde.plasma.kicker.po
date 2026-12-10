@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.homerun\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 11:08+0000\n"
-"PO-Revision-Date: 2026-11-30 14:28+0100\n"
+"POT-Creation-Date: 2026-12-09 21:09+0000\n"
+"PO-Revision-Date: 2026-12-05 09:36+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -62,9 +62,7 @@ msgid "Application Dashboard"
 msgstr "Cruscotto delle applicazioni"
 
 #: ConfigGeneral.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@title:group prefix for checkbox group"
-#| msgid "Behavior:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Comportamento:"
@@ -88,9 +86,7 @@ msgid "Expand search to bookmarks, files and emails"
 msgstr "Espandi la ricerca a segnalibri, file e messaggi di posta"
 
 #: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
-#| msgid "Appearance:"
+#, kde-format
 msgctxt "@title:group pair of checkboxes"
 msgid "Appearance:"
 msgstr "Aspetto:"
@@ -133,22 +129,16 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show menu entries for:"
-msgstr ""
+msgstr "Mostra le voci di menu per:"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Recently used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Recently used"
 msgstr "Utilizzati di recente"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Often used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Often used"
 msgstr "Utilizzati spesso"
@@ -237,7 +227,7 @@ msgctxt "@info:whatsthis Accessible description for badge"
 msgid "Newly-installed application"
 msgstr "Applicazione installata di recente"
 
-#: main.qml:191
+#: main.qml:217
 #, kde-format
 msgctxt "@action:inmenu launches kmenuedit"
 msgid "Edit Applications…"

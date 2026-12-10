@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2026-03-03 11:59+0100\n"
 "Last-Translator: Kjetil Sørlund <translate@sorlund.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -243,24 +243,24 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "Legg til handling"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Hent nye programtillegg …"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Oppsettsendringer er låste av systemadministratoren"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Type bakgrunn:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, kde-format
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "Hent nye programtillegg …"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1223,3 +1223,7 @@ msgstr "Avslutt tilpasning"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Panelfokus-indikator"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Type bakgrunn:"

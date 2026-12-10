@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2026-09-24 20:13-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -231,24 +231,24 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "مەشغۇلات قوش"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "يېڭى قىستۇرمىغا ئېرىش…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "جايلاشتۇرۇش ئۆزگەرتىشنى سىستېما باشقۇرغۇچى چەكلىگەن"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "تام قەغەز تۈرى:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, kde-format
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "يېڭى قىستۇرمىغا ئېرىش…"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1199,6 +1199,10 @@ msgstr "تەھرىرلەش ھالىتىدىن چېكىنىدۇ"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "كۆزنەكچە فوكۇس كۆرسەتكۈچ"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "تام قەغەز تۈرى:"
 
 #~ msgctxt "Button to show/hide virtual keyboard"
 #~ msgid "Virtual Keyboard"

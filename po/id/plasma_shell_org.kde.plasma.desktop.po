@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2025-03-15 07:18+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -275,27 +275,26 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "Tambah Aksi"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, fuzzy, kde-format
+#| msgid "Get New Plugins…"
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Dapatkan Plugin Baru..."
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, fuzzy, kde-format
 #| msgid "Layout changes have been restricted by the system administrator"
 msgctxt "@info:status inlinemessage"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Perubahan layout telah dibatasi oleh administrator sistem"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "&Tipe wallpaper:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, fuzzy, kde-format
-#| msgid "Get New Plugins…"
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "Dapatkan Plugin Baru..."
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1344,6 +1343,12 @@ msgstr "Keluar Mode Edit"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indikator Fokus Panel"
+
+#, fuzzy
+#~| msgid "Wallpaper type:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "&Tipe wallpaper:"
 
 #~ msgctxt "Button to show/hide virtual keyboard"
 #~ msgid "Virtual Keyboard"

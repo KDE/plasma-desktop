@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2026-11-19 21:38+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -234,24 +234,24 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "Добавяне на действие"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Изтегляне на нови приставки…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Промените в оформлението са ограничени от системния администратор"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Вид тапет:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, kde-format
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "Изтегляне на нови приставки…"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, kde-format
@@ -1212,3 +1212,7 @@ msgstr "Излизане от режим на редактиране"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Индикатор за фокус на панела"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Вид тапет:"

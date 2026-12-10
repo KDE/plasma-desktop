@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_folderview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 08:28+0000\n"
+"POT-Creation-Date: 2026-12-09 19:36+0000\n"
 "PO-Revision-Date: 2013-05-28 03:59+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -538,7 +538,7 @@ msgctxt "@title:window"
 msgid "Preview Plugins"
 msgstr "Мазмұнын көру:"
 
-#: package/contents/ui/FolderView.qml:1205
+#: package/contents/ui/FolderView.qml:1219
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -578,7 +578,7 @@ msgstr "Барлығын таңдау"
 msgid "&Refresh Desktop"
 msgstr "Үстелді &жаңарту"
 
-#: plugins/folder/foldermodel.cpp:549 plugins/folder/foldermodel.cpp:1894
+#: plugins/folder/foldermodel.cpp:549 plugins/folder/foldermodel.cpp:1902
 #, kde-format
 msgid "&Refresh View"
 msgstr "Көрінсін &жаңартү"
@@ -599,24 +599,40 @@ msgid ""
 "not be found. It may have been moved or deleted."
 msgstr ""
 
-#: plugins/folder/foldermodel.cpp:1903
+#: plugins/folder/foldermodel.cpp:1885
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "Title of the page that lets the user choose which location should the "
+#| "folderview show"
+#| msgid "Location"
+msgctxt "@action:inmenu"
+msgid "&Copy Location"
+msgstr "Орналасуы"
+
+#: plugins/folder/foldermodel.cpp:1889
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Duplicate Here"
+msgstr ""
+
+#: plugins/folder/foldermodel.cpp:1911
 #, fuzzy, kde-format
 #| msgid "&Empty Trash Bin"
 msgid "&Empty Trash"
 msgstr "'Өшіргендер' шелегін &босату"
 
-#: plugins/folder/foldermodel.cpp:1906
+#: plugins/folder/foldermodel.cpp:1914
 #, kde-format
 msgctxt "Restore from trash"
 msgid "Restore to Former Location"
 msgstr ""
 
-#: plugins/folder/foldermodel.cpp:1909
+#: plugins/folder/foldermodel.cpp:1917
 #, kde-format
 msgid "&Open"
 msgstr "&Ашу"
 
-#: plugins/folder/foldermodel.cpp:1913
+#: plugins/folder/foldermodel.cpp:1921
 #, fuzzy, kde-format
 #| msgid "Show a place:"
 msgctxt ""
@@ -625,26 +641,32 @@ msgctxt ""
 msgid "Show Target"
 msgstr "Көрсететіні:"
 
-#: plugins/folder/foldermodel.cpp:2029
+#: plugins/folder/foldermodel.cpp:2039
 #, kde-format
 msgctxt "@action:inmenu Removes the trash icon on the desktop"
 msgid "Remove Trash Icon"
 msgstr ""
 
-#: plugins/folder/foldermodel.cpp:2032
+#: plugins/folder/foldermodel.cpp:2042
 #, kde-format
 msgid "&Move to Trash"
 msgstr "Өшірілгендерге &тастау"
 
-#: plugins/folder/foldermodel.cpp:2065
+#: plugins/folder/foldermodel.cpp:2080
 #, kde-format
 msgid "&Paste"
 msgstr "&Орналастыру"
 
-#: plugins/folder/foldermodel.cpp:2224
+#: plugins/folder/foldermodel.cpp:2241
 #, kde-format
 msgid "&Properties"
 msgstr "Қасиетте&р"
+
+#: plugins/folder/foldermodel.cpp:2380 plugins/folder/foldermodel.cpp:2389
+#, kde-format
+msgctxt "<filename> copy"
+msgid "%1 copy"
+msgstr ""
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format

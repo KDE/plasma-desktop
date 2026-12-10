@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2023-02-19 16:55+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -273,7 +273,20 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "Fəaliyyət əlavə etmək"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, fuzzy, kde-format
+#| msgid "Get New Plugins…"
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Yeni Qoşmalar Almaq…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, fuzzy, kde-format
 #| msgid "Layout changes have been restricted by the system administrator"
@@ -282,20 +295,6 @@ msgid "Layout changes have been restricted by the system administrator"
 msgstr ""
 "İş otaqlarının növünün dəyişdirilməsi imkanları admin tərəfindən "
 "məhdudlaşdırıldı"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Divar kağızı növü:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, fuzzy, kde-format
-#| msgid "Get New Plugins…"
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "Yeni Qoşmalar Almaq…"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1325,6 +1324,12 @@ msgstr ""
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Wallpaper type:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Divar kağızı növü:"
 
 #, fuzzy
 #~| msgid "Send an email to %1"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2026-10-23 18:24+0200\n"
 "Last-Translator: Iñigo Salvador Azurmendi <xalba@ni.eus>\n"
 "Language-Team: Basque <kde-i18n-eu@kde.org>\n"
@@ -236,24 +236,24 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "Gehitu ekintza"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Lortu plugin berriak…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "Sistema-administratzaileak antolaera aldaketak mugatu ditu"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Horma-paper mota:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, kde-format
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "Lortu plugin berriak…"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1213,6 +1213,10 @@ msgstr "Irten editatzeko modutik"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Panelaren foku-adierazlea"
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Horma-paper mota:"
 
 #~ msgctxt "Button to show/hide virtual keyboard"
 #~ msgid "Virtual Keyboard"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2026-10-10 10:19-0500\n"
 "Last-Translator: Mizufuwa <mizuf@tutamail.com>\n"
 "Language-Team: Toki Pona <kde-i18n-doc@kde.org>\n"
@@ -255,25 +255,25 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "o pana e nasin pali"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
-#: contents/configuration/ConfigurationContainmentLayout.qml:88
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
 #, kde-format
-msgctxt "@info:status inlinemessage"
-msgid "Layout changes have been restricted by the system administrator"
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
 msgstr ""
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, kde-format
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "kule pi sitelen supa:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
 #, fuzzy, kde-format
 #| msgid "Add Widgets…"
 msgctxt "@action:button"
 msgid "Get New Plugins…"
 msgstr "o lon e ilo lili…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
+#: contents/configuration/ConfigurationContainmentLayout.qml:88
+#, kde-format
+msgctxt "@info:status inlinemessage"
+msgid "Layout changes have been restricted by the system administrator"
+msgstr ""
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1277,6 +1277,10 @@ msgstr "o weka tan tomo ante"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr ""
+
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "kule pi sitelen supa:"
 
 #, fuzzy
 #~| msgid "Send an email to %1"

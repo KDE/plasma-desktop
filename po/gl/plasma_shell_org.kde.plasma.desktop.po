@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 10:16+0000\n"
+"POT-Creation-Date: 2026-12-09 08:54+0000\n"
 "PO-Revision-Date: 2025-06-19 09:46+0200\n"
 "Last-Translator: Adrián Chaves (Gallaecio) <adrian@chaves.gal>\n"
 "Language-Team: Proxecto Trasno (proxecto@trasno.gal)\n"
@@ -271,27 +271,26 @@ msgctxt "@action:button"
 msgid "Add Action"
 msgstr "Engadir unha acción"
 
-#: contents/configuration/ConfigurationContainmentAppearance.qml:66
+#: contents/configuration/ConfigurationContainmentAppearance.qml:76
+#, kde-format
+msgctxt "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
+msgid "Type: %1"
+msgstr ""
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:109
+#, fuzzy, kde-format
+#| msgid "Get New Plugins…"
+msgctxt "@action:button"
+msgid "Get New Plugins…"
+msgstr "Obter novos complementos…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:120
 #: contents/configuration/ConfigurationContainmentLayout.qml:88
 #, fuzzy, kde-format
 #| msgid "Layout changes have been restricted by the system administrator"
 msgctxt "@info:status inlinemessage"
 msgid "Layout changes have been restricted by the system administrator"
 msgstr "A persoa administradora do sistema restrinxiu os cambios disposición"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:80
-#, fuzzy, kde-format
-#| msgid "Wallpaper type:"
-msgctxt "@label:listbox"
-msgid "Wallpaper type:"
-msgstr "Tipo de fondo de escritorio:"
-
-#: contents/configuration/ConfigurationContainmentAppearance.qml:118
-#, fuzzy, kde-format
-#| msgid "Get New Plugins…"
-msgctxt "@action:button"
-msgid "Get New Plugins…"
-msgstr "Obter novos complementos…"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
 #, fuzzy, kde-format
@@ -1291,6 +1290,12 @@ msgstr "Desactivar o modo de edición"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indicador de foco do panel"
+
+#, fuzzy
+#~| msgid "Wallpaper type:"
+#~ msgctxt "@label:listbox"
+#~ msgid "Wallpaper type:"
+#~ msgstr "Tipo de fondo de escritorio:"
 
 #~ msgctxt "Button to show/hide virtual keyboard"
 #~ msgid "Virtual Keyboard"

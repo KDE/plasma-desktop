@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_folderview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-04 08:28+0000\n"
+"POT-Creation-Date: 2026-12-09 19:36+0000\n"
 "PO-Revision-Date: 2025-03-15 06:43+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -534,7 +534,7 @@ msgctxt "@title:window"
 msgid "Preview Plugins"
 msgstr "Plugin Pratinjau"
 
-#: package/contents/ui/FolderView.qml:1205
+#: package/contents/ui/FolderView.qml:1219
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -576,7 +576,7 @@ msgstr "Pilih Folder"
 msgid "&Refresh Desktop"
 msgstr "&Segarkan Desktop"
 
-#: plugins/folder/foldermodel.cpp:549 plugins/folder/foldermodel.cpp:1894
+#: plugins/folder/foldermodel.cpp:549 plugins/folder/foldermodel.cpp:1902
 #, kde-format
 msgid "&Refresh View"
 msgstr "&Segarkan Tampilan"
@@ -599,23 +599,36 @@ msgstr ""
 "<filename>%1</filename> merujuk ke <filename>%2</filename>, tetapi hal itu "
 "tidak ditemukan. Itu mungkin sudah dipindah atau dihapus."
 
-#: plugins/folder/foldermodel.cpp:1903
+#: plugins/folder/foldermodel.cpp:1885
+#, fuzzy, kde-format
+#| msgid "Location"
+msgctxt "@action:inmenu"
+msgid "&Copy Location"
+msgstr "Lokasi"
+
+#: plugins/folder/foldermodel.cpp:1889
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Duplicate Here"
+msgstr ""
+
+#: plugins/folder/foldermodel.cpp:1911
 #, kde-format
 msgid "&Empty Trash"
 msgstr "&Bersihkan Tong Sampah"
 
-#: plugins/folder/foldermodel.cpp:1906
+#: plugins/folder/foldermodel.cpp:1914
 #, kde-format
 msgctxt "Restore from trash"
 msgid "Restore to Former Location"
 msgstr "Kembalikan ke Lokasi Semula"
 
-#: plugins/folder/foldermodel.cpp:1909
+#: plugins/folder/foldermodel.cpp:1917
 #, kde-format
 msgid "&Open"
 msgstr "&Buka"
 
-#: plugins/folder/foldermodel.cpp:1913
+#: plugins/folder/foldermodel.cpp:1921
 #, kde-format
 msgctxt ""
 "@action:inmenu open file manager showing the target file or folder that this "
@@ -623,26 +636,32 @@ msgctxt ""
 msgid "Show Target"
 msgstr "Tampilkan Target"
 
-#: plugins/folder/foldermodel.cpp:2029
+#: plugins/folder/foldermodel.cpp:2039
 #, kde-format
 msgctxt "@action:inmenu Removes the trash icon on the desktop"
 msgid "Remove Trash Icon"
 msgstr "Hapus Ikon Tong Sampah"
 
-#: plugins/folder/foldermodel.cpp:2032
+#: plugins/folder/foldermodel.cpp:2042
 #, kde-format
 msgid "&Move to Trash"
 msgstr "&Pindahkan ke Tong Sampah"
 
-#: plugins/folder/foldermodel.cpp:2065
+#: plugins/folder/foldermodel.cpp:2080
 #, kde-format
 msgid "&Paste"
 msgstr "&Tempel"
 
-#: plugins/folder/foldermodel.cpp:2224
+#: plugins/folder/foldermodel.cpp:2241
 #, kde-format
 msgid "&Properties"
 msgstr "&Properti"
+
+#: plugins/folder/foldermodel.cpp:2380 plugins/folder/foldermodel.cpp:2389
+#, kde-format
+msgctxt "<filename> copy"
+msgid "%1 copy"
+msgstr ""
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format
