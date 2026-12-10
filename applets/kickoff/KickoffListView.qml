@@ -4,6 +4,7 @@
     SPDX-FileCopyrightText: 2015-2018 Eike Hein <hein@kde.org>
     SPDX-FileCopyrightText: 2021 Mikel Johnson <mikel5764@gmail.com>
     SPDX-FileCopyrightText: 2021 Noah Davis <noahadvs@gmail.com>
+    SPDX-FileCopyrightText: 2026 Kristen McWilliam <kristen@kde.org>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -253,14 +254,17 @@ EmptyPage {
             event.accepted = true
         }
 
-        Keys.onMenuPressed: event => {
-            const delegate = currentItem as AbstractKickoffItemDelegate;
-            if (delegate !== null) {
-                delegate.forceActiveFocus(Qt.ShortcutFocusReason)
-                delegate.openActionMenu()
-            }
-        }
         Keys.onPressed: event => {
+            if (StandardShortcuts.isOpenContextMenu(event.key, event.modifiers)) {
+                const delegate = currentItem as AbstractKickoffItemDelegate;
+                if (delegate !== null) {
+                    delegate.forceActiveFocus(Qt.ShortcutFocusReason)
+                    delegate.openActionMenu()
+                    event.accepted = true
+                }
+                return
+            }
+
             const targetX = currentItem ? currentItem.x : contentX
             let targetY = currentItem ? currentItem.y : contentY
             let targetIndex = currentIndex
