@@ -70,7 +70,16 @@ Item {
 
         if (containment.plasmoid.corona.panelBeingConfigured
             && containment.plasmoid.corona.panelBeingConfigured.screenToFollow === desktop.screenToFollow) {
+            // relativeConfigRect is relative to the screen, but the rest of
+            // this rect is relative to the (potentially inset) view.
+            const screenGeometry = desktop.screen.geometry;
+            const offsetX = desktop.x - screenGeometry.x;
+            const offsetY = desktop.y - screenGeometry.y;
             panelConfigRect = containment.plasmoid.corona.panelBeingConfigured.relativeConfigRect;
+            panelConfigRect = Qt.rect(panelConfigRect.x - offsetX,
+                                      panelConfigRect.y - offsetY,
+                                      panelConfigRect.width,
+                                      panelConfigRect.height);
         }
 
         if (panelConfigRect.width <= 0) {
@@ -396,16 +405,11 @@ Item {
             return root.containment !== null && (desktop.showPreviewBanner ?? false);
         }
 
-        readonly property point pos: root.containment?.plasmoid.availableScreenRegion, shouldBeActive() && item !== null
-            ? root.containment.adjustToAvailableScreenRegion(
-                root.containment.width + root.containment.x - item.width - Kirigami.Units.largeSpacing,
-                root.containment.height + root.containment.y - item.height - Kirigami.Units.largeSpacing,
-                item.width + Kirigami.Units.largeSpacing,
-                item.height + Kirigami.Units.largeSpacing)
-            : Qt.point(0, 0)
-
-        x: pos.x
-        y: pos.y
+        anchors {
+            right: parent.right
+            bottom: parent.bottom
+            margins: Kirigami.Units.largeSpacing
+        }
         z: (root.containment?.z ?? 0) + 1
         active: shouldBeActive()
         visible: active
