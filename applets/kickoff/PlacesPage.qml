@@ -28,7 +28,7 @@ BasePage {
             background: PlasmaExtras.Highlight {
                 // I have to do this for it to actually fill the item for some reason
                 anchors.fill: parent
-                active: false
+                active: delegate.ListView.isCurrentItem && delegate.view.activeFocus
                 hovered: delegate.mouseArea.containsMouse || delegate.ListView.isCurrentItem
                 visible: !delegate.isSeparator && hovered
             }
