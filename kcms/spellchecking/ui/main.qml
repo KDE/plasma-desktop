@@ -17,8 +17,10 @@ KCM.SimpleKCM {
 
     Kirigami.Form {
         Kirigami.FormGroup {
+            title: i18nc("@title", "Languages")
+
             Kirigami.FormEntry {
-                title: i18nc("@label", "Default Language:")
+                title: i18nc("@label", "Default language:")
                 contentItem: QQC2.ComboBox {
                     id: defaultLanguage
                     model: kcm.settings.dictionaryModel
@@ -40,72 +42,70 @@ KCM.SimpleKCM {
                     highlight: kcm.settings.defaultLanguage !== kcm.settings.defaultDefaultLanguage
                 }
             }
-        }
 
-        Kirigami.FormGroup {
-            title: i18nc("@title", "Preferred Languages")
+            Kirigami.FormSeparator {}
 
-            Kirigami.FormEntry {
-                contentItem: QQC2.Button {
+            Kirigami.FormAction {
+                action: Kirigami.Action {
                     text: i18nc("@action:button", "Configure Preferred Languages…")
                     icon.name: "languages"
-                    onClicked: {
+                    onTriggered: {
                         let dialog = spellCheckingLanguageList.createObject(root) as Kirigami.Dialog;
                         dialog.open();
                     }
-                    KCM.SettingHighlighter {
-                        highlight: kcm.settings.preferredLanguages.length !== kcm.settings.defaultPreferredLanguages.length || !kcm.settings.preferredLanguages.every(value => kcm.settings.defaultPreferredLanguages.includes(value))
-                    }
+                }
+                KCM.SettingHighlighter {
+                    highlight: kcm.settings.preferredLanguages.length !== kcm.settings.defaultPreferredLanguages.length || !kcm.settings.preferredLanguages.every(value => kcm.settings.defaultPreferredLanguages.includes(value))
+                }
 
-                    Component {
-                        id: spellCheckingLanguageList
-                        Kirigami.Dialog {
-                            id: scroll
-                            title: i18ndc("kirigami-addons6", "@title:window", "Spell Checking Languages")
+                Component {
+                    id: spellCheckingLanguageList
+                    Kirigami.Dialog {
+                        id: scroll
+                        title: i18ndc("kirigami-addons6", "@title:window", "Spell Checking Languages")
 
-                            width: Kirigami.Units.gridUnit * 24
+                        width: Kirigami.Units.gridUnit * 24
 
-                            onRejected: scroll.close()
+                        onRejected: scroll.close()
 
-                            header: DialogHeader {
-                                dialog: scroll
+                        header: DialogHeader {
+                            dialog: scroll
 
-                                contentItem: ColumnLayout {
-                                    spacing: Kirigami.Units.smallSpacing
+                            contentItem: ColumnLayout {
+                                spacing: Kirigami.Units.smallSpacing
 
-                                    Kirigami.DialogHeaderTopContent {
-                                        Layout.fillWidth: true
-                                        dialog: scroll
-                                    }
+                                Kirigami.DialogHeaderTopContent {
+                                    Layout.fillWidth: true
+                                    dialog: scroll
+                                }
 
-                                    Kirigami.SearchField {
-                                        id: searchField
-                                        Layout.fillWidth: true
-                                    }
+                                Kirigami.SearchField {
+                                    id: searchField
+                                    Layout.fillWidth: true
                                 }
                             }
+                        }
 
-                            ListView {
-                                id: listView
-                                clip: true
-                                model: KSortFilterProxyModel {
-                                    sourceModel: kcm.settings.dictionaryModel
-                                    filterRoleName: "display"
-                                    filterString: searchField.text
-                                }
+                        ListView {
+                            id: listView
+                            clip: true
+                            model: KSortFilterProxyModel {
+                                sourceModel: kcm.settings.dictionaryModel
+                                filterRoleName: "display"
+                                filterString: searchField.text
+                            }
 
-                                delegate: QQC2.CheckDelegate {
-                                    id: delegate
-                                    width: ListView.view.width
+                            delegate: QQC2.CheckDelegate {
+                                id: delegate
+                                width: ListView.view.width
 
-                                    required property var model
-                                    required property bool isDefault
+                                required property var model
+                                required property bool isDefault
 
-                                    text: model.display
-                                    onClicked: delegate.model.checked = checked
-                                    checked: delegate.model.checked
-                                    Accessible.description: delegate.isDefault ? i18nd("kirigami-addons6", "Default Language") : ""
-                                }
+                                text: model.display
+                                onClicked: delegate.model.checked = checked
+                                checked: delegate.model.checked
+                                Accessible.description: delegate.isDefault ? i18nd("kirigami-addons6", "Default Language") : ""
                             }
                         }
                     }
@@ -118,7 +118,7 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 contentItem: QQC2.CheckBox {
-                    text: i18nc("@option:check", "Enable autodetection of language")
+                    text: i18nc("@option:check", "Detect language automatically")
                     checked: kcm.settings.autodetectLanguage
                     onClicked: kcm.settings.autodetectLanguage = checked
                 }
@@ -129,7 +129,7 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 contentItem: QQC2.CheckBox {
-                    text: i18nc("@option:check", "Automatic spell checking enabled by default")
+                    text: i18nc("@option:check", "Check spelling automatically by default")
                     checked: kcm.settings.checkerEnabledByDefault
                     onCheckedChanged: kcm.settings.checkerEnabledByDefault = checked
                 }
@@ -140,7 +140,7 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 contentItem: QQC2.CheckBox {
-                    text: i18nc("@option:check", "Skip all uppercase words")
+                    text: i18nc("@option:check", "Ignore all-uppercase words")
                     checked: kcm.settings.skipUppercase
                     onCheckedChanged: kcm.settings.skipUppercase = checked
                 }
@@ -151,7 +151,7 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 contentItem: QQC2.CheckBox {
-                    text: i18nc("@option:check", "Skip run-together words")
+                    text: i18nc("@option:check", "Ignore run-together words")
                     checked: kcm.settings.skipRunTogether
                     onCheckedChanged: kcm.settings.skipRunTogether = checked
                 }
@@ -159,16 +159,14 @@ KCM.SimpleKCM {
                     highlight: kcm.settings.skipRunTogether !== kcm.settings.defaultSkipRunTogether
                 }
             }
-        }
 
-        Kirigami.FormGroup {
-            title: i18nc("@title", "Ignored Words")
+            Kirigami.FormSeparator {}
 
-            Kirigami.FormEntry {
-                contentItem: QQC2.Button {
+            Kirigami.FormAction {
+                action: Kirigami.Action {
                     icon.name: "view-visible-off"
                     text: i18nc("@action:button", "Configure Ignored Words…")
-                    onClicked: {
+                    onTriggered: {
                         let dialog = ignoredWordsComponent.createObject(root) as Kirigami.Dialog;
                         dialog.open();
                     }
