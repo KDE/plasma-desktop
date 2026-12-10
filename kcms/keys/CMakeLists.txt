@@ -71,7 +71,6 @@ target_link_libraries(kcm_keys PRIVATE
     KF6::ConfigGui
     KF6::GlobalAccel
     KF6::I18n
-    KF6::KCMUtils
     KF6::KIOWidgets
     KF6::KCMUtilsQuick
     kglobalaccelmodel

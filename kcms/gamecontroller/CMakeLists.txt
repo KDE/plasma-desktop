@@ -43,11 +43,8 @@ kconfig_target_kcfg_file(kcm_gamecontroller
 
 target_link_libraries(kcm_gamecontroller PRIVATE
     KF6::CoreAddons
-    KF6::KCMUtils
     KF6::KCMUtilsQuick
     KF6::I18n
-    Qt6::Quick
-    Qt6::QuickWidgets
     SDL2::SDL2
     Qt::DBus
     UDev::UDev

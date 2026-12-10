@@ -19,7 +19,6 @@ target_link_libraries(kcm_splashscreen PRIVATE
   KF6::I18n
   KF6::NewStuffCore
   KF6::Package
-  Qt::DBus
   Qt::Qml
 )
 

@@ -12,6 +12,4 @@ target_link_libraries(org.kde.plasma.trash PRIVATE
         Qt::Qml
         KF6::KIOCore
         KF6::KIOWidgets
-        KF6::Notifications
-        Qt::DBus
         )

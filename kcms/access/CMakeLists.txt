@@ -110,10 +110,8 @@ target_link_libraries(kcm_access PRIVATE
     Qt::DBus
     Qt::Quick
     Qt::GuiPrivate
-    KF6::KCMUtils
     KF6::CoreAddons
     KF6::GlobalAccel
-    KF6::GuiAddons
     KF6::I18n
     KF6::KCMUtilsQuick
     KF6::NotifyConfig

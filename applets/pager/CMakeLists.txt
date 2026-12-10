@@ -21,5 +21,4 @@ target_link_libraries(org.kde.plasma.pager PRIVATE
     Qt::Core
     Qt::DBus
     Qt::Qml
-    Qt::Quick
 )
