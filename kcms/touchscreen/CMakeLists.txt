@@ -26,7 +26,6 @@ target_link_libraries(kcm_touchscreen PRIVATE
     KF6::KCMUtilsQuick
 
     Qt::Gui
-    Qt::DBus
     Qt::Qml
     kwindevices
 )

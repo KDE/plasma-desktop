@@ -19,9 +19,6 @@ target_link_libraries(kcm_desktoppaths PRIVATE
     KF6::ConfigCore
     KF6::KCMUtilsQuick
     KF6::I18n
-    KF6::KCMUtils
-    KF6::KIOCore
-    KF6::KIOWidgets
     KF6::KIOFileWidgets
 )
 

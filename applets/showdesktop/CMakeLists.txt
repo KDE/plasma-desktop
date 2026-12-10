@@ -20,6 +20,5 @@ target_link_libraries(org.kde.plasma.showdesktop PRIVATE
      Qt::Core
      Qt::DBus
      Qt::Qml
-     Qt::Quick
      KF6::WindowSystem
     )

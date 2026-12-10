@@ -52,7 +52,6 @@ add_library (kcm_recentFiles MODULE ${KAMD_KCM_SRCS})
 
 kcmutils_generate_desktop_file(kcm_recentFiles)
 target_link_libraries (kcm_recentFiles
-   Qt::Quick
    Qt::QuickWidgets
    Qt::Core
    Qt::Sql
@@ -61,7 +60,6 @@ target_link_libraries (kcm_recentFiles
    KF6::KCMUtils
    KF6::I18n
    KF6::Service
-   KF6::XmlGui
    Plasma::Activities
    )
 
