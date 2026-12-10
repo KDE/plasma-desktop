@@ -82,6 +82,7 @@ ContainmentItem {
     // the panel layout
     function reorderApplets(order) {
         LayoutManager.reorderApplets(order);
+        LayoutManager.save();
     }
 
 //END functions
@@ -111,6 +112,10 @@ ContainmentItem {
         checkLastSpacer();
         LayoutManager.save();
     }
+
+    // The panel can be shown on more than one screen: follow the order changed in another view
+    readonly property string appletOrder: Plasmoid.configuration.AppletOrder
+    onAppletOrderChanged: if (LayoutManager.appletsModel) LayoutManager.reorderApplets(appletOrder.split(";"))
 
     Plasmoid.onUserConfiguringChanged: {
         if (!Plasmoid.userConfiguring) {

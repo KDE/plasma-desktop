@@ -202,7 +202,7 @@ ColumnLayout {
                         return;
                     }
                     panel.location = newLocation;
-                    if (associatedWindow !== null) {
+                    if (associatedWindow !== null && !panel.showOnAllScreens) {
                         panel.moveToScreen(dialogRoot.panelConfiguration.screenFromWindow(associatedWindow));
                     }
                     setPositionButton.checked = false;
@@ -558,7 +558,7 @@ ColumnLayout {
 
     Instantiator {
         id: dialogInstantiator
-        active: setPositionButton.checked || clonePanelButton.checked
+        active: setPositionButton.checked
         asynchronous: true
         model: Application.screens
 
@@ -571,7 +571,7 @@ ColumnLayout {
                 property var onClickedLocation
                 flags: Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus | Qt.BypassWindowManagerHint
                 location: PlasmaCore.Types.Floating
-                visible: dialogInstantiator.active && (panel.location !== onClickedLocation || modelData.name !== panel.screenToFollow.name)
+                visible: dialogInstantiator.active && (panel.location !== onClickedLocation || (!panel.showOnAllScreens && modelData.name !== panel.screenToFollow.name))
 
                 x: modelData.virtualX + Kirigami.Units.largeSpacing
                 y: modelData.virtualY + modelData.height / 2 - mainItem.height / 2 - margins.top
@@ -581,14 +581,7 @@ ColumnLayout {
                     height: Kirigami.Units.iconSizes.enormous
                     icon.name: root.iconSource
 
-                    onClicked: {
-                        if (setPositionButton.checked) {
-                            setPositionButton.moveTo(root.onClickedLocation, Window.window)
-                        } else if (clonePanelButton.checked) {
-                            panel.clonePanelTo(root.onClickedLocation, dialogRoot.panelConfiguration.screenFromWindow(Window.window))
-                            clonePanelButton.checked = false
-                        }
-                    }
+                    onClicked: setPositionButton.moveTo(root.onClickedLocation, Window.window)
                 }
             }
 
@@ -623,7 +616,7 @@ ColumnLayout {
         Layout.alignment: Qt.AlignHCenter
         rowSpacing: Kirigami.Units.largeSpacing
         columnSpacing: Kirigami.Units.largeSpacing
-        rows: 2
+        rows: 3
         columns: 2
 
         PC3.Label {
@@ -683,6 +676,14 @@ ColumnLayout {
                 plasmoid.globalShortcut = button.keySequence
             }
         }
+
+        PC3.CheckBox {
+            Layout.row: 2
+            Layout.column: 1
+            text: i18ndc("plasma_shell_org.kde.plasma.desktop", "@option:check", "Show on all screens")
+            checked: panel.showOnAllScreens
+            onToggled: panel.showOnAllScreens = checked
+        }
     }
 
     PlasmaExtras.PlasmoidHeading {
@@ -710,18 +711,6 @@ ColumnLayout {
 
                 onClicked: plasmoid.internalAction("remove").trigger()
             }
-
-            PC3.ToolButton {
-                id: clonePanelButton
-                text: i18ndc("plasma_shell_org.kde.plasma.desktop", "@action:button Clone the panel", "Clone Panel")
-                icon.name: "edit-copy-symbolic"
-                checkable: true
-
-                PC3.ToolTip.text: i18ndc("plasma_shell_org.kde.plasma.desktop", "@info:tooltip for button", "Create a new panel with the same settings and applets")
-                PC3.ToolTip.delay: Kirigami.Units.toolTipDelay
-                PC3.ToolTip.visible: hovered || visualFocus
-            }
-
 
             Item {Layout.fillWidth: true}
 

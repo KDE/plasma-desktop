@@ -169,5 +169,5 @@ function move(applet, end) {
         el.oldX = el.x, el.oldY = el.y
     }
     appletsModel.move(start, target, 1)
-    save()
+    updateMargins()
 }
