@@ -63,7 +63,7 @@ public:
         }
 
         const KService::Ptr service = KService::serviceByStorageId(desktopName);
-        return service && service->showOnCurrentPlatform();
+        return service && service->desktopEntryName() != QStringLiteral("kcm_landingpage") && service->showOnCurrentPlatform();
     }
 };
 };

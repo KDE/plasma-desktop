@@ -27,13 +27,19 @@ KCMUtils.SimpleKCM {
 
     Kirigami.Form {
         Kirigami.FormGroup {
+            title: i18nc("@title:group for light/dark quick switch", "Theme")
             Kirigami.FormEntry {
-                title: i18nc("@title:group for light/dark quick switch", "Theme:")
+                fullWidth: true
                 contentItem: RowLayout {
                     Layout.alignment: Qt.AlignCenter
                     spacing: Kirigami.Units.largeSpacing
 
                     QQC2.ButtonGroup { id: themeGroup }
+
+                    Item {
+                        Layout.fillWidth: true
+                        Layout.fillHeight: true
+                    }
 
                     LookAndFeelBox {
                         id: lightLookAndFeelBox
@@ -124,38 +130,33 @@ KCMUtils.SimpleKCM {
                         QQC2.ToolTip.visible: automaticLookAndFeelBox.hovered
                         QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
                     }
-                }
-            }
 
-            Kirigami.FormSeparator {}
-
-            Kirigami.FormEntry {
-                title: i18nc("@title:group translate as short as possible", "More appearance settings:")
-                contentItem: RowLayout {
-                    id: appearanceButtonsRow
-
-                    Layout.fillWidth: true
-                    spacing: Kirigami.Units.smallSpacing
-
-                    MostUsedIcon {
-                        id: wallpaperKCMButton
+                    Item {
                         Layout.fillWidth: true
-                        Layout.preferredWidth: 50 // 50% of the available width
-                        kcmId: "kcm_wallpaper"
-                        visible: kcmAction !== null
-                    }
-
-                    MostUsedIcon {
-                        Layout.fillWidth: true
-                        Layout.preferredWidth: 50 // 50% of the available width
-                        kcmId: "kcm_lookandfeel"
-                        visible: kcmAction !== null
+                        Layout.fillHeight: true
                     }
                 }
             }
         }
 
+        Kirigami.GridFormGroup {
+            title: i18nc("@title:group translate as short as possible", "More appearance settings")
+
+            MostUsedIcon {
+                id: wallpaperKCMButton
+                kcmPlugin: "kcm_wallpaper"
+                visible: kcmAction !== null
+            }
+
+            MostUsedIcon {
+                Layout.fillWidth: true
+                kcmPlugin: "kcm_lookandfeel"
+                visible: kcmAction !== null
+            }
+        }
+
         Kirigami.FormGroup {
+            title: i18nc("@title:group translate as short as possible", "Behavior")
             Kirigami.FormEntry {
                 title: slider.Accessible.name
                 contentItem: ColumnLayout {
@@ -263,60 +264,25 @@ KCMUtils.SimpleKCM {
                     }
                 }
             }
+        }
 
-            Kirigami.FormSeparator {}
-
-            Kirigami.FormAction {
-                title: i18nc("@title:group translate as short as possible", "More behavior settings:")
-                action: Kirigami.Action {
-                    readonly property PlasmaCore.Action kcmAction: kcm.kcmAction("kcm_workspace")
-                    fromQAction: kcmAction
-                    onTriggered: kcmAction.trigger();
-                }
+        Kirigami.GridFormGroup {
+            MostUsedIcon {
+                kcmPlugin: "kcm_workspace"
+                visible: kcmAction !== null
+            }
+            MostUsedIcon {
+                kcmPlugin: "kcm_kwinoptions"
+                visible: kcmAction !== null
             }
         }
 
-        Kirigami.FormGroup {
-            Kirigami.FormEntry {
-                title: i18nc("@title:group for grid of buttons opening kcms", "Most used pages:")
-                contentItem: GridLayout {
-                    id: mostUsedGrid
+        Kirigami.GridFormGroup {
+            title: i18nc("@title:group for grid of buttons opening kcms", "Most used pages")
+            Repeater {
+                model: kcm.mostUsedModel
 
-                    visible: recentlyUsedRepeater.count > 0
-                    Layout.fillWidth: true
-                    rows: 3
-                    columns: 2
-                    rowSpacing: Kirigami.Units.smallSpacing
-                    columnSpacing: Kirigami.Units.smallSpacing
-
-                    Kirigami.SizeGroup {
-                        id: mostUsedPagesSizeGroup
-                        mode: Kirigami.SizeGroup.Width
-                    }
-
-                    Repeater {
-                        id: recentlyUsedRepeater
-
-                        model: kcm.mostUsedModel
-                        delegate: MostUsedIcon {
-                            required property var model
-                            Layout.fillWidth: true
-
-                            kcmIcon: model.decoration
-                            kcmName: model.display
-                            onClicked: kcm.openKCM(model.kcmPlugin)
-                        }
-
-                        onItemAdded: (index, item) => {
-                            if (index === 0) {
-                                // Set buddy once, for an item in the first row.
-                                // No, it doesn't work as a binding on children list.
-                                mostUsedGrid.Kirigami.FormData.buddyFor = item;
-                            }
-                            mostUsedPagesSizeGroup.items.push(item);
-                        }
-                    }
-                }
+                delegate: MostUsedIcon {}
             }
         }
     }
