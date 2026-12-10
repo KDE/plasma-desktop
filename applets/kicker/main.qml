@@ -89,6 +89,7 @@ PlasmoidItem {
         id: menuRepresentationComponent
         MenuRepresentation {
             globalFavorites: kicker.globalFavorites
+            screenGeometry: kicker.screenGeometry
             systemFavorites: kicker.systemFavorites
             rootModel: rootModelInstance
             runnerModel: runnerModelInstance

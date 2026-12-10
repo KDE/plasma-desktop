@@ -71,7 +71,7 @@ PlasmoidItem {
     TaskManager.TasksModel {
         id: tasksModel
 
-        screenGeometry: Plasmoid.containment.screenGeometry
+        screenGeometry: root.screenGeometry
         activity: activityInfo.currentActivity
 
         sortMode: Plasmoid.configuration.sortingStrategy

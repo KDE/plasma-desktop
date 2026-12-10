@@ -149,7 +149,7 @@ PlasmoidItem {
 
         showOnlyCurrentScreen: Plasmoid.configuration.showOnlyCurrentScreen
         screenName: root.Screen.name
-        screenGeometry: Plasmoid.containment.screenGeometry
+        screenGeometry: root.screenGeometry
 
         pagerType: root.isActivityPager ? PagerModel.Activities : PagerModel.VirtualDesktops
     }

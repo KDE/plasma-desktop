@@ -160,7 +160,7 @@ PlasmoidItem {
             return launcherCount + startupsWithLaunchers;
         }
 
-        screenGeometry: Plasmoid.containment.screenGeometry
+        screenGeometry: tasks.screenGeometry
         activity: activityInfo.currentActivity
 
         filterByCurrentVirtualDesktop: Plasmoid.configuration.showOnlyCurrentDesktop
