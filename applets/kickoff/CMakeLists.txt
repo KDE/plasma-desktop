@@ -30,9 +30,15 @@ QML_SOURCES
     SectionView.qml
     VerticalStackView.qml
     main.qml
+CPP_SOURCES
+    standardshortcuts.cpp
 RESOURCES
     main.xml
 GENERATE_APPLET_CLASS
+)
+
+target_link_libraries(org.kde.plasma.kickoff PRIVATE
+    KF6::ConfigGui
 )
 
 ecm_target_qml_sources(org.kde.plasma.kickoff SOURCES code/tools.js PATH code)
