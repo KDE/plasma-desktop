@@ -396,16 +396,11 @@ Item {
             return root.containment !== null && (desktop.showPreviewBanner ?? false);
         }
 
-        readonly property point pos: root.containment?.plasmoid.availableScreenRegion, shouldBeActive() && item !== null
-            ? root.containment.adjustToAvailableScreenRegion(
-                root.containment.width + root.containment.x - item.width - Kirigami.Units.largeSpacing,
-                root.containment.height + root.containment.y - item.height - Kirigami.Units.largeSpacing,
-                item.width + Kirigami.Units.largeSpacing,
-                item.height + Kirigami.Units.largeSpacing)
-            : Qt.point(0, 0)
-
-        x: pos.x
-        y: pos.y
+        anchors {
+            right: parent.right
+            bottom: parent.bottom
+            margins: Kirigami.Units.largeSpacing
+        }
         z: (root.containment?.z ?? 0) + 1
         active: shouldBeActive()
         visible: active

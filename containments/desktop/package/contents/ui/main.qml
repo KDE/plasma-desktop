@@ -185,20 +185,7 @@ ContainmentItem {
 
         anchors {
             fill: parent
-            leftMargin: (root.isContainment && root.availableScreenRect) ? root.availableScreenRect.x : 0
-            topMargin: (root.isContainment && root.availableScreenRect) ? root.availableScreenRect.y : 0
-
-            rightMargin: (root.isContainment && root.availableScreenRect && parent)
-                ? (parent.width - root.availableScreenRect.x - root.availableScreenRect.width) : 0
-
-            bottomMargin: (root.isContainment && root.availableScreenRect && parent)
-                ? (parent.height - root.availableScreenRect.y - root.availableScreenRect.height) : 0
         }
-
-        LongDropBehavior on anchors.topMargin { }
-        LongDropBehavior on anchors.leftMargin { }
-        LongDropBehavior on anchors.rightMargin { }
-        LongDropBehavior on anchors.bottomMargin { }
 
         property alias folderViewLayer: folderViewLayer
         property alias appletsLayout: appletsLayout
