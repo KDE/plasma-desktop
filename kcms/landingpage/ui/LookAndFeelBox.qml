@@ -13,8 +13,14 @@ import QtQuick.Layouts
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.landingpage.kcm
 
-Column {
+ColumnLayout {
     id: root
+
+    Layout.fillWidth: true
+    Layout.preferredWidth: 1
+    Layout.minimumWidth: 0
+    Layout.maximumWidth: Infinity
+    //Layout.preferredHeight: width / 1.6
 
     required property ButtonGroup group
     property string packageId
@@ -26,8 +32,6 @@ Column {
     property string text: metaData.name
 
     readonly property alias previewImage: previewImage
-    readonly property int implicitButtonHeight: Kirigami.Units.gridUnit * 5
-    readonly property int implicitButtonWidth: implicitButtonHeight * 1.6
     readonly property alias hovered: button.hovered
 
     signal toggled()
@@ -35,106 +39,92 @@ Column {
 
     spacing: Kirigami.Units.smallSpacing
 
-    AbstractButton {
-        id: button
-
-        text: root.text
-
-        implicitWidth: root.implicitButtonWidth + implicitIndicatorWidth
-        implicitHeight: root.implicitButtonHeight
-
-        ButtonGroup.group: root.group
-        checkable: true
-
-        Kirigami.Theme.inherit: false
-        Kirigami.Theme.colorSet: Kirigami.Theme.View
-
-        padding: Kirigami.Units.smallSpacing
-        rightPadding: Kirigami.Units.smallSpacing + implicitIndicatorWidth
-
-        onToggled: root.toggled()
-
-        contentItem: Image {
-            id: previewImage
-            sourceSize: Qt.size(width * Screen.devicePixelRatio, height * Screen.devicePixelRatio)
-            source: metaData.preview
-            layer.enabled: true
-        }
-
-        background: Kirigami.ShadowedRectangle {
-            Rectangle {
-                width: root.implicitButtonWidth
-                height: root.implicitButtonHeight
-                topLeftRadius: parent.radius
-                bottomLeftRadius: parent.radius
-                topRightRadius: indicator.visible ? 0 : parent.radius;
-                bottomRightRadius: indicator.visible ? 0 : parent.radius
-                color: {
-                    if (button.checked) {
-                        return Kirigami.Theme.highlightColor;
-                    } else if (button.hovered) {
-                        return  Qt.rgba(Kirigami.Theme.highlightColor.r, Kirigami.Theme.highlightColor.g, Kirigami.Theme.highlightColor.b, 0.5);
-                    } else {
-                        return Kirigami.Theme.backgroundColor;
-                    }
-                }
-            }
-
-            color: Kirigami.Theme.backgroundColor
-            radius: Kirigami.Units.cornerRadius
-
-            shadow {
-                xOffset: 0
-                yOffset: 2
-                size: 10
-                color: Qt.rgba(0, 0, 0, 0.3)
+    Kirigami.AbstractCard {
+        id: card
+        Layout.fillWidth: true
+        Layout.preferredHeight: width / 1.6
+        Kirigami.Theme.backgroundColor: {
+            if (button.checked) {
+                return Kirigami.Theme.highlightColor;
+            } else if (button.hovered) {
+                return  Qt.rgba(Kirigami.Theme.highlightColor.r, Kirigami.Theme.highlightColor.g, Kirigami.Theme.highlightColor.b, 0.5);
+            } else {
+                return root.Kirigami.Theme.backgroundColor;
             }
         }
 
-        indicator: AbstractButton {
-            id: indicator
+        contentItem: AbstractButton {
+            id: button
 
-            anchors.right: parent.right
+            text: root.text
 
-            implicitWidth: visible ? Kirigami.Units.iconSizes.small + leftPadding + rightPadding : 0
-            implicitHeight: root.implicitButtonHeight
+            ButtonGroup.group: root.group
+            checkable: true
 
-            padding: Kirigami.Units.smallSpacing
+            Kirigami.Theme.inherit: false
+            Kirigami.Theme.colorSet: Kirigami.Theme.View
 
-            visible: root.popupEnabled
+            padding: 0
+            rightPadding: implicitIndicatorWidth
 
-            text: i18nc("@action:button", "Change global theme")
-            display: AbstractButton.IconOnly
+            onToggled: root.toggled()
 
-            Accessible.role: Accessible.ButtonMenu
-
-            property Popup popup
-
-            contentItem: Kirigami.Icon {
-                source: "arrow-down"
+            contentItem: Image {
+                id: previewImage
+                sourceSize: Qt.size(width * Screen.devicePixelRatio, height * Screen.devicePixelRatio)
+                source: metaData.preview
+                layer.enabled: true
             }
 
-            background: Rectangle {
-                color: {
-                    if (indicator.pressed || indicator.popup?.visible) {
-                        return Kirigami.Theme.highlightColor;
-                    } else if (indicator.hovered || indicator.visualFocus) {
-                        return Qt.rgba(Kirigami.Theme.highlightColor.r, Kirigami.Theme.highlightColor.g, Kirigami.Theme.highlightColor.b, 0.5);
-                    } else {
-                        return Kirigami.Theme.backgroundColor;
-                    }
+            indicator: AbstractButton {
+                id: indicator
+
+                anchors {
+                    right: parent.right
+                    top: parent.top
+                    bottom: parent.bottom
+                    margins: -card.padding + 1
                 }
 
-                topRightRadius: Kirigami.Units.cornerRadius
-                bottomRightRadius: Kirigami.Units.cornerRadius
-            }
+                implicitWidth: visible ? Kirigami.Units.iconSizes.small + leftPadding + rightPadding : 0
 
-            onClicked: {
-                if (popup) {
-                    popup.close();
-                } else {
-                    popup = popupComponent.createObject(root)
-                    popup.open();
+                padding: Kirigami.Units.smallSpacing
+
+                visible: root.popupEnabled
+
+                text: i18nc("@action:button", "Change global theme")
+                display: AbstractButton.IconOnly
+
+                Accessible.role: Accessible.ButtonMenu
+
+                property Popup popup
+
+                contentItem: Kirigami.Icon {
+                    source: "arrow-down"
+                }
+
+                background: Rectangle {
+                    color: {
+                        if (indicator.pressed || indicator.popup?.visible) {
+                            return Kirigami.Theme.highlightColor;
+                        } else if (indicator.hovered || indicator.visualFocus) {
+                            return Qt.rgba(Kirigami.Theme.highlightColor.r, Kirigami.Theme.highlightColor.g, Kirigami.Theme.highlightColor.b, 0.5);
+                        } else {
+                            return root.Kirigami.Theme.backgroundColor;
+                        }
+                    }
+
+                    topRightRadius: Kirigami.Units.cornerRadius
+                    bottomRightRadius: Kirigami.Units.cornerRadius
+                }
+
+                onClicked: {
+                    if (popup) {
+                        popup.close();
+                    } else {
+                        popup = popupComponent.createObject(root)
+                        popup.open();
+                    }
                 }
             }
         }
@@ -142,7 +132,7 @@ Column {
 
     Label {
         id: label
-        width: button.implicitWidth
+        Layout.fillWidth: true
         text: root.text
         textFormat: Text.PlainText
         horizontalAlignment: Text.AlignHCenter

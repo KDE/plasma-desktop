@@ -32,15 +32,10 @@ KCMUtils.SimpleKCM {
             Kirigami.FormEntry {
                 fullWidth: true
                 contentItem: RowLayout {
-                    Layout.alignment: Qt.AlignCenter
+                    Layout.fillWidth: true
                     spacing: Kirigami.Units.largeSpacing
 
                     QQC2.ButtonGroup { id: themeGroup }
-
-                    Item {
-                        Layout.fillWidth: true
-                        Layout.fillHeight: true
-                    }
 
                     LookAndFeelBox {
                         id: lightLookAndFeelBox
@@ -130,11 +125,6 @@ KCMUtils.SimpleKCM {
                         QQC2.ToolTip.text: i18nc("@info:tooltip 1 is the name of a light global theme, 2 is the name of a dark global theme", "Use “%1” during the day and “%2” at night", lightLookAndFeelBox.text, darkLookAndFeelBox.text)
                         QQC2.ToolTip.visible: automaticLookAndFeelBox.hovered
                         QQC2.ToolTip.delay: Kirigami.Units.toolTipDelay
-                    }
-
-                    Item {
-                        Layout.fillWidth: true
-                        Layout.fillHeight: true
                     }
                 }
             }
