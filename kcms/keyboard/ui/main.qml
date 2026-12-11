@@ -15,17 +15,13 @@ import org.kde.kcmutils as KCM
 
 import org.kde.plasma.private.kcm_keyboard as KCMKeyboard
 
-KCM.AbstractKCM {
+KCM.SimpleKCM {
     id: root
 
     implicitWidth: Kirigami.Units.gridUnit * 44
     implicitHeight: Kirigami.Units.gridUnit * 25
 
     actions: [keyBindingsPageAction]
-
-    framedView: true
-
-    extraFooterTopPadding: true // re-add separator line
 
     KItemModels.KSortFilterProxyModel {
         id: keyboardsProxy
@@ -55,13 +51,10 @@ KCM.AbstractKCM {
         onTriggered: _cLayoutDialog.incubateObject(root, {}, Qt.Asynchronous)
     }
 
-    Kirigami.FormAlignmentGroup { id: alignmentGroup}
-
-    header: Kirigami.Form {
-        Kirigami.FormAlignmentGroup.group: alignmentGroup
+    Kirigami.Form {
+        width: parent.width
         Kirigami.FormGroup {
             id: formGroup
-            Layout.topMargin: -Kirigami.Units.largeSpacing // HACK to remove FormGroup spacing, which is too large for a header
             Kirigami.FormEntry {
                 title: i18nc("@label:listbox Keyboard model", "Model:")
                 contentItem: QQC2.ComboBox {
@@ -234,88 +227,9 @@ KCM.AbstractKCM {
                 }
             }
         }
-    }
 
-    KCM.ScrollView {
-        framedView: true
-
-        anchors.horizontalCenter: parent.horizontalCenter
-        width: formGroup.width
-        anchors.top: parent.top
-        anchors.bottom: parent.bottom
-        clip: true
-
-        view: ListView {
-        id: list
-        model: kcm.userLayoutModel
-
-        headerPositioning: ListView.OverlayHeader
-        header: Kirigami.InlineViewHeader {
-            width: list.width
-            text: i18nc("@title:view", "Layouts")
-            actions: [ root.addLayoutAction ]
-        }
-
-        readonly property int maxKeySequenceItemWidth: Math.max(...contentItem.children.map(item => item?.keySequenceItemWidth || 0))
-
-        Item {
-            anchors.fill: parent
-            anchors.topMargin: list.headerItem.height
-            Kirigami.PlaceholderMessage {
-                text: i18nc("@info:usagetip %1 is the name of a keyboard layout", "Using system-wide layout “%1”", kcm.defaultLayout)
-                explanation:  xi18nc("@info:usagetip", "To override this or add more layouts for this user account, press the <interface>Add…</interface> button.")
-                anchors.centerIn: parent
-                width: parent.width - (Kirigami.Units.largeSpacing * 4)
-                visible: list.count === 0
-            }
-        }
-
-        delegate: LayoutDelegate {
-            id: delegate
-            onMove: (oldIndex, newIndex) => kcm.userLayoutModel.move(oldIndex, newIndex)
-
-            isLoopingLayout: layoutLoopingCheckBox.checked && (index + 1) > layoutLoopCountSpinBox.value
-            actions: [
-                Kirigami.Action {
-                    icon.name: "arrow-up-symbolic"
-                    text: i18nc("@action:button", "Move Up")
-                    Accessible.name: i18nc("@action:button accessible", "Move %1 layout up", delegate.layoutName)
-                    onTriggered: kcm.userLayoutModel.move(index, index - 1)
-                    enabled: index > 0
-                },
-                Kirigami.Action {
-                    icon.name: "arrow-down-symbolic"
-                    text: i18nc("@action:button", "Move Down")
-                    Accessible.name: i18nc("@action:button accessible", "Move %1 layout Down", delegate.layoutName)
-                    onTriggered: kcm.userLayoutModel.move(index, index + 1)
-                    enabled: index < list.count - 1
-                },
-                Kirigami.Action {
-                    separator: true
-                },
-                Kirigami.Action {
-                    icon.name: "input-keyboard-virtual-symbolic"
-                    text: i18nc("@action:button", "Preview")
-                    Accessible.name: i18nc("@action:button accessible", "Preview")
-                    onTriggered: kcm.requestPreview(kcm.keyboardSettings.keyboardModel, layout, variant, variantName)
-                },
-                Kirigami.Action {
-                    separator: true
-                },
-                Kirigami.Action {
-                    icon.name: "edit-delete-remove-symbolic"
-                    text: i18nc("@action:button", "Remove")
-                    Accessible.name: i18nc("@action:button accessible", "Remove layout %1", delegate.layoutName)
-                    onTriggered: kcm.userLayoutModel.remove(index)
-                }
-            ]
-        }
-    }
-    }
-    footer: Kirigami.Form {
-        Kirigami.FormAlignmentGroup.group: alignmentGroup
         Kirigami.FormGroup {
-            Layout.topMargin: -Kirigami.Units.largeSpacing // HACK to remove FormGroup spacing, which is too large for a footer
+            title: i18nc("@title:group", "Switching Options")
             Kirigami.FormEntry {
                 title: i18nc("@label:checkbox", "Spare layouts:")
                 contentItem: RowLayout {
@@ -412,6 +326,73 @@ KCM.AbstractKCM {
                         action: root.switchingPageAction
                     }
                 ]
+            }
+        }
+
+        Kirigami.FormGroup {
+            title: i18nc("@title:view", "Layouts")
+            titleActions: [ root.addLayoutAction ]
+
+            ListView {
+                id: list
+                Layout.fillWidth: true
+                model: kcm.userLayoutModel
+                implicitHeight: contentHeight
+                interactive: false
+
+                readonly property int maxKeySequenceItemWidth: Math.max(...contentItem.children.map(item => item?.keySequenceItemWidth || 0))
+
+                Item {
+                    anchors.fill: parent
+                    Kirigami.PlaceholderMessage {
+                        text: i18nc("@info:usagetip %1 is the name of a keyboard layout", "Using system-wide layout “%1”", kcm.defaultLayout)
+                        explanation:  xi18nc("@info:usagetip", "To override this or add more layouts for this user account, press the <interface>Add…</interface> button.")
+                        anchors.centerIn: parent
+                        width: parent.width - (Kirigami.Units.largeSpacing * 4)
+                        visible: list.count === 0
+                    }
+                }
+
+                delegate: LayoutDelegate {
+                    id: delegate
+                    onMove: (oldIndex, newIndex) => kcm.userLayoutModel.move(oldIndex, newIndex)
+
+                    isLoopingLayout: layoutLoopingCheckBox.checked && (index + 1) > layoutLoopCountSpinBox.value
+                    actions: [
+                        Kirigami.Action {
+                            icon.name: "arrow-up-symbolic"
+                            text: i18nc("@action:button", "Move Up")
+                            Accessible.name: i18nc("@action:button accessible", "Move %1 layout up", delegate.layoutName)
+                            onTriggered: kcm.userLayoutModel.move(index, index - 1)
+                            enabled: index > 0
+                        },
+                        Kirigami.Action {
+                            icon.name: "arrow-down-symbolic"
+                            text: i18nc("@action:button", "Move Down")
+                            Accessible.name: i18nc("@action:button accessible", "Move %1 layout Down", delegate.layoutName)
+                            onTriggered: kcm.userLayoutModel.move(index, index + 1)
+                            enabled: index < list.count - 1
+                        },
+                        Kirigami.Action {
+                            separator: true
+                        },
+                        Kirigami.Action {
+                            icon.name: "input-keyboard-virtual-symbolic"
+                            text: i18nc("@action:button", "Preview")
+                            Accessible.name: i18nc("@action:button accessible", "Preview")
+                            onTriggered: kcm.requestPreview(kcm.keyboardSettings.keyboardModel, layout, variant, variantName)
+                        },
+                        Kirigami.Action {
+                            separator: true
+                        },
+                        Kirigami.Action {
+                            icon.name: "edit-delete-remove-symbolic"
+                            text: i18nc("@action:button", "Remove")
+                            Accessible.name: i18nc("@action:button accessible", "Remove layout %1", delegate.layoutName)
+                            onTriggered: kcm.userLayoutModel.remove(index)
+                        }
+                    ]
+                }
             }
         }
     }
