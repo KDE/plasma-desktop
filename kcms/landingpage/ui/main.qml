@@ -28,6 +28,7 @@ KCMUtils.SimpleKCM {
     Kirigami.Form {
         Kirigami.FormGroup {
             title: i18nc("@title:group for light/dark quick switch", "Theme")
+            background: null
             Kirigami.FormEntry {
                 fullWidth: true
                 contentItem: RowLayout {
