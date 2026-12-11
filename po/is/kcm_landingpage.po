@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:06+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-02-02 17:11+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
 "Language-Team: Icelandic\n"
@@ -68,19 +68,21 @@ msgctxt "@label accessible"
 msgid "Global theme"
 msgstr "Almennt þema"
 
-#: ui/main.qml:31
-#, kde-format
+#: ui/main.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@title:group for light/dark quick switch"
+#| msgid "Theme:"
 msgctxt "@title:group for light/dark quick switch"
-msgid "Theme:"
+msgid "Theme"
 msgstr "Þema:"
 
-#: ui/main.qml:97
+#: ui/main.qml:103
 #, kde-format
 msgctxt "Switch between dark and light look and feel packages automatically"
 msgid "Automatic"
 msgstr "Sjálfvirkt"
 
-#: ui/main.qml:123
+#: ui/main.qml:129
 #, kde-format
 msgctxt ""
 "@info:tooltip 1 is the name of a light global theme, 2 is the name of a dark "
@@ -88,72 +90,83 @@ msgctxt ""
 msgid "Use “%1” during the day and “%2” at night"
 msgstr "Nota „%1“ á daginn „%2“ á nóttunni"
 
-#: ui/main.qml:133
-#, kde-format
+#: ui/main.qml:143
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More appearance settings:"
 msgctxt "@title:group translate as short as possible"
-msgid "More appearance settings:"
+msgid "More appearance settings"
 msgstr "Fleiri útlitsstillingar:"
 
-#: ui/main.qml:199
+#: ui/main.qml:159
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:button as in, 'this will take you to the General Behavior KCM'"
+#| msgid "General Behavior"
+msgctxt "@title:group translate as short as possible"
+msgid "Behavior"
+msgstr "Almenn hegðun"
+
+#: ui/main.qml:200
 #, kde-format
 msgctxt "@title:slider"
 msgid "Animation speed:"
 msgstr "Hraði hreyfinga:"
 
-#: ui/main.qml:209
+#: ui/main.qml:210
 #, kde-format
 msgctxt "Animation speed"
 msgid "Slow"
 msgstr "Hægur"
 
-#: ui/main.qml:216
+#: ui/main.qml:217
 #, kde-format
 msgctxt "Animation speed"
 msgid "Instant"
 msgstr "Án tafar"
 
-#: ui/main.qml:226
+#: ui/main.qml:227
 #, kde-format
 msgctxt ""
 "part of a sentence: 'Clicking files or folders [opens them/selects them]'"
 msgid "Clicking files or folders:"
 msgstr "Smellt á skrár eða möppur:"
 
-#: ui/main.qml:231
+#: ui/main.qml:232
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders selects them'"
 msgid "Selects them"
 msgstr "velur þær"
 
-#: ui/main.qml:237
+#: ui/main.qml:238
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Open by double-clicking instead"
 msgstr "Opna í staðinn með því að tvísmella"
 
-#: ui/main.qml:253
+#: ui/main.qml:254
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders opens them'"
 msgid "Opens them"
 msgstr "opnar þær"
 
-#: ui/main.qml:258
+#: ui/main.qml:259
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Veldu með því að smella á valmerkingu atriðis"
 
-#: ui/main.qml:270
-#, kde-format
-msgctxt "@title:group translate as short as possible"
-msgid "More behavior settings:"
-msgstr "Fleiri hegðunarstillingar:"
-
 #: ui/main.qml:281
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group for grid of buttons opening kcms"
+#| msgid "Most used pages:"
 msgctxt "@title:group for grid of buttons opening kcms"
-msgid "Most used pages:"
+msgid "Most used pages"
 msgstr "Mest notuðu síðurnar:"
+
+#~ msgctxt "@title:group translate as short as possible"
+#~ msgid "More behavior settings:"
+#~ msgstr "Fleiri hegðunarstillingar:"
 
 #~ msgctxt "@action:button as in, 'this will take you to the Wallpaper KCM'"
 #~ msgid "Wallpaper"
@@ -164,11 +177,6 @@ msgstr "Mest notuðu síðurnar:"
 #~ "& Themes group'"
 #~ msgid "Colors & Themes"
 #~ msgstr "Litir og þemu"
-
-#~ msgctxt ""
-#~ "@action:button as in, 'this will take you to the General Behavior KCM'"
-#~ msgid "General Behavior"
-#~ msgstr "Almenn hegðun"
 
 #~ msgid "Plasma"
 #~ msgstr "Plasma"

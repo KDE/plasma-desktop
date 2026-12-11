@@ -70,7 +70,7 @@ msgstr "Nosaka programma"
 #, kde-format
 msgctxt "@action:button"
 msgid "Pen Button %1"
-msgstr "Zīmuļa %1. poga:"
+msgstr "Zīmuļa %1. poga"
 
 #: inputsequence.cpp:235
 #, kde-format
@@ -129,7 +129,7 @@ msgstr "Izstiept un aizpildīt ekrānu"
 #, kde-format
 msgctxt "@item:inlistbox Keep aspect ratio and fit within the screen"
 msgid "Keep Aspect Ratio and Fit"
-msgstr "Paturēt malu attiecību un aizpildīt ekrānu"
+msgstr "Paturēt malu attiecību un ietilpināt ekrānā"
 
 #: kcmtablet.cpp:166 ui/DisplayTab.qml:105
 #, kde-format
@@ -377,7 +377,7 @@ msgid ""
 "Tap the center target once to fine-tune alignment. You can retap the other "
 "targets to verify the result."
 msgstr ""
-"Kalibrācijas ir pabeigta un saglabāta.\n"
+"Kalibrācija ir pabeigta un saglabāta.\n"
 "\n"
 "Vienu reizi pieskarieties centra mērķim, lai izvietojumu uzlabotu sīkāk. "
 "Varat no jauna pieskarties citiem mērķiem, lai pārbaudītu rezultātu."
@@ -486,7 +486,7 @@ msgstr "Kartētā zona:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Lock aspect ratio"
-msgstr "Slēgt malu attiecību"
+msgstr "Fiksēt malu attiecību"
 
 #: ui/ExternalScreenMapping.qml:151
 #, kde-format
@@ -608,7 +608,7 @@ msgctxt ""
 "@info Meant to be inserted into an existing sentence like 'configuring pad "
 "button 0'"
 msgid "pad dial %1"
-msgstr "panšetes apļveida poga %1"
+msgstr "planšetes apļveida poga %1"
 
 #: ui/PadTab.qml:146
 #, kde-format
@@ -728,14 +728,14 @@ msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
 "the pressure values received by applications."
 msgstr ""
-"Šī līkne kontrole attiecību starp zīmuļa spiedienu un programmu saņemtajām "
+"Šī līkne kontrolē attiecību starp zīmuļa spiedienu un programmu saņemtajām "
 "spiediena vērtībām."
 
 #: ui/StylusTab.qml:438
 #, kde-format
 msgctxt "Pen pressure range"
 msgid "Pressure Range:"
-msgstr "Zīmuļa diapazons:"
+msgstr "Spiediena diapazons:"
 
 #: ui/StylusTab.qml:456
 #, kde-format
@@ -744,8 +744,8 @@ msgid ""
 "Pressure above or below the threshold will be clamped, and this becomes the "
 "new effective range."
 msgstr ""
-"Spiediens virs vai zem norādīt sliekšņa netiks ievērots un kļūst par jauno "
-"diapazonu."
+"Spiediens virs vai zem norādītā sliekšņa tiks ierobežots līdz slieksnim, un "
+"tas kļūst par jauno efektīvo diapazonu."
 
 #: ui/StylusTab.qml:461
 #, kde-format
@@ -792,7 +792,7 @@ msgstr "Planšetes testētājs"
 msgctxt ""
 "A tablet stylus was pressed onto the surface X=[x position] Y=[y position]"
 msgid "Stylus press X=%1 Y=%2"
-msgstr "Zīmuļa spiediens X=%1 Y=%2"
+msgstr "Zīmuļa piespiešana X=%1 Y=%2"
 
 #: ui/Tester.qml:58
 #, kde-format
@@ -820,7 +820,7 @@ msgstr "Nospiesta planšetes poga B=%1"
 #, kde-format
 msgctxt "A tablet pad's button has been released B=[the button number]"
 msgid "Pad button release B=%1"
-msgstr "Atlaista planšetes poga B=%1:"
+msgstr "Atlaista planšetes poga B=%1"
 
 #: ui/Tester.qml:83
 #, kde-format
@@ -828,7 +828,7 @@ msgctxt ""
 "A tablet pad's dial has moved, V120 here refers to 'Value 120' which is a "
 "technical term that should be kept as is"
 msgid "Pad dial moved V120=%1"
-msgstr "Pārvietota planšetes riņķveida poa V120=%1:"
+msgstr "Pārvietota planšetes riņķveida poga V120=%1"
 
 #: ui/Tester.qml:219
 #, kde-format

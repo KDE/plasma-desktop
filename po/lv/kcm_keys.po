@@ -77,9 +77,8 @@ msgid ""
 "Shortcut <shortcut>%1</shortcut> is already assigned to the common %2 action "
 "<interface>%3</interface>.<nl/><nl/>Re-assign it to %4?"
 msgstr ""
-"Saīsnei „<shortcut>%1</shortcut>“ jau ir piešķirta sistēmas darbībai „%2“, "
-"ko nodrošina „<interface>%3</interface>“.\n"
-"Vai vēlaties to piešķirt „%4“?"
+"Saīsne „<shortcut>%1</shortcut>“ jau ir piešķirta kopējai darbībai "
+"„<interface>%3</interface>“ (%2).<nl/><nl/>Vai piešķirt to darbībai „%4“?"
 
 #: kcm_keys.cpp:386
 #, kde-kuit-format
@@ -89,10 +88,10 @@ msgid ""
 "%2</interface> of <application>%3</application>.<nl/><nl/>Reassign it to "
 "action <interface>%4</interface> of <application>%5</application>?"
 msgstr ""
-"Saīsnei „<shortcut>%1</shortcut>“ jau ir piešķirta darbība „<interface>%2</"
-"interface>“, ko nodrošina „<application>%3</application>“.\n"
-"Vai to piešķirt programmas „<application>%5</application>“ darbībai "
-"„<interface>%4</interface>“?"
+"Saīsne „<shortcut>%1</shortcut>“ jau ir piešķirta programmas „<application>"
+"%3</application>“ darbībai „<interface>%2</interface>“.<nl/><nl/>Vai "
+"piešķirt to programmas „<application>%5</application>“ darbībai „<interface>"
+"%4</interface>“?"
 
 #: kcm_keys.cpp:396
 #, kde-format
@@ -124,7 +123,7 @@ msgstr "Navigācija"
 #: standardshortcutsmodel.cpp:38
 #, kde-format
 msgid "View"
-msgstr "Skatīt"
+msgstr "Skats"
 
 #: standardshortcutsmodel.cpp:39
 #, kde-format
@@ -231,7 +230,7 @@ msgstr "Shēmas eksportēšana neizdodas, jo ir nesaglabātas izmaiņas"
 msgctxt "@info:usagetip"
 msgid ""
 "Select the components below that should be included in the exported scheme"
-msgstr "Izvēlieties komponentus, kas ir iekļaujami eksportēšanas shēmā"
+msgstr "Izvēlieties komponentus, kas ir iekļaujami eksportējamajā shēmā"
 
 #: ui/main.qml:127
 #, kde-format
@@ -402,7 +401,7 @@ msgctxt ""
 "Filename filters for file dialog. Do not translate any of the filename "
 "extensions"
 msgid "Script files (.sh, .bash, .zsh, etc.) (*.*sh)"
-msgstr "Skriptu datnes (.sh, .bash, .zsh, etc.) (*.*sh)"
+msgstr "Skriptu datnes (.sh, .bash, .zsh u.c.) (*.*sh)"
 
 #: ui/main.qml:575
 #, kde-format
@@ -456,7 +455,7 @@ msgstr "Izvērst, lai konfigurētu saīsnes"
 #, kde-format
 msgctxt "@info:whatsthis accessible name %1 is shortcut label (not sequence)"
 msgid "Editing shortcut: %1"
-msgstr "Tie rediģēta saīsne: %1"
+msgstr "Tiek rediģēta saīsne: %1"
 
 #: ui/ShortcutActionDelegate.qml:63
 #, kde-format

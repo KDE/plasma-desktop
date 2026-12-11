@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-27 01:06+0000\n"
+"POT-Creation-Date: 2026-12-11 01:08+0000\n"
 "PO-Revision-Date: 2026-01-08 17:28+0300\n"
 "Last-Translator: Emir SARI <emir_sari@îcloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -69,19 +69,21 @@ msgctxt "@label accessible"
 msgid "Global theme"
 msgstr "Global tema"
 
-#: ui/main.qml:31
-#, kde-format
+#: ui/main.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@title:group for light/dark quick switch"
+#| msgid "Theme:"
 msgctxt "@title:group for light/dark quick switch"
-msgid "Theme:"
+msgid "Theme"
 msgstr "Tema:"
 
-#: ui/main.qml:97
+#: ui/main.qml:103
 #, kde-format
 msgctxt "Switch between dark and light look and feel packages automatically"
 msgid "Automatic"
 msgstr "Kendiliğinden"
 
-#: ui/main.qml:123
+#: ui/main.qml:129
 #, kde-format
 msgctxt ""
 "@info:tooltip 1 is the name of a light global theme, 2 is the name of a dark "
@@ -89,72 +91,83 @@ msgctxt ""
 msgid "Use “%1” during the day and “%2” at night"
 msgstr "Gündüz “%1”, gece “%2” kullanılır"
 
-#: ui/main.qml:133
-#, kde-format
+#: ui/main.qml:143
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More appearance settings:"
 msgctxt "@title:group translate as short as possible"
-msgid "More appearance settings:"
+msgid "More appearance settings"
 msgstr "Ek görünüş ayarları:"
 
-#: ui/main.qml:199
+#: ui/main.qml:159
+#, fuzzy, kde-format
+#| msgctxt ""
+#| "@action:button as in, 'this will take you to the General Behavior KCM'"
+#| msgid "General Behavior"
+msgctxt "@title:group translate as short as possible"
+msgid "Behavior"
+msgstr "Genel Davranış"
+
+#: ui/main.qml:200
 #, kde-format
 msgctxt "@title:slider"
 msgid "Animation speed:"
 msgstr "Canlandırma hızı:"
 
-#: ui/main.qml:209
+#: ui/main.qml:210
 #, kde-format
 msgctxt "Animation speed"
 msgid "Slow"
 msgstr "Yavaş"
 
-#: ui/main.qml:216
+#: ui/main.qml:217
 #, kde-format
 msgctxt "Animation speed"
 msgid "Instant"
 msgstr "Anında"
 
-#: ui/main.qml:226
+#: ui/main.qml:227
 #, kde-format
 msgctxt ""
 "part of a sentence: 'Clicking files or folders [opens them/selects them]'"
 msgid "Clicking files or folders:"
 msgstr "Dosyalara ve klasörlere tıklamak:"
 
-#: ui/main.qml:231
+#: ui/main.qml:232
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders selects them'"
 msgid "Selects them"
 msgstr "Onları seçer"
 
-#: ui/main.qml:237
+#: ui/main.qml:238
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Open by double-clicking instead"
 msgstr "Ögeleri açmak için çift tıklayın"
 
-#: ui/main.qml:253
+#: ui/main.qml:254
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders opens them'"
 msgid "Opens them"
 msgstr "Onları açar"
 
-#: ui/main.qml:258
+#: ui/main.qml:259
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Seçmek için ögenin seçim imleyicisine tıklayın"
 
-#: ui/main.qml:270
-#, kde-format
-msgctxt "@title:group translate as short as possible"
-msgid "More behavior settings:"
-msgstr "Ek davranış ayarları:"
-
 #: ui/main.qml:281
-#, kde-format
+#, fuzzy, kde-format
+#| msgctxt "@title:group for grid of buttons opening kcms"
+#| msgid "Most used pages:"
 msgctxt "@title:group for grid of buttons opening kcms"
-msgid "Most used pages:"
+msgid "Most used pages"
 msgstr "En sık kullanılan sayfalar:"
+
+#~ msgctxt "@title:group translate as short as possible"
+#~ msgid "More behavior settings:"
+#~ msgstr "Ek davranış ayarları:"
 
 #~ msgctxt "@action:button as in, 'this will take you to the Wallpaper KCM'"
 #~ msgid "Wallpaper"
@@ -165,11 +178,6 @@ msgstr "En sık kullanılan sayfalar:"
 #~ "& Themes group'"
 #~ msgid "Colors & Themes"
 #~ msgstr "Renkler ve Temalar"
-
-#~ msgctxt ""
-#~ "@action:button as in, 'this will take you to the General Behavior KCM'"
-#~ msgid "General Behavior"
-#~ msgstr "Genel Davranış"
 
 #~ msgid "Plasma"
 #~ msgstr "Plasma"

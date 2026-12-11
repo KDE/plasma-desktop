@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-09 19:36+0000\n"
-"PO-Revision-Date: 2026-11-10 06:37+0100\n"
+"POT-Creation-Date: 2026-12-10 09:14+0000\n"
+"PO-Revision-Date: 2026-12-10 06:02+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -490,7 +490,7 @@ msgctxt "@item:inmenu opens submenu with view options like sorting"
 msgid "Icons"
 msgstr "ხატულები"
 
-#: package/contents/ui/main.qml:453
+#: package/contents/ui/main.qml:459
 #, kde-format
 msgctxt "@action:inmenu opens config dialog"
 msgid "Desktop and Wallpaper"
@@ -530,18 +530,16 @@ msgstr ""
 "აღმოჩენილი არაა. ალბათ, სადმე გადაიტანეთ ან წაშალეთ."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "მდებარეობა"
+msgstr "მდებარეობის &კოპირება"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "&დუბლირება აქ"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -592,7 +590,7 @@ msgstr "&თვისებები"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "%1 ასლი"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format

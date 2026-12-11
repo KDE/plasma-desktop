@@ -122,7 +122,7 @@ msgstr "Nerādīt apstiprināšanas lodziņu"
 #, kde-format
 msgctxt "@info"
 msgid "No PackageKit support"
-msgstr "Nav „PackegeKit“ atbalsta"
+msgstr "Nav „PackageKit“ atbalsta"
 
 #: plugininstaller/PackageKitConfirmationDialog.h:23
 #: plugininstaller/ScriptConfirmationDialog.h:37
@@ -166,7 +166,7 @@ msgctxt "@info"
 msgid ""
 "This plugin executes the following command for starting the \"%1\" service:"
 "<nl/>%2"
-msgstr "Šis spraudnis izpilda komandu „%1“ servisa ieslēgšanai:<nl/>%2"
+msgstr "Lai palaistu servisu „%1“, šis spraudnis izpilda šādu komandu:<nl/>%2"
 
 #: plugininstaller/ScriptConfirmationDialog.h:47
 #, kde-kuit-format
@@ -231,10 +231,10 @@ msgid ""
 "read the script's source code.<nl/>If you do not feel capable or comfortable "
 "with this, click <interface>Cancel</interface>  now."
 msgstr ""
-"Šis spraudnis izmanto instalācijas skriptu, kas rada drošības risku. Pirms "
-"instalācijas pārbaudiet papildinājuma saturu vai vismaz izlasiet skripta "
-"pirmkodu.<nl/>Ja tas šķiet par sarežģītu vai nejūtaties komfortabli to "
-"darīt, spiediet <interface>Atcelt</interface>."
+"Šis spraudnis izmanto instalācijas skriptu, kas var radīt drošības risku. "
+"Pirms instalācijas pārbaudiet visu spraudņa saturu vai vismaz izlasiet "
+"skripta pirmkodu.<nl/>Ja tas šķiet par sarežģītu vai nejūtaties komfortabli "
+"to darīt, spiediet <interface>Atcelt</interface>."
 
 #: plugininstaller/ScriptConfirmationDialog.h:75
 #, kde-kuit-format
@@ -245,22 +245,22 @@ msgid ""
 "read the README file and the script's source code.<nl/>If you do not feel "
 "capable or comfortable with this, click <interface>Cancel</interface>  now."
 msgstr ""
-"Šis spraudnis izmanto instalācijas skriptu, kas rada drošības risku. Pirms "
-"instalācijas pārbaudiet papildinājuma saturu vai vismaz izlasiet LASIMANI "
-"(README) datni un skripta pirmkodu.<nl/>Ja tas šķiet par sarežģītu vai "
-"nejūtaties komfortabli to darīt, spiediet <interface>Atcelt</interface>."
+"Šis spraudnis izmanto instalācijas skriptu, kas var radīt drošības risku. "
+"Pirms instalācijas pārbaudiet visu spraudņa saturu vai vismaz izlasiet "
+"LASIMANI (README) datni un skripta pirmkodu.<nl/>Ja tas šķiet par sarežģītu "
+"vai nejūtaties komfortabli to darīt, spiediet <interface>Atcelt</interface>."
 
 #: plugininstaller/ScriptConfirmationDialog.h:90
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as uninstalled"
-msgstr "Atzīmēt ierakstu kā atinstalēts"
+msgstr "Atzīmēt ierakstu kā atinstalētu"
 
 #: plugininstaller/ScriptConfirmationDialog.h:92
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as installed"
-msgstr "Atzīmēt ierakstu kā instalēts"
+msgstr "Atzīmēt ierakstu kā instalētu"
 
 #: plugininstaller/ScriptConfirmationDialog.h:100
 #, kde-format
@@ -272,7 +272,7 @@ msgstr "Skatīt skriptu"
 #, kde-format
 msgctxt "@action:button"
 msgid "View Source Directory"
-msgstr "Skatīt avota direktoriju"
+msgstr "Skatīt avota mapi"
 
 #: plugininstaller/ScriptConfirmationDialog.h:117
 #, kde-format
