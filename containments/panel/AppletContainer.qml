@@ -30,6 +30,9 @@ Loader {
     property bool wantsToFillWidth: applet?.Layout.fillWidth
     property bool wantsToFillHeight: applet?.Layout.fillHeight
 
+    property int horizontalStretchFactor: applet ? applet.Layout.horizontalStretchFactor : -1
+    property int verticalStretchFactor: applet ? applet.Layout.verticalStretchFactor : -1
+
     property int availWidth
     property int availHeight
 

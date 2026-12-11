@@ -285,6 +285,9 @@ ContainmentItem {
                 Layout.maximumHeight: !root.isHorizontal ? (wantsToFillHeight ? findPositive(applet?.Layout.maximumHeight, root.height) : Math.min(applet?.Layout.maximumHeight, Layout.preferredHeight)) : availHeight
     // END BUG 454095
 
+                Layout.horizontalStretchFactor: horizontalStretchFactor
+                Layout.verticalStretchFactor: verticalStretchFactor
+
                 Item {
                     id: marginHighlightElements
                     anchors.fill: parent
