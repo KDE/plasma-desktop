@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kicker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 21:09+0000\n"
-"PO-Revision-Date: 2026-11-17 23:51+0100\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -51,27 +51,21 @@ msgid "General"
 msgstr "Опште"
 
 #: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu launches kmenuedit"
-#| msgid "Edit Applications…"
+#, kde-format
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
-msgstr "Уреди програме…"
+msgstr "мени програма"
 
 #: ConfigGeneral.qml:56
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Show applications as:"
+#, kde-format
 msgctxt ""
 "@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
 msgid "Application Dashboard"
-msgstr "Прикажи програме као:"
+msgstr "Инструмент-табла програма̂"
 
 # >> @title:group
 #: ConfigGeneral.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@title:group prefix for checkbox group"
-#| msgid "Behavior:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Понашање:"
@@ -98,9 +92,7 @@ msgid "Expand search to bookmarks, files and emails"
 msgstr "Претражуј и обиљеживаче, фајлове и е‑пошту"
 
 #: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
-#| msgid "Appearance:"
+#, kde-format
 msgctxt "@title:group pair of checkboxes"
 msgid "Appearance:"
 msgstr "Изглед:"
@@ -144,22 +136,16 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show menu entries for:"
-msgstr ""
+msgstr "Прикажи ставке менија по:"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Recently used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Recently used"
 msgstr "недавном коришћењу"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Often used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Often used"
 msgstr "учесталости коришћења"
@@ -265,71 +251,3 @@ msgstr "Омиљено"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "Нема поклапања"
-
-#~ msgctxt "@label prefix for icon-only button"
-#~ msgid "Icon:"
-#~ msgstr "Иконица:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Text label:"
-#~ msgstr "Текстуална етикета:"
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Type here to add a text label"
-#~ msgstr "Куцајте овдје да додате текстуалну етикету"
-
-#~ msgctxt "@action:button"
-#~ msgid "Reset menu label"
-#~ msgstr "Ресетуј етикету менија"
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Show applications as:"
-#~ msgstr "Прикажи програме као:"
-
-# >> @item:inlistbox
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name only"
-#~ msgstr "само име"
-
-# >> @item:inlistbox
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description only"
-#~ msgstr "само опис"
-
-# >> @item:inlistbox
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name (Description)"
-#~ msgstr "име (опис)"
-
-# >> @item:inlistbox
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description (Name)"
-#~ msgstr "опис (име)"
-
-#~ msgctxt "@option:check"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Поређај програме азбучно"
-
-#~ msgctxt "@option:check"
-#~ msgid "Highlight newly-installed applications"
-#~ msgstr "Истакни новоинсталиране програме"
-
-#~ msgctxt "@title:group prefix for checkbox group"
-#~ msgid "Show categories:"
-#~ msgstr "Прикажи категорије:"
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Sort items in categories by:"
-#~ msgstr "Поређај ставке у категоријама по:"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose…"
-#~ msgstr "Изабери…"
-
-#~ msgctxt "@item:inmenu Reset icon to default"
-#~ msgid "Reset to default icon"
-#~ msgstr "Ресетуј на подразумијевану иконицу"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Remove icon"
-#~ msgstr "Уклони иконицу"

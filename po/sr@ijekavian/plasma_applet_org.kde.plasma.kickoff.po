@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.kickoff\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 21:09+0000\n"
-"PO-Revision-Date: 2026-09-30 23:00+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavian\n"
@@ -51,18 +51,16 @@ msgid "General"
 msgstr "Опште"
 
 #: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Change Application Launcher's icon"
+#, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "Промијени иконицу покретача програма"
+msgstr "покретач програма"
 
 #: ConfigGeneral.qml:64
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Понашање:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -140,15 +138,13 @@ msgstr "У списку"
 #, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr ""
+msgstr "Ставке списка:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Користи сажет стил ставки списка"
+msgstr "Користи сажет стил"
 
 #: ConfigGeneral.qml:193
 #, kde-format
@@ -293,91 +289,3 @@ msgstr "Историјат"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "Често коришћено"
-
-#~ msgctxt "@label prefix for icon-only button"
-#~ msgid "Icon:"
-#~ msgstr "Иконица:"
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Text label:"
-#~ msgstr "Текстуална етикета:"
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Type here to add a text label"
-#~ msgstr "Куцајте овдје да додате текстуалну етикету"
-
-#~ msgctxt "@action:button"
-#~ msgid "Reset menu label"
-#~ msgstr "Ресетуј етикету менија"
-
-#~ msgctxt "@info"
-#~ msgid "A text label cannot be set when the Panel is vertical."
-#~ msgstr "Текстуална етикета не може да се постави кад је панел усправан."
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Show applications as:"
-#~ msgstr "Прикажи програме као:"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name only"
-#~ msgstr "само име"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description only"
-#~ msgstr "само опис"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name (Description)"
-#~ msgstr "име (опис)"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description (Name)"
-#~ msgstr "опис (име)"
-
-#~ msgctxt "General options"
-#~ msgid "General:"
-#~ msgstr "Опште:"
-
-#~ msgctxt "@option:check"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "Поређај програме азбучно"
-
-#~ msgctxt "@info:whatsthis"
-#~ msgid ""
-#~ "This doesn't affect how applications are sorted in either search results "
-#~ "or the favorites page."
-#~ msgstr ""
-#~ "Ово не утиче на ређање програма у резултатима претраге ни на страници "
-#~ "омиљених."
-
-#~ msgctxt "@option:check"
-#~ msgid "Highlight newly-installed applications"
-#~ msgstr "Истакни новоинсталиране програме"
-
-#~ msgctxt "@info:whatsthis"
-#~ msgid ""
-#~ "Current icon is %1. Click to open menu to change the current icon or "
-#~ "reset to the default icon."
-#~ msgstr ""
-#~ "Текућа иконица је %1. Кликните да отворите мени за промјену текуће "
-#~ "иконице или ресетовање на подразумијевану."
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "Icon name is \"%1\""
-#~ msgstr "Име иконице је „%1“"
-
-#~ msgctxt "@item:inmenu Open icon chooser dialog"
-#~ msgid "Choose…"
-#~ msgstr "Изабери…"
-
-#~ msgctxt "@info:whatsthis"
-#~ msgid "Choose an icon for Application Launcher"
-#~ msgstr "Изаберите иконицу за покретач програма"
-
-#~ msgctxt "@item:inmenu Reset icon to default"
-#~ msgid "Reset to default icon"
-#~ msgstr "Ресетуј на подразумијевану иконицу"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Remove icon"
-#~ msgstr "Уклони иконицу"

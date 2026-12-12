@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_folderview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 09:14+0000\n"
+"POT-Creation-Date: 2026-12-11 18:46+0000\n"
 "PO-Revision-Date: 2019-12-29 20:50+0000\n"
 "Last-Translator: Subin Siby <subins2000@gmail.com>\n"
 "Language-Team: SMC <smc.org.in>\n"
@@ -52,106 +52,125 @@ msgctxt "@label:listbox filter mode"
 msgid "Files:"
 msgstr "ഫയലുകള്‍:"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, fuzzy, kde-format
 #| msgid "Show all"
 msgctxt "@item:inlistbox filter mode"
 msgid "Show all"
 msgstr "എല്ലാം കാണിക്കുക"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Show matching"
 msgstr "പൊരുത്തമുള്ളത് മാത്രം കാണിക്കുക"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Hide matching"
 msgstr "പൊരുത്തമുള്ളവ മറയ്ക്കുക "
 
-#: package/contents/ui/ConfigFilter.qml:69
+#: package/contents/ui/ConfigFilter.qml:72
+#, fuzzy, kde-format
+#| msgid "Show All Files"
+msgctxt "@option:check prefix"
+msgid "Show hidden files"
+msgstr "എല്ലാ ഫയലുകളും കാണിയ്ക്കുക"
+
+#: package/contents/ui/ConfigFilter.qml:77
 #, fuzzy, kde-format
 #| msgid "File name pattern:"
 msgctxt "@label:textbox"
 msgid "File name pattern:"
 msgstr "ഫയലിന്റെ പേരിലെ പാറ്റേണ്‍:"
 
-#: package/contents/ui/ConfigFilter.qml:76
+#: package/contents/ui/ConfigFilter.qml:85
 #, fuzzy, kde-format
 #| msgid "File types:"
 msgctxt "@label:textbox filter list by"
 msgid "File types:"
 msgstr "ഫയലിന്റെ തരങ്ങള്‍:"
 
-#: package/contents/ui/ConfigFilter.qml:82
-#, fuzzy, kde-format
-#| msgid "Show All Files"
-msgctxt "@option:check prefix"
-msgid "Show hidden files:"
-msgstr "എല്ലാ ഫയലുകളും കാണിയ്ക്കുക"
-
-#: package/contents/ui/ConfigFilter.qml:111
+#: package/contents/ui/ConfigFilter.qml:118
 #, fuzzy, kde-format
 #| msgid "File type"
 msgctxt "@title:column"
 msgid "File Type"
 msgstr "ഫയലിന്റെ തരം"
 
-#: package/contents/ui/ConfigFilter.qml:112
+#: package/contents/ui/ConfigFilter.qml:119
 #, fuzzy, kde-format
 #| msgid "Description"
 msgctxt "@title:column"
 msgid "Description"
 msgstr "വിവരണം"
 
-#: package/contents/ui/ConfigFilter.qml:182
+#: package/contents/ui/ConfigFilter.qml:189
 #, fuzzy, kde-format
 #| msgid "Select All"
 msgctxt "@action:button tooltip only Select all filetypes"
 msgid "Select All"
 msgstr "എല്ലാം തെരഞ്ഞെടുക്കുക"
 
-#: package/contents/ui/ConfigFilter.qml:192
+#: package/contents/ui/ConfigFilter.qml:199
 #, fuzzy, kde-format
 #| msgid "Deselect All"
 msgctxt "@action:button tooltip only Deselect all filetypes"
 msgid "Deselect All"
 msgstr "എല്ലാം തെരഞ്ഞെടുക്കാത്തതാക്കുക"
 
-#: package/contents/ui/ConfigFilter.qml:201
+#: package/contents/ui/ConfigFilter.qml:208
 #, kde-format
 msgctxt "@action:button tooltip only, ascending/descending"
 msgid "Switch Sort Order"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:61
+#: package/contents/ui/ConfigIcons.qml:53
 #, fuzzy, kde-format
 #| msgid "Panel button:"
 msgctxt "@title:group prefix for checkbox + button"
 msgid "Panel button:"
 msgstr "പാനൽ ബട്ടൺ:"
 
-#: package/contents/ui/ConfigIcons.qml:67
+#: package/contents/ui/ConfigIcons.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Use a custom icon"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:100
+#: package/contents/ui/ConfigIcons.qml:90
 #, fuzzy, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
 msgstr "പരതുക..."
 
-#: package/contents/ui/ConfigIcons.qml:106
+#: package/contents/ui/ConfigIcons.qml:96
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Clear Icon"
 msgstr "ചിഹ്നം മായ്ക്കുക"
 
-#: package/contents/ui/ConfigIcons.qml:126
+#: package/contents/ui/ConfigIcons.qml:112
+#, kde-format
+msgctxt "whether to use icon or list view"
+msgid "View mode:"
+msgstr ""
+
+#: package/contents/ui/ConfigIcons.qml:116
+#, fuzzy, kde-format
+#| msgid "List"
+msgctxt "@item:inlistbox show icons in a list"
+msgid "List"
+msgstr "പട്ടിക"
+
+#: package/contents/ui/ConfigIcons.qml:117
+#, kde-format
+msgctxt "@item:inlistbox show icons in a grid"
+msgid "Grid"
+msgstr ""
+
+#: package/contents/ui/ConfigIcons.qml:121
 #, fuzzy, kde-format
 #| msgid "Arrangement:"
 msgctxt "@label:listbox rows/columns"
@@ -170,232 +189,219 @@ msgctxt "@item:inlistbox arrangement of icons"
 msgid "In Columns"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:139
+#: package/contents/ui/ConfigIcons.qml:140
 #, fuzzy, kde-format
 #| msgid "Sorting:"
 msgctxt "@label:listbox, LtR/RtL"
 msgid "Sort Alignment:"
 msgstr "വിന്യാസക്രമം:"
 
-#: package/contents/ui/ConfigIcons.qml:142
+#: package/contents/ui/ConfigIcons.qml:143
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Left-to-Right"
 msgstr "മുകളില്‍ നിന്നും താഴെ വരെ"
 
-#: package/contents/ui/ConfigIcons.qml:143
+#: package/contents/ui/ConfigIcons.qml:144
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Right-to-Left"
 msgstr "മുകളില്‍ നിന്നും താഴെ വരെ"
 
-#: package/contents/ui/ConfigIcons.qml:165
-#, fuzzy, kde-format
-#| msgid "Lock in place"
-msgctxt "@option:check lock icon positions"
-msgid "Lock in place"
-msgstr "സ്ഥാനത്തു് പൂട്ടുക"
-
-#: package/contents/ui/ConfigIcons.qml:179
+#: package/contents/ui/ConfigIcons.qml:156
 #, fuzzy, kde-format
 msgctxt "@label:listbox sort items by field"
 msgid "Sort by:"
 msgstr "ചിഹ്നങ്ങള്‍ തരം തിരിയ്ക്കുക:"
 
-#: package/contents/ui/ConfigIcons.qml:189
+#: package/contents/ui/ConfigIcons.qml:170
 #, kde-format
 msgctxt "@item:inlistbox sort icons manually"
 msgid "Manual"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:190
+#: package/contents/ui/ConfigIcons.qml:171
 #, fuzzy, kde-format
 #| msgid "Name"
 msgctxt "@item:inlistbox sort icons by name"
 msgid "Name"
 msgstr "പേര്"
 
-#: package/contents/ui/ConfigIcons.qml:191
+#: package/contents/ui/ConfigIcons.qml:172
 #, fuzzy, kde-format
 #| msgid "Size"
 msgctxt "@item:inlistbox sort icons by size"
 msgid "Size"
 msgstr "വലിപ്പമനുസരിച്ചു്"
 
-#: package/contents/ui/ConfigIcons.qml:192
+#: package/contents/ui/ConfigIcons.qml:173
 #, fuzzy, kde-format
 #| msgid "Type"
 msgctxt "@item:inlistbox sort icons by file type"
 msgid "Type"
 msgstr "തരമനുസരിച്ചു്"
 
-#: package/contents/ui/ConfigIcons.qml:193
+#: package/contents/ui/ConfigIcons.qml:174
 #, fuzzy, kde-format
 #| msgid "Date"
 msgctxt "@item:inlistbox sort icons by date"
 msgid "Date"
 msgstr "തിയ്യതിയ്ക്കനുസരിച്ചു്"
 
-#: package/contents/ui/ConfigIcons.qml:209
+#: package/contents/ui/ConfigIcons.qml:198
+#, fuzzy, kde-format
+#| msgid "Lock in place"
+msgctxt "@option:check lock icon positions"
+msgid "Lock in place"
+msgstr "സ്ഥാനത്തു് പൂട്ടുക"
+
+#: package/contents/ui/ConfigIcons.qml:207
 #, fuzzy, kde-format
 #| msgid "Descending"
 msgctxt "@option:check sort icons in descending order"
 msgid "Descending"
 msgstr "അവരോഹണക്രമത്തിൽ"
 
-#: package/contents/ui/ConfigIcons.qml:217
+#: package/contents/ui/ConfigIcons.qml:214
 #, fuzzy, kde-format
 #| msgid "Folders first"
 msgctxt "@option:check sort icons with folders first"
 msgid "Folders first"
 msgstr "അറകളാദ്യം"
 
-#: package/contents/ui/ConfigIcons.qml:231
-#, kde-format
-msgctxt "whether to use icon or list view"
-msgid "View mode:"
-msgstr ""
-
-#: package/contents/ui/ConfigIcons.qml:233
-#, fuzzy, kde-format
-#| msgid "List"
-msgctxt "@item:inlistbox show icons in a list"
-msgid "List"
-msgstr "പട്ടിക"
-
-#: package/contents/ui/ConfigIcons.qml:234
-#, kde-format
-msgctxt "@item:inlistbox show icons in a grid"
-msgid "Grid"
-msgstr ""
-
-#: package/contents/ui/ConfigIcons.qml:245
+#: package/contents/ui/ConfigIcons.qml:221
 #, fuzzy, kde-format
 #| msgid "Icon size:"
 msgctxt "@label:slider"
 msgid "Icon size:"
 msgstr "ചിഹ്നത്തിന്റെ വലിപ്പം:"
 
-#: package/contents/ui/ConfigIcons.qml:260
+#: package/contents/ui/ConfigIcons.qml:240
 #, fuzzy, kde-format
 #| msgid "Small"
 msgctxt "@item:inrange smallest icon size"
 msgid "Small"
 msgstr "ചെറുതു്"
 
-#: package/contents/ui/ConfigIcons.qml:269
+#: package/contents/ui/ConfigIcons.qml:246
 #, fuzzy, kde-format
 #| msgid "Large"
 msgctxt "@item:inrange largest icon size"
 msgid "Large"
 msgstr "വലുതു്"
 
-#: package/contents/ui/ConfigIcons.qml:278
+#: package/contents/ui/ConfigIcons.qml:252
 #, fuzzy, kde-format
 #| msgid "Label width:"
 msgctxt "@label:listbox"
 msgid "Label width:"
 msgstr "പേരിന്റെ വീതി:"
 
-#: package/contents/ui/ConfigIcons.qml:281
+#: package/contents/ui/ConfigIcons.qml:259
 #, fuzzy, kde-format
 #| msgid "Narrow"
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Narrow"
 msgstr "ഇടുങ്ങിയത്"
 
-#: package/contents/ui/ConfigIcons.qml:282
+#: package/contents/ui/ConfigIcons.qml:260
 #, fuzzy, kde-format
 #| msgid "Medium"
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Medium"
 msgstr "ഇടത്തരം"
 
-#: package/contents/ui/ConfigIcons.qml:283
+#: package/contents/ui/ConfigIcons.qml:261
 #, fuzzy, kde-format
 #| msgid "Wide"
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Wide"
 msgstr "വീതിയില്‍"
 
-#: package/contents/ui/ConfigIcons.qml:291
+#: package/contents/ui/ConfigIcons.qml:269
 #, fuzzy, kde-format
 #| msgid "Text lines:"
 msgctxt "@label:spinbox"
 msgid "Text lines:"
 msgstr "പദാവലി വരികള്‍"
 
-#: package/contents/ui/ConfigIcons.qml:307
+#: package/contents/ui/ConfigIcons.qml:282
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "When hovering over icons:"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:309
+#: package/contents/ui/ConfigIcons.qml:284
 #, fuzzy, kde-format
 #| msgid "Tooltips"
 msgctxt "@option:check When hovering over icons…"
-msgid "Show tooltips"
+msgid "Show details in tooltip"
 msgstr "സൂചനകള്‍"
 
-#: package/contents/ui/ConfigIcons.qml:316
+#: package/contents/ui/ConfigIcons.qml:292
 #, fuzzy, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show selection markers"
 msgstr "എല്ലാം തെരഞ്ഞെടുക്കുക"
 
-#: package/contents/ui/ConfigIcons.qml:323
+#: package/contents/ui/ConfigIcons.qml:300
 #, fuzzy, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show folder preview popups"
 msgstr "കണ്ടുനോക്കുന്നതു് പ്രാവര്‍ത്തികമാക്കുക"
 
-#: package/contents/ui/ConfigIcons.qml:335
+#: package/contents/ui/ConfigIcons.qml:309
 #, kde-format
 msgctxt "@title:group"
 msgid "Typing on the desktop:"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:341
+#: package/contents/ui/ConfigIcons.qml:314
 #, fuzzy, kde-format
 msgctxt "@option:radio Typing on the desktop selects items"
 msgid "Selects items"
 msgstr "എല്ലാം തെരഞ്ഞെടുക്കുക"
 
-#: package/contents/ui/ConfigIcons.qml:347
+#: package/contents/ui/ConfigIcons.qml:323
 #, kde-format
 msgctxt "@option:radio Typing on the desktop activates KRunner"
 msgid "Activates KRunner"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:363
+#: package/contents/ui/ConfigIcons.qml:331
 #, fuzzy, kde-format
 #| msgid "&Rename"
 msgctxt "@label prefix for checkbox"
 msgid "Rename:"
 msgstr "&പേരു് മാറ്റുക"
 
-#: package/contents/ui/ConfigIcons.qml:367
+#: package/contents/ui/ConfigIcons.qml:334
 #, kde-format
 msgctxt "@option:check"
 msgid "Rename inline by clicking selected item's text"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:378
+#: package/contents/ui/ConfigIcons.qml:338
 #, fuzzy, kde-format
 msgctxt "@title:group prefix for checkbox and button"
 msgid "Previews:"
 msgstr "കണ്ടുനോക്കുന്നതു് പ്രാവര്‍ത്തികമാക്കുക"
 
-#: package/contents/ui/ConfigIcons.qml:380
+#: package/contents/ui/ConfigIcons.qml:341
 #, fuzzy, kde-format
 msgctxt "@option:check"
-msgid "Show preview thumbnails"
+msgid "Show thumbnails"
 msgstr "കണ്ടുനോക്കുന്നതു് പ്രാവര്‍ത്തികമാക്കുക"
 
-#: package/contents/ui/ConfigIcons.qml:388
+#: package/contents/ui/ConfigIcons.qml:348
 #, fuzzy, kde-format
 msgctxt "@action:button opens dialog"
+msgid "Configure…"
+msgstr "കണ്ടുനോക്കുന്നതു് പ്രാവര്‍ത്തികമാക്കുക"
+
+#: package/contents/ui/ConfigIcons.qml:349
+#, fuzzy, kde-format
+msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "കണ്ടുനോക്കുന്നതു് പ്രാവര്‍ത്തികമാക്കുക"
 

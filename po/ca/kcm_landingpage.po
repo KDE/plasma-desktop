@@ -1,15 +1,15 @@
 # Translation of kcm_landingpage.po to Catalan
-# Copyright (C) 2021-2025 This_file_is_part_of_KDE
+# Copyright (C) 2021-2026 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
-# SPDX-FileCopyrightText: 2021-2022, 2024-2025 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2021-2022, 2024-2026 Josep M. Ferrer <txemaq@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2025-10-17 09:40+0200\n"
+"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"PO-Revision-Date: 2026-12-11 10:11+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -58,33 +58,31 @@ msgstr "Paquet d'aspecte i comportament global, alternatiu"
 msgid "Animation speed"
 msgstr "Velocitat de l'animació"
 
-#: ui/LookAndFeelBox.qml:106
+#: ui/LookAndFeelBox.qml:95
 #, kde-format
 msgctxt "@action:button"
 msgid "Change global theme"
 msgstr "Canvia el tema global"
 
-#: ui/LookAndFeelBox.qml:187
+#: ui/LookAndFeelBox.qml:177
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
 msgstr "Tema global"
 
 #: ui/main.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme:"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme"
-msgstr "Tema:"
+msgstr "Tema"
 
-#: ui/main.qml:103
+#: ui/main.qml:99
 #, kde-format
 msgctxt "Switch between dark and light look and feel packages automatically"
 msgid "Automatic"
 msgstr "Automàtic"
 
-#: ui/main.qml:129
+#: ui/main.qml:125
 #, kde-format
 msgctxt ""
 "@info:tooltip 1 is the name of a light global theme, 2 is the name of a dark "
@@ -92,79 +90,72 @@ msgctxt ""
 msgid "Use “%1” during the day and “%2” at night"
 msgstr "Utilitza «%1» de dia i «%2» a la nit"
 
-#: ui/main.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#: ui/main.qml:134
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings"
-msgstr "Més opcions d'aparença:"
+msgstr "Més opcions d'aparença"
 
-#: ui/main.qml:159
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:button as in, 'this will take you to the General Behavior KCM'"
-#| msgid "General Behavior"
+#: ui/main.qml:150
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "Behavior"
-msgstr "Comportament general"
+msgstr "Comportament"
 
-#: ui/main.qml:200
+#: ui/main.qml:191
 #, kde-format
 msgctxt "@title:slider"
 msgid "Animation speed:"
 msgstr "Velocitat de l'animació:"
 
-#: ui/main.qml:210
+#: ui/main.qml:201
 #, kde-format
 msgctxt "Animation speed"
 msgid "Slow"
 msgstr "Lenta"
 
-#: ui/main.qml:217
+#: ui/main.qml:208
 #, kde-format
 msgctxt "Animation speed"
 msgid "Instant"
 msgstr "Instantània"
 
-#: ui/main.qml:227
+#: ui/main.qml:218
 #, kde-format
 msgctxt ""
 "part of a sentence: 'Clicking files or folders [opens them/selects them]'"
 msgid "Clicking files or folders:"
 msgstr "En fer clic a fitxers o carpetes:"
 
-#: ui/main.qml:232
+#: ui/main.qml:223
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders selects them'"
 msgid "Selects them"
 msgstr "Se seleccionen"
 
-#: ui/main.qml:238
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Open by double-clicking instead"
 msgstr "Obre fent doble clic"
 
-#: ui/main.qml:254
+#: ui/main.qml:245
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders opens them'"
 msgid "Opens them"
 msgstr "S'obren"
 
-#: ui/main.qml:259
+#: ui/main.qml:250
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Selecciona en clicar al marcador de selecció de l'element"
 
-#: ui/main.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages:"
+#: ui/main.qml:272
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
-msgstr "Pàgines més usades:"
+msgstr "Pàgines més usades"
 
 #~ msgctxt "@title:group translate as short as possible"
 #~ msgid "More behavior settings:"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_folderview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 09:14+0000\n"
+"POT-Creation-Date: 2026-12-11 18:46+0000\n"
 "PO-Revision-Date: 2009-01-27 18:31+0530\n"
 "Last-Translator: Ravishankar Shrivastava <raviratlami@aol.in>\n"
 "Language-Team: Hindi <kde-i18n-doc@lists.kde.org>\n"
@@ -58,94 +58,94 @@ msgctxt "@label:listbox filter mode"
 msgid "Files:"
 msgstr "फाइल किसिम:"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, fuzzy, kde-format
 #| msgid "Show a Place:"
 msgctxt "@item:inlistbox filter mode"
 msgid "Show all"
 msgstr "जगह देखाव:"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, fuzzy, kde-format
 #| msgid "Show Files Matching"
 msgctxt "@item:inlistbox filter mode"
 msgid "Show matching"
 msgstr "मिलत जुलत फाइल देखाव"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, fuzzy, kde-format
 #| msgid "Hide Files Matching"
 msgctxt "@item:inlistbox filter mode"
 msgid "Hide matching"
 msgstr "मिलत जुलत फाइल मन ल लुकाव"
 
-#: package/contents/ui/ConfigFilter.qml:69
+#: package/contents/ui/ConfigFilter.qml:72
+#, fuzzy, kde-format
+#| msgid "Show All Files"
+msgctxt "@option:check prefix"
+msgid "Show hidden files"
+msgstr "सब्बो फाइल मन ल देखाव"
+
+#: package/contents/ui/ConfigFilter.qml:77
 #, fuzzy, kde-format
 #| msgid "File name pattern:"
 msgctxt "@label:textbox"
 msgid "File name pattern:"
 msgstr "फाइल नाम पैटर्न:"
 
-#: package/contents/ui/ConfigFilter.qml:76
+#: package/contents/ui/ConfigFilter.qml:85
 #, fuzzy, kde-format
 #| msgid "File types:"
 msgctxt "@label:textbox filter list by"
 msgid "File types:"
 msgstr "फाइल किसिम:"
 
-#: package/contents/ui/ConfigFilter.qml:82
-#, fuzzy, kde-format
-#| msgid "Show All Files"
-msgctxt "@option:check prefix"
-msgid "Show hidden files:"
-msgstr "सब्बो फाइल मन ल देखाव"
-
-#: package/contents/ui/ConfigFilter.qml:111
+#: package/contents/ui/ConfigFilter.qml:118
 #, fuzzy, kde-format
 #| msgid "File types:"
 msgctxt "@title:column"
 msgid "File Type"
 msgstr "फाइल किसिम:"
 
-#: package/contents/ui/ConfigFilter.qml:112
+#: package/contents/ui/ConfigFilter.qml:119
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr ""
 
-#: package/contents/ui/ConfigFilter.qml:182
+#: package/contents/ui/ConfigFilter.qml:189
 #, fuzzy, kde-format
 #| msgid "Select All"
 msgctxt "@action:button tooltip only Select all filetypes"
 msgid "Select All"
 msgstr "सब्बो चुनव"
 
-#: package/contents/ui/ConfigFilter.qml:192
+#: package/contents/ui/ConfigFilter.qml:199
 #, fuzzy, kde-format
 #| msgid "Deselect All"
 msgctxt "@action:button tooltip only Deselect all filetypes"
 msgid "Deselect All"
 msgstr "सब्बो मतचुनव"
 
-#: package/contents/ui/ConfigFilter.qml:201
+#: package/contents/ui/ConfigFilter.qml:208
 #, kde-format
 msgctxt "@action:button tooltip only, ascending/descending"
 msgid "Switch Sort Order"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:61
+#: package/contents/ui/ConfigIcons.qml:53
 #, kde-format
 msgctxt "@title:group prefix for checkbox + button"
 msgid "Panel button:"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:67
+#: package/contents/ui/ConfigIcons.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Use a custom icon"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:100
+#: package/contents/ui/ConfigIcons.qml:90
 #, fuzzy, kde-format
 #| msgctxt "@title:menu in Copy To or Move To submenu"
 #| msgid "Browse..."
@@ -153,14 +153,32 @@ msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
 msgstr "ब्राउज..."
 
-#: package/contents/ui/ConfigIcons.qml:106
+#: package/contents/ui/ConfigIcons.qml:96
 #, fuzzy, kde-format
 #| msgid "Sort Icons"
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Clear Icon"
 msgstr "चिनहा छांटव"
 
-#: package/contents/ui/ConfigIcons.qml:126
+#: package/contents/ui/ConfigIcons.qml:112
+#, kde-format
+msgctxt "whether to use icon or list view"
+msgid "View mode:"
+msgstr ""
+
+#: package/contents/ui/ConfigIcons.qml:116
+#, kde-format
+msgctxt "@item:inlistbox show icons in a list"
+msgid "List"
+msgstr ""
+
+#: package/contents/ui/ConfigIcons.qml:117
+#, kde-format
+msgctxt "@item:inlistbox show icons in a grid"
+msgid "Grid"
+msgstr ""
+
+#: package/contents/ui/ConfigIcons.qml:121
 #, fuzzy, kde-format
 #| msgid "Icon Arrangement"
 msgctxt "@label:listbox rows/columns"
@@ -179,48 +197,40 @@ msgctxt "@item:inlistbox arrangement of icons"
 msgid "In Columns"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:139
+#: package/contents/ui/ConfigIcons.qml:140
 #, fuzzy, kde-format
 #| msgid "Sort icons:"
 msgctxt "@label:listbox, LtR/RtL"
 msgid "Sort Alignment:"
 msgstr "चिनहा छांटव"
 
-#: package/contents/ui/ConfigIcons.qml:142
+#: package/contents/ui/ConfigIcons.qml:143
 #, fuzzy, kde-format
 #| msgid "Left to Right"
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Left-to-Right"
 msgstr "डेरी से जेवनी"
 
-#: package/contents/ui/ConfigIcons.qml:143
+#: package/contents/ui/ConfigIcons.qml:144
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Right-to-Left"
 msgstr "ऊपर से नीचे"
 
-#: package/contents/ui/ConfigIcons.qml:165
-#, fuzzy, kde-format
-#| msgctxt "Icons on the desktop"
-#| msgid "Lock in Place"
-msgctxt "@option:check lock icon positions"
-msgid "Lock in place"
-msgstr "जगह मं ताला लगाव"
-
-#: package/contents/ui/ConfigIcons.qml:179
+#: package/contents/ui/ConfigIcons.qml:156
 #, fuzzy, kde-format
 #| msgid "Sort icons:"
 msgctxt "@label:listbox sort items by field"
 msgid "Sort by:"
 msgstr "चिनहा छांटव"
 
-#: package/contents/ui/ConfigIcons.qml:189
+#: package/contents/ui/ConfigIcons.qml:170
 #, kde-format
 msgctxt "@item:inlistbox sort icons manually"
 msgid "Manual"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:190
+#: package/contents/ui/ConfigIcons.qml:171
 #, fuzzy, kde-format
 #| msgctxt "Sort icons"
 #| msgid "By Name"
@@ -228,13 +238,13 @@ msgctxt "@item:inlistbox sort icons by name"
 msgid "Name"
 msgstr "नाम से"
 
-#: package/contents/ui/ConfigIcons.qml:191
+#: package/contents/ui/ConfigIcons.qml:172
 #, fuzzy, kde-format
 msgctxt "@item:inlistbox sort icons by size"
 msgid "Size"
 msgstr "आकार से "
 
-#: package/contents/ui/ConfigIcons.qml:192
+#: package/contents/ui/ConfigIcons.qml:173
 #, fuzzy, kde-format
 #| msgctxt "Sort icons"
 #| msgid "By Type"
@@ -242,7 +252,7 @@ msgctxt "@item:inlistbox sort icons by file type"
 msgid "Type"
 msgstr "किसिम से "
 
-#: package/contents/ui/ConfigIcons.qml:193
+#: package/contents/ui/ConfigIcons.qml:174
 #, fuzzy, kde-format
 #| msgctxt "Sort icons"
 #| msgid "By Date"
@@ -250,13 +260,21 @@ msgctxt "@item:inlistbox sort icons by date"
 msgid "Date"
 msgstr "तारीक से"
 
-#: package/contents/ui/ConfigIcons.qml:209
+#: package/contents/ui/ConfigIcons.qml:198
+#, fuzzy, kde-format
+#| msgctxt "Icons on the desktop"
+#| msgid "Lock in Place"
+msgctxt "@option:check lock icon positions"
+msgid "Lock in place"
+msgstr "जगह मं ताला लगाव"
+
+#: package/contents/ui/ConfigIcons.qml:207
 #, kde-format
 msgctxt "@option:check sort icons in descending order"
 msgid "Descending"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:217
+#: package/contents/ui/ConfigIcons.qml:214
 #, fuzzy, kde-format
 #| msgctxt "Sort icons"
 #| msgid "Folders First"
@@ -264,71 +282,53 @@ msgctxt "@option:check sort icons with folders first"
 msgid "Folders first"
 msgstr "फोल्डर पहिली"
 
-#: package/contents/ui/ConfigIcons.qml:231
-#, kde-format
-msgctxt "whether to use icon or list view"
-msgid "View mode:"
-msgstr ""
-
-#: package/contents/ui/ConfigIcons.qml:233
-#, kde-format
-msgctxt "@item:inlistbox show icons in a list"
-msgid "List"
-msgstr ""
-
-#: package/contents/ui/ConfigIcons.qml:234
-#, kde-format
-msgctxt "@item:inlistbox show icons in a grid"
-msgid "Grid"
-msgstr ""
-
-#: package/contents/ui/ConfigIcons.qml:245
+#: package/contents/ui/ConfigIcons.qml:221
 #, fuzzy, kde-format
 #| msgid "Icon size:"
 msgctxt "@label:slider"
 msgid "Icon size:"
 msgstr "चिनहा आकार:"
 
-#: package/contents/ui/ConfigIcons.qml:260
+#: package/contents/ui/ConfigIcons.qml:240
 #, fuzzy, kde-format
 #| msgid "Small"
 msgctxt "@item:inrange smallest icon size"
 msgid "Small"
 msgstr "छोटा"
 
-#: package/contents/ui/ConfigIcons.qml:269
+#: package/contents/ui/ConfigIcons.qml:246
 #, fuzzy, kde-format
 #| msgid "Large"
 msgctxt "@item:inrange largest icon size"
 msgid "Large"
 msgstr "बड़ा"
 
-#: package/contents/ui/ConfigIcons.qml:278
+#: package/contents/ui/ConfigIcons.qml:252
 #, fuzzy, kde-format
 #| msgid "Label:"
 msgctxt "@label:listbox"
 msgid "Label width:"
 msgstr "लेबल:"
 
-#: package/contents/ui/ConfigIcons.qml:281
+#: package/contents/ui/ConfigIcons.qml:259
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Narrow"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:282
+#: package/contents/ui/ConfigIcons.qml:260
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Medium"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:283
+#: package/contents/ui/ConfigIcons.qml:261
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Wide"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:291
+#: package/contents/ui/ConfigIcons.qml:269
 #, fuzzy, kde-format
 #| msgctxt "Inserted as %2 in the message below."
 #| msgid "1 file"
@@ -337,82 +337,89 @@ msgctxt "@label:spinbox"
 msgid "Text lines:"
 msgstr "1 फाइल"
 
-#: package/contents/ui/ConfigIcons.qml:307
+#: package/contents/ui/ConfigIcons.qml:282
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "When hovering over icons:"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:309
+#: package/contents/ui/ConfigIcons.qml:284
 #, kde-format
 msgctxt "@option:check When hovering over icons…"
-msgid "Show tooltips"
+msgid "Show details in tooltip"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:316
+#: package/contents/ui/ConfigIcons.qml:292
 #, fuzzy, kde-format
 #| msgid "Select All"
 msgctxt "@option:check When hovering over icons…"
 msgid "Show selection markers"
 msgstr "सब्बो चुनव"
 
-#: package/contents/ui/ConfigIcons.qml:323
+#: package/contents/ui/ConfigIcons.qml:300
 #, fuzzy, kde-format
 #| msgid "Show previews"
 msgctxt "@option:check When hovering over icons…"
 msgid "Show folder preview popups"
 msgstr "प्रीव्यू देखाव"
 
-#: package/contents/ui/ConfigIcons.qml:335
+#: package/contents/ui/ConfigIcons.qml:309
 #, kde-format
 msgctxt "@title:group"
 msgid "Typing on the desktop:"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:341
+#: package/contents/ui/ConfigIcons.qml:314
 #, fuzzy, kde-format
 #| msgid "Select All"
 msgctxt "@option:radio Typing on the desktop selects items"
 msgid "Selects items"
 msgstr "सब्बो चुनव"
 
-#: package/contents/ui/ConfigIcons.qml:347
+#: package/contents/ui/ConfigIcons.qml:323
 #, kde-format
 msgctxt "@option:radio Typing on the desktop activates KRunner"
 msgid "Activates KRunner"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:363
+#: package/contents/ui/ConfigIcons.qml:331
 #, fuzzy, kde-format
 #| msgid "&Rename"
 msgctxt "@label prefix for checkbox"
 msgid "Rename:"
 msgstr "नाम बदलव (&R)"
 
-#: package/contents/ui/ConfigIcons.qml:367
+#: package/contents/ui/ConfigIcons.qml:334
 #, kde-format
 msgctxt "@option:check"
 msgid "Rename inline by clicking selected item's text"
 msgstr ""
 
-#: package/contents/ui/ConfigIcons.qml:378
+#: package/contents/ui/ConfigIcons.qml:338
 #, fuzzy, kde-format
 #| msgid "Show previews"
 msgctxt "@title:group prefix for checkbox and button"
 msgid "Previews:"
 msgstr "प्रीव्यू देखाव"
 
-#: package/contents/ui/ConfigIcons.qml:380
+#: package/contents/ui/ConfigIcons.qml:341
 #, fuzzy, kde-format
 #| msgid "Show previews"
 msgctxt "@option:check"
-msgid "Show preview thumbnails"
+msgid "Show thumbnails"
 msgstr "प्रीव्यू देखाव"
 
-#: package/contents/ui/ConfigIcons.qml:388
+#: package/contents/ui/ConfigIcons.qml:348
 #, fuzzy, kde-format
 #| msgid "Show previews"
 msgctxt "@action:button opens dialog"
+msgid "Configure…"
+msgstr "प्रीव्यू देखाव"
+
+#: package/contents/ui/ConfigIcons.qml:349
+#, fuzzy, kde-format
+#| msgid "Show previews"
+msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "प्रीव्यू देखाव"
 

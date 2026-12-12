@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 09:14+0000\n"
+"POT-Creation-Date: 2026-12-11 18:46+0000\n"
 "PO-Revision-Date: 2026-11-11 09:29+0100\n"
 "Last-Translator: Xavier Besnard <xavier.besnard@kde.org>\n"
 "Language-Team: fr\n"
@@ -54,98 +54,118 @@ msgctxt "@label:listbox filter mode"
 msgid "Files:"
 msgstr "Fichiers :"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Show all"
 msgstr "Tout afficher"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Show matching"
 msgstr "Afficher les correspondances"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Hide matching"
 msgstr "Masquer les correspondances"
 
-#: package/contents/ui/ConfigFilter.qml:69
+#: package/contents/ui/ConfigFilter.qml:72
+#, fuzzy, kde-format
+#| msgctxt "@option:check prefix"
+#| msgid "Show hidden files:"
+msgctxt "@option:check prefix"
+msgid "Show hidden files"
+msgstr "Afficher les fichiers cachés :"
+
+#: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
 msgctxt "@label:textbox"
 msgid "File name pattern:"
 msgstr "Motif de nom de fichier :"
 
-#: package/contents/ui/ConfigFilter.qml:76
+#: package/contents/ui/ConfigFilter.qml:85
 #, kde-format
 msgctxt "@label:textbox filter list by"
 msgid "File types:"
 msgstr "Types de fichiers :"
 
-#: package/contents/ui/ConfigFilter.qml:82
-#, kde-format
-msgctxt "@option:check prefix"
-msgid "Show hidden files:"
-msgstr "Afficher les fichiers cachés :"
-
-#: package/contents/ui/ConfigFilter.qml:111
+#: package/contents/ui/ConfigFilter.qml:118
 #, kde-format
 msgctxt "@title:column"
 msgid "File Type"
 msgstr "Type de fichier"
 
 # | msgid "Execution"
-#: package/contents/ui/ConfigFilter.qml:112
+#: package/contents/ui/ConfigFilter.qml:119
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "Description"
 
-#: package/contents/ui/ConfigFilter.qml:182
+#: package/contents/ui/ConfigFilter.qml:189
 #, kde-format
 msgctxt "@action:button tooltip only Select all filetypes"
 msgid "Select All"
 msgstr "Tout sélectionner"
 
-#: package/contents/ui/ConfigFilter.qml:192
+#: package/contents/ui/ConfigFilter.qml:199
 #, kde-format
 msgctxt "@action:button tooltip only Deselect all filetypes"
 msgid "Deselect All"
 msgstr "Tout désélectionner"
 
-#: package/contents/ui/ConfigFilter.qml:201
+#: package/contents/ui/ConfigFilter.qml:208
 #, kde-format
 msgctxt "@action:button tooltip only, ascending/descending"
 msgid "Switch Sort Order"
 msgstr "Modifier l'ordre de tri"
 
-#: package/contents/ui/ConfigIcons.qml:61
+#: package/contents/ui/ConfigIcons.qml:53
 #, kde-format
 msgctxt "@title:group prefix for checkbox + button"
 msgid "Panel button:"
 msgstr "Bouton du panneau :"
 
-#: package/contents/ui/ConfigIcons.qml:67
+#: package/contents/ui/ConfigIcons.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Use a custom icon"
 msgstr "Utiliser une icône personnalisée"
 
-#: package/contents/ui/ConfigIcons.qml:100
+#: package/contents/ui/ConfigIcons.qml:90
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
 msgstr "Sélectionner…"
 
-#: package/contents/ui/ConfigIcons.qml:106
+#: package/contents/ui/ConfigIcons.qml:96
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Clear Icon"
 msgstr "Effacer l'icône"
 
-#: package/contents/ui/ConfigIcons.qml:126
+#: package/contents/ui/ConfigIcons.qml:112
+#, kde-format
+msgctxt "whether to use icon or list view"
+msgid "View mode:"
+msgstr "Type d'affichage :"
+
+#: package/contents/ui/ConfigIcons.qml:116
+#, kde-format
+msgctxt "@item:inlistbox show icons in a list"
+msgid "List"
+msgstr "Liste"
+
+#: package/contents/ui/ConfigIcons.qml:117
+#, kde-format
+msgctxt "@item:inlistbox show icons in a grid"
+msgid "Grid"
+msgstr "Grille"
+
+#: package/contents/ui/ConfigIcons.qml:121
 #, kde-format
 msgctxt "@label:listbox rows/columns"
 msgid "Arrangement:"
@@ -163,214 +183,211 @@ msgctxt "@item:inlistbox arrangement of icons"
 msgid "In Columns"
 msgstr "En colonne"
 
-#: package/contents/ui/ConfigIcons.qml:139
+#: package/contents/ui/ConfigIcons.qml:140
 #, kde-format
 msgctxt "@label:listbox, LtR/RtL"
 msgid "Sort Alignment:"
 msgstr "Alignement du tri :"
 
-#: package/contents/ui/ConfigIcons.qml:142
+#: package/contents/ui/ConfigIcons.qml:143
 #, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Left-to-Right"
 msgstr "De gauche à droite"
 
-#: package/contents/ui/ConfigIcons.qml:143
+#: package/contents/ui/ConfigIcons.qml:144
 #, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Right-to-Left"
 msgstr "De droite à gauche"
 
-#: package/contents/ui/ConfigIcons.qml:165
-#, kde-format
-msgctxt "@option:check lock icon positions"
-msgid "Lock in place"
-msgstr "Verrouiller sur place"
-
-#: package/contents/ui/ConfigIcons.qml:179
+#: package/contents/ui/ConfigIcons.qml:156
 #, kde-format
 msgctxt "@label:listbox sort items by field"
 msgid "Sort by:"
 msgstr "Trier par :"
 
-#: package/contents/ui/ConfigIcons.qml:189
+#: package/contents/ui/ConfigIcons.qml:170
 #, kde-format
 msgctxt "@item:inlistbox sort icons manually"
 msgid "Manual"
 msgstr "Manuel"
 
-#: package/contents/ui/ConfigIcons.qml:190
+#: package/contents/ui/ConfigIcons.qml:171
 #, kde-format
 msgctxt "@item:inlistbox sort icons by name"
 msgid "Name"
 msgstr "Nom"
 
-#: package/contents/ui/ConfigIcons.qml:191
+#: package/contents/ui/ConfigIcons.qml:172
 #, kde-format
 msgctxt "@item:inlistbox sort icons by size"
 msgid "Size"
 msgstr "Taille"
 
-#: package/contents/ui/ConfigIcons.qml:192
+#: package/contents/ui/ConfigIcons.qml:173
 #, kde-format
 msgctxt "@item:inlistbox sort icons by file type"
 msgid "Type"
 msgstr "Type"
 
-#: package/contents/ui/ConfigIcons.qml:193
+#: package/contents/ui/ConfigIcons.qml:174
 #, kde-format
 msgctxt "@item:inlistbox sort icons by date"
 msgid "Date"
 msgstr "Date"
 
-#: package/contents/ui/ConfigIcons.qml:209
+#: package/contents/ui/ConfigIcons.qml:198
+#, kde-format
+msgctxt "@option:check lock icon positions"
+msgid "Lock in place"
+msgstr "Verrouiller sur place"
+
+#: package/contents/ui/ConfigIcons.qml:207
 #, kde-format
 msgctxt "@option:check sort icons in descending order"
 msgid "Descending"
 msgstr "Décroissant"
 
-#: package/contents/ui/ConfigIcons.qml:217
+#: package/contents/ui/ConfigIcons.qml:214
 #, kde-format
 msgctxt "@option:check sort icons with folders first"
 msgid "Folders first"
 msgstr "Dossiers en premier"
 
-#: package/contents/ui/ConfigIcons.qml:231
-#, kde-format
-msgctxt "whether to use icon or list view"
-msgid "View mode:"
-msgstr "Type d'affichage :"
-
-#: package/contents/ui/ConfigIcons.qml:233
-#, kde-format
-msgctxt "@item:inlistbox show icons in a list"
-msgid "List"
-msgstr "Liste"
-
-#: package/contents/ui/ConfigIcons.qml:234
-#, kde-format
-msgctxt "@item:inlistbox show icons in a grid"
-msgid "Grid"
-msgstr "Grille"
-
-#: package/contents/ui/ConfigIcons.qml:245
+#: package/contents/ui/ConfigIcons.qml:221
 #, kde-format
 msgctxt "@label:slider"
 msgid "Icon size:"
 msgstr "Taille des icônes :"
 
-#: package/contents/ui/ConfigIcons.qml:260
+#: package/contents/ui/ConfigIcons.qml:240
 #, kde-format
 msgctxt "@item:inrange smallest icon size"
 msgid "Small"
 msgstr "Petite"
 
-#: package/contents/ui/ConfigIcons.qml:269
+#: package/contents/ui/ConfigIcons.qml:246
 #, kde-format
 msgctxt "@item:inrange largest icon size"
 msgid "Large"
 msgstr "Grande"
 
-#: package/contents/ui/ConfigIcons.qml:278
+#: package/contents/ui/ConfigIcons.qml:252
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Label width:"
 msgstr "Largeur d'intitulé :"
 
-#: package/contents/ui/ConfigIcons.qml:281
+#: package/contents/ui/ConfigIcons.qml:259
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Narrow"
 msgstr "Étroit"
 
-#: package/contents/ui/ConfigIcons.qml:282
+#: package/contents/ui/ConfigIcons.qml:260
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Medium"
 msgstr "Moyen"
 
-#: package/contents/ui/ConfigIcons.qml:283
+#: package/contents/ui/ConfigIcons.qml:261
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Wide"
 msgstr "Large"
 
-#: package/contents/ui/ConfigIcons.qml:291
+#: package/contents/ui/ConfigIcons.qml:269
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Text lines:"
 msgstr "Lignes de texte :"
 
-#: package/contents/ui/ConfigIcons.qml:307
+#: package/contents/ui/ConfigIcons.qml:282
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "When hovering over icons:"
 msgstr "Lors du survol des icônes :"
 
-#: package/contents/ui/ConfigIcons.qml:309
-#, kde-format
+#: package/contents/ui/ConfigIcons.qml:284
+#, fuzzy, kde-format
+#| msgctxt "@option:check When hovering over icons…"
+#| msgid "Show tooltips"
 msgctxt "@option:check When hovering over icons…"
-msgid "Show tooltips"
+msgid "Show details in tooltip"
 msgstr "Afficher les info-bulles"
 
-#: package/contents/ui/ConfigIcons.qml:316
+#: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show selection markers"
 msgstr "Afficher les repères de sélection"
 
-#: package/contents/ui/ConfigIcons.qml:323
+#: package/contents/ui/ConfigIcons.qml:300
 #, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show folder preview popups"
 msgstr "Afficher les menus contextuels pour l'aperçu des dossiers"
 
-#: package/contents/ui/ConfigIcons.qml:335
+#: package/contents/ui/ConfigIcons.qml:309
 #, kde-format
 msgctxt "@title:group"
 msgid "Typing on the desktop:"
 msgstr "Saisie sur le bureau :"
 
-#: package/contents/ui/ConfigIcons.qml:341
+#: package/contents/ui/ConfigIcons.qml:314
 #, kde-format
 msgctxt "@option:radio Typing on the desktop selects items"
 msgid "Selects items"
 msgstr "Sélectionner des éléments"
 
-#: package/contents/ui/ConfigIcons.qml:347
+#: package/contents/ui/ConfigIcons.qml:323
 #, kde-format
 msgctxt "@option:radio Typing on the desktop activates KRunner"
 msgid "Activates KRunner"
 msgstr "Active KRunner"
 
-#: package/contents/ui/ConfigIcons.qml:363
+#: package/contents/ui/ConfigIcons.qml:331
 #, kde-format
 msgctxt "@label prefix for checkbox"
 msgid "Rename:"
 msgstr "Renommer :"
 
-#: package/contents/ui/ConfigIcons.qml:367
+#: package/contents/ui/ConfigIcons.qml:334
 #, kde-format
 msgctxt "@option:check"
 msgid "Rename inline by clicking selected item's text"
 msgstr "Renommer en ligne par un clic sur le texte de l'élément sélectionné"
 
-#: package/contents/ui/ConfigIcons.qml:378
+#: package/contents/ui/ConfigIcons.qml:338
 #, kde-format
 msgctxt "@title:group prefix for checkbox and button"
 msgid "Previews:"
 msgstr "Aperçus :"
 
-#: package/contents/ui/ConfigIcons.qml:380
-#, kde-format
+#: package/contents/ui/ConfigIcons.qml:341
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show preview thumbnails"
 msgctxt "@option:check"
-msgid "Show preview thumbnails"
+msgid "Show thumbnails"
 msgstr "Afficher les vignettes d'aperçu"
 
 # unreviewed-context
-#: package/contents/ui/ConfigIcons.qml:388
-#, kde-format
+#: package/contents/ui/ConfigIcons.qml:348
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog"
+#| msgid "Configure Preview Plugins…"
 msgctxt "@action:button opens dialog"
+msgid "Configure…"
+msgstr "Configurer les modules externes d'aperçu..."
+
+# unreviewed-context
+#: package/contents/ui/ConfigIcons.qml:349
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog"
+#| msgid "Configure Preview Plugins…"
+msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Configurer les modules externes d'aperçu..."
 

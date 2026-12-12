@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 15:24+0000\n"
-"PO-Revision-Date: 2026-10-03 15:51+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -36,13 +36,7 @@ msgid "No flag available"
 msgstr "Нема заставе"
 
 #: qml/configGeneral.qml:113
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens kcm_keyboard"
-#| msgid "Configure…"
+#, kde-format
 msgctxt "@action:button opens kcm_keyboard"
 msgid "Configure Layouts…"
-msgstr "Подеси…"
-
-#~ msgctxt "@label prefixed to button, as in 'keyboard layouts'"
-#~ msgid "Layouts:"
-#~ msgstr "Распореди:"
+msgstr "Подеси распореде…"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 4.2\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-10 09:14+0000\n"
+"POT-Creation-Date: 2026-12-11 18:46+0000\n"
 "PO-Revision-Date: 2026-05-21 22:00+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -51,97 +51,117 @@ msgctxt "@label:listbox filter mode"
 msgid "Files:"
 msgstr "Fájlok:"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Show all"
 msgstr "Összes megjelenítése"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Show matching"
 msgstr "Illeszkedők megjelenítése"
 
-#: package/contents/ui/ConfigFilter.qml:64
+#: package/contents/ui/ConfigFilter.qml:66
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Hide matching"
 msgstr "Illeszkedők elrejtése"
 
-#: package/contents/ui/ConfigFilter.qml:69
+#: package/contents/ui/ConfigFilter.qml:72
+#, fuzzy, kde-format
+#| msgctxt "@option:check prefix"
+#| msgid "Show hidden files:"
+msgctxt "@option:check prefix"
+msgid "Show hidden files"
+msgstr "Rejtett fájlok megjelenítése:"
+
+#: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
 msgctxt "@label:textbox"
 msgid "File name pattern:"
 msgstr "Fájlnévminta:"
 
-#: package/contents/ui/ConfigFilter.qml:76
+#: package/contents/ui/ConfigFilter.qml:85
 #, kde-format
 msgctxt "@label:textbox filter list by"
 msgid "File types:"
 msgstr "Fájltípusok:"
 
-#: package/contents/ui/ConfigFilter.qml:82
-#, kde-format
-msgctxt "@option:check prefix"
-msgid "Show hidden files:"
-msgstr "Rejtett fájlok megjelenítése:"
-
-#: package/contents/ui/ConfigFilter.qml:111
+#: package/contents/ui/ConfigFilter.qml:118
 #, kde-format
 msgctxt "@title:column"
 msgid "File Type"
 msgstr "Fájltípus"
 
-#: package/contents/ui/ConfigFilter.qml:112
+#: package/contents/ui/ConfigFilter.qml:119
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
 msgstr "Leírás"
 
-#: package/contents/ui/ConfigFilter.qml:182
+#: package/contents/ui/ConfigFilter.qml:189
 #, kde-format
 msgctxt "@action:button tooltip only Select all filetypes"
 msgid "Select All"
 msgstr "Összes kijelölése"
 
-#: package/contents/ui/ConfigFilter.qml:192
+#: package/contents/ui/ConfigFilter.qml:199
 #, kde-format
 msgctxt "@action:button tooltip only Deselect all filetypes"
 msgid "Deselect All"
 msgstr "A kijelölés megszüntetése"
 
-#: package/contents/ui/ConfigFilter.qml:201
+#: package/contents/ui/ConfigFilter.qml:208
 #, kde-format
 msgctxt "@action:button tooltip only, ascending/descending"
 msgid "Switch Sort Order"
 msgstr "Rendezési sorrend megfordítása"
 
-#: package/contents/ui/ConfigIcons.qml:61
+#: package/contents/ui/ConfigIcons.qml:53
 #, kde-format
 msgctxt "@title:group prefix for checkbox + button"
 msgid "Panel button:"
 msgstr "Panelgomb:"
 
-#: package/contents/ui/ConfigIcons.qml:67
+#: package/contents/ui/ConfigIcons.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Use a custom icon"
 msgstr "Egyedi ikon használata"
 
-#: package/contents/ui/ConfigIcons.qml:100
+#: package/contents/ui/ConfigIcons.qml:90
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
 msgstr "Kiválasztás…"
 
-#: package/contents/ui/ConfigIcons.qml:106
+#: package/contents/ui/ConfigIcons.qml:96
 #, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Clear Icon"
 msgstr "Ikon visszaállítása"
 
-#: package/contents/ui/ConfigIcons.qml:126
+#: package/contents/ui/ConfigIcons.qml:112
+#, kde-format
+msgctxt "whether to use icon or list view"
+msgid "View mode:"
+msgstr "Nézetmód:"
+
+#: package/contents/ui/ConfigIcons.qml:116
+#, kde-format
+msgctxt "@item:inlistbox show icons in a list"
+msgid "List"
+msgstr "Lista"
+
+#: package/contents/ui/ConfigIcons.qml:117
+#, kde-format
+msgctxt "@item:inlistbox show icons in a grid"
+msgid "Grid"
+msgstr "Rács"
+
+#: package/contents/ui/ConfigIcons.qml:121
 #, fuzzy, kde-format
 #| msgctxt "@label:listbox columns/rows"
 #| msgid "Arrangement:"
@@ -161,213 +181,209 @@ msgctxt "@item:inlistbox arrangement of icons"
 msgid "In Columns"
 msgstr "Oszlopokban"
 
-#: package/contents/ui/ConfigIcons.qml:139
+#: package/contents/ui/ConfigIcons.qml:140
 #, kde-format
 msgctxt "@label:listbox, LtR/RtL"
 msgid "Sort Alignment:"
 msgstr "Rendezés igazítása:"
 
-#: package/contents/ui/ConfigIcons.qml:142
+#: package/contents/ui/ConfigIcons.qml:143
 #, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Left-to-Right"
 msgstr "Balról jobbra"
 
-#: package/contents/ui/ConfigIcons.qml:143
+#: package/contents/ui/ConfigIcons.qml:144
 #, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Right-to-Left"
 msgstr "Jobbról balra"
 
-#: package/contents/ui/ConfigIcons.qml:165
-#, kde-format
-msgctxt "@option:check lock icon positions"
-msgid "Lock in place"
-msgstr "Rögzítés"
-
-#: package/contents/ui/ConfigIcons.qml:179
+#: package/contents/ui/ConfigIcons.qml:156
 #, kde-format
 msgctxt "@label:listbox sort items by field"
 msgid "Sort by:"
 msgstr "Rendezés:"
 
-#: package/contents/ui/ConfigIcons.qml:189
+#: package/contents/ui/ConfigIcons.qml:170
 #, kde-format
 msgctxt "@item:inlistbox sort icons manually"
 msgid "Manual"
 msgstr "Kézi"
 
-#: package/contents/ui/ConfigIcons.qml:190
+#: package/contents/ui/ConfigIcons.qml:171
 #, kde-format
 msgctxt "@item:inlistbox sort icons by name"
 msgid "Name"
 msgstr "Név"
 
-#: package/contents/ui/ConfigIcons.qml:191
+#: package/contents/ui/ConfigIcons.qml:172
 #, kde-format
 msgctxt "@item:inlistbox sort icons by size"
 msgid "Size"
 msgstr "Méret"
 
-#: package/contents/ui/ConfigIcons.qml:192
+#: package/contents/ui/ConfigIcons.qml:173
 #, kde-format
 msgctxt "@item:inlistbox sort icons by file type"
 msgid "Type"
 msgstr "Típus"
 
-#: package/contents/ui/ConfigIcons.qml:193
+#: package/contents/ui/ConfigIcons.qml:174
 #, kde-format
 msgctxt "@item:inlistbox sort icons by date"
 msgid "Date"
 msgstr "Dátum"
 
-#: package/contents/ui/ConfigIcons.qml:209
+#: package/contents/ui/ConfigIcons.qml:198
+#, kde-format
+msgctxt "@option:check lock icon positions"
+msgid "Lock in place"
+msgstr "Rögzítés"
+
+#: package/contents/ui/ConfigIcons.qml:207
 #, kde-format
 msgctxt "@option:check sort icons in descending order"
 msgid "Descending"
 msgstr "Csökkenő"
 
-#: package/contents/ui/ConfigIcons.qml:217
+#: package/contents/ui/ConfigIcons.qml:214
 #, kde-format
 msgctxt "@option:check sort icons with folders first"
 msgid "Folders first"
 msgstr "Mappák előre"
 
-#: package/contents/ui/ConfigIcons.qml:231
-#, kde-format
-msgctxt "whether to use icon or list view"
-msgid "View mode:"
-msgstr "Nézetmód:"
-
-#: package/contents/ui/ConfigIcons.qml:233
-#, kde-format
-msgctxt "@item:inlistbox show icons in a list"
-msgid "List"
-msgstr "Lista"
-
-#: package/contents/ui/ConfigIcons.qml:234
-#, kde-format
-msgctxt "@item:inlistbox show icons in a grid"
-msgid "Grid"
-msgstr "Rács"
-
-#: package/contents/ui/ConfigIcons.qml:245
+#: package/contents/ui/ConfigIcons.qml:221
 #, kde-format
 msgctxt "@label:slider"
 msgid "Icon size:"
 msgstr "Ikonméret:"
 
-#: package/contents/ui/ConfigIcons.qml:260
+#: package/contents/ui/ConfigIcons.qml:240
 #, kde-format
 msgctxt "@item:inrange smallest icon size"
 msgid "Small"
 msgstr "Kicsi"
 
-#: package/contents/ui/ConfigIcons.qml:269
+#: package/contents/ui/ConfigIcons.qml:246
 #, kde-format
 msgctxt "@item:inrange largest icon size"
 msgid "Large"
 msgstr "Nagy"
 
-#: package/contents/ui/ConfigIcons.qml:278
+#: package/contents/ui/ConfigIcons.qml:252
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Label width:"
 msgstr "Címkeszélesség:"
 
-#: package/contents/ui/ConfigIcons.qml:281
+#: package/contents/ui/ConfigIcons.qml:259
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Narrow"
 msgstr "Keskeny"
 
-#: package/contents/ui/ConfigIcons.qml:282
+#: package/contents/ui/ConfigIcons.qml:260
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Medium"
 msgstr "Közepes"
 
-#: package/contents/ui/ConfigIcons.qml:283
+#: package/contents/ui/ConfigIcons.qml:261
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Wide"
 msgstr "Széles"
 
-#: package/contents/ui/ConfigIcons.qml:291
+#: package/contents/ui/ConfigIcons.qml:269
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Text lines:"
 msgstr "Szövegsorok:"
 
-#: package/contents/ui/ConfigIcons.qml:307
+#: package/contents/ui/ConfigIcons.qml:282
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "When hovering over icons:"
 msgstr "Ikonokra rámutatáskor:"
 
-#: package/contents/ui/ConfigIcons.qml:309
-#, kde-format
+#: package/contents/ui/ConfigIcons.qml:284
+#, fuzzy, kde-format
+#| msgctxt "@option:check When hovering over icons…"
+#| msgid "Show tooltips"
 msgctxt "@option:check When hovering over icons…"
-msgid "Show tooltips"
+msgid "Show details in tooltip"
 msgstr "Tippek megjelenítése"
 
-#: package/contents/ui/ConfigIcons.qml:316
+#: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show selection markers"
 msgstr "Kijelölésjelzők megjelenítése"
 
-#: package/contents/ui/ConfigIcons.qml:323
+#: package/contents/ui/ConfigIcons.qml:300
 #, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show folder preview popups"
 msgstr "Mappaelőnézeti felugrók megjelenítése"
 
-#: package/contents/ui/ConfigIcons.qml:335
+#: package/contents/ui/ConfigIcons.qml:309
 #, kde-format
 msgctxt "@title:group"
 msgid "Typing on the desktop:"
 msgstr "Asztalon gépeléskor:"
 
-#: package/contents/ui/ConfigIcons.qml:341
+#: package/contents/ui/ConfigIcons.qml:314
 #, kde-format
 msgctxt "@option:radio Typing on the desktop selects items"
 msgid "Selects items"
 msgstr "Elemek kiválasztása"
 
-#: package/contents/ui/ConfigIcons.qml:347
+#: package/contents/ui/ConfigIcons.qml:323
 #, kde-format
 msgctxt "@option:radio Typing on the desktop activates KRunner"
 msgid "Activates KRunner"
 msgstr "KRunner aktiválása"
 
-#: package/contents/ui/ConfigIcons.qml:363
+#: package/contents/ui/ConfigIcons.qml:331
 #, kde-format
 msgctxt "@label prefix for checkbox"
 msgid "Rename:"
 msgstr "Átnevezés:"
 
-#: package/contents/ui/ConfigIcons.qml:367
+#: package/contents/ui/ConfigIcons.qml:334
 #, kde-format
 msgctxt "@option:check"
 msgid "Rename inline by clicking selected item's text"
 msgstr "Átnevezés helyben a kijelölt elem szövegére kattintva"
 
-#: package/contents/ui/ConfigIcons.qml:378
+#: package/contents/ui/ConfigIcons.qml:338
 #, kde-format
 msgctxt "@title:group prefix for checkbox and button"
 msgid "Previews:"
 msgstr "Előnézetek:"
 
-#: package/contents/ui/ConfigIcons.qml:380
-#, kde-format
+#: package/contents/ui/ConfigIcons.qml:341
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show preview thumbnails"
 msgctxt "@option:check"
-msgid "Show preview thumbnails"
+msgid "Show thumbnails"
 msgstr "Előnézeti bélyegképek megjelenítése"
 
-#: package/contents/ui/ConfigIcons.qml:388
-#, kde-format
+#: package/contents/ui/ConfigIcons.qml:348
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog"
+#| msgid "Configure Preview Plugins…"
 msgctxt "@action:button opens dialog"
+msgid "Configure…"
+msgstr "Előnézet bővítmény beállítása…"
+
+#: package/contents/ui/ConfigIcons.qml:349
+#, fuzzy, kde-format
+#| msgctxt "@action:button opens dialog"
+#| msgid "Configure Preview Plugins…"
+msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Előnézet bővítmény beállítása…"
 

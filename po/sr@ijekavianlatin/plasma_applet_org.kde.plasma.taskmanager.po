@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.taskmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:11+0000\n"
-"PO-Revision-Date: 2026-10-07 11:45+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
@@ -133,62 +133,46 @@ msgstr "Ponašanje"
 #, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr ""
+msgstr "U oblačićima zadataka:"
 
 #: qml/ConfigAppearance.qml:54
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
-msgstr "prikazuje male preglede prozora"
+msgstr "Prikaži male preglede prozora"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
-msgstr "Sakrij ostale prozore pri lebdjenju nad pregledima"
+msgstr "Sakrij ostale prozore pri lebdjenju nad pregledom"
 
 #: qml/ConfigAppearance.qml:63
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr "Sakrij ostale prozore pri lebdjenju nad oblačićima"
+msgstr "Sakrij ostale prozore pri lebdjenju nad zadatkom"
 
 #: qml/ConfigAppearance.qml:71
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "Prikaži upravljanje medijumima i jačinom u oblačiću"
+msgstr "Prikaži upravljanje medijumima i jačinom"
 
 #: qml/ConfigAppearance.qml:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "Prikaži pokazatelj kad zadatak pušta zvuk"
+msgstr "Za zadatke koji puštaju zvuk:"
 
 #: qml/ConfigAppearance.qml:85
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "Prikaži pokazatelj kad zadatak pušta zvuk"
+msgstr "Prikaži pokazatelj na ikonici zadatka"
 
 #: qml/ConfigAppearance.qml:97
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Utišaj zadatak klikom na pokazatelj"
@@ -197,15 +181,13 @@ msgstr "Utišaj zadatak klikom na pokazatelj"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "Na panelu:"
 
 #: qml/ConfigAppearance.qml:109
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "Popuni slobodan prostor na panelu"
+msgstr "Popuni raspoloživi slobodan prostor"
 
 #: qml/ConfigAppearance.qml:113
 #, kde-format
@@ -1020,11 +1002,3 @@ msgstr "Takođe dostupan u %1|/|Takođe dostupan u $[lok %1]"
 msgctxt "Which activities a window is currently on"
 msgid "Available on %1"
 msgstr "Dostupan u %1|/|Dostupan u $[lok %1]"
-
-#~ msgctxt "@label for several checkboxes"
-#~ msgid "General:"
-#~ msgstr "Opšte:"
-
-#~ msgctxt "@option:check section General"
-#~ msgid "Show small window previews when hovering over tasks"
-#~ msgstr "Prikaži male preglede prozora pri lebdjenju nad zadacima"

@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.windowlist\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-29 18:03+0000\n"
-"PO-Revision-Date: 2026-10-03 15:51+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -65,18 +65,16 @@ msgid "Not applicable when the widget is on the Desktop."
 msgstr "Није применљиво кад је виџет на површи."
 
 #: ConfigGeneral.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:checkbox"
-#| msgid "Open on hover:"
+#, kde-format
 msgctxt "@label:checkbox completes … open afer (configurable delay)"
 msgid "When hovered:"
-msgstr "Отварање при лебдењу:"
+msgstr "При лебдењу:"
 
 #: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
 msgid "Open after"
-msgstr ""
+msgstr "Отвори после"
 
 #: ConfigGeneral.qml:93
 #, kde-format
@@ -89,10 +87,7 @@ msgstr[2] "%1 ms"
 msgstr[3] "%1 ms"
 
 #: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgctxt "short for millisecond(s)"
-#| msgid "ms"
-#| msgid_plural "ms"
+#, kde-format
 msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
@@ -102,12 +97,10 @@ msgstr[2] "ms"
 msgstr[3] "ms"
 
 #: ConfigGeneral.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox accessible %1 is milliseconds"
-#| msgid "Hover open delay %1 ms"
+#, kde-format
 msgctxt "@label:spinbox accessible name"
 msgid "Hover open delay"
-msgstr "Застој отварања при лебдењу %1 ms"
+msgstr "Застој отварања при лебдењу"
 
 #: ConfigGeneral.qml:113
 #, kde-format
@@ -193,7 +186,3 @@ msgstr "Нема отворених прозора"
 msgctxt "@title:window title shown e.g. for desktop and expanded widgets"
 msgid "Plasma Desktop"
 msgstr "Плазма површ"
-
-#~ msgctxt "@option:check open-on-hover is enabled, with the following delay:"
-#~ msgid "Enabled, with delay:"
-#~ msgstr "Укључено, са застојем:"

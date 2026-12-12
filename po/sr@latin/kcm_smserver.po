@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:27+0000\n"
-"PO-Revision-Date: 2026-10-07 14:30+0200\n"
+"PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -120,17 +120,16 @@ msgid "Session Restore"
 msgstr "Obnavljanje sesije"
 
 #: ui/main.qml:79
-#, fuzzy, kde-format
-#| msgid "On login"
+#, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
-msgstr "Po prijavljivanju"
+msgstr "Pri prijavljivanju:"
 
 #: ui/main.qml:82
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
-msgstr ""
+msgstr "Povrati programe iz prethodne sesije"
 
 #: ui/main.qml:93
 #, kde-format
@@ -139,21 +138,17 @@ msgid ""
 "When you log back in, Plasma will automatically reopen applications and "
 "windows that were running when you last logged out."
 msgstr ""
+"Kad se ponovo prijavite, Plasma će automatski ponovo otvoriti programe i "
+"prozore koji su bili pokrenuti kad ste se poslednji put odjavili."
 
 #: ui/main.qml:101
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
-msgstr ""
+msgstr "Povrati ručno sačuvanu sesiju"
 
 #: ui/main.qml:112
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <interface>Save Session</interface> button will appear in the "
-#| "<interface>Application Launcher</interface> menu. When you click it, "
-#| "Plasma will remember the apps that are open and restore them on the next "
-#| "login. Click it again to replace the set of remembered apps."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Adds a <interface>Save Session</interface> button to the "
@@ -161,29 +156,22 @@ msgid ""
 "will remember the open apps and restore them on the next login. Click it "
 "again to replace the set of remembered apps."
 msgstr ""
-"Dugme <interface>Sačuvaj sesiju</interface> pojaviće se u meniju "
+"Dodaje dugme <interface>Sačuvaj sesiju</interface> u meni "
 "<interface>Pokretač programa</interface>. Kad kliknete na njega, Plasma će "
 "zapamtiti otvorene programe i obnoviti ih pri sledećem prijavljivanju. "
 "Kliknite ponovo da zamenite skup zapamćenih programa."
 
 #: ui/main.qml:121
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:radio Here 'session' refers to the technical concept of session "
-#| "restoration, whereby the windows that were open on logout are re-opened "
-#| "on the next login"
-#| msgid "Start with an empty session"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Pokreni praznu sesiju"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
-msgstr "Ignorisani programi:"
+msgstr "Podesi ignorisane programe…"
 
 #: ui/main.qml:148
 #, kde-format
@@ -193,84 +181,49 @@ msgid ""
 "apps. Use each application's desktop file identifier (e.g. org.kde.kate."
 "desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgstr ""
+"Sprečava da se navedeni programi automatski pokreću zajedno sa ostalim "
+"programima obnovljenim iz sesije. Koristite identifikator .desktop fajla "
+"svakog programa (npr. org.kde.kate.desktop) ili, za programe koji koriste "
+"XWayland, ime izvršnog fajla (npr. xterm)."
 
 #: ui/main.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
-msgstr "Ignorisani programi:"
+msgstr "Ignorisani programi"
 
 #: ui/main.qml:171
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr ""
+msgstr "Unesite program (npr. org.kde.kate.desktop ili xterm)"
 
 #: ui/main.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
-msgstr "Ignorisani programi:"
+msgstr "Ignoriši ovaj program"
 
 #: ui/main.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
-msgstr "Ignorisani programi:"
+msgstr "Dodaj %1 na spisak ignorisanih programa"
 
 #: ui/main.qml:180
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
-msgstr ""
+msgstr "Dodaj program na spisak ignorisanih programa"
 
 #: ui/main.qml:214
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "Ukloni"
 
 #: ui/main.qml:215
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
-msgstr ""
-
-#~ msgctxt "@title:group"
-#~ msgid "General"
-#~ msgstr "Opšte"
-
-#~ msgctxt "@title:group prefix for radiobuttons"
-#~ msgid "On login, launch apps that were open:"
-#~ msgstr "Po prijavljivanju pokreni programe koji su bili otvoreni:"
-
-#~ msgctxt "@option:radio Automatic style of session restoration"
-#~ msgid "On last logout"
-#~ msgstr "Pri poslednjem odjavljivanju"
-
-#~ msgctxt "@option:radio Manual style of session restoration"
-#~ msgid "When session was manually saved"
-#~ msgstr "Kad je sesija ručno sačuvana"
-
-#~ msgctxt "@info:whatsthis contextualhelpbutton tooltip"
-#~ msgid ""
-#~ "Write apps' desktop file identifier or, on X11, executable names here "
-#~ "(separated by commas or colons, for example 'xterm:org.kde.konsole."
-#~ "desktop' or 'xterm,org.kde.konsole.desktop') to prevent them from "
-#~ "autostarting along with other session-restored apps."
-#~ msgstr ""
-#~ "Ovde upišite identifikatore .desktop fajlova programa ili, na prozorskom "
-#~ "sistemu X11, imena izvršnih fajlova (razdvojene zarezima ili dvotačkama, "
-#~ "na primer „xterm:org.kde.konsole.desktop“ ili „xterm,org.kde.konsole."
-#~ "desktop“), da se ne bi automatski pokretali zajedno sa ostalim programima "
-#~ "obnovljenim iz sesije."
-
-#~ msgctxt "@title:group"
-#~ msgid "Firmware"
-#~ msgstr "Firmver"
+msgstr "Ukloni %1 sa spiska ignorisanih programa"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 01:08+0000\n"
-"PO-Revision-Date: 2026-01-08 05:11+0100\n"
+"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"PO-Revision-Date: 2026-12-11 06:03+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: label, entry (colorScheme), group (General)
 #: landingpage_kdeglobalssettings.kcfg:9
@@ -56,33 +56,31 @@ msgstr "გარეგნობის გლობალური პაკე�
 msgid "Animation speed"
 msgstr "ანიმაციის სიჩქარე"
 
-#: ui/LookAndFeelBox.qml:106
+#: ui/LookAndFeelBox.qml:95
 #, kde-format
 msgctxt "@action:button"
 msgid "Change global theme"
 msgstr "გლობალური თემის შეცვლა"
 
-#: ui/LookAndFeelBox.qml:187
+#: ui/LookAndFeelBox.qml:177
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
 msgstr "გლობალური თემა"
 
 #: ui/main.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme:"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme"
-msgstr "თემა:"
+msgstr "თემა"
 
-#: ui/main.qml:103
+#: ui/main.qml:99
 #, kde-format
 msgctxt "Switch between dark and light look and feel packages automatically"
 msgid "Automatic"
 msgstr "ავტომატური"
 
-#: ui/main.qml:129
+#: ui/main.qml:125
 #, kde-format
 msgctxt ""
 "@info:tooltip 1 is the name of a light global theme, 2 is the name of a dark "
@@ -90,79 +88,72 @@ msgctxt ""
 msgid "Use “%1” during the day and “%2” at night"
 msgstr "\"%1\"-ის გამოყენება დღისით და \"%2\"-ის ღამით"
 
-#: ui/main.qml:143
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#: ui/main.qml:134
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings"
-msgstr "გარეგნობის მეტი პარამეტრი:"
+msgstr "გარეგნობის მეტი პარამეტრი"
 
-#: ui/main.qml:159
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:button as in, 'this will take you to the General Behavior KCM'"
-#| msgid "General Behavior"
+#: ui/main.qml:150
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "Behavior"
-msgstr "ზოგადი ქცევა"
+msgstr "ქცევა"
 
-#: ui/main.qml:200
+#: ui/main.qml:191
 #, kde-format
 msgctxt "@title:slider"
 msgid "Animation speed:"
 msgstr "ანიმაციის სიჩქარე:"
 
-#: ui/main.qml:210
+#: ui/main.qml:201
 #, kde-format
 msgctxt "Animation speed"
 msgid "Slow"
 msgstr "ნელი"
 
-#: ui/main.qml:217
+#: ui/main.qml:208
 #, kde-format
 msgctxt "Animation speed"
 msgid "Instant"
 msgstr "მყისი"
 
-#: ui/main.qml:227
+#: ui/main.qml:218
 #, kde-format
 msgctxt ""
 "part of a sentence: 'Clicking files or folders [opens them/selects them]'"
 msgid "Clicking files or folders:"
 msgstr "დაწკაპუნება ფაილზე ან საქაღალდეზე:"
 
-#: ui/main.qml:232
+#: ui/main.qml:223
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders selects them'"
 msgid "Selects them"
 msgstr "მონიშნავს"
 
-#: ui/main.qml:238
+#: ui/main.qml:229
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Open by double-clicking instead"
 msgstr "გახსნა ორმაგი წკაპით"
 
-#: ui/main.qml:254
+#: ui/main.qml:245
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders opens them'"
 msgid "Opens them"
 msgstr "გახსნის მათ"
 
-#: ui/main.qml:259
+#: ui/main.qml:250
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "არჩიეთ ჩანაწერის არჩევის სანიშნზე დაწკაპუნებით"
 
-#: ui/main.qml:281
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages:"
+#: ui/main.qml:272
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
-msgstr "ყველაზე ხშირად გამოყენებული გვერდები:"
+msgstr "ყველაზე ხშირად გამოყენებული გვერდები"
 
 #~ msgctxt "@title:group translate as short as possible"
 #~ msgid "More behavior settings:"
