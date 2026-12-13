@@ -32,11 +32,10 @@ Kirigami.Form {
             contentItem: ColumnLayout {
                 Kirigami.FormData.buddyFor: magnificationSlider
                 spacing: Kirigami.Units.smallSpacing
-
                 QQC2.Slider {
                     id: magnificationSlider
 
-                    Layout.preferredWidth: Kirigami.Units.gridUnit * 15
+                    Layout.fillWidth: true
 
                     KCMUtils.SettingStateBinding {
                         configObject: kcm.shakeCursorSettings

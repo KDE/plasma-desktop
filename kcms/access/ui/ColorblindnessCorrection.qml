@@ -72,10 +72,9 @@ ColumnLayout {
                 contentItem: ColumnLayout {
                     Kirigami.FormData.buddyFor: intensitySlider
                     spacing: Kirigami.Units.smallSpacing
-
                     QQC2.Slider {
                         id: intensitySlider
-                        Layout.preferredWidth: Kirigami.Units.gridUnit * 15
+                        Layout.fillWidth: true
 
                         KCM.SettingStateBinding {
                             configObject: kcm.colorblindnessCorrectionSettings
@@ -91,7 +90,6 @@ ColumnLayout {
 
                     RowLayout {
                         spacing: 0
-                        Layout.preferredWidth: intensitySlider.width
 
                         QQC2.Label {
                             text: i18nc("@label Mild color blindness correction intensity", "Mild")
