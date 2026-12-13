@@ -139,6 +139,11 @@ void DateAndTime::setDate(const QDate &date)
     if (m_ntpEnabled || m_dateTime.date() == date) {
         return;
     }
+    // If the date has never been picked yet we need to get the system time to stop
+    // it defaulting to midnight.
+    if (!m_dateTime.isValid()) {
+        m_dateTime.setTime(m_systemDateTime.time());
+    }
     m_dateTime.setDate(date);
     checkNeedsSave();
     Q_EMIT dateTimeChanged();
