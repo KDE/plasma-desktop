@@ -15,12 +15,15 @@ import org.kde.kitemmodels as KItemModels
 import org.kde.kcmutils as KCM
 
 KCM.ScrollViewKCM {
-    id: configIcons
+    id: configFilter
 
     property alias cfg_filterMode: filterMode.currentIndex
     property alias cfg_filterPattern: filterPattern.text
     property alias cfg_filterMimeTypes: mimeTypesModel.checkedTypes
     property alias cfg_showHiddenFiles: showHiddenFiles.checked
+
+    property string filterText: ""
+    onFilterTextChanged: mimeTypesView.currentIndex = -1
 
     KItemModels.KSortFilterProxyModel {
         id: filteredMimeTypesModel
@@ -29,7 +32,7 @@ KCM.ScrollViewKCM {
             id: mimeTypesModel
         }
 
-        filterRegularExpression: RegExp(mimeFilter.text, "i")
+        filterRegularExpression: RegExp(configFilter.filterText, "i")
         filterRoleName: "name"
 
         sortRoleName: "name"
@@ -57,13 +60,17 @@ KCM.ScrollViewKCM {
         }
     }
 
+    forceFooterSeparator: true
     header: Kirigami.Form {
         Kirigami.FormGroup {
             Kirigami.FormEntry {
-                title: i18nc("@label:listbox filter mode", "Files:")
+                title: i18nc("@label:listbox filter mode", "Show:")
                 contentItem: ComboBox {
                     id: filterMode
-                    model: [i18nc("@item:inlistbox filter mode", "Show all"), i18nc("@item:inlistbox filter mode", "Show matching"), i18nc("@item:inlistbox filter mode", "Hide matching")]
+                    model: [
+                        i18nc("@item:inlistbox filter mode", "All files"),
+                        i18nc("@item:inlistbox filter mode", "Only matching files"),
+                        i18nc("@item:inlistbox filter mode", "All files except matching files")]
                 }
             }
             Kirigami.FormEntry {
@@ -78,13 +85,6 @@ KCM.ScrollViewKCM {
                 contentItem: TextField {
                     id: filterPattern
                     inputMethodHints: Qt.ImhNoPredictiveText
-                }
-            }
-            Kirigami.FormEntry {
-                enabled: (filterMode.currentIndex > 0)
-                title: i18nc("@label:textbox filter list by", "File types:")
-                contentItem: Kirigami.SearchField {
-                    id: mimeFilter
                 }
             }
         }
@@ -105,115 +105,66 @@ KCM.ScrollViewKCM {
 
         Keys.onSpacePressed: toggleCurrent()
 
-        header: HorizontalHeaderView {
-            id: headerView
-            z: 9
-            implicitWidth: mimeTypesView.width
-            rowHeightProvider: function () {
-                return Kirigami.Units.gridUnit * 2
-            }
-            clip: true // This removes event handling blocking by the header
-            model: ListModel {
-                Component.onCompleted: {
-                    append({ display: i18nc("@title:column", "File Type") });
-                    append({ display: i18nc("@title:column", "Description") });
+        header: Kirigami.InlineViewHeader {
+            width: mimeTypesView.width
+            text: i18nc("@title:group listview header", "File Types")
+            actions: [
+                Kirigami.Action {
+                    displayComponent: Kirigami.SearchField {
+                        id: mimeFilter
+                        Binding {
+                            configFilter.filterText: mimeFilter.text
+                        }
+                    }
+                },
+                Kirigami.Action {
+                    text: i18nc("@action:button tooltip only Select all filetypes", "Select All")
+                    icon.name: "edit-select-all"
+                    onTriggered: filteredMimeTypesModel.checkFiltered()
+                },
+                Kirigami.Action {
+                    text: i18nc("@action:button tooltip only Select all filetypes", "Select None")
+                    icon.name: "edit-select-all"
+                    onTriggered: filteredMimeTypesModel.uncheckFiltered()
+                },
+                Kirigami.Action {
+                    text: filteredMimeTypesModel.sortOrder === Qt.AscendingOrder
+                        ? i18nc("@action:button changes sort order", "Sorted A-Z")
+                        : i18nc("@action:button changes sort order", "Sorted Z-A")
+                    icon.name: filteredMimeTypesModel.sortOrder === Qt.AscendingOrder
+                        ? "view-sort-ascending-symbolic"
+                        : "view-sort-descending-symbolic"
+                    displayHint: Kirigami.DisplayHint.IconOnly
+                    onTriggered: {
+                        onClicked: {
+                            filteredMimeTypesModel.sortOrder = filteredMimeTypesModel.sortOrder === Qt.AscendingOrder ? Qt.DescendingOrder : Qt.AscendingOrder;
+                            filteredMimeTypesModel.sort(0, filteredMimeTypesModel.sortOrder);
+                        }
+                    }
                 }
-            }
-            interactive: false
-            columnWidthProvider: function(column) {
-                if (column === 0) {
-                    return mimeTypesView.columnSize;
-                } else {
-                    return mimeTypesView.width - mimeTypesView.columnSize;
-                }
-            }
+            ]
         }
 
-        delegate: ItemDelegate {
+        delegate: Kirigami.CheckSubtitleDelegate {
             id: delegate
             width: mimeTypesView.width
             required property string name
             required property string comment
             required property var decoration
 
-            contentItem: RowLayout {
-                Layout.fillWidth: true
-                Layout.preferredHeight: Kirigami.Units.iconSizes.small
-                RowLayout {
-                    Layout.preferredWidth: mimeTypesView.columnSize
-                    Layout.maximumWidth: mimeTypesView.columnSize
-                    Layout.fillHeight: true
-                    CheckBox {
-                        Layout.fillHeight: true
-                        checked: mimeTypesModel.checkedTypes.indexOf(delegate.name) >= 0
-                        onToggled: {
-                            let idx = mimeTypesModel.checkedTypes.indexOf(delegate.name);
-                            if (idx >= 0) {
-                                mimeTypesModel.checkedTypes.splice(idx, 1);
-                            } else {
-                                mimeTypesModel.checkedTypes.push(delegate.name)
-                            }
-                        }
-                    }
-                    Kirigami.Icon {
-                        Layout.fillHeight: true
-                        implicitWidth: Kirigami.Units.iconSizes.small
-                        implicitHeight: Kirigami.Units.iconSizes.small
-                        animated: false // TableView reuses delegates, avoid animation when sorting/filtering.
-                        source: delegate.decoration
-                    }
-                    Label {
-                        text: delegate.name
-                        elide: Text.ElideRight
-                        Layout.fillWidth: true
-                        Layout.fillHeight: true
-                    }
-                }
-                Label {
-                    text: delegate.comment
-                    elide: Text.ElideRight
-                    Layout.fillWidth: true
-                    Layout.fillHeight: true
+            text: name
+            subtitle: comment
+            icon.name: decoration
+            checked: mimeTypesModel.checkedTypes.indexOf(delegate.name) >= 0
+
+            onToggled: {
+                let idx = mimeTypesModel.checkedTypes.indexOf(delegate.name);
+                if (idx >= 0) {
+                    mimeTypesModel.checkedTypes.splice(idx, 1);
+                } else {
+                    mimeTypesModel.checkedTypes.push(delegate.name)
                 }
             }
-        }
-    }
-    footer: RowLayout {
-        id: selectLayout
-        Button {
-            id: selectAllButton
-            enabled: (filterMode.currentIndex > 0)
-            icon.name: "edit-select-all"
-            ToolTip.delay: Kirigami.Units.toolTipDelay
-            ToolTip.visible: (Kirigami.Settings.isMobile ? pressed : hovered) && ToolTip.text.length > 0
-            ToolTip.text: i18nc("@action:button tooltip only Select all filetypes", "Select All")
-            onClicked: filteredMimeTypesModel.checkFiltered()
-        }
-
-        Button {
-            id: deselectAllButton
-            enabled: (filterMode.currentIndex > 0)
-            icon.name: "edit-select-none"
-            ToolTip.delay: Kirigami.Units.toolTipDelay
-            ToolTip.visible: (Kirigami.Settings.isMobile ? pressed : hovered) && ToolTip.text.length > 0
-            ToolTip.text: i18nc("@action:button tooltip only Deselect all filetypes", "Deselect All")
-            onClicked: filteredMimeTypesModel.uncheckFiltered()
-        }
-
-        Button {
-            enabled: (filterMode.currentIndex > 0)
-            icon.name: filteredMimeTypesModel.sortOrder === Qt.AscendingOrder ? "view-sort-ascending-symbolic" : "view-sort-descending-symbolic"
-            ToolTip.delay: Kirigami.Units.toolTipDelay
-            ToolTip.visible: (Kirigami.Settings.isMobile ? pressed : hovered) && ToolTip.text.length > 0
-            ToolTip.text: i18nc("@action:button tooltip only, ascending/descending", "Switch Sort Order")
-            onClicked: {
-                filteredMimeTypesModel.sortOrder = filteredMimeTypesModel.sortOrder === Qt.AscendingOrder ? Qt.DescendingOrder : Qt.AscendingOrder;
-                filteredMimeTypesModel.sort(0, filteredMimeTypesModel.sortOrder);
-            }
-        }
-
-        Item {
-            Layout.fillWidth: true
         }
     }
 }
