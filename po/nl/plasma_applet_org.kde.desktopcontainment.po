@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-12-10 16:02+0100\n"
+"PO-Revision-Date: 2026-12-12 17:56+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
@@ -67,12 +67,10 @@ msgid "Hide matching"
 msgstr "Overeenkomsten verbergen"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Verborgen bestanden tonen:"
+msgstr "Verborgen bestanden tonen"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -303,12 +301,10 @@ msgid "When hovering over icons:"
 msgstr "Bij zweven boven pictogrammen:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Tekstballonnen tonen"
+msgstr "Details in tekstballonnen tonen"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -360,25 +356,19 @@ msgid "Previews:"
 msgstr "Voorvertoningen:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Voorbeeldweergave van miniaturen tonen"
+msgstr "Miniaturen tonen"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Voorbeeldplug-ins configureren…"
+msgstr "Configureren…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Voorbeeldplug-ins configureren…"

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.desktopcontainment\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-12-11 16:41+0100\n"
+"PO-Revision-Date: 2026-12-12 17:54+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -68,12 +68,10 @@ msgid "Hide matching"
 msgstr "Ocultar coincidentes"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Mostrar archivos ocultos:"
+msgstr "Mostrar archivos ocultos"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -304,12 +302,10 @@ msgid "When hovering over icons:"
 msgstr "Al situar el puntero sobre los iconos:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Mostrar ayudas emergentes"
+msgstr "Mostrar detalles en la ayuda emergente"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -360,25 +356,19 @@ msgid "Previews:"
 msgstr "Vistas previas:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Mostrar miniaturas de vistas previas"
+msgstr "Mostrar miniaturas"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Configurar complementos de la vista previa…"
+msgstr "Configurar…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Configurar complementos de la vista previa…"

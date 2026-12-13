@@ -59,7 +59,7 @@ msgstr "应用程序启动器"
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "行为："
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -137,15 +137,13 @@ msgstr "列表"
 #, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr ""
+msgstr "项目列表："
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "列表项目使用紧凑样式"
+msgstr "使用紧凑样式"
 
 #: ConfigGeneral.qml:193
 #, kde-format
@@ -290,61 +288,3 @@ msgstr "历史"
 msgctxt "category in Places sidebar"
 msgid "Frequently Used"
 msgstr "常用"
-
-#~ msgctxt "@label prefix for icon-only button"
-#~ msgid "Icon:"
-#~ msgstr "图标："
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Text label:"
-#~ msgstr "文本标签："
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Type here to add a text label"
-#~ msgstr "在此输入要添加的文本标签"
-
-#~ msgctxt "@action:button"
-#~ msgid "Reset menu label"
-#~ msgstr "重置菜单标签"
-
-#~ msgctxt "@info"
-#~ msgid "A text label cannot be set when the Panel is vertical."
-#~ msgstr "面板垂直时无法设置文本标签。"
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Show applications as:"
-#~ msgstr "应用程序显示方式："
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name only"
-#~ msgstr "仅名称"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description only"
-#~ msgstr "仅描述"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name (Description)"
-#~ msgstr "名称 (描述)"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description (Name)"
-#~ msgstr "描述 (名称)"
-
-#~ msgctxt "General options"
-#~ msgid "General:"
-#~ msgstr "常规："
-
-#~ msgctxt "@option:check"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "按字母顺序排列应用程序"
-
-#~ msgctxt "@info:whatsthis"
-#~ msgid ""
-#~ "This doesn't affect how applications are sorted in either search results "
-#~ "or the favorites page."
-#~ msgstr "这不会影响应用程序在搜索结果或常用程序页面中的排序方式。"
-
-#~ msgctxt "@option:check"
-#~ msgid "Highlight newly-installed applications"
-#~ msgstr "突出显示新安装的应用程序"

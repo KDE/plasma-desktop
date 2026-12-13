@@ -63,9 +63,7 @@ msgid "Application Dashboard"
 msgstr "应用程序面板"
 
 #: ConfigGeneral.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@title:group prefix for checkbox group"
-#| msgid "Behavior:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "行为："
@@ -89,9 +87,7 @@ msgid "Expand search to bookmarks, files and emails"
 msgstr "扩展查找范围至书签、文件和电子邮件"
 
 #: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
-#| msgid "Appearance:"
+#, kde-format
 msgctxt "@title:group pair of checkboxes"
 msgid "Appearance:"
 msgstr "外观："
@@ -132,22 +128,16 @@ msgstr "此功能使用您配色方案中的互补色，通常具有深色背景
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show menu entries for:"
-msgstr ""
+msgstr "显示菜单项："
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Recently used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Recently used"
 msgstr "最近使用"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Often used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Often used"
 msgstr "经常使用"
@@ -253,55 +243,3 @@ msgstr "常用程序"
 msgctxt "@info:status"
 msgid "No matches"
 msgstr "没有匹配的内容"
-
-#~ msgctxt "@label prefix for icon-only button"
-#~ msgid "Icon:"
-#~ msgstr "图标："
-
-#~ msgctxt "@label:textbox"
-#~ msgid "Text label:"
-#~ msgstr "文本标签："
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Type here to add a text label"
-#~ msgstr "在此输入要添加的文本标签"
-
-#~ msgctxt "@action:button"
-#~ msgid "Reset menu label"
-#~ msgstr "重置菜单标签"
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Show applications as:"
-#~ msgstr "应用程序显示方式："
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name only"
-#~ msgstr "仅名称"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description only"
-#~ msgstr "仅描述"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Name (Description)"
-#~ msgstr "名称 (描述)"
-
-#~ msgctxt "@item:inlistbox"
-#~ msgid "Description (Name)"
-#~ msgstr "描述 (名称)"
-
-#~ msgctxt "@option:check"
-#~ msgid "Sort applications alphabetically"
-#~ msgstr "按字母顺序排列应用程序"
-
-#~ msgctxt "@option:check"
-#~ msgid "Highlight newly-installed applications"
-#~ msgstr "突出显示新安装的应用程序"
-
-#~ msgctxt "@title:group prefix for checkbox group"
-#~ msgid "Show categories:"
-#~ msgstr "显示类别："
-
-#~ msgctxt "@label:listbox"
-#~ msgid "Sort items in categories by:"
-#~ msgstr "类别内部项目排序方式："

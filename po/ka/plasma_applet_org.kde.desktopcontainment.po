@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-12-10 06:02+0100\n"
+"PO-Revision-Date: 2026-12-12 06:52+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -67,12 +67,10 @@ msgid "Hide matching"
 msgstr "შესაბამისების დამალვა"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "დამალული ფაილების ჩვენება:"
+msgstr "დამალული ფაილების ჩვენება"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -303,12 +301,10 @@ msgid "When hovering over icons:"
 msgstr "ხატულებზე თაგუნას გაჩერებისას:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "მინიშნებების ჩვენება"
+msgstr "დეტალების ჩვენება მინიშნებაში"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -359,25 +355,19 @@ msgid "Previews:"
 msgstr "მინიატურები:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
 msgstr "მინიატურების ჩვენება"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "მინიატურის დამატებების მორგება…"
+msgstr "მორგება…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "მინიატურის დამატებების მორგება…"

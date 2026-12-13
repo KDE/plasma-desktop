@@ -63,18 +63,16 @@ msgid "Not applicable when the widget is on the Desktop."
 msgstr "Neplatí keď je widget na ploche."
 
 #: ConfigGeneral.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:checkbox"
-#| msgid "Open on hover:"
+#, kde-format
 msgctxt "@label:checkbox completes … open afer (configurable delay)"
 msgid "When hovered:"
-msgstr "Otvoriť po prejdení kurzorom:"
+msgstr "Pri prejdení kurzorom:"
 
 #: ConfigGeneral.qml:80
 #, kde-format
 msgctxt "@option:check open-on-hover is enabled, with the following delay:"
 msgid "Open after"
-msgstr ""
+msgstr "Otvoriť po"
 
 #: ConfigGeneral.qml:93
 #, kde-format
@@ -86,10 +84,7 @@ msgstr[1] "%1 ms"
 msgstr[2] "%1 ms"
 
 #: ConfigGeneral.qml:102
-#, fuzzy, kde-format
-#| msgctxt "short for millisecond(s)"
-#| msgid "ms"
-#| msgid_plural "ms"
+#, kde-format
 msgctxt "@item:valuesuffix short for millisecond(s)"
 msgid "ms"
 msgid_plural "ms"
@@ -98,12 +93,10 @@ msgstr[1] "ms"
 msgstr[2] "ms"
 
 #: ConfigGeneral.qml:105
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox accessible %1 is milliseconds"
-#| msgid "Hover open delay %1 ms"
+#, kde-format
 msgctxt "@label:spinbox accessible name"
 msgid "Hover open delay"
-msgstr "Oneskorenie otvorenia pri prechádzaní %1 ms"
+msgstr "Oneskorenie otvorenia pri prejdení kurzorom"
 
 #: ConfigGeneral.qml:113
 #, kde-format

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-12-10 06:34+0100\n"
+"PO-Revision-Date: 2026-12-12 11:21+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -70,12 +70,10 @@ msgid "Hide matching"
 msgstr "Skrij ujemanja"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Pokaži skrite datoteke:"
+msgstr "Pokaži skrite datoteke"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -306,12 +304,10 @@ msgid "When hovering over icons:"
 msgstr "Kadar je kazalec nad ikono:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Prikaži orodne namige"
+msgstr "Prikaži podrobnosti v orodnem namigu"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -362,28 +358,22 @@ msgid "Previews:"
 msgstr "Predogledi:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
 msgstr "Prikaži predogledne sličice"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Nastavi vtičnike za predoglede…"
+msgstr "Konfiguriraj…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
-msgstr "Nastavi vtičnike za predoglede…"
+msgstr "Konfiguriraj vtičnike za predoglede…"
 
 #: package/contents/ui/ConfigLocation.qml:81
 #, kde-format

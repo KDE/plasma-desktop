@@ -117,18 +117,16 @@ msgid "Session Restore"
 msgstr "Obnoviť sedenie"
 
 #: ui/main.qml:79
-#, fuzzy, kde-format
-#| msgid "On login"
+#, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
-msgstr "Pri prihlásení"
+msgstr "Pri prihlásení:"
 
 #: ui/main.qml:82
-#, fuzzy, kde-format
-#| msgid "Restore previous saved session"
+#, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
-msgstr "Obnoviť predtým uložené sedenie"
+msgstr "Obnoviť aplikácie z predchádzajúceho sedenia"
 
 #: ui/main.qml:93
 #, kde-format
@@ -137,22 +135,17 @@ msgid ""
 "When you log back in, Plasma will automatically reopen applications and "
 "windows that were running when you last logged out."
 msgstr ""
+"Keď sa znova prihlásite, Plasma automaticky znova otvorí aplikácie a okná, "
+"ktoré bežali pri vašom poslednom odhlásení."
 
 #: ui/main.qml:101
-#, fuzzy, kde-format
-#| msgid "Restore previous saved session"
+#, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
-msgstr "Obnoviť predtým uložené sedenie"
+msgstr "Obnoviť ručne uložené sedenie"
 
 #: ui/main.qml:112
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <interface>Save Session</interface> button will appear in the "
-#| "<interface>Application Launcher</interface> menu. When you click it, "
-#| "Plasma will remember the apps that are open and restore them on the next "
-#| "login. Click it again to replace the set of remembered apps."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Adds a <interface>Save Session</interface> button to the "
@@ -160,29 +153,22 @@ msgid ""
 "will remember the open apps and restore them on the next login. Click it "
 "again to replace the set of remembered apps."
 msgstr ""
-"Tlačidlo <interface>Uložiť sedenie</interface> sa zobrazí v menu "
+"Pridá tlačidlo <interface>Uložiť sedenie</interface> do ponuky "
 "<interface>Spúšťača aplikácií</interface>. Keď naň kliknete, Plasma si "
 "zapamätá otvorené aplikácie a obnoví ich pri ďalšom prihlásení. Opätovným "
-"kliknutím naň nahradíte súbor zapamätaných aplikácií."
+"kliknutím nahradíte súbor zapamätaných aplikácií."
 
 #: ui/main.qml:121
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:radio Here 'session' refers to the technical concept of session "
-#| "restoration, whereby the windows that were open on logout are re-opened "
-#| "on the next login"
-#| msgid "Start with an empty session"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Spustiť prázdne sedenie"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
-msgstr "Ignorované aplikácie:"
+msgstr "Nastaviť ignorované aplikácie…"
 
 #: ui/main.qml:148
 #, kde-format
@@ -192,54 +178,52 @@ msgid ""
 "apps. Use each application's desktop file identifier (e.g. org.kde.kate."
 "desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgstr ""
+"Zabráni zadaným aplikáciám, aby sa automaticky spúšťali s ostatnými "
+"aplikáciami obnoveného sedenia. Použite identifikátor súboru desktop "
+"aplikácie (napr. org.kde.kate.desktop) alebo pri aplikáciách XWayland názov "
+"spustiteľného súboru (napr. xterm)."
 
 #: ui/main.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
-msgstr "Ignorované aplikácie:"
+msgstr "Ignorované aplikácie"
 
 #: ui/main.qml:171
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr ""
+msgstr "Zadajte aplikáciu (napr. org.kde.kate.desktop alebo xterm)"
 
 #: ui/main.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
-msgstr "Ignorované aplikácie:"
+msgstr "Ignorovať túto aplikáciu"
 
 #: ui/main.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
-msgstr "Ignorované aplikácie:"
+msgstr "Pridať %1 do zoznamu ignorovaných aplikácií"
 
 #: ui/main.qml:180
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
-msgstr ""
+msgstr "Pridať aplikáciu do zoznamu ignorovaných aplikácií"
 
 #: ui/main.qml:214
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "Odstrániť"
 
 #: ui/main.qml:215
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
-msgstr ""
+msgstr "Odstrániť %1 zo zoznamu ignorovaných aplikácií"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"

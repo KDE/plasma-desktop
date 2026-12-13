@@ -67,12 +67,10 @@ msgid "Hide matching"
 msgstr "Skryť súbory zodpovedajúce"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Zobraziť skryté súbory:"
+msgstr "Zobrazovať skryté súbory"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -303,12 +301,10 @@ msgid "When hovering over icons:"
 msgstr "Pri prechádzaní myšou ponad:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Zobrazovať popisky"
+msgstr "Zobraziť podrobnosti v popise"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -359,25 +355,19 @@ msgid "Previews:"
 msgstr "Náhľady:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Zobraziť miniatúry náhľadu"
+msgstr "Zobraziť miniatúry"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Nastaviť doplnky náhľadu..."
+msgstr "Konfigurovať..."
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Nastaviť doplnky náhľadu..."
@@ -546,18 +536,16 @@ msgstr ""
 "nepodarilo nájsť. Možno bol presunutý alebo odstránený."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "Umiestnenie"
+msgstr "&Kopírovať umiestnenie"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "&Duplikovať sem"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -608,7 +596,7 @@ msgstr "&Vlastnosti"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "%1 - kópia"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format
