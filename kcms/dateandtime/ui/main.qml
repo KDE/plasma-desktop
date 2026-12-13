@@ -67,15 +67,37 @@ KCMUtils.SimpleKCM {
                         Layout.fillWidth: true
                         text: i18ndc("kcm_clock", "@action:button as in set the current date on the machine", "Set Date")
                         onClicked: {
-                            let dialog = Qt.createComponent("org.kde.kirigamiaddons.dateandtime", "DatePopup").createObject(QQC2.Overlay.overlay, {
-                                width: Kirigami.Units.gridUnit * 18,
-                                height: Kirigami.Units.gridUnit * 18,
-                                value: root.KCMUtils.ConfigModule.dateTime
-                            }) as DateAndTime.DatePopup;
+                            let dialog = datePickerDialog.createObject(QQC2.Overlay.overlay, {
+                                currentDate: root.KCMUtils.ConfigModule.dateTime
+                            });
                             dialog.onAccepted.connect(() => {
-                                root.KCMUtils.ConfigModule.setDate(dialog.value);
+                                root.KCMUtils.ConfigModule.setDate(dialog.currentDate);
                             });
                             dialog.open();
+                        }
+
+                        Component {
+                            id: datePickerDialog
+                            QQC2.Dialog {
+                                id: dpd
+                                required property date currentDate
+                                padding: Kirigami.Units.largeSpacing
+                                standardButtons: QQC2.Dialog.Cancel
+                                contentItem: Kirigami.DatePicker {
+                                    currentDate: dpd.currentDate
+                                    onClicked: date => { dpd.currentDate = date; }
+                                }
+                                footer: QQC2.DialogButtonBox {
+                                    QQC2.Button {
+                                        text: i18nc("@action:button", "Select")
+                                        icon.name: "dialog-ok-apply-symbolic"
+
+                                        onClicked: dpd.accept()
+
+                                        QQC2.DialogButtonBox.buttonRole: QQC2.DialogButtonBox.AcceptRole
+                                    }
+                                }
+                            }
                         }
                     }
                 }
