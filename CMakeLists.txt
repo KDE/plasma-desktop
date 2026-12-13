@@ -58,7 +58,6 @@ if(BUILD_KCM_TABLET)
 endif()
 
 find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
-    Auth
     Crash
     Config
     I18n
