@@ -20,6 +20,8 @@ ColumnLayout {
     Layout.preferredWidth: 1
     Layout.minimumWidth: 0
     Layout.maximumWidth: Infinity
+    Kirigami.Theme.inherit: false
+    Kirigami.Theme.colorSet: Kirigami.Theme.View
     //Layout.preferredHeight: width / 1.6
 
     required property ButtonGroup group
@@ -27,7 +29,7 @@ ColumnLayout {
     property int variant
 
     property alias checked: button.checked
-    property alias popupEnabled: indicator.visible
+    property alias popupEnabled: menuButton.visible
     property alias preview: button.contentItem
     property string text: metaData.name
 
@@ -41,16 +43,30 @@ ColumnLayout {
 
     Kirigami.AbstractCard {
         id: card
+        padding: Kirigami.Units.mediumSpacing
         Layout.fillWidth: true
         Layout.preferredHeight: width / 1.6
+        Kirigami.Theme.inherit: false
+        Kirigami.Theme.colorSet: Kirigami.Theme.View
         Kirigami.Theme.backgroundColor: {
+            let factor = 0.0;
             if (button.checked) {
-                return Kirigami.Theme.highlightColor;
-            } else if (button.hovered) {
-                return  Qt.rgba(Kirigami.Theme.highlightColor.r, Kirigami.Theme.highlightColor.g, Kirigami.Theme.highlightColor.b, 0.5);
+                factor = 1.0;
+                if (button.hovered) {
+                    factor -= 0.2;
+                }
+                if (button.activeFocus) {
+                    factor -= 0.2;
+                }
             } else {
-                return root.Kirigami.Theme.backgroundColor;
+                if (button.hovered) {
+                    factor += 0.2;
+                }
+                if (button.activeFocus) {
+                    factor += 0.2;
+                }
             }
+            return Kirigami.ColorUtils.linearInterpolation(root.Kirigami.Theme.backgroundColor, root.Kirigami.Theme.highlightColor, factor);
         }
 
         contentItem: AbstractButton {
@@ -60,12 +76,12 @@ ColumnLayout {
 
             ButtonGroup.group: root.group
             checkable: true
+            hoverEnabled: true
 
             Kirigami.Theme.inherit: false
             Kirigami.Theme.colorSet: Kirigami.Theme.View
 
             padding: 0
-            rightPadding: implicitIndicatorWidth
 
             onToggled: root.toggled()
 
@@ -75,76 +91,36 @@ ColumnLayout {
                 source: metaData.preview
                 layer.enabled: true
             }
-
-            indicator: AbstractButton {
-                id: indicator
-
-                anchors {
-                    right: parent.right
-                    top: parent.top
-                    bottom: parent.bottom
-                    margins: -card.padding + 1
-                }
-
-                implicitWidth: visible ? Kirigami.Units.iconSizes.small + leftPadding + rightPadding : 0
-
-                padding: Kirigami.Units.smallSpacing
-
-                visible: root.popupEnabled
-
-                text: i18nc("@action:button", "Change global theme")
-                display: AbstractButton.IconOnly
-
-                Accessible.role: Accessible.ButtonMenu
-
-                property Popup popup
-
-                contentItem: Kirigami.Icon {
-                    source: "arrow-down"
-                }
-
-                background: Rectangle {
-                    color: {
-                        if (indicator.pressed || indicator.popup?.visible) {
-                            return Kirigami.Theme.highlightColor;
-                        } else if (indicator.hovered || indicator.visualFocus) {
-                            return Qt.rgba(Kirigami.Theme.highlightColor.r, Kirigami.Theme.highlightColor.g, Kirigami.Theme.highlightColor.b, 0.5);
-                        } else {
-                            return root.Kirigami.Theme.backgroundColor;
-                        }
-                    }
-
-                    topRightRadius: Kirigami.Units.cornerRadius
-                    bottomRightRadius: Kirigami.Units.cornerRadius
-                }
-
-                onClicked: {
-                    if (popup) {
-                        popup.close();
-                    } else {
-                        popup = popupComponent.createObject(root)
-                        popup.open();
-                    }
-                }
-            }
         }
     }
 
     Label {
         id: label
+        Layout.preferredHeight: menuButton.height
+        visible: !root.popupEnabled
         Layout.fillWidth: true
         text: root.text
         textFormat: Text.PlainText
         horizontalAlignment: Text.AlignHCenter
+        verticalAlignment: Text.AlignVCenter
         wrapMode: Text.Wrap
+    }
 
-        Rectangle {
-            anchors.horizontalCenter: parent.horizontalCenter
-            anchors.bottom: parent.bottom
-            width: parent.paintedWidth
-            height: 1
-            color: Kirigami.Theme.highlightColor
-            opacity: button.visualFocus ? 1 : 0
+    ToolButton {
+        id: menuButton
+
+        Layout.alignment: Qt.AlignHCenter
+        Accessible.role: Accessible.ButtonMenu
+        text: root.text
+        down: popup?.visible
+        property Popup popup
+        onClicked: {
+            if (popup) {
+                popup.close();
+            } else {
+                popup = popupComponent.createObject(root.parent)
+                popup.open();
+            }
         }
     }
 
@@ -153,8 +129,9 @@ ColumnLayout {
 
         Popup {
             id: popup
-            y: button.height
-            implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, Kirigami.Units.gridUnit * 40, root.Window.height - Kirigami.Units.gridUnit * 10)
+            x: parent.width/2 - width/2
+            y: menuButton.y + menuButton.height
+            implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, Kirigami.Units.gridUnit * 40, root.Window.height - Kirigami.Units.gridUnit * 15)
 
             focus: true
             popupType: Popup.Item
@@ -171,12 +148,15 @@ ColumnLayout {
 
                 bottomPadding: leftPadding > 0 ? leftPadding : Kirigami.Units.mediumSpacing
 
-                ListView {
+                GridView {
                     id: listView
                     Accessible.role: Accessible.List // TODO: remove once Qt sets this automatically
                     Accessible.name: i18nc("@label accessible", "Global theme")
                     focus: true
-                    implicitWidth: button.width
+                    cellWidth: root.width
+                    cellHeight: root.height
+                    property real maxWidth: root.Window.width - Kirigami.Units.largeSpacing * 2
+                    implicitWidth: Math.min(root.width * 4, root.width * Math.floor(maxWidth / root.width))
                     implicitHeight: contentHeight
 
                     // Note: Make sure this model is not part of the direct instantiation of the main
@@ -196,7 +176,7 @@ ColumnLayout {
 
                         text: name
 
-                        width: ListView.view.width
+                        width: GridView.view.cellWidth
 
                         contentItem: Column {
                             spacing: Kirigami.Units.smallSpacing
@@ -247,9 +227,9 @@ ColumnLayout {
             }
 
             onClosed: {
-                if (indicator.popup) {
-                    indicator.popup.destroy()
-                    indicator.popup = null
+                if (menuButton.popup) {
+                    menuButton.popup.destroy()
+                    menuButton.popup = null
                 }
             }
         }
