@@ -50,7 +50,7 @@ SimpleKCM {
         appearanceRoot.unsavedChanges = configDialog.currentWallpaper != appearanceRoot.originalWallpaper ||
                                         wallpaperConfig.keys().some(key => {
             const cfgKey = "cfg_" + key
-            if (!(cfgKey in main.currentItem) || key.startsWith("PreviewImage") || key.endsWith("Default") || (main.currentItem[cfgKey] == null) || (wallpaperConfig[cfgKey] == null)) {
+            if (!(cfgKey in main.currentItem) || key.startsWith("PreviewImage") || key.endsWith("Default") || (main.currentItem[cfgKey] == null) || (wallpaperConfig[key] == null)) {
                 return false
             }
             return main.currentItem[cfgKey] != wallpaperConfig[key] &&
@@ -156,7 +156,7 @@ SimpleKCM {
                 if (wallpaperConfig && sourceFile) {
                     var props = {
                         "configDialog": configDialog,
-                        "wallpaperConfiguration": Qt.binding(() => Plasmoid.wallpaperGraphicsObject.configuration)
+                        "wallpaperConfiguration": Qt.binding(() => configDialog.wallpaperConfiguration)
                     }
 
                     // Some third-party wallpaper plugins need the config keys to be set initially.
