@@ -258,6 +258,7 @@ KCMUtils.SimpleKCM {
         }
 
         Kirigami.GridFormGroup {
+            title: i18nc("@title:group translate as short as possible", "More behavior settings")
             MostUsedIcon {
                 kcmPlugin: "kcm_workspace"
                 visible: kcmAction !== null
