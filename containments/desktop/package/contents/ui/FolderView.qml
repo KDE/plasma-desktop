@@ -37,7 +37,8 @@ FocusScope {
     property alias dragInProgressAnywhere: dir.dragInProgressAnywhere
     property alias locked: dir.locked
     property alias sortMode: dir.sortMode
-    property alias filterMode: dir.filterMode
+    property alias nameFilterMode: dir.nameFilterMode
+    property alias typeFilterMode: dir.typeFilterMode
     property alias filterPattern: dir.filterPattern
     property alias filterMimeTypes: dir.filterMimeTypes
     property alias showHiddenFiles: dir.showHiddenFiles

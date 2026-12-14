@@ -68,7 +68,8 @@ Folder.SubDialog {
             locked: true
 
             sortMode: ((Plasmoid.configuration.sortMode === 0) ? 1 : Plasmoid.configuration.sortMode)
-            filterMode: 0
+            nameFilterMode: Plasmoid.configuration.nameFilterModeEnum.NoFilter
+            typeFilterMode: Plasmoid.configuration.typeFilterModeEnum.NoFilter
 
             // TODO: Bidi.
             flow: GridView.FlowLeftToRight

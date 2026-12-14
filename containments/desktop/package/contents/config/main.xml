@@ -124,7 +124,37 @@
       <default>*</default>
     </entry>
     <entry name="filterMode" type="Int">
-      <label>The file filter mode: 0 = Show All Files, 1 = Show Files Matching, 2 = Hide Files Matching</label>
+      <label>Deprecated in favor of nameFilterMode and typeFilterMode, only kept for downgrade compatibility. The file filter mode: 0 = Show All Files, 1 = Show Files Matching, 2 = Hide Files Matching.</label>
+      <default>0</default>
+    </entry>
+    <entry name="nameFilterMode" type="Enum">
+      <label>The file name filter mode</label>
+      <choices>
+        <choice name="NoFilter">
+          <label> Don't filter by file name'</label>
+        </choice>
+        <choice name="ShowMatching">
+          <label> Show files with matching names</label>
+        </choice>
+        <choice name="HideMatching">
+          <label> Hide files with matching names</label>
+        </choice>
+      </choices>
+      <default>0</default>
+    </entry>
+    <entry name="typeFilterMode" type="Enum">
+      <label>The file type filter mode</label>
+      <choices>
+        <choice name="NoFilter">
+          <label> Don't filter by mimetype'</label>
+        </choice>
+        <choice name="ShowMatching">
+          <label> Show files with selected mimetypes</label>
+        </choice>
+        <choice name="HideMatching">
+          <label> Hide files with selected mimetypes</label>
+        </choice>
+      </choices>
       <default>0</default>
     </entry>
     <entry name="filterMimeTypes" type="StringList">

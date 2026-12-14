@@ -13,11 +13,13 @@ import org.kde.kirigami as Kirigami
 import org.kde.private.desktopcontainment.folder as Folder
 import org.kde.kitemmodels as KItemModels
 import org.kde.kcmutils as KCM
+import org.kde.plasma.plasmoid
 
 KCM.ScrollViewKCM {
     id: configFilter
 
-    property alias cfg_filterMode: filterMode.currentIndex
+    property alias cfg_nameFilterMode: nameFilterMode.currentIndex
+    property alias cfg_typeFilterMode: typeFilterMode.currentIndex
     property alias cfg_filterPattern: filterPattern.text
     property alias cfg_filterMimeTypes: mimeTypesModel.checkedTypes
     property alias cfg_showHiddenFiles: showHiddenFiles.checked
@@ -39,9 +41,9 @@ KCM.ScrollViewKCM {
         sortOrder: Qt.AscendingOrder
 
         function checkFiltered() {
-            var types = [];
+            let types = [];
 
-            for (var i = 0; i < count; ++i) {
+            for (let i = 0; i < count; ++i) {
                 types.push(index(i, 0).data(Qt.UserRole));
             }
 
@@ -49,9 +51,9 @@ KCM.ScrollViewKCM {
         }
 
         function uncheckFiltered() {
-            var types = [];
+            let types = [];
 
-            for (var i = 0; i < count; ++i) {
+            for (let i = 0; i < count; ++i) {
                 types.push(index(i, 0).data(Qt.UserRole));
             }
 
@@ -62,29 +64,87 @@ KCM.ScrollViewKCM {
 
     forceFooterSeparator: true
     header: Kirigami.Form {
+        id: form
+        property real optimalComboBoxWidth: Math.max(nameFilterMode.implicitWidth, typeFilterMode.implicitWidth)
         Kirigami.FormGroup {
-            Kirigami.FormEntry {
-                title: i18nc("@label:listbox filter mode", "Show:")
-                contentItem: ComboBox {
-                    id: filterMode
-                    model: [
-                        i18nc("@item:inlistbox filter mode", "All files"),
-                        i18nc("@item:inlistbox filter mode", "Only matching files"),
-                        i18nc("@item:inlistbox filter mode", "All files except matching files")]
-                }
-            }
             Kirigami.FormEntry {
                 contentItem: CheckBox {
                     id: showHiddenFiles
                     text: i18nc("@option:check prefix", "Show hidden files")
                 }
             }
+            Kirigami.FormSeparator { }
             Kirigami.FormEntry {
-                enabled: (filterMode.currentIndex > 0)
-                title: i18nc("@label:textbox", "File name pattern:")
-                contentItem: TextField {
-                    id: filterPattern
-                    inputMethodHints: Qt.ImhNoPredictiveText
+                contentItem: ComboBox {
+                    id: nameFilterMode
+                    Layout.fillWidth: true
+                    Layout.maximumWidth: form.optimalComboBoxWidth
+                    model: [
+                        i18nc("@option:inlistbox", "Show files with any name"),
+                        i18nc("@option:inlistbox", "Show only files names matching"),
+                        i18nc("@option:inlistbox", "Hide file names matching")
+                    ]
+                }
+                trailingItems: [
+                    TextField {
+                        id: filterPattern
+                        Layout.fillWidth: true
+                        implicitWidth: Kirigami.Units.gridUnit * 10 // keep it somewhat usable if the window is tiny
+                        enabled: nameFilterMode.currentIndex > 0
+                        inputMethodHints: Qt.ImhNoPredictiveText
+                    },
+                    Kirigami.ContextualHelpButton {
+                        text: "You can use wildcards to specify file name patterns. Use * to match anything, and ? to match a single letter."
+                    }
+                ]
+            }
+            Kirigami.FormEntry {
+                id: patternMessageEntry
+                fullWidth: true
+                visible: configFilter.cfg_nameFilterMode === Plasmoid.configuration.nameFilterModeEnum.HideMatching
+                    && (configFilter.cfg_filterPattern === ""  || configFilter.cfg_filterPattern === "*")
+                contentItem: Kirigami.InlineMessage {
+                    id: patternMessage
+                    Layout.fillWidth: true
+                    visible: true
+                    text: i18nc("@info", "This pattern would always hide all files. Showing all files instead.")
+                }
+            }
+            Kirigami.FormEntry {
+                contentItem: ComboBox {
+                    id: typeFilterMode
+                    Layout.fillWidth: true
+                    Layout.maximumWidth: form.optimalComboBoxWidth
+                    model: [
+                        i18nc("@option:inlistbox", "Show files of any type"),
+                        i18nc("@option:inlistbox", "Show only selected file types"),
+                        i18nc("@option:inlistbox", "Hide selected file types")
+                    ]
+                }
+                subtitle: {
+                    const types = configFilter.cfg_filterMimeTypes;
+                    if (configFilter.cfg_typeFilterMode === Plasmoid.configuration.typeFilterModeEnum.NoFilter) {
+                        return "";
+                    }
+                    if (types.length === 0 || (types.length == 1 && types[0] == "")) {
+                        return i18nc("@info", "No file types selected; showing all files.")
+                    }
+                    if (types.length === 1) {
+                        return configFilter.cfg_typeFilterMode === Plasmoid.configuration.typeFilterModeEnum.ShowMatching
+                            ? i18nc("@info %1 is file (mime) type name", "Showing only %1", types[0])
+                            : i18nc("@info %1 is file (mime) type name", "Hiding %1", types[0])
+                    }
+                    if (configFilter.cfg_typeFilterMode === Plasmoid.configuration.typeFilterModeEnum.ShowMatching) {
+                        return i18ncp("@info %1 is total count less 1, %2 alphabetically first file type",
+                                      "Showing %2 and %1 other file type.",
+                                      "Showing %2 and %1 other file types.",
+                                      types.length, types[0], types.length - 1)
+                    } else {
+                        return i18ncp("@info %1 is total count less 1, %2 alphabetically first file type",
+                                      "Hiding %2 and %1 other file type.",
+                                      "Hiding %2 and %1 other file types.",
+                                      types.length, types[0], types.length - 1)
+                    }
                 }
             }
         }
@@ -93,7 +153,7 @@ KCM.ScrollViewKCM {
     view: ListView {
         id: mimeTypesView
         clip: true
-        enabled: (filterMode.currentIndex > 0)
+        enabled: (typeFilterMode.currentIndex > 0)
 
         // Signal the delegates listen to when user presses space to toggle current row.
         signal toggleCurrent()

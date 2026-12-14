@@ -248,7 +248,8 @@ void FolderModelTest::tst_defaultValues()
     QVERIFY(!folderModel.previews());
     QVERIFY(!folderModel.usedByContainment());
     QCOMPARE(folderModel.sortMode(), 0);
-    QCOMPARE(folderModel.filterMode(), (int)FolderModel::NoFilter);
+    QCOMPARE(folderModel.nameFilterMode(), FolderModel::NoFilter);
+    QCOMPARE(folderModel.typeFilterMode(), FolderModel::NoFilter);
     QVERIFY(folderModel.newMenu());
     QCOMPARE(folderModel.filterCaseSensitivity(), Qt::CaseInsensitive);
     QVERIFY(folderModel.dynamicSortFilter());

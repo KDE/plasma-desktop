@@ -215,7 +215,8 @@ FocusScope {
 
         url: Plasmoid.configuration.url
         locked: (Plasmoid.configuration.locked || !Plasmoid.isContainment || folderViewLayerComponent.lockedByKiosk)
-        filterMode: Plasmoid.configuration.filterMode
+        nameFilterMode: Plasmoid.configuration.nameFilterMode
+        typeFilterMode: Plasmoid.configuration.typeFilterMode
         filterPattern: Plasmoid.configuration.filterPattern
         filterMimeTypes: Plasmoid.configuration.filterMimeTypes
         showHiddenFiles: Plasmoid.configuration.showHiddenFiles

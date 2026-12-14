@@ -209,7 +209,8 @@ FolderModel::FolderModel(QObject *parent)
     , m_sortDirsFirst(true)
     , m_parseDesktopFiles(false)
     , m_previews(false)
-    , m_filterMode(NoFilter)
+    , m_nameFilterMode(NoFilter)
+    , m_typeFilterMode(NoFilter)
     , m_filterPatternMatchAll(true)
     , m_screenUsed(false)
     , m_screenMapper(ScreenMapper::instance())
@@ -719,19 +720,35 @@ void FolderModel::setPreviewPlugins(const QStringList &previewPlugins)
     }
 }
 
-int FolderModel::filterMode() const
+FolderModel::FilterMode FolderModel::nameFilterMode() const
 {
-    return m_filterMode;
+    return m_nameFilterMode;
 }
 
-void FolderModel::setFilterMode(int filterMode)
+void FolderModel::setNameFilterMode(FolderModel::FilterMode filterMode)
 {
-    if (m_filterMode != (FilterMode)filterMode) {
-        m_filterMode = (FilterMode)filterMode;
+    if (m_nameFilterMode != filterMode) {
+        m_nameFilterMode = filterMode;
 
         invalidateFilterIfComplete();
 
-        Q_EMIT filterModeChanged();
+        Q_EMIT nameFilterModeChanged();
+    }
+}
+
+FolderModel::FilterMode FolderModel::typeFilterMode() const
+{
+    return m_typeFilterMode;
+}
+
+void FolderModel::setTypeFilterMode(FolderModel::FilterMode filterMode)
+{
+    if (m_typeFilterMode != filterMode) {
+        m_typeFilterMode = filterMode;
+
+        invalidateFilterIfComplete();
+
+        Q_EMIT typeFilterModeChanged();
     }
 }
 
@@ -1811,15 +1828,16 @@ Qt::DropActions FolderModel::supportedDropActions() const
 inline bool FolderModel::matchMimeType(const KFileItem &item) const
 {
     if (m_mimeSet.isEmpty()) {
-        return m_filterMode == FilterShowMatches;
-    }
-
-    if (m_mimeSet.contains(QLatin1String("all/all")) || m_mimeSet.contains(QLatin1String("all/allfiles"))) {
         return true;
     }
 
+    if (m_mimeSet.contains(QLatin1String("all/all")) || m_mimeSet.contains(QLatin1String("all/allfiles"))) {
+        return m_typeFilterMode == FilterShowMatches;
+    }
+
     const QString mimeType = item.determineMimeType().name();
-    return m_mimeSet.contains(mimeType);
+    bool contained = m_mimeSet.contains(mimeType);
+    return m_typeFilterMode == FilterShowMatches ? contained : !contained;
 }
 
 inline bool FolderModel::matchPattern(const KFileItem &item) const
@@ -1832,11 +1850,11 @@ inline bool FolderModel::matchPattern(const KFileItem &item) const
     QListIterator<QRegularExpression> i(m_regExps);
     while (i.hasNext()) {
         if (i.next().match(name).hasMatch()) {
-            return true;
+            return m_nameFilterMode == FilterShowMatches;
         }
     }
 
-    return false;
+    return m_nameFilterMode != FilterShowMatches;
 }
 
 bool FolderModel::filterAcceptsRow(int sourceRow, const QModelIndex &sourceParent) const
@@ -1864,15 +1882,21 @@ bool FolderModel::filterAcceptsRow(int sourceRow, const QModelIndex &sourceParen
         }
     }
 
-    if (m_filterMode == NoFilter) {
+    if (m_nameFilterMode == NoFilter && m_typeFilterMode == NoFilter) {
         return true;
     }
 
-    if (m_filterMode == FilterShowMatches) {
-        return (matchPattern(item) && matchMimeType(item));
-    } else {
-        return !(matchPattern(item) && matchMimeType(item));
+    bool accepted = true;
+
+    if (m_nameFilterMode != NoFilter) {
+        accepted &= matchPattern(item);
     }
+
+    if (m_typeFilterMode != NoFilter) {
+        accepted &= matchMimeType(item);
+    }
+
+    return accepted;
 }
 
 void FolderModel::createActions()

@@ -109,7 +109,8 @@ class FolderModel : public QSortFilterProxyModel, public QQmlParserStatus
     Q_PROPERTY(QObject *viewAdapter READ viewAdapter WRITE setViewAdapter NOTIFY viewAdapterChanged)
     Q_PROPERTY(bool previews READ previews WRITE setPreviews NOTIFY previewsChanged)
     Q_PROPERTY(QStringList previewPlugins READ previewPlugins WRITE setPreviewPlugins NOTIFY previewPluginsChanged)
-    Q_PROPERTY(int filterMode READ filterMode WRITE setFilterMode NOTIFY filterModeChanged)
+    Q_PROPERTY(FilterMode nameFilterMode READ nameFilterMode WRITE setNameFilterMode NOTIFY nameFilterModeChanged)
+    Q_PROPERTY(FilterMode typeFilterMode READ typeFilterMode WRITE setTypeFilterMode NOTIFY typeFilterModeChanged)
     Q_PROPERTY(QString filterPattern READ filterPattern WRITE setFilterPattern NOTIFY filterPatternChanged)
     Q_PROPERTY(QStringList filterMimeTypes READ filterMimeTypes WRITE setFilterMimeTypes NOTIFY filterMimeTypesChanged)
     Q_PROPERTY(QObject *newMenu READ newMenu CONSTANT)
@@ -203,8 +204,11 @@ public:
     QStringList previewPlugins() const;
     void setPreviewPlugins(const QStringList &previewPlugins);
 
-    int filterMode() const;
-    void setFilterMode(int filterMode);
+    FilterMode nameFilterMode() const;
+    void setNameFilterMode(FilterMode filterMode);
+
+    FilterMode typeFilterMode() const;
+    void setTypeFilterMode(FilterMode filterMode);
 
     QString filterPattern() const;
     void setFilterPattern(const QString &pattern);
@@ -311,7 +315,8 @@ Q_SIGNALS:
     void viewAdapterChanged();
     void previewsChanged() const;
     void previewPluginsChanged() const;
-    void filterModeChanged() const;
+    void nameFilterModeChanged() const;
+    void typeFilterModeChanged() const;
     void filterPatternChanged() const;
     void filterMimeTypesChanged() const;
     void screenChanged() const;
@@ -406,7 +411,8 @@ private:
     // and internally we operate on effectivePreviewPlugins instead.
     QStringList m_previewPlugins;
     QStringList m_effectivePreviewPlugins;
-    FilterMode m_filterMode;
+    FilterMode m_nameFilterMode;
+    FilterMode m_typeFilterMode;
     QString m_filterPattern;
     bool m_filterPatternMatchAll;
     QSet<QString> m_mimeSet;
