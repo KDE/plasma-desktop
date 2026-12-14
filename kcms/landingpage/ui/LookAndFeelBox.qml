@@ -106,13 +106,32 @@ ColumnLayout {
         wrapMode: Text.Wrap
     }
 
+    // ToolButton doesn't elide its text
+    TextMetrics {
+        id: elidedText
+
+        font: menuButton.font
+        text: root.text
+        elide: Text.ElideRight
+        elideWidth: root.width - Kirigami.Units.iconSizes.small - Kirigami.Units.largeSpacing * 3 // Leave space for the arrow
+    }
+
     ToolButton {
         id: menuButton
 
         Layout.alignment: Qt.AlignHCenter
+        // Never get wider than the picture, e.g. if the toolbar font is larger than the general one
+        Layout.fillWidth: true
+        Layout.maximumWidth: implicitWidth
         Accessible.role: Accessible.ButtonMenu
-        text: root.text
+        Accessible.name: root.text
+        text: elidedText.elidedText
         down: popup?.visible
+
+        ToolTip.text: root.text
+        ToolTip.visible: (hovered || visualFocus) && !down && elidedText.elidedText !== root.text
+        ToolTip.delay: Kirigami.Units.toolTipDelay
+
         property Popup popup
         onClicked: {
             if (popup) {
