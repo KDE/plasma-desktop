@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:05+0000\n"
-"PO-Revision-Date: 2026-10-03 15:51+0200\n"
+"PO-Revision-Date: 2026-12-13 15:12+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@latin\n"
@@ -68,12 +68,10 @@ msgid "Global theme"
 msgstr "Globalna tema"
 
 #: ui/main.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme:"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme"
-msgstr "Tema:"
+msgstr "Tema"
 
 #: ui/main.qml:99
 #, kde-format
@@ -90,18 +88,16 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "Koristi „%1“ tokom dana i „%2“ noću"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings"
-msgstr "Više postavki izgleda:"
+msgstr "Više postavki izgleda"
 
 #: ui/main.qml:150
 #, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "Behavior"
-msgstr ""
+msgstr "Ponašanje"
 
 #: ui/main.qml:191
 #, kde-format
@@ -153,13 +149,7 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Birajte klikom na marker izbora stavke"
 
 #: ui/main.qml:272
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages:"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
-msgstr "Najkorišćenije stranice:"
-
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "Više postavki ponašanja:"
+msgstr "Najkorišćenije stranice"

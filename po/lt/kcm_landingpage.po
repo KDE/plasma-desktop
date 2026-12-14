@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-12 01:05+0000\n"
-"PO-Revision-Date: 2026-01-13 00:08+0200\n"
+"PO-Revision-Date: 2026-12-13 01:41+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: label, entry (colorScheme), group (General)
 #: landingpage_kdeglobalssettings.kcfg:9
@@ -70,12 +70,10 @@ msgid "Global theme"
 msgstr "Visuotinis apipavidalinimas"
 
 #: ui/main.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme:"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme"
-msgstr "Apipavidalinimas:"
+msgstr "Apipavidalinimas"
 
 #: ui/main.qml:99
 #, kde-format
@@ -92,21 +90,16 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "Naudoti „%1“ dienos metu, o „%2“ nakties metu"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings"
-msgstr "Daugiau išvaizdos nuostatų:"
+msgstr "Daugiau išvaizdos nuostatų"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:button as in, 'this will take you to the General Behavior KCM'"
-#| msgid "General Behavior"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "Behavior"
-msgstr "Bendra elgsena"
+msgstr "Elgsena"
 
 #: ui/main.qml:191
 #, kde-format
@@ -158,12 +151,10 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Žymėti spustelėjant ant elemento žymėjimo žymeklio"
 
 #: ui/main.qml:272
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages:"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
-msgstr "Daugiausiai naudojami puslapiai:"
+msgstr "Daugiausiai naudojami puslapiai"
 
 #~ msgctxt "@title:group translate as short as possible"
 #~ msgid "More behavior settings:"

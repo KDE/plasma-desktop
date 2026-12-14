@@ -6,7 +6,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.desktopcontainment\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-11-14 16:15+0100\n"
+"PO-Revision-Date: 2026-12-13 15:12+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr@ijekavianlatin\n"
@@ -72,12 +72,10 @@ msgstr "sakrij poklopljene"
 
 # >> @option:radio (that is, semantics thereof)
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Prikaži skrivene fajlove:"
+msgstr "Prikaži skrivene fajlove"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -323,12 +321,10 @@ msgstr "Pri lebdjenju nad ikonicama:"
 
 # >> @option:check
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Prikaži oblačiće"
+msgstr "Prikaži detalje u oblačiću"
 
 # >> @option:check
 #: package/contents/ui/ConfigIcons.qml:292
@@ -383,25 +379,19 @@ msgstr "Pregledi:"
 
 # >> @option:check
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Prikaži sličice za pregled"
+msgstr "Prikaži sličice"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Podesi priključke za pregled…"
+msgstr "Podesi…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Podesi priključke za pregled…"
@@ -578,18 +568,16 @@ msgstr ""
 "nije nađen. Možda je premješten ili obrisan."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "Lokacija"
+msgstr "Kopiraj &lokaciju"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "&Dupliraj ovdje"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -641,7 +629,7 @@ msgstr "&Svojstva"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "kopija %1"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format

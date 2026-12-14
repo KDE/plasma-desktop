@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-12-06 23:29+0100\n"
+"PO-Revision-Date: 2026-12-13 22:57+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 "X-Language: cs_CZ\n"
 "X-Source-Language: en_US\n"
 
@@ -71,12 +71,10 @@ msgid "Hide matching"
 msgstr "Skrýt odpovídající"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Ukázat skryté soubory:"
+msgstr "Ukázat skryté soubory"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -307,12 +305,10 @@ msgid "When hovering over icons:"
 msgstr "Při přejezdu myší nad ikonami:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Zobrazovat nástrojové tipy"
+msgstr "Zobrazit podrobnosti v popisku"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -363,25 +359,19 @@ msgid "Previews:"
 msgstr "Náhledy:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Zobrazovat miniatury náhledu"
+msgstr "Zobrazit náhledy"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Nastavit moduly náhledu…"
+msgstr "Nastavit…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Nastavit moduly náhledu…"
@@ -550,18 +540,16 @@ msgstr ""
 "nalezen. Mohl být přesunut nebo smazán."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "Místo"
+msgstr "&Kopírovat umístění"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "Zde &duplikovat"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -612,7 +600,7 @@ msgstr "&Vlastnosti"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "%1 kopie"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format
