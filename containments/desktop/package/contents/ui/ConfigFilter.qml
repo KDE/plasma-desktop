@@ -94,7 +94,7 @@ KCM.ScrollViewKCM {
                         inputMethodHints: Qt.ImhNoPredictiveText
                     },
                     Kirigami.ContextualHelpButton {
-                        text: "You can use wildcards to specify file name patterns. Use * to match anything, and ? to match a single letter."
+                        text: i18nc("@info:usagetip", "You can use wildcards to specify file name patterns. Use * to match anything, and ? to match a single character.")
                     }
                 ]
             }
@@ -107,9 +107,10 @@ KCM.ScrollViewKCM {
                     id: patternMessage
                     Layout.fillWidth: true
                     visible: true
-                    text: i18nc("@info", "This pattern would always hide all files. Showing all files instead.")
+                    text: i18nc("@info", "This pattern would always hide all files. Showing files with any name instead.")
                 }
             }
+            Kirigami.FormSeparator { }
             Kirigami.FormEntry {
                 contentItem: ComboBox {
                     id: typeFilterMode
@@ -153,19 +154,20 @@ KCM.ScrollViewKCM {
     view: ListView {
         id: mimeTypesView
         clip: true
-        enabled: (typeFilterMode.currentIndex > 0)
 
         // Signal the delegates listen to when user presses space to toggle current row.
         signal toggleCurrent()
 
-
-        model: filteredMimeTypesModel
+        model: configFilter.cfg_typeFilterMode === Plasmoid.configuration.typeFilterModeEnum.NoFilter
+            ? []
+            : filteredMimeTypesModel
         property real columnSize: Kirigami.Units.gridUnit * 15
         headerPositioning: ListView.OverlayHeader
 
         Keys.onSpacePressed: toggleCurrent()
 
         header: Kirigami.InlineViewHeader {
+            visible: (typeFilterMode.currentIndex > 0)
             width: mimeTypesView.width
             text: i18nc("@title:group listview header", "File Types")
             actions: [
@@ -225,6 +227,15 @@ KCM.ScrollViewKCM {
                     mimeTypesModel.checkedTypes.push(delegate.name)
                 }
             }
+        }
+
+        Kirigami.PlaceholderMessage {
+            anchors.centerIn: parent
+            visible: mimeTypesView.count === 0
+            text: i18nc("@info:status keep the wording related to the listbox option above",
+                        "Showing files of any type")
+            explanation: i18nc("@info:usagetip this refers to the listboc entry Show files of any type",
+                               "Change this above to filter by file type")
         }
     }
 }
