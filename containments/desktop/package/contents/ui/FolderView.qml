@@ -672,6 +672,14 @@ FocusScope {
                 keyNavigationWraps: false
                 boundsBehavior: Flickable.StopAtBounds
                 focus: true
+                // Fade in desktop view after initial load.
+                opacity: root.isContainment && isRootView ? 0 : 1
+                Behavior on opacity {
+                    NumberAnimation {
+                        duration: Kirigami.Units.longDuration
+                        easing.type: Easing.InOutQuad
+                    }
+                }
 
                 // itemAt returns the item that's in the cell at
                 // coordinates x, y, even if it's smaller than it.
@@ -1254,6 +1262,7 @@ FocusScope {
             onSelectionDone: main.generateDragImage()
 
             onListingCompleted: {
+                gridView.opacity = 1;
                 if (!gridView.model && root.expanded) {
                     gridView.model = positioner;
                     gridView.currentIndex = inPanel ? 0 : -1;
