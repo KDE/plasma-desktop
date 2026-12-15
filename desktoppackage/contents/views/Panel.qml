@@ -68,8 +68,14 @@ Item {
     // This value is read from panelview.cpp which needs it to decide which border should be enabled
     property real topShadowMargin: -floatingTranslucentItem.y
     property real leftShadowMargin: -floatingTranslucentItem.x
-    property real rightShadowMargin: -(width - floatingTranslucentItem.width - floatingTranslucentItem.x)
-    property real bottomShadowMargin: -(height - floatingTranslucentItem.height - floatingTranslucentItem.y)
+
+    // Avoid deriving the trailing margins from the root width/height, it can still be in flux on startup.
+    property real rightShadowMargin: root.verticalPanel && !root.rightEdge
+        ? -(root.fixedLeftFloatingPadding + root.fixedRightFloatingPadding - floatingTranslucentItem.x)
+        : -root.rightFloatingPadding
+    property real bottomShadowMargin: root.verticalPanel || root.bottomEdge
+        ? -root.bottomFloatingPadding
+        : -(root.fixedTopFloatingPadding + root.fixedBottomFloatingPadding - floatingTranslucentItem.y)
 
     property var panelMask: floatingness === 0 ? (panelOpacity === 1 ? opaqueItem.mask : translucentItem.mask) : (panelOpacity === 1 ? floatingOpaqueItem.mask : floatingTranslucentItem.mask)
 
