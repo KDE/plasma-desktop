@@ -113,7 +113,6 @@ ThumbnailImageResponse::ThumbnailImageResponse(const QString &id, const QSize &r
     list.append(KFileItem(file, QString(), 0));
 
     auto job = KIO::filePreview(list, QSize(width, height));
-    job->setScaleType(KIO::PreviewJob::Scaled);
     job->setIgnoreMaximumSize(true);
 
     connect(
