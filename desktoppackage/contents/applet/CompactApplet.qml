@@ -50,18 +50,14 @@ PlasmaCore.ToolTipArea {
 
             // This avoids the content being drawn underneath the
             // separator between the panel and the applet.
-            if (!separator.visible) {
-                return;
-            }
-            if (Plasmoid.location === PlasmaCore.Types.TopEdge) {
-                fullRepresentation.anchors.topMargin = separator.height
-            } else if (Plasmoid.location === PlasmaCore.Types.BottomEdge) {
-                fullRepresentation.anchors.bottomMargin = separator.height
-            } else if (Plasmoid.location === PlasmaCore.Types.LeftEdge) {
-                fullRepresentation.anchors.leftMargin = separator.width
-            } else if (Plasmoid.location === PlasmaCore.Types.RightEdge) {
-                fullRepresentation.anchors.rightMargin = separator.width
-            }
+            fullRepresentation.anchors.topMargin = Qt.binding(() =>
+                Plasmoid.location === PlasmaCore.Types.TopEdge && separator.visible ? separator.height : 0)
+            fullRepresentation.anchors.bottomMargin = Qt.binding(() =>
+                Plasmoid.location === PlasmaCore.Types.BottomEdge && separator.visible ? separator.height : 0)
+            fullRepresentation.anchors.leftMargin = Qt.binding(() =>
+                Plasmoid.location === PlasmaCore.Types.LeftEdge && separator.visible ? separator.width : 0)
+            fullRepresentation.anchors.rightMargin = Qt.binding(() =>
+                Plasmoid.location === PlasmaCore.Types.RightEdge && separator.visible ? separator.width : 0)
         }
     }
 
