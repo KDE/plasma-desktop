@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_folderview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-12-11 10:26+0100\n"
+"PO-Revision-Date: 2026-12-14 12:50+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -68,12 +68,10 @@ msgid "Hide matching"
 msgstr "Скриване на съвпадение"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Показване на скритите файлове:"
+msgstr "Показване на скритите файлове"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -304,12 +302,10 @@ msgid "When hovering over icons:"
 msgstr "При посочване  на иконите:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Показване на подсказки"
+msgstr "Показване на подробности в подсказки"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -360,25 +356,19 @@ msgid "Previews:"
 msgstr "Преглед:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Преглед с миниатюри"
+msgstr "Показване на миниатюри"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Конфигуриране на приставки за визуализация…"
+msgstr "Конфигуриране…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Конфигуриране на приставки за визуализация…"

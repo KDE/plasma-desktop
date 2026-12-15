@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_folderview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-12-11 00:56+0200\n"
+"PO-Revision-Date: 2026-12-15 01:42+0200\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
 "Language: lt\n"
@@ -73,12 +73,10 @@ msgid "Hide matching"
 msgstr "Slėpti atitinkančius"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Rodyti paslėptus failus:"
+msgstr "Rodyti paslėptus failus"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -309,12 +307,10 @@ msgid "When hovering over icons:"
 msgstr "Užvedant pele virš piktogramų:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Rodyti paaiškinimus"
+msgstr "Rodyti išsamesnę informaciją paaiškinimuose"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -365,25 +361,19 @@ msgid "Previews:"
 msgstr "Peržiūros:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Rodyti peržiūros miniatiūras"
+msgstr "Rodyti miniatiūras"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Konfigūruoti peržiūros įskiepius…"
+msgstr "Konfigūruoti…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Konfigūruoti peržiūros įskiepius…"
