@@ -114,10 +114,6 @@ SessionManagementScreen {
 
             visible: root.showUsernamePrompt || userList.currentItem.needsPassword
 
-            Keys.onEscapePressed: {
-                mainStack.currentItem.forceActiveFocus();
-            }
-
             //if empty and left or right is pressed change selection in user switch
             //this cannot be in keys.onLeftPressed as then it doesn't reach the password box
             Keys.onPressed: event => {
