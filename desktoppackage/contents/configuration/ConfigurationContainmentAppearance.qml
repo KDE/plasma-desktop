@@ -60,47 +60,73 @@ SimpleKCM {
 
     actions: [
         Kirigami.Action {
-            displayComponent: QQC2.ComboBox {
-                id: wallpaperComboBox
-
-                function selectCurrentWallpaperPlugin() {
-                    currentIndex = indexOfValue(configDialog.currentWallpaper)
-                    appearanceRoot.originalWallpaper = currentValue
-                    activated(currentIndex)
+            displayComponent: RowLayout {
+                spacing: 0
+                QQC2.Label {
+                    id: typelabel
+                    Kirigami.MnemonicData.enabled: true
+                    Kirigami.MnemonicData.label: i18nc("@label:listbox Wallpaper plugin type, keep short", "Type:")
+                    Kirigami.MnemonicData.controlType: Kirigami.MnemonicData.ActionElement
+                    text: Kirigami.MnemonicData.richTextLabel
                 }
 
-                model: configDialog.wallpaperConfigModel
-                flat: true
-                textRole: "name"
-                valueRole: "pluginName"
-                displayText: i18nc("@label:listbox Wallpaper plugin type, %1 is plugin name, keep short", "Type: %1", currentText)
-                // HACK: desktop-style does not give us implicitIndicatorWidth, so guess a gridUnit
-                // drop once we no longer care about desktop-style compatibility
-                implicitWidth: comboBoxTextMetrics.advanceWidth + Math.round (Math.max(implicitIndicatorWidth, Kirigami.Units.gridUnit * 1.5)) + spacing + leftPadding + rightPadding
-                onActivated: {
-                    var idx = configDialog.wallpaperConfigModel.index(currentIndex, 0)
-                    if (configDialog.currentWallpaper === currentValue && main.sourceFile !== "tbd") {
-                        return;
+                QQC2.ComboBox {
+                    id: wallpaperComboBox
+
+                    function selectCurrentWallpaperPlugin() {
+                        currentIndex = indexOfValue(configDialog.currentWallpaper)
+                        appearanceRoot.originalWallpaper = currentValue
+                        activated(currentIndex)
                     }
-                    configDialog.currentWallpaper = currentValue
-                    main.sourceFile = idx.data(ConfigModel.SourceRole)
-                    appearanceRoot.checkUnsavedChanges()
-                }
-                Component.onCompleted: {
-                    selectCurrentWallpaperPlugin();
-                }
 
-                Connections {
-                    enabled: true
-                    target: configDialog.wallpaperConfigModel
-                    function onWallpaperPluginsChanged() {
-                        wallpaperComboBox.selectCurrentWallpaperPlugin();
+                    model: configDialog.wallpaperConfigModel
+                    flat: true
+                    textRole: "name"
+                    valueRole: "pluginName"
+                    displayText: currentText
+                    // HACK: desktop-style does not give us implicitIndicatorWidth, so guess a gridUnit
+                    // drop once we no longer care about desktop-style compatibility
+                    implicitWidth: comboBoxTextMetrics.advanceWidth + Math.round (Math.max(implicitIndicatorWidth, Kirigami.Units.gridUnit * 1.5)) + spacing + leftPadding + rightPadding
+                    onActivated: {
+                        var idx = configDialog.wallpaperConfigModel.index(currentIndex, 0)
+                        if (configDialog.currentWallpaper === currentValue && main.sourceFile !== "tbd") {
+                            return;
+                        }
+                        configDialog.currentWallpaper = currentValue
+                        main.sourceFile = idx.data(ConfigModel.SourceRole)
+                        appearanceRoot.checkUnsavedChanges()
+                    }
+                    Component.onCompleted: {
+                        selectCurrentWallpaperPlugin();
+                    }
+
+                    Shortcut {
+                        sequence: typelabel.Kirigami.MnemonicData.sequence
+                        onActivated: wallpaperComboBox.forceActiveFocus(Qt.ShortcutFocusReason)
+                    }
+
+                    Connections {
+                        enabled: true
+                        target: configDialog.wallpaperConfigModel
+                        function onWallpaperPluginsChanged() {
+                            wallpaperComboBox.selectCurrentWallpaperPlugin();
+                        }
+                    }
+
+                    TextMetrics {
+                        id: comboBoxTextMetrics
+                        text: wallpaperComboBox.displayText
                     }
                 }
 
-                TextMetrics {
-                    id: comboBoxTextMetrics
-                    text: wallpaperComboBox.displayText
+                TapHandler {
+                    onPressedChanged: if (pressed) {
+                        if (wallpaperComboBox.popup.opened) {
+                            wallpaperComboBox.popup.close()
+                        } else {
+                            wallpaperComboBox.popup.open()
+                        }
+                    }
                 }
             }
         },
