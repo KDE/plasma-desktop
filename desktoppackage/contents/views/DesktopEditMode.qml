@@ -12,6 +12,8 @@ import QtQuick.Layouts
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.components as PC
 import org.kde.kirigami as Kirigami
+import org.kde.pipewire as PipeWire
+import org.kde.taskmanager as TaskManager
 
 import org.kde.kcmutils as KCM
 
@@ -22,34 +24,90 @@ Item {
     property real roundedRootWidth: Math.round(root.width)
     property real roundedRootHeight: Math.round(root.height)
 
+    readonly property bool requestedOpen: containment?.plasmoid.corona.editMode ?? false
+    readonly property bool transitionRunning: xAnim.running || scaleAnim.running
+    readonly property real desktopScale: editModeUi.scale
     property bool open: false
-    Component.onCompleted: {
-        open = Qt.binding(() => {return containment.plasmoid.corona.editMode})
+    property bool animationReady: false
+    property bool componentComplete: false
+
+    function updateOpenState(): void {
+        if (!requestedOpen) {
+            pipeWireStartupTimer.stop();
+            open = false;
+            return;
+        }
+
+        if (!desktop.wallpaperWindowUuid || wallpaperPipeWire.ready) {
+            openWhenReady();
+        } else {
+            animationReady = false;
+            open = false;
+            pipeWireStartupTimer.restart();
+        }
     }
 
-    // Those 2 elements have the same parameters as the overview effect
-    MultiEffect {
-        source: containment
-        anchors.fill: parent
-        blurEnabled: true
-        blurMax: 64
-        blur: 1.0
+    function openWhenReady(): void {
+        if (!requestedOpen) {
+            return;
+        }
+        pipeWireStartupTimer.stop();
+        animationReady = true;
+        open = true;
     }
+
+    onRequestedOpenChanged: {
+        if (componentComplete) {
+            updateOpenState();
+        }
+    }
+    Component.onCompleted: {
+        // We explicitly want the state to change when opening so we always animate.
+        componentComplete = true;
+        updateOpenState();
+    }
+
+    // Fallback in case pipewire didn't work.
+    Timer {
+        id: pipeWireStartupTimer
+        interval: 1500
+        onTriggered: editModeItem.openWhenReady()
+    }
+
+    Connections {
+        target: wallpaperPipeWire
+        function onReadyChanged(): void {
+            if (wallpaperPipeWire.ready) {
+                editModeItem.openWhenReady();
+            }
+        }
+    }
+
     Rectangle {
         anchors.fill: parent
-        color: Kirigami.Theme.backgroundColor
-        opacity: 0.7
+        color:  Kirigami.Theme.backgroundColor
+        opacity: editModeUi.opacity * 0.7
+        visible: opacity > 0 && editModeUi.visible
     }
 
     Item {
         id: editModeUi
-        visible: editModeItem.open || xAnim.running
-        x: Math.round(editModeItem.open ? editModeRect.x + editModeRect.width/2 - zoomedWidth/2 : 0)
-        y: Math.round(editModeItem.open ? editModeRect.y + editModeRect.height/2 - zoomedHeight/2 + toolBar.height/2 : 0)
-        width: editModeItem.open ? zoomedWidth : editModeItem.roundedRootWidth
-        height: editModeItem.open ? zoomedHeight : editModeItem.roundedRootHeight
-        property real zoomedWidth: Math.round(root.width * containmentParent.scaleFactor)
-        property real zoomedHeight: Math.round(root.height * containmentParent.scaleFactor)
+        // Keep the PipeWire source visible so it starts, but don't show the
+        // edit UI or animate it until a frame is available (or the timeout).
+        visible: editModeItem.requestedOpen || editModeItem.transitionRunning
+        opacity: editModeItem.animationReady ? 1 : 0
+        x: Math.round(editModeItem.open ? editModeRect.x + editModeRect.width / 2 - Math.round(root.width) / 2 : 0)
+        y: Math.round(editModeItem.open ? editModeRect.y + editModeRect.height / 2 - Math.round(root.height) / 2 + toolBar.height / 2 : 0)
+        width: Math.round(root.width)
+        height: Math.round(root.height)
+        scale: editModeItem.open ? containmentParent.scaleFactor : 1
+        Behavior on scale {
+            NumberAnimation {
+                id: scaleAnim
+                duration: Kirigami.Units.longDuration
+                easing.type: Easing.InOutQuad
+            }
+        }
 
         Kirigami.ShadowedRectangle {
             color: Kirigami.Theme.backgroundColor
@@ -147,6 +205,56 @@ Item {
             }
         }
 
+        // The card shows a scaled-down version of the desktop. Show the
+        // matching region of the wallpaper window behind the desktop icons.
+        Item {
+            id: wallpaperBackground
+            anchors.fill: parent
+            opacity: wallpaperPipeWire.ready ? 1 : 0
+            visible: desktop.wallpaperWindowUuid !== ""
+            clip: true
+
+            readonly property rect sourceRect: desktop.wallpaperSourceRect
+            readonly property bool hasSourceGeometry: sourceRect.width > 0
+                && sourceRect.height > 0
+                && wallpaperPipeWire.streamSize.width > 0
+                && wallpaperPipeWire.streamSize.height > 0
+            readonly property real sourceScale: hasSourceGeometry
+                ? Math.max(width / (sourceRect.width * wallpaperPipeWire.streamSize.width),
+                           height / (sourceRect.height * wallpaperPipeWire.streamSize.height))
+                : 0
+
+            layer.enabled: true
+            layer.smooth: true
+            layer.effect: Kirigami.ShadowedTexture {
+                width: wallpaperBackground.width
+                height: wallpaperBackground.height
+                color: "transparent"
+
+                radius: editModeItem.open ? Kirigami.Units.cornerRadius : 0
+                Behavior on radius {
+                    NumberAnimation {
+                        duration: Kirigami.Units.longDuration
+                        easing.type: Easing.InOutQuad
+                    }
+                }
+            }
+
+            PipeWire.PipeWireSourceItem {
+                id: wallpaperPipeWire
+                objectSerial: wallpaperCast.objectSerial
+                width: streamSize.width * wallpaperBackground.sourceScale
+                height: streamSize.height * wallpaperBackground.sourceScale
+                x: wallpaperBackground.width / 2 - (wallpaperBackground.sourceRect.x + wallpaperBackground.sourceRect.width / 2) * width
+                y: wallpaperBackground.height / 2 - (wallpaperBackground.sourceRect.y + wallpaperBackground.sourceRect.height / 2) * height
+            }
+        }
+
+        TaskManager.ScreencastingRequest {
+            id: wallpaperCast
+            uuid: desktop.wallpaperWindowUuid
+        }
+
         Behavior on x {
             NumberAnimation {
                 id: xAnim
@@ -155,18 +263,6 @@ Item {
             }
         }
         Behavior on y {
-            NumberAnimation {
-                duration: Kirigami.Units.longDuration
-                easing.type: Easing.InOutQuad
-            }
-        }
-        Behavior on width {
-            NumberAnimation {
-                duration: Kirigami.Units.longDuration
-                easing.type: Easing.InOutQuad
-            }
-        }
-        Behavior on height {
             NumberAnimation {
                 duration: Kirigami.Units.longDuration
                 easing.type: Easing.InOutQuad

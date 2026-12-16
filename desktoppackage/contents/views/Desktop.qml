@@ -119,19 +119,34 @@ Item {
         height: root.height
         readonly property real extraScale: desktop.configuredPanel || sidePanel.visible ? 0.95 : 0.9
         property real scaleFactor: Math.min(editModeRect.width / root.width, editModeRect.height / root.height) * extraScale
-        scale: root.containment?.plasmoid.corona.editMode ? scaleFactor : 1
+        scale: editModeLoader.item?.animationReady ? editModeLoader.item.desktopScale : 1
     }
 
     Loader {
         id: editModeLoader
         anchors.fill: parent
         sourceComponent: DesktopEditMode {}
-        active: root.containment?.plasmoid.corona.editMode || editModeUiTimer.running
+        active: root.containment?.plasmoid.corona.editMode || editModeUiTimer.running || (item?.transitionRunning ?? false)
         Timer {
             id: editModeUiTimer
             property bool editMode: root.containment?.plasmoid.corona.editMode ?? false
             onEditModeChanged: restart()
             interval: 200
+        }
+    }
+
+    Connections {
+        target: editModeLoader.item
+        function onTransitionRunningChanged() {
+            if (!editModeLoader.item?.transitionRunning) {
+                const layout = root.containment?.appletsLayout;
+                if (layout) {
+                    // LayoutManager has no idea the entire layout got shifted around,
+                    // so we have to update the blur explicitly in case an applet
+                    // was moved while in edit mode.
+                    layout.scheduleBlurMaskUpdate();
+                }
+            }
         }
     }
 
