@@ -29,7 +29,7 @@ Item {
 
     signal settingsRestored
 
-    implicitHeight: layout.implicitHeight + Kirigami.Units.largeSpacing * 2
+    implicitHeight: layout.implicitHeight
 
     Repeater {
         id: buttonLineConnectionRepeater
