@@ -135,50 +135,6 @@ Item {
         }
     }
 
-    Loader {
-        id: wallpaperColors
-
-        active: root.containment && root.containment.wallpaper && desktop.usedInAccentColor
-        asynchronous: true
-
-        sourceComponent: Kirigami.ImageColors {
-            id: imageColors
-            source: root.containment.wallpaper
-
-            readonly property color backgroundColor: Kirigami.Theme.backgroundColor
-            readonly property color textColor: Kirigami.Theme.textColor
-
-            // Ignore the initial dominant color
-            onPaletteChanged: {
-                if (!Qt.colorEqual(root.containment.wallpaper.accentColor, "transparent")) {
-                    desktop.accentColor = root.containment.wallpaper.accentColor;
-                } else if (this.palette.length === 0) {
-                    desktop.accentColor = "transparent";
-                } else {
-                    desktop.accentColor = this.dominant;
-                }
-            }
-
-            Kirigami.Theme.inherit: false
-            Kirigami.Theme.backgroundColor: backgroundColor
-            Kirigami.Theme.textColor: textColor
-
-            onBackgroundColorChanged: Qt.callLater(update)
-            onTextColorChanged: Qt.callLater(update)
-
-            readonly property Connections __repaintConnection: Connections {
-                target: root.containment.wallpaper
-                function onAccentColorChanged() {
-                    if (Qt.colorEqual(root.containment.wallpaper.accentColor, "transparent")) {
-                        imageColors.update();
-                    } else {
-                        imageColors.paletteChanged();
-                    }
-                }
-            }
-        }
-    }
-
     Timer {
         id: pendingUninstallTimer
         // keeps track of the applets the user wants to uninstall
