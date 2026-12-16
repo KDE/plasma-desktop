@@ -436,6 +436,7 @@ Item {
 
                 Kirigami.FormEntry {
                     title: i18ndc("kcm_tablet", "Pen pressure range", "Pressure Range:")
+                    enabled: root.device.supportsPressureRange
 
                     contentItem: QQC2.RangeSlider {
                         from: 0
