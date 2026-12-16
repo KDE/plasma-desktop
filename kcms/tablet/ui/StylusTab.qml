@@ -358,6 +358,9 @@ Item {
                                 onControlPoint2Changed: saveSettings()
                                 isDefault: root.device.pressureCurveIsDefault
 
+                                Layout.preferredWidth: 220
+                                Layout.preferredHeight: 220
+
                                 Component.onCompleted: reloadSettings()
 
                                 function reloadSettings(): void {
@@ -411,7 +414,7 @@ Item {
                             }
                         }
                         ColumnLayout {
-                            Layout.maximumHeight: pressureCurve.implicitHeight
+                            Layout.maximumHeight: pressureCurve.height
                             Layout.alignment: Qt.AlignTop
 
                             spacing: Kirigami.Units.smallSpacing
@@ -430,7 +433,7 @@ Item {
                         }
                     }
                     trailingItems: Kirigami.ContextualHelpButton {
-                        toolTipText: i18ndc("kcm_tablet", "@info", "This curve controls the relationship between the pressure on the stylus and the pressure values received by applications.")
+                        toolTipText: i18ndc("kcm_tablet", "@info", "This curve controls the relationship between the pressure on the stylus and the pressure values received by applications. Drag the two handles to modify the curve.")
                     }
                 }
 
