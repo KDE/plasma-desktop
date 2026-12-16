@@ -114,11 +114,14 @@ SimpleKCM {
 
             Kirigami.Form {
                 Layout.fillWidth: true
+                Layout.minimumWidth: implicitWidth // as we turn off the background it can force narrow mode
                 visible: combo.count > 1
                 Kirigami.FormAlignmentGroup.group: formGroup
                 Kirigami.FormGroup {
+                    background: null // blend in better with NavigationTabBar
                     Kirigami.FormEntry {
                         title: i18ndc("kcm_tablet", "@label:listbox The device we are configuring", "Device:")
+                        clickEnabled: false // external highlight without background is weird
                         contentItem: QQC2.ComboBox {
                             id: combo
                             model: kcm.tabletsModel
