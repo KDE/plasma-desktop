@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_landingpage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-12-11 16:41+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -57,13 +57,7 @@ msgstr "Paquete de aspecto visual global, alternativo"
 msgid "Animation speed"
 msgstr "Velocidad de animación"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "Cambiar el tema global"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -150,8 +144,20 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Seleccionar pulsando la marca de selección de los elementos"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More appearance settings"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Más preferencias de aspecto visual"
+
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Páginas más usadas"
+
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "Cambiar el tema global"

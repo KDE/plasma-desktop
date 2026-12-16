@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmaccess\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-11-19 09:26+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -608,7 +608,7 @@ msgctxt "@option check, Enable invert effect"
 msgid "Enable"
 msgstr "Uključi"
 
-#: ui/Invert.qml:39 ui/ZoomMagnifier.qml:333
+#: ui/Invert.qml:39 ui/ZoomMagnifier.qml:347
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Shortcuts…"
@@ -1137,16 +1137,22 @@ msgstr "Izoštri sadržaj ekrana pri uveličanju"
 #: ui/ZoomMagnifier.qml:137
 #, kde-format
 msgctxt "@option:check"
+msgid "Zoom all screens at the same time"
+msgstr ""
+
+#: ui/ZoomMagnifier.qml:151
+#, kde-format
+msgctxt "@option:check"
 msgid "Enable text caret tracking"
 msgstr "Uključi praćenje tekstualnog kursora"
 
-#: ui/ZoomMagnifier.qml:154
+#: ui/ZoomMagnifier.qml:168
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Width:"
 msgstr "Širina:"
 
-#: ui/ZoomMagnifier.qml:167 ui/ZoomMagnifier.qml:195
+#: ui/ZoomMagnifier.qml:181 ui/ZoomMagnifier.qml:209
 #, kde-format
 msgctxt "short for pixel(s)"
 msgid "%1 px"
@@ -1156,55 +1162,55 @@ msgstr[1] "%1 piks."
 msgstr[2] "%1 piks."
 msgstr[3] "%1 piks."
 
-#: ui/ZoomMagnifier.qml:168 ui/ZoomMagnifier.qml:196
+#: ui/ZoomMagnifier.qml:182 ui/ZoomMagnifier.qml:210
 #, kde-format
 msgctxt "short for pixel(s)"
 msgid "px"
 msgstr "piks."
 
-#: ui/ZoomMagnifier.qml:182
+#: ui/ZoomMagnifier.qml:196
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Height:"
 msgstr "Visina:"
 
-#: ui/ZoomMagnifier.qml:211
+#: ui/ZoomMagnifier.qml:225
 #, kde-format
 msgctxt "@label, followed by 'full screen' or 'magnify region'"
 msgid "Zoom:"
 msgstr "Uveličanje:"
 
-#: ui/ZoomMagnifier.qml:216
+#: ui/ZoomMagnifier.qml:230
 #, kde-format
 msgctxt "@option:check, enable zoom effect, following 'Zoom:'"
 msgid "Full screen"
 msgstr "Cio ekran"
 
-#: ui/ZoomMagnifier.qml:231
+#: ui/ZoomMagnifier.qml:245
 #, kde-format
 msgctxt "@option:check, enable magnify effect, following 'Zoom:'"
 msgid "Magnify region"
 msgstr "Dio ekrana"
 
-#: ui/ZoomMagnifier.qml:244
+#: ui/ZoomMagnifier.qml:258
 #, kde-format
 msgctxt "@option:check, disable zoom/magnify effect"
 msgid "Disabled"
 msgstr "Isključeno"
 
-#: ui/ZoomMagnifier.qml:265
+#: ui/ZoomMagnifier.qml:279
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Zoom factor:"
 msgstr "Faktor uveličanja:"
 
-#: ui/ZoomMagnifier.qml:303
+#: ui/ZoomMagnifier.qml:317
 #, kde-format
 msgctxt "@label"
 msgid "Scroll gesture modifier keys:"
 msgstr "Modifikatorski tasteri za gest klizanja:"
 
-#: ui/ZoomMagnifier.qml:304
+#: ui/ZoomMagnifier.qml:318
 #, kde-format
 msgctxt "@label Hint for scroll gestures"
 msgid "Scroll while modifier keys are pressed to zoom"

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmaccess\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-30 01:03+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-02-11 00:14+0000\n"
 "Last-Translator: César A. P. Cláudio <cesarapclaudio@gmail.com>\n"
 "Language-Team: pt\n"
@@ -612,7 +612,7 @@ msgctxt "@option check, Enable invert effect"
 msgid "Enable"
 msgstr "Ativar"
 
-#: ui/Invert.qml:39 ui/ZoomMagnifier.qml:333
+#: ui/Invert.qml:39 ui/ZoomMagnifier.qml:347
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Shortcuts…"
@@ -1134,16 +1134,22 @@ msgstr ""
 #: ui/ZoomMagnifier.qml:137
 #, kde-format
 msgctxt "@option:check"
+msgid "Zoom all screens at the same time"
+msgstr ""
+
+#: ui/ZoomMagnifier.qml:151
+#, kde-format
+msgctxt "@option:check"
 msgid "Enable text caret tracking"
 msgstr "Ativar seguimento do cursor de texto"
 
-#: ui/ZoomMagnifier.qml:154
+#: ui/ZoomMagnifier.qml:168
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Width:"
 msgstr "Largura"
 
-#: ui/ZoomMagnifier.qml:167 ui/ZoomMagnifier.qml:195
+#: ui/ZoomMagnifier.qml:181 ui/ZoomMagnifier.qml:209
 #, kde-format
 msgctxt "short for pixel(s)"
 msgid "%1 px"
@@ -1151,55 +1157,55 @@ msgid_plural "%1 px"
 msgstr[0] "%1 px"
 msgstr[1] "%1 px"
 
-#: ui/ZoomMagnifier.qml:168 ui/ZoomMagnifier.qml:196
+#: ui/ZoomMagnifier.qml:182 ui/ZoomMagnifier.qml:210
 #, kde-format
 msgctxt "short for pixel(s)"
 msgid "px"
 msgstr "px"
 
-#: ui/ZoomMagnifier.qml:182
+#: ui/ZoomMagnifier.qml:196
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Height:"
 msgstr "Altura"
 
-#: ui/ZoomMagnifier.qml:211
+#: ui/ZoomMagnifier.qml:225
 #, kde-format
 msgctxt "@label, followed by 'full screen' or 'magnify region'"
 msgid "Zoom:"
 msgstr "Ampliação:"
 
-#: ui/ZoomMagnifier.qml:216
+#: ui/ZoomMagnifier.qml:230
 #, kde-format
 msgctxt "@option:check, enable zoom effect, following 'Zoom:'"
 msgid "Full screen"
 msgstr "Ecrã inteiro"
 
-#: ui/ZoomMagnifier.qml:231
+#: ui/ZoomMagnifier.qml:245
 #, kde-format
 msgctxt "@option:check, enable magnify effect, following 'Zoom:'"
 msgid "Magnify region"
 msgstr "Ampliar região"
 
-#: ui/ZoomMagnifier.qml:244
+#: ui/ZoomMagnifier.qml:258
 #, kde-format
 msgctxt "@option:check, disable zoom/magnify effect"
 msgid "Disabled"
 msgstr "Desativado"
 
-#: ui/ZoomMagnifier.qml:265
+#: ui/ZoomMagnifier.qml:279
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Zoom factor:"
 msgstr "Fator de ampliação:"
 
-#: ui/ZoomMagnifier.qml:303
+#: ui/ZoomMagnifier.qml:317
 #, kde-format
 msgctxt "@label"
 msgid "Scroll gesture modifier keys:"
 msgstr "Teclas modificadoras do gesto de deslocamento:"
 
-#: ui/ZoomMagnifier.qml:304
+#: ui/ZoomMagnifier.qml:318
 #, kde-format
 msgctxt "@label Hint for scroll gestures"
 msgid "Scroll while modifier keys are pressed to zoom"

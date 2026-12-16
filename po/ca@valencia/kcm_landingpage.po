@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2025-10-17 09:40+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -58,13 +58,7 @@ msgstr "Paquet d'aspecte i comportament global, alternatiu"
 msgid "Animation speed"
 msgstr "Velocitat de l'animació"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "Canvia el tema global"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -155,7 +149,15 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Tria quan es clique damunt del marcador de selecció de l'element"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Més opcions de comportament:"
+
+#: ui/main.qml:273
 #, fuzzy, kde-format
 #| msgctxt "@title:group for grid of buttons opening kcms"
 #| msgid "Most used pages:"
@@ -163,6 +165,6 @@ msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Pàgines més utilitzades:"
 
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "Més opcions de comportament:"
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "Canvia el tema global"

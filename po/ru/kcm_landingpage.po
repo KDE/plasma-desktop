@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-12-12 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -57,13 +57,7 @@ msgstr "Оформление рабочей среды, альтернативн
 msgid "Animation speed"
 msgstr "Скорость анимации"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "Изменить оформление"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -150,15 +144,23 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Выбирать щелчком по метке выделения"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Расширенные параметры поведения:"
+
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Часто используемые страницы"
 
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "Расширенные параметры поведения:"
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "Изменить оформление"
 
 #, fuzzy
 #~| msgid "Change Wallpaper…"

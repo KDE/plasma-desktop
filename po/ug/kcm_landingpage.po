@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -56,13 +56,7 @@ msgstr "ئومۇمىيەت كۆرۈنۈش ۋە تۇيغۇ بوغچىسى، زا�
 msgid "Animation speed"
 msgstr "جانلاندۇرۇم تېزلىكى"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "ئومۇمىيەت ئۆرنەكنى ئۆزگەرت"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -153,7 +147,15 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "تۈرنىڭ تاللاش بەلگىسى چېكىلىپ تاللىنىدۇ"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "تېخىمۇ كۆپ قىلمىش تەڭشىكى:"
+
+#: ui/main.qml:273
 #, fuzzy, kde-format
 #| msgctxt "@title:group for grid of buttons opening kcms"
 #| msgid "Most used pages:"
@@ -161,6 +163,6 @@ msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "كۆپ ئىشلىتىدىغان بەت:"
 
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "تېخىمۇ كۆپ قىلمىش تەڭشىكى:"
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "ئومۇمىيەت ئۆرنەكنى ئۆزگەرت"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_landingpage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2024-12-27 10:42+0100\n"
 "Last-Translator: Oliver Kellogg <olivermkellogg@gmail.com>\n"
 "Language-Team: Esperanto <kde-i18n-eo@kde.org>\n"
@@ -56,13 +56,7 @@ msgstr "Pako por ĉiea aspekto kaj sento, alterna"
 msgid "Animation speed"
 msgstr "Animacia rapideco"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr ""
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -155,13 +149,17 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Elektu klakante sur la elekta markilo de ero"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Pliaj kondut-agordoj:"
+
+#: ui/main.qml:273
 #, fuzzy, kde-format
 #| msgid "Most used pages:"
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Plej uzitaj paĝoj:"
-
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "Pliaj kondut-agordoj:"

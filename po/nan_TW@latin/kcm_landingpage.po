@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-10-07 08:42+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese Latin <zh-l10n@lists.slat.org>\n"
@@ -55,13 +55,7 @@ msgstr "Tsuân-i̍k Guā-kuan kap Hong-keh thò-kiānn, tāi-thè"
 msgid "Animation speed"
 msgstr "Tōng-thài hāu-kó sok-tōo"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "Uānn tsuân-i̍k tsú-tê"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -152,7 +146,15 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Tshi̍h hāng-bo̍k ê suán-ti̍k piau-kì lâi suán-ti̍k"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Kî-thann hîng-uî siat-tīng:"
+
+#: ui/main.qml:273
 #, fuzzy, kde-format
 #| msgctxt "@title:group for grid of buttons opening kcms"
 #| msgid "Most used pages:"
@@ -160,6 +162,6 @@ msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Siōng ū leh iōng ê ia̍h-bīn:"
 
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "Kî-thann hîng-uî siat-tīng:"
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "Uānn tsuân-i̍k tsú-tê"

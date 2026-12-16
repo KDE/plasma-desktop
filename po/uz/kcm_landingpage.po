@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_landingpage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-11-20 15:35+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -54,13 +54,7 @@ msgstr "Qöşimça global taşqi köriniş töplami"
 msgid "Animation speed"
 msgstr "Animatsiya tezligi"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "Umumiy mavzuni özgartiriş"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -147,12 +141,20 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Elementning tanlaş belgisini bosiş orqali tanlaş"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Boşqa xatti-harakat sozlamalari:"
+
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Eng köp işlatiladigan sahifalar"
 
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "Boşqa xatti-harakat sozlamalari:"
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "Umumiy mavzuni özgartiriş"

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-07-08 09:37+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -55,13 +55,7 @@ msgstr "Alternativt globalt paket för utseende och känsla"
 msgid "Animation speed"
 msgstr "Animeringshastighet"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "Ändra globalt tema"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -155,7 +149,15 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Markera genom att klicka på objektets markeringsindikering"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Fler beteendeinställningar:"
+
+#: ui/main.qml:273
 #, fuzzy, kde-format
 #| msgctxt "@title:group for grid of buttons opening kcms"
 #| msgid "Most used pages:"
@@ -163,9 +165,9 @@ msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Oftast använda sidor:"
 
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "Fler beteendeinställningar:"
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "Ändra globalt tema"
 
 #~ msgctxt "@action:button as in, 'this will take you to the Wallpaper KCM'"
 #~ msgid "Wallpaper"

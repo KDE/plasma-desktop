@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
 "PO-Revision-Date: 2026-12-13 15:12+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -55,13 +55,7 @@ msgstr "Paket globalnog izgleda i osećaja, alternativni"
 msgid "Animation speed"
 msgstr "Brzina animacije"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "Promeni globalnu temu"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -148,8 +142,20 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Birajte klikom na marker izbora stavke"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More appearance settings"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "Više postavki izgleda"
+
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
 msgstr "Najkorišćenije stranice"
+
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "Promeni globalnu temu"

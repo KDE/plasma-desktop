@@ -1,10 +1,10 @@
-# SPDX-FileCopyrightText: 2022, 2024, 2025, 2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
+# SPDX-FileCopyrightText: 2022, 2024-2026 Kisaragi Hiu <mail@kisaragi-hiu.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-12 01:05+0000\n"
-"PO-Revision-Date: 2026-01-08 23:59+0900\n"
+"POT-Creation-Date: 2026-12-16 01:05+0000\n"
+"PO-Revision-Date: 2026-12-15 21:13+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.03.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #. i18n: ectx: label, entry (colorScheme), group (General)
 #: landingpage_kdeglobalssettings.kcfg:9
@@ -52,25 +52,17 @@ msgstr "全域「外觀與感覺」套件（替代）"
 msgid "Animation speed"
 msgstr "動畫速度"
 
-#: ui/LookAndFeelBox.qml:95
-#, kde-format
-msgctxt "@action:button"
-msgid "Change global theme"
-msgstr "變更全域主題"
-
-#: ui/LookAndFeelBox.qml:177
+#: ui/LookAndFeelBox.qml:154
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
 msgstr "全域主題"
 
 #: ui/main.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme:"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme"
-msgstr "主題："
+msgstr "主題"
 
 #: ui/main.qml:99
 #, kde-format
@@ -87,21 +79,16 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "日間使用「%1」，夜間使用「%2」"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings"
-msgstr "更多外觀設定："
+msgstr "更多外觀設定"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:button as in, 'this will take you to the General Behavior KCM'"
-#| msgid "General Behavior"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "Behavior"
-msgstr "一般行為"
+msgstr "行為"
 
 #: ui/main.qml:191
 #, kde-format
@@ -152,17 +139,23 @@ msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "點擊檔案的選取標記來選取它"
 
-#: ui/main.qml:272
+#: ui/main.qml:261
 #, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages:"
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More behavior settings:"
+msgctxt "@title:group translate as short as possible"
+msgid "More behavior settings"
+msgstr "更多行為設定(&M)："
+
+#: ui/main.qml:273
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
-msgstr "常用頁面(&U)："
+msgstr "常用頁面(&U)"
 
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "More behavior settings:"
-#~ msgstr "更多行為設定(&M)："
+#~ msgctxt "@action:button"
+#~ msgid "Change global theme"
+#~ msgstr "變更全域主題"
 
 #~ msgctxt "@action:button as in, 'this will take you to the Wallpaper KCM'"
 #~ msgid "Wallpaper"

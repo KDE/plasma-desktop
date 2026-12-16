@@ -10,8 +10,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-11 18:46+0000\n"
-"PO-Revision-Date: 2026-11-12 18:49+0900\n"
+"POT-Creation-Date: 2026-12-15 15:39+0000\n"
+"PO-Revision-Date: 2026-12-15 21:14+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #: package/contents/config/config.qml:19
 #, kde-format
@@ -70,12 +70,10 @@ msgid "Hide matching"
 msgstr "隱藏符合項目"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "顯示隱藏檔案："
+msgstr "顯示隱藏檔案"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -306,12 +304,10 @@ msgid "When hovering over icons:"
 msgstr "游標停留在圖示上時："
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "顯示工具提示"
+msgstr "以工具提示顯示詳細資料"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -362,25 +358,19 @@ msgid "Previews:"
 msgstr "預覽："
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "顯示預覽縮圖"
+msgstr "顯示縮圖"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "設定預覽外掛程式…"
+msgstr "設定…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "設定預覽外掛程式…"
@@ -487,7 +477,7 @@ msgctxt "@title:window"
 msgid "Preview Plugins"
 msgstr "預覽外掛程式"
 
-#: package/contents/ui/FolderView.qml:1219
+#: package/contents/ui/FolderView.qml:1227
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -549,18 +539,16 @@ msgstr ""
 "已經被移動或刪除。"
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "位置"
+msgstr "複製位置(&C)"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "在此建立複本(&D)"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -611,7 +599,7 @@ msgstr "屬性(&P)"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "%1 的複本"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format
