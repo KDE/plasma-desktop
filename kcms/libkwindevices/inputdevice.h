@@ -309,6 +309,8 @@ private:
                 auto iface = m_device->m_iface.get();
                 if (isSupported()) {
                     m_value = m_prop.read(iface).value<T>();
+                } else {
+                    return defaultValue();
                 }
             }
             return m_value ? m_value.value() : T();
