@@ -71,7 +71,7 @@ T.ItemDelegate {
     function openActionMenu(x = undefined, y = undefined) {
         if (!hasActionList) { return; }
 
-        let actions = Array.from(model.actionList);
+        let actions = model.actionList;
         const favoriteActions = Tools.createFavoriteActions(
             i18n, //i18n() function callback
             root.view.model.favoritesModel,

@@ -16,22 +16,19 @@ function fillActionMenu(i18n, actionMenu, actionList, favoriteModel, favoriteId)
 
     if (favoriteActions) {
         if (actionList && actionList.length > 0) {
-            const actionListCopy = Array.from(actionList);
             // same logic as in kickoff's openActionMenu() in
             // AbstractKickoffItemDelegate
             // Insert favoriteActions before the "Add to" actions (called
             // "addLauncherActions" by libkicker)
-            const firstAddToActionIndex = actionListCopy.findIndex((action) =>
+            const firstAddToActionIndex = actionList.findIndex((action) =>
                 ["addToDesktop", "addToTaskManager", "addToPanel"].includes(action?.actionId),
             );
             if (firstAddToActionIndex >= 0) {
-                actionListCopy.splice(firstAddToActionIndex, 0, ...favoriteActions);
+                actionList.splice(firstAddToActionIndex, 0, ...favoriteActions);
             } else {
                 // Or at the end (with a separator) if they're not found
-                actionListCopy.push({ type: "separator" }, ...favoriteActions);
+                actionList.push({ type: "separator" }, ...favoriteActions);
             }
-            // actionList = actions.concat(actionList); // this crashes Qt O.o
-            actionList = actionListCopy;
         } else {
             actionList = favoriteActions;
         }

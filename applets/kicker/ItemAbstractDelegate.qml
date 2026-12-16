@@ -22,12 +22,11 @@ PlasmaComponents3.ItemDelegate {
     required property bool hasActionList
     required property bool isNewlyInstalled
     required property string favoriteId
-    required property var /*QVariantList*/ actionList
     required property url url
     required property string description
     required property string decoration
     required property string compactName
-    required property var model // for display, which would shadow ItemDelegate
+    required property var model // for display, which would shadow ItemDelegate, and actionList which is expensive
     required property var favoritesModel
     required property var baseModel
 
@@ -54,8 +53,8 @@ PlasmaComponents3.ItemDelegate {
     }
 
     function openActionMenu(x: real, y: real) : void {
-        const actionList = item.hasActionList ? item.actionList : [];
-        Tools.fillActionMenu(i18n, ActionMenu, actionList, item.favoritesModel, item.favoriteId);
+        const actionList = item.hasActionList ? model.actionList : [];
+        Tools.fillActionMenu(i18n, ActionMenu, model.actionList, item.favoritesModel, item.favoriteId);
         if (!ActionMenu.actionList.length) {
             return
         }
