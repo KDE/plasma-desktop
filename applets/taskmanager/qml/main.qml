@@ -535,12 +535,24 @@ PlasmoidItem {
                         tasks.publishIconGeometries(children, tasks);
                     }
                 }
+                onWidthChanged: compressSizeChangesTimer.restart()
+                onHeightChanged: compressSizeChangesTimer.restart()
+
+                // The size of the applet changing will result in task size hints changing,
+                // causing them to be repositioned and running the x/y animations.
+                // This looks really bad on startup where the size changes a lot (systray loading etc).
+                Timer {
+                    id: compressSizeChangesTimer
+                    interval: 0
+                    repeat: false
+                }
 
                 Repeater {
                     id: taskRepeater
 
                     delegate: Task {
                         tasksRoot: tasks
+                        moveAnimationEnabled: !compressSizeChangesTimer.running
                     }
                 }
             }

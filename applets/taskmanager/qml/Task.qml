@@ -79,6 +79,8 @@ PlasmaCore.ToolTipArea {
         || (task.contextMenu && task.contextMenu.status === PlasmaExtras.Menu.Open)
         || (!!tasksRoot.groupDialog && tasksRoot.groupDialog.visualParent === task)
 
+    property bool moveAnimationEnabled: true
+
     active: !inPopup && !tasksRoot.groupDialog && task.contextMenu?.status !== PlasmaExtras.Menu.Open && task === (tasksRoot.toolTipOpenedByClick ?? task)
     interactive: model.IsWindow || mainItem.playerData
     hideOnClick: !(hasAudioStream && audioIndicatorsEnabled)
@@ -94,6 +96,12 @@ PlasmaCore.ToolTipArea {
             oldX = x;
             return;
         }
+        if (!moveAnimationEnabled) {
+            // Remember the size so the next animation is correct.
+            oldX = x;
+            return;
+        }
+
         moveAnim.x = oldX - x + translateTransform.x;
         moveAnim.y = translateTransform.y;
         oldX = x;
@@ -104,6 +112,11 @@ PlasmaCore.ToolTipArea {
             return;
         }
         if (oldY < 0) {
+            oldY = y;
+            return;
+        }
+        if (!moveAnimationEnabled) {
+            // Remember the size so the next animation is correct.
             oldY = y;
             return;
         }
