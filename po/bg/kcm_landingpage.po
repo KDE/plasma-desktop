@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-12-11 10:27+0100\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"PO-Revision-Date: 2026-12-16 21:19+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -55,7 +55,7 @@ msgstr "Пакет за глобален външен вид, алтернати
 msgid "Animation speed"
 msgstr "Скорост на анимация"
 
-#: ui/LookAndFeelBox.qml:154
+#: ui/LookAndFeelBox.qml:173
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -143,12 +143,10 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Избиране чрез кликване върху маркера за избор на елемент"
 
 #: ui/main.qml:261
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings"
-msgstr "Допълнителни настройки за външен вид"
+msgstr "Допълнителни настройки за поведение"
 
 #: ui/main.qml:273
 #, kde-format

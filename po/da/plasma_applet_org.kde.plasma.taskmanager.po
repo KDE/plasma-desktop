@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 18:11+0000\n"
+"POT-Creation-Date: 2026-12-16 20:39+0000\n"
 "PO-Revision-Date: 2025-11-04 22:01+0100\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "X-Generator: Lokalize 25.08.2\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: backend.cpp:339
+#: backend.cpp:336
 #, fuzzy, kde-format
 #| msgctxt "Show all user Places"
 #| msgid "%1 more Place"
@@ -30,67 +30,67 @@ msgid_plural "%1 more Places…"
 msgstr[0] "%1 sted mere…"
 msgstr[1] "%1 steder mere…"
 
-#: backend.cpp:422
+#: backend.cpp:419
 #, kde-format
 msgid "Recent Downloads"
 msgstr "Nylige downloads"
 
-#: backend.cpp:424
+#: backend.cpp:421
 #, kde-format
 msgid "Recent Connections"
 msgstr "Nylige forbindelser"
 
-#: backend.cpp:426
+#: backend.cpp:423
 #, kde-format
 msgid "Recent Places"
 msgstr "Nylige steder"
 
-#: backend.cpp:435
+#: backend.cpp:432
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Downloads"
 msgstr "Glem nylige downloads"
 
-#: backend.cpp:437
+#: backend.cpp:434
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Connections"
 msgstr "Glem nylige forbindelser"
 
-#: backend.cpp:439
+#: backend.cpp:436
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Places"
 msgstr "Glem nylige steder"
 
-#: backend.cpp:441
+#: backend.cpp:438
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Files"
 msgstr "Glem nylige filer"
 
-#: backend.cpp:568
+#: backend.cpp:538
 #, kde-format
 msgid "Activate Previous Task Manager Entry"
 msgstr ""
 
-#: backend.cpp:575
+#: backend.cpp:545
 #, fuzzy, kde-format
 #| msgid "&Pin to Task Manager"
 msgid "Activate Next Task Manager Entry"
 msgstr "&Fastgør til opgavelinje"
 
-#: backend.cpp:582
+#: backend.cpp:552
 #, kde-format
 msgid "Move Active Task Manager Entry Backward"
 msgstr ""
 
-#: backend.cpp:590
+#: backend.cpp:560
 #, kde-format
 msgid "Move Active Task Manager Entry Forward"
 msgstr ""
 
-#: backend.cpp:599
+#: backend.cpp:569
 #, fuzzy, kde-format
 #| msgid "&Pin to Task Manager"
 msgid "Activate Task Manager Entry %1"
@@ -134,14 +134,14 @@ msgctxt "@title:group for configuration dialog page"
 msgid "Behavior"
 msgstr "Opførsel"
 
-#: qml/ConfigAppearance.qml:50
+#: qml/ConfigAppearance.qml:49
 #, fuzzy, kde-format
 #| msgid "Show tooltips"
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
 msgstr "Vis værktøjstips"
 
-#: qml/ConfigAppearance.qml:54
+#: qml/ConfigAppearance.qml:53
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
@@ -151,7 +151,7 @@ msgctxt "@option:check section General"
 msgid "Show small window previews"
 msgstr "Vis lille forhåndsvisning af vinduer"
 
-#: qml/ConfigAppearance.qml:62
+#: qml/ConfigAppearance.qml:61
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Hide other windows when hovering over previews"
@@ -159,7 +159,7 @@ msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
 msgstr "Skjul andre vinduer når musen føres over forhåndsvisninger"
 
-#: qml/ConfigAppearance.qml:63
+#: qml/ConfigAppearance.qml:62
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Hide other windows when hovering over previews"
@@ -167,7 +167,7 @@ msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
 msgstr "Skjul andre vinduer når musen føres over forhåndsvisninger"
 
-#: qml/ConfigAppearance.qml:71
+#: qml/ConfigAppearance.qml:69
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Show media and volume controls in tooltip"
@@ -175,7 +175,7 @@ msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
 msgstr "Vis medie- og lydstyrkekontroller i værktøjstip"
 
-#: qml/ConfigAppearance.qml:80
+#: qml/ConfigAppearance.qml:78
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Show an indicator when a task is playing audio"
@@ -183,7 +183,7 @@ msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
 msgstr "Vis en indikator når en opgave afspiller lyd"
 
-#: qml/ConfigAppearance.qml:85
+#: qml/ConfigAppearance.qml:82
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Show an indicator when a task is playing audio"
@@ -191,7 +191,7 @@ msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
 msgstr "Vis en indikator når en opgave afspiller lyd"
 
-#: qml/ConfigAppearance.qml:97
+#: qml/ConfigAppearance.qml:94
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Mute task when clicking indicator"
@@ -199,13 +199,13 @@ msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Gør opgave lydløs når indikatoren klikkes"
 
-#: qml/ConfigAppearance.qml:105
+#: qml/ConfigAppearance.qml:102
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:109
+#: qml/ConfigAppearance.qml:106
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Fill free space on panel"
@@ -213,55 +213,55 @@ msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
 msgstr "Fyld ledigt plads på panel"
 
-#: qml/ConfigAppearance.qml:113
+#: qml/ConfigAppearance.qml:110
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
 msgstr "Maks. opgavebredde:"
 
-#: qml/ConfigAppearance.qml:120
+#: qml/ConfigAppearance.qml:117
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Narrow"
 msgstr "Smal"
 
-#: qml/ConfigAppearance.qml:121
+#: qml/ConfigAppearance.qml:118
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Medium"
 msgstr "Medium"
 
-#: qml/ConfigAppearance.qml:122
+#: qml/ConfigAppearance.qml:119
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Wide"
 msgstr "Bred"
 
-#: qml/ConfigAppearance.qml:127
+#: qml/ConfigAppearance.qml:124
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Spacing between icons:"
 msgstr "Afstand mellem ikoner:"
 
-#: qml/ConfigAppearance.qml:133
+#: qml/ConfigAppearance.qml:130
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "Lille"
 
-#: qml/ConfigAppearance.qml:137
+#: qml/ConfigAppearance.qml:134
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "Normal"
 
-#: qml/ConfigAppearance.qml:141
+#: qml/ConfigAppearance.qml:138
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "Stor"
 
-#: qml/ConfigAppearance.qml:163
+#: qml/ConfigAppearance.qml:160
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -269,7 +269,7 @@ msgctxt ""
 msgid "Use multi-column view:"
 msgstr "Brug visning med flere kolonner:"
 
-#: qml/ConfigAppearance.qml:164
+#: qml/ConfigAppearance.qml:161
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -277,31 +277,31 @@ msgctxt ""
 msgid "Use multi-row view:"
 msgstr "Brug visning med flere rækker:"
 
-#: qml/ConfigAppearance.qml:174
+#: qml/ConfigAppearance.qml:171
 #, kde-format
 msgctxt "@option:radio Never use multi-column view for Task Manager"
 msgid "Never"
 msgstr "Aldrig"
 
-#: qml/ConfigAppearance.qml:188
+#: qml/ConfigAppearance.qml:185
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "When panel is low on space and thick enough"
 msgstr "Når panelet har lidt plads og er tykt nok"
 
-#: qml/ConfigAppearance.qml:202
+#: qml/ConfigAppearance.qml:199
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "Always when panel is thick enough"
 msgstr "Altid når panelet er tykt nok"
 
-#: qml/ConfigAppearance.qml:207
+#: qml/ConfigAppearance.qml:204
 #, kde-format
 msgctxt "@label:spinbox maximum number of columns for tasks"
 msgid "Maximum columns:"
 msgstr "Maks. kolonner:"
 
-#: qml/ConfigAppearance.qml:208
+#: qml/ConfigAppearance.qml:205
 #, kde-format
 msgctxt "@label:spinbox maximum number of rows for tasks"
 msgid "Maximum rows:"
@@ -991,61 +991,61 @@ msgctxt "@info:tooltip Close this window"
 msgid "Close window"
 msgstr "Lukker vindue eller gruppe"
 
-#: qml/ToolTipInstance.qml:503
+#: qml/ToolTipInstance.qml:502
 #, kde-format
 msgctxt "button to unmute app"
 msgid "Unmute %1"
 msgstr "Slå lyden til på %1"
 
-#: qml/ToolTipInstance.qml:504
+#: qml/ToolTipInstance.qml:503
 #, kde-format
 msgctxt "button to mute app"
 msgid "Mute %1"
 msgstr "Sæt %1 på lydløs"
 
-#: qml/ToolTipInstance.qml:522
+#: qml/ToolTipInstance.qml:518
 #, kde-format
 msgctxt "Accessibility data on volume slider"
 msgid "Adjust volume for %1"
 msgstr "Juster lydstyrken for %1"
 
-#: qml/ToolTipInstance.qml:538
+#: qml/ToolTipInstance.qml:529
 #, kde-format
 msgctxt "volume percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: qml/ToolTipInstance.qml:542
+#: qml/ToolTipInstance.qml:533
 #, kde-format
 msgctxt "only used for sizing, should be widest possible string"
 msgid "100%"
 msgstr "100%"
 
-#: qml/ToolTipInstance.qml:558
+#: qml/ToolTipInstance.qml:549
 #, kde-format
 msgctxt "Comma-separated list of desktops"
 msgid "On %1"
 msgstr "På %1"
 
-#: qml/ToolTipInstance.qml:561
+#: qml/ToolTipInstance.qml:552
 #, kde-format
 msgctxt "Comma-separated list of desktops"
 msgid "Pinned to all desktops"
 msgstr "Fastgjort til alle skriveborde"
 
-#: qml/ToolTipInstance.qml:567
+#: qml/ToolTipInstance.qml:558
 #, kde-format
 msgctxt "Which virtual desktop a window is currently on"
 msgid "Available on all activities"
 msgstr "Tilgængelig på alle aktiviteter"
 
-#: qml/ToolTipInstance.qml:577
+#: qml/ToolTipInstance.qml:568
 #, kde-format
 msgctxt "Activities a window is currently on (apart from the current one)"
 msgid "Also available on %1"
 msgstr "Også tilgængelig på %1"
 
-#: qml/ToolTipInstance.qml:581
+#: qml/ToolTipInstance.qml:572
 #, kde-format
 msgctxt "Which activities a window is currently on"
 msgid "Available on %1"

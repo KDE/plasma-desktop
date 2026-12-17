@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_tasks\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-29 18:11+0000\n"
+"POT-Creation-Date: 2026-12-16 20:39+0000\n"
 "PO-Revision-Date: 2026-10-03 19:50-0400\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -18,73 +18,73 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: backend.cpp:339
+#: backend.cpp:336
 #, kde-format
 msgctxt "Show all user Places"
 msgid "%1 more Place…"
 msgid_plural "%1 more Places…"
 msgstr[0] "باشقا %1 بوشلۇق…"
 
-#: backend.cpp:422
+#: backend.cpp:419
 #, kde-format
 msgid "Recent Downloads"
 msgstr "يېقىنقى چۈشۈرۈلمە"
 
-#: backend.cpp:424
+#: backend.cpp:421
 #, kde-format
 msgid "Recent Connections"
 msgstr "يېقىنقى باغلىنىش"
 
-#: backend.cpp:426
+#: backend.cpp:423
 #, kde-format
 msgid "Recent Places"
 msgstr "يېقىنقى ئورۇن"
 
-#: backend.cpp:435
+#: backend.cpp:432
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Downloads"
 msgstr "يېقىنقى چۈشۈرۈلمىنى ئۇنتۇ"
 
-#: backend.cpp:437
+#: backend.cpp:434
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Connections"
 msgstr "يېقىنقى باغلىنىشنى ئۇنتۇ"
 
-#: backend.cpp:439
+#: backend.cpp:436
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Places"
 msgstr "يېقىنقى ئورۇننى ئۇنتۇ"
 
-#: backend.cpp:441
+#: backend.cpp:438
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Forget Recent Files"
 msgstr "يېقىنقى ھۆججەتنى ئۇنتۇ"
 
-#: backend.cpp:568
+#: backend.cpp:538
 #, kde-format
 msgid "Activate Previous Task Manager Entry"
 msgstr "ئالدىنقى ۋەزىپە باشقۇرغۇچ تۈرىنى ئاكتىپلا"
 
-#: backend.cpp:575
+#: backend.cpp:545
 #, kde-format
 msgid "Activate Next Task Manager Entry"
 msgstr "كېيىنكى ۋەزىپە باشقۇرغۇچ تۈرىنى ئاكتىپلا"
 
-#: backend.cpp:582
+#: backend.cpp:552
 #, kde-format
 msgid "Move Active Task Manager Entry Backward"
 msgstr "ئاكتىپ ۋەزىپە باشقۇرغۇچ تۈرىنى كەينىگە يۆتكە"
 
-#: backend.cpp:590
+#: backend.cpp:560
 #, kde-format
 msgid "Move Active Task Manager Entry Forward"
 msgstr "ئاكتىپ ۋەزىپە باشقۇرغۇچ تۈرىنى ئالدىغا يۆتكە"
 
-#: backend.cpp:599
+#: backend.cpp:569
 #, kde-format
 msgid "Activate Task Manager Entry %1"
 msgstr "ۋەزىپە باشقۇرغۇچ تۈرى %1 نى ئاكتىپلا"
@@ -125,14 +125,14 @@ msgctxt "@title:group for configuration dialog page"
 msgid "Behavior"
 msgstr "قىلمىش"
 
-#: qml/ConfigAppearance.qml:50
+#: qml/ConfigAppearance.qml:49
 #, fuzzy, kde-format
 #| msgid "Show tooltips"
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
 msgstr "ئەسكەرتمىلەرنى كۆرسەت"
 
-#: qml/ConfigAppearance.qml:54
+#: qml/ConfigAppearance.qml:53
 #, fuzzy, kde-format
 #| msgctxt ""
 #| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
@@ -142,7 +142,7 @@ msgctxt "@option:check section General"
 msgid "Show small window previews"
 msgstr "كىچىك كۆزنەك ئالدىن كۆزىتىشىنى كۆرسىتىدۇ"
 
-#: qml/ConfigAppearance.qml:62
+#: qml/ConfigAppearance.qml:61
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Hide other windows when hovering over previews"
@@ -152,7 +152,7 @@ msgstr ""
 "نىشانلىغۇچنى كۆزنەك ئالدىن كۆزىتىشنىڭ ئۈستىگە توغرىلىغاندا باشقا كۆزنەكنى "
 "يوشۇرىدۇ"
 
-#: qml/ConfigAppearance.qml:63
+#: qml/ConfigAppearance.qml:62
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Hide other windows when hovering over tooltips"
@@ -161,7 +161,7 @@ msgid "Hide other windows when hovering over task"
 msgstr ""
 "نىشانلىغۇچنى قورال كۆرسەتكۈچىنىڭ ئۈستىگە توغرىلىغاندا باشقا كۆزنەكنى يوشۇرىدۇ"
 
-#: qml/ConfigAppearance.qml:71
+#: qml/ConfigAppearance.qml:69
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Show media and volume controls in tooltip"
@@ -169,7 +169,7 @@ msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
 msgstr "قورال كۆرسەتكۈچتە ۋاسىتە ۋە ئاۋاز تىزگىنىنى كۆرسىتىدۇ"
 
-#: qml/ConfigAppearance.qml:80
+#: qml/ConfigAppearance.qml:78
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Show an indicator when a task is playing audio"
@@ -177,7 +177,7 @@ msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
 msgstr "ۋەزىپە ئۈن ياڭرىتىۋاتقاندا كۆرسەتكۈچنى كۆرسىتىدۇ"
 
-#: qml/ConfigAppearance.qml:85
+#: qml/ConfigAppearance.qml:82
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Show an indicator when a task is playing audio"
@@ -185,7 +185,7 @@ msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
 msgstr "ۋەزىپە ئۈن ياڭرىتىۋاتقاندا كۆرسەتكۈچنى كۆرسىتىدۇ"
 
-#: qml/ConfigAppearance.qml:97
+#: qml/ConfigAppearance.qml:94
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Mute task when clicking indicator"
@@ -193,13 +193,13 @@ msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "كۆرسەتكۈچ چېكىلگەندە ۋەزىپىنى ئۈنسىزلەيدۇ"
 
-#: qml/ConfigAppearance.qml:105
+#: qml/ConfigAppearance.qml:102
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
 msgstr ""
 
-#: qml/ConfigAppearance.qml:109
+#: qml/ConfigAppearance.qml:106
 #, fuzzy, kde-format
 #| msgctxt "@option:check section General"
 #| msgid "Fill free space on panel"
@@ -207,55 +207,55 @@ msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
 msgstr "كۆزنەكچىدىكى ئەركىن بوشلۇقنى تولدۇرىدۇ"
 
-#: qml/ConfigAppearance.qml:113
+#: qml/ConfigAppearance.qml:110
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Maximum task width:"
 msgstr "ئەڭ چوڭ ۋەزىپە كەڭلىكى:"
 
-#: qml/ConfigAppearance.qml:120
+#: qml/ConfigAppearance.qml:117
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Narrow"
 msgstr "تار"
 
-#: qml/ConfigAppearance.qml:121
+#: qml/ConfigAppearance.qml:118
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Medium"
 msgstr "ئوتتۇرا ھال"
 
-#: qml/ConfigAppearance.qml:122
+#: qml/ConfigAppearance.qml:119
 #, kde-format
 msgctxt "@item:inlistbox how wide a task item should be"
 msgid "Wide"
 msgstr "كەڭ"
 
-#: qml/ConfigAppearance.qml:127
+#: qml/ConfigAppearance.qml:124
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Spacing between icons:"
 msgstr "سىنبەلگە ئارىسىدىكى بوشلۇق:"
 
-#: qml/ConfigAppearance.qml:133
+#: qml/ConfigAppearance.qml:130
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Small"
 msgstr "كىچىك"
 
-#: qml/ConfigAppearance.qml:137
+#: qml/ConfigAppearance.qml:134
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Normal"
 msgstr "ئادەتتىكى"
 
-#: qml/ConfigAppearance.qml:141
+#: qml/ConfigAppearance.qml:138
 #, kde-format
 msgctxt "@item:inlistbox Icon spacing"
 msgid "Large"
 msgstr "چوڭ"
 
-#: qml/ConfigAppearance.qml:163
+#: qml/ConfigAppearance.qml:160
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -263,7 +263,7 @@ msgctxt ""
 msgid "Use multi-column view:"
 msgstr "كۆپ رەت كۆرۈنۈش ئىشلىتىدۇ:"
 
-#: qml/ConfigAppearance.qml:164
+#: qml/ConfigAppearance.qml:161
 #, kde-format
 msgctxt ""
 "@label for radio button group, completes sentence: … when panel is low on "
@@ -271,31 +271,31 @@ msgctxt ""
 msgid "Use multi-row view:"
 msgstr "كۆپ قۇر كۆرۈنۈش ئىشلىتىدۇ:"
 
-#: qml/ConfigAppearance.qml:174
+#: qml/ConfigAppearance.qml:171
 #, kde-format
 msgctxt "@option:radio Never use multi-column view for Task Manager"
 msgid "Never"
 msgstr "ھەرگىز"
 
-#: qml/ConfigAppearance.qml:188
+#: qml/ConfigAppearance.qml:185
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "When panel is low on space and thick enough"
 msgstr "كۆزنەكچە ئېگىزلىكى يېتەرلىك ئەمما بوشلۇق يېتىشمىگەندە"
 
-#: qml/ConfigAppearance.qml:202
+#: qml/ConfigAppearance.qml:199
 #, kde-format
 msgctxt "@option:radio completes sentence: Use multi-column/row view"
 msgid "Always when panel is thick enough"
 msgstr "كۆزنەكچە ئېگىزلىكى يېتەرلىك بولغاندا ھەمىشە"
 
-#: qml/ConfigAppearance.qml:207
+#: qml/ConfigAppearance.qml:204
 #, kde-format
 msgctxt "@label:spinbox maximum number of columns for tasks"
 msgid "Maximum columns:"
 msgstr "ئەڭ كۆپ رەت سانى:"
 
-#: qml/ConfigAppearance.qml:208
+#: qml/ConfigAppearance.qml:205
 #, kde-format
 msgctxt "@label:spinbox maximum number of rows for tasks"
 msgid "Maximum rows:"
@@ -936,61 +936,61 @@ msgctxt "@info:tooltip Close this window"
 msgid "Close window"
 msgstr "كۆزنەك ياپ"
 
-#: qml/ToolTipInstance.qml:503
+#: qml/ToolTipInstance.qml:502
 #, kde-format
 msgctxt "button to unmute app"
 msgid "Unmute %1"
 msgstr "%1 ئۈنلۈك"
 
-#: qml/ToolTipInstance.qml:504
+#: qml/ToolTipInstance.qml:503
 #, kde-format
 msgctxt "button to mute app"
 msgid "Mute %1"
 msgstr "%1 ئۈنسىز"
 
-#: qml/ToolTipInstance.qml:522
+#: qml/ToolTipInstance.qml:518
 #, kde-format
 msgctxt "Accessibility data on volume slider"
 msgid "Adjust volume for %1"
 msgstr "%1 نىڭ ئاۋاز تەڭشىكى"
 
-#: qml/ToolTipInstance.qml:538
+#: qml/ToolTipInstance.qml:529
 #, kde-format
 msgctxt "volume percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: qml/ToolTipInstance.qml:542
+#: qml/ToolTipInstance.qml:533
 #, kde-format
 msgctxt "only used for sizing, should be widest possible string"
 msgid "100%"
 msgstr "100%"
 
-#: qml/ToolTipInstance.qml:558
+#: qml/ToolTipInstance.qml:549
 #, kde-format
 msgctxt "Comma-separated list of desktops"
 msgid "On %1"
 msgstr "%1 دىكى"
 
-#: qml/ToolTipInstance.qml:561
+#: qml/ToolTipInstance.qml:552
 #, kde-format
 msgctxt "Comma-separated list of desktops"
 msgid "Pinned to all desktops"
 msgstr "ھەممە ئۈستەلئۈستىگە مىخلاندى"
 
-#: qml/ToolTipInstance.qml:567
+#: qml/ToolTipInstance.qml:558
 #, kde-format
 msgctxt "Which virtual desktop a window is currently on"
 msgid "Available on all activities"
 msgstr "ھەممە پائالىيەتتە ئىشلەتكىلى بولىدۇ"
 
-#: qml/ToolTipInstance.qml:577
+#: qml/ToolTipInstance.qml:568
 #, kde-format
 msgctxt "Activities a window is currently on (apart from the current one)"
 msgid "Also available on %1"
 msgstr "يەنە %1 دىمۇ ئىشلەتكىلى بولىدۇ"
 
-#: qml/ToolTipInstance.qml:581
+#: qml/ToolTipInstance.qml:572
 #, kde-format
 msgctxt "Which activities a window is currently on"
 msgid "Available on %1"

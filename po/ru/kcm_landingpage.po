@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-12-12 07:49+0200\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"PO-Revision-Date: 2026-12-16 07:47+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -57,7 +57,7 @@ msgstr "Оформление рабочей среды, альтернативн
 msgid "Animation speed"
 msgstr "Скорость анимации"
 
-#: ui/LookAndFeelBox.qml:154
+#: ui/LookAndFeelBox.qml:173
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -145,12 +145,10 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Выбирать щелчком по метке выделения"
 
 #: ui/main.qml:261
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More behavior settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings"
-msgstr "Расширенные параметры поведения:"
+msgstr "Другие параметры поведения"
 
 #: ui/main.qml:273
 #, kde-format

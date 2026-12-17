@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-12-11 08:33-0300\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"PO-Revision-Date: 2026-12-16 07:39-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: label, entry (colorScheme), group (General)
 #: landingpage_kdeglobalssettings.kcfg:9
@@ -58,7 +58,7 @@ msgstr "Pacote alternativo de aparência global"
 msgid "Animation speed"
 msgstr "Velocidade da animação"
 
-#: ui/LookAndFeelBox.qml:154
+#: ui/LookAndFeelBox.qml:173
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
@@ -146,12 +146,10 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Para selecionar, clique no marcador de seleção (+)"
 
 #: ui/main.qml:261
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More behavior settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings"
-msgstr "Mais configurações de comportamento:"
+msgstr "Mais configurações de comportamento"
 
 #: ui/main.qml:273
 #, kde-format
