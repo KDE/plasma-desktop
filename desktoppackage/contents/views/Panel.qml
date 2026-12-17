@@ -25,7 +25,7 @@ Item {
     property ContainmentItem containment
 
     property bool floatingPrefix: floatingPanelSvg.usedPrefix === "floating"
-    readonly property bool verticalPanel: containment?.plasmoid?.formFactor === PlasmaCore.Types.Vertical
+    readonly property bool verticalPanel: panel.location === PlasmaCore.Types.LeftEdge || panel.location === PlasmaCore.Types.RightEdge
 
     readonly property real spacingAtMinSize: Math.floor(Math.max(1, panel.thickness - Kirigami.Units.iconSizes.smallMedium)/2)
     KSvg.FrameSvgItem {
@@ -41,8 +41,8 @@ Item {
         imagePath: "widgets/panel-background"
     }
 
-    readonly property bool rightEdge: containment?.plasmoid?.location === PlasmaCore.Types.RightEdge
-    readonly property bool bottomEdge: containment?.plasmoid?.location === PlasmaCore.Types.BottomEdge
+    readonly property bool rightEdge: panel.location === PlasmaCore.Types.RightEdge
+    readonly property bool bottomEdge: panel.location === PlasmaCore.Types.BottomEdge
 
     readonly property int bottomFloatingPadding: Math.round(fixedBottomFloatingPadding * floatingness)
     readonly property int leftFloatingPadding: Math.round(fixedLeftFloatingPadding * floatingness)
