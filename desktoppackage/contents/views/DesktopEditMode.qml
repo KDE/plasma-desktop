@@ -14,6 +14,7 @@ import org.kde.plasma.components as PC
 import org.kde.kirigami as Kirigami
 import org.kde.pipewire as PipeWire
 import org.kde.taskmanager as TaskManager
+import org.kde.plasma.workspace.components as WorkspaceC
 
 import org.kde.kcmutils as KCM
 
@@ -83,11 +84,24 @@ Item {
         }
     }
 
-    Rectangle {
-        anchors.fill: parent
-        color:  Kirigami.Theme.backgroundColor
-        opacity: editModeUi.opacity * 0.7
-        visible: opacity > 0 && editModeUi.visible
+    WorkspaceC.BackdropWindow {
+        id: backdropWindow
+        // Cannot change the opacity of the window, so we'll change the background color alpha.
+        property real backdropOpacity: editModeItem.open ? 0.7 : 0
+        screenName: editModeItem.Screen.name
+        // Avoid seeing through to the still fading out backdrop when edit mode animation quits,
+        // hence opacity 0 when editModeUi is not visible anymore.
+        color: Qt.alpha(Kirigami.Theme.backgroundColor, editModeUi.visible ? backdropOpacity : 0)
+        layer: WorkspaceC.BackdropWindow.Layer.Wallpaper
+        blurEnabled: true
+        visible: editModeUi.visible
+
+        Behavior on backdropOpacity {
+            NumberAnimation {
+                duration: Kirigami.Units.longDuration
+                easing.type: Easing.InOutQuad
+            }
+        }
     }
 
     Item {
