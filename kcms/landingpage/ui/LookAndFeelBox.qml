@@ -17,12 +17,11 @@ ColumnLayout {
     id: root
 
     Layout.fillWidth: true
-    Layout.preferredWidth: 1
+    Layout.preferredWidth: Kirigami.Units.gridUnit * 9
     Layout.minimumWidth: 0
     Layout.maximumWidth: Infinity
     Kirigami.Theme.inherit: false
     Kirigami.Theme.colorSet: Kirigami.Theme.View
-    //Layout.preferredHeight: width / 1.6
 
     required property ButtonGroup group
     property string packageId
@@ -32,6 +31,7 @@ ColumnLayout {
     property alias popupEnabled: menuButton.visible
     property alias preview: button.contentItem
     property string text: metaData.name
+    property alias card: card
 
     readonly property alias previewImage: previewImage
     readonly property alias hovered: button.hovered
@@ -148,8 +148,9 @@ ColumnLayout {
 
         Popup {
             id: popup
+            parent: Overlay.overlay
             x: parent.width/2 - width/2
-            y: menuButton.y + menuButton.height
+            y: menuButton.Kirigami.ScenePosition.y + menuButton.height
             implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, Kirigami.Units.gridUnit * 40, root.Window.height - Kirigami.Units.gridUnit * 15)
 
             focus: true
