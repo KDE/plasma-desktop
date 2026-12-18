@@ -10,16 +10,16 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.taskmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 20:39+0000\n"
-"PO-Revision-Date: 2026-10-09 10:08+0300\n"
+"PO-Revision-Date: 2026-12-17 09:44+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
-"Language-Team: צוות התרגום של KDE ישראל\n"
+"Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: backend.cpp:336
 #, kde-format
@@ -181,17 +181,13 @@ msgid "On tasks playing audio:"
 msgstr "הצגת מחוון כשמשימה מנגנת שמע"
 
 #: qml/ConfigAppearance.qml:82
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "הצגת מחוון כשמשימה מנגנת שמע"
+msgstr "להציג מחוון על סמל המשימה"
 
 #: qml/ConfigAppearance.qml:94
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "להשתיק את המשימה בעת לחיצה על המחוון"
@@ -200,15 +196,13 @@ msgstr "להשתיק את המשימה בעת לחיצה על המחוון"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "בלוח:"
 
 #: qml/ConfigAppearance.qml:106
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "מילוי המקום הפנוי בלוח"
+msgstr "מילוי המקום הפנוי"
 
 #: qml/ConfigAppearance.qml:110
 #, kde-format

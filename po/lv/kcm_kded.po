@@ -5,13 +5,14 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkded\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-07 00:47+0000\n"
-"PO-Revision-Date: 2026-01-13 19:11+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,28 +25,28 @@ msgstr ""
 #: kcmkded.cpp:117
 #, kde-format
 msgid "Failed to stop service: %1"
-msgstr "Neizdevās apturēt servisu: %1"
+msgstr "Neizdevās apturēt pakalpojumu: %1"
 
 #: kcmkded.cpp:119
 #, kde-format
 msgid "Failed to start service: %1"
-msgstr "Neizdevās palaist servisu: %1"
+msgstr "Neizdevās palaist pakalpojumu: %1"
 
 #: kcmkded.cpp:126
 #, kde-format
 msgid "Failed to stop service."
-msgstr "Neizdevās apturēt servisu."
+msgstr "Neizdevās apturēt pakalpojumu."
 
 #: kcmkded.cpp:128
 #, kde-format
 msgid "Failed to start service."
-msgstr "Neizdevās palaist servisu."
+msgstr "Neizdevās palaist pakalpojumu."
 
 #: kcmkded.cpp:226
 #, kde-format
 msgid "Failed to notify KDE Service Manager (kded6) of saved changed: %1"
 msgstr ""
-"Neizdevās informēt KDE servisu pārvaldnieku („kded6“) par saglabātajām "
+"Neizdevās informēt KDE pakalpojumu pārvaldnieku („kded6“) par saglabātajām "
 "izmaiņām: %1"
 
 #: ui/main.qml:48
@@ -65,8 +66,8 @@ msgid ""
 "The background services manager (kded6) is currently not running. Make sure "
 "it is installed correctly."
 msgstr ""
-"Fona servisu pārvaldnieks („kded6“) šobrīd nav palaists. Pārliecinieties, ka "
-"tas ir korekti instalēts."
+"Fona pakalpojumu pārvaldnieks („kded6“) šobrīd nav palaists. "
+"Pārliecinieties, ka tas ir korekti instalēts."
 
 #: ui/main.qml:65
 #, kde-format
@@ -75,8 +76,8 @@ msgid ""
 "Some services disable themselves again when manually started if they are not "
 "useful in the current environment."
 msgstr ""
-"Daži servisi pēc to manuālas palaišanas sevi izslēdz, ja pašreizējā vidē nav "
-"noderīgi."
+"Daži pakalpojumi pēc to manuālas palaišanas sevi izslēdz, ja pašreizējā vidē "
+"nav noderīgi."
 
 #: ui/main.qml:75
 #, kde-format
@@ -85,14 +86,14 @@ msgid ""
 "Some services were automatically started/stopped when the background "
 "services manager (kded6) was restarted to apply your changes."
 msgstr ""
-"Pārstartējot fona servisu pārvaldnieku („kded6“), lai lietotu jūsu izmaiņas, "
-"daži servisi tika automātiski palaisti/apturēti."
+"Pārstartējot fona pakalpojumu pārvaldnieku („kded6“), lai lietotu jūsu "
+"izmaiņas, daži pakalpojumi tika automātiski palaisti/apturēti."
 
 #: ui/main.qml:123
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All Services"
-msgstr "Visi servisi"
+msgstr "Visi pakalpojumi"
 
 #: ui/main.qml:124
 #, kde-format
@@ -110,13 +111,13 @@ msgstr "Nedarbojas"
 #, kde-format
 msgctxt "@title:group list section"
 msgid "Startup Services"
-msgstr "Servisi sistēmas palaišanas brīdī"
+msgstr "Pakalpojumi sistēmas palaišanas brīdī"
 
 #: ui/main.qml:147
 #, kde-format
 msgctxt "@title:group list section"
 msgid "Load-on-Demand Services"
-msgstr "Pēc vajadzības ielādējami servisi"
+msgstr "Pēc vajadzības ielādējami pakalpojumi"
 
 #: ui/main.qml:166
 #, kde-format
@@ -135,7 +136,7 @@ msgstr "Ieslēgt „%1“ automātisku ielādēšanu, sistēmai palaižoties"
 msgctxt "@info:whatsthis Accessible description"
 msgid "Toggle automatically loading this service on startup"
 msgstr ""
-"Ieslēgt/izslēgt šī servisa automātisku ielādēšanu, sistēmai palaižoties"
+"Ieslēgt/izslēgt šī pakalpojuma automātisku ielādēšanu, sistēmai palaižoties"
 
 #: ui/main.qml:211
 #, kde-format
@@ -165,13 +166,13 @@ msgstr "Palaist „%1“"
 #, kde-format
 msgctxt "@action:button"
 msgid "Stop Service"
-msgstr "Apturēt servisu"
+msgstr "Apturēt pakalpojumu"
 
 #: ui/main.qml:235
 #, kde-format
 msgctxt "@action:button"
 msgid "Start Service"
-msgstr "Palaist servisu"
+msgstr "Palaist pakalpojumu"
 
 #~ msgctxt "List running services"
 #~ msgid "Running"

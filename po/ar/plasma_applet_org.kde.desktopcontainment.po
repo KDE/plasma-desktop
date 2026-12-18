@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 15:39+0000\n"
-"PO-Revision-Date: 2026-11-11 21:06+0400\n"
+"PO-Revision-Date: 2026-12-17 11:03+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -69,12 +69,10 @@ msgid "Hide matching"
 msgstr "أخفِ المتطابقة"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "أظهر الملفات المخفية:"
+msgstr "أظهر الملفات المخفية"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -305,12 +303,10 @@ msgid "When hovering over icons:"
 msgstr "عند التحويم فوق الأيقونات:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "أظهر التلميحات"
+msgstr "أظهر التفاصيل في تلميح الأداة"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -361,28 +357,22 @@ msgid "Previews:"
 msgstr "المعاينات:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "أظهر مصغّرات المعاينة"
+msgstr "أظهر المصغرات"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "اضبط الملحقات المعاينة…"
+msgstr "اضبط…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
-msgstr "اضبط الملحقات المعاينة…"
+msgstr "اضبط ملحقات المعاينة…"
 
 #: package/contents/ui/ConfigLocation.qml:81
 #, kde-format
@@ -548,18 +538,16 @@ msgstr ""
 "عليه. ربما نقل أو حذف."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "المكان"
+msgstr "انسخ ال&موقع"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "&كرر هنا"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -610,7 +598,7 @@ msgstr "&خصائص"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "نسخة %1"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format

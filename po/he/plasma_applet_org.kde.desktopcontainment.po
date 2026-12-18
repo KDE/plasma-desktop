@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.desktopcontainment\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 15:39+0000\n"
-"PO-Revision-Date: 2026-11-13 13:40+0200\n"
+"PO-Revision-Date: 2026-12-17 09:22+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -70,12 +70,10 @@ msgid "Hide matching"
 msgstr "הסתרת מתאימים"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "הצגת קבצים מוסתרים:"
+msgstr "הצגת קבצים מוסתרים"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -306,12 +304,10 @@ msgid "When hovering over icons:"
 msgstr "במעבר על סמלים:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "הצגת חלוניות צצות"
+msgstr "להציג פרטים בחלונית צצה"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -362,25 +358,19 @@ msgid "Previews:"
 msgstr "תצוגות מקדימות:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "הצגת תצוגות מקדימות ממוזערות"
+msgstr "הצגת תמונות ממוזערות"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "הגדרת תוספי תצוגות מקדימות…"
+msgstr "הגדרה…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "הגדרת תוספי תצוגות מקדימות…"
@@ -549,18 +539,16 @@ msgstr ""
 "אותו. יכול להיות שהוא הועבר או נמחק."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "מקום"
+msgstr "העתקת מ&קום"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "&שכפול לכאן"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -611,7 +599,7 @@ msgstr "מא&פיינים"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "עותק של %1"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format

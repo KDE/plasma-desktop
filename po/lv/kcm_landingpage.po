@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-01-13 19:22+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -63,12 +64,10 @@ msgid "Global theme"
 msgstr "Globālais motīvs"
 
 #: ui/main.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme:"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme"
-msgstr "Motīvs:"
+msgstr "Motīvs"
 
 #: ui/main.qml:99
 #, kde-format
@@ -85,18 +84,16 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "Lietot „%1“ pa dienu, bet „%2“ naktī"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings"
-msgstr "Vairāk izskata iestatījumu:"
+msgstr "Vairāk izskata iestatījumu"
 
 #: ui/main.qml:150
 #, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "Behavior"
-msgstr ""
+msgstr "Uzvedība"
 
 #: ui/main.qml:191
 #, kde-format
@@ -148,20 +145,16 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Atlasa, klikšķinot uz vienuma atlasīšanas marķiera"
 
 #: ui/main.qml:261
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More behavior settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings"
-msgstr "Vairāk uzvedības iestatījumu:"
+msgstr "Vairāk uzvedības iestatījumu"
 
 #: ui/main.qml:273
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages:"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages"
-msgstr "Visbiežāk atvērtās lapas:"
+msgstr "Visbiežāk atvērtās lapas"
 
 #~ msgctxt "@action:button"
 #~ msgid "Change global theme"

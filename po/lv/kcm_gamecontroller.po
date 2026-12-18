@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-05 00:46+0000\n"
-"PO-Revision-Date: 2026-01-13 19:08+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -44,7 +45,7 @@ msgstr "Nezināms"
 #: device.cpp:18
 #, kde-format
 msgid "Game Controller"
-msgstr "Spēļu kontrolieris"
+msgstr "Spēļu kontrolleris"
 
 #: device.cpp:19
 #, kde-format
@@ -305,7 +306,7 @@ msgstr "Nederīga pogas vērtība"
 #: device.cpp:251
 #, kde-format
 msgid "Not a controller"
-msgstr "Nav spēļu kontrolieris"
+msgstr "Nav spēļu kontrolleris"
 
 #: devicemodel.cpp:68
 #, kde-format
@@ -326,21 +327,21 @@ msgid ""
 "Allow game controllers to act like pointer and keyboard devices in Plasma "
 "and non-game applications.<nl/><nl/>Games can always use the controller."
 msgstr ""
-"Atļaut spēļu kontrolierim „Plasma“ darbvirsmā un ārpus spēlēm darboties kā "
-"peles rādītājam un tastatūrai.<nl/><nl/>Spēles kontrolieri vienmēr varēs "
+"Atļaut spēļu kontrollerim „Plasma“ darbvirsmā un ārpus spēlēm darboties kā "
+"peles rādītājam un tastatūrai.<nl/><nl/>Spēles kontrolleri vienmēr varēs "
 "izmantot."
 
 #: ui/main.qml:51
 #, kde-format
 msgctxt "@info placeholdermessage text"
 msgid "No game controllers found"
-msgstr "Nav atrasti spēļu kontrolieri"
+msgstr "Nav atrasti spēļu kontrolleri"
 
 #: ui/main.qml:52
 #, kde-format
 msgctxt "@info:usagetip placeholdermessage text"
 msgid "Connect a wired or wireless controller"
-msgstr "Pievienojiet vadu vai bezvadu kontrolieri"
+msgstr "Pievienojiet vadu vai bezvadu kontrolleri"
 
 #: ui/main.qml:82
 #, kde-format
@@ -351,9 +352,9 @@ msgid ""
 "controller, or enable automatic blocking by allowing the use as pointer and "
 "keyboard."
 msgstr ""
-"Kontroliera izmantošanas laikā sistēma var automātiski iesnaudināties vai "
+"Kontrollera izmantošanas laikā sistēma var automātiski iesnaudināties vai "
 "slēgt ekrānu. Lai to novērstu, bloķējiet to manuāli, kamēr izmantojat "
-"kontrolieri, vai ieslēdziet automātisku bloķēšanu, atļaujot ierīci izmantot "
+"kontrolleri, vai ieslēdziet automātisku bloķēšanu, atļaujot ierīci izmantot "
 "kā peles rādītāju un tastatūru."
 
 #: ui/main.qml:97
@@ -373,7 +374,7 @@ msgstr "Ierīces tips:"
 #, kde-format
 msgctxt "@label game controller controller type (which brand, etc.)"
 msgid "Controller type:"
-msgstr "Kontroliera tips:"
+msgstr "Kontrollera tips:"
 
 #: ui/main.qml:151
 #, kde-format
