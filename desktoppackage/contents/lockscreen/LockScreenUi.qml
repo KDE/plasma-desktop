@@ -245,8 +245,6 @@ Item {
             footer: footer
             clock: clock
             alwaysShowClock: config.alwaysShowClock && !config.hideClockWhenIdle
-
-            Component.onCompleted: source = wallpaper
         }
 
         DropShadow {
