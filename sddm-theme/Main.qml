@@ -107,7 +107,6 @@ Item {
             visible: config.type === "image"
             anchors.fill: parent
             state: loginScreenRoot.uiVisible ? "on" : "off"
-            source: wallpaper
             mainStack: mainStack
             footer: footer
             clock: clock
