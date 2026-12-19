@@ -11,19 +11,29 @@ import QtQuick.Controls as QQC2
 import QtQuick.Layouts
 
 import org.kde.kirigami.platform as Platform
+import org.kde.kirigami.controls as KC
 import org.kde.kirigami.forms as Forms
 import org.kde.kcmutils as KCMUtils
 
+import org.kde.plasma.private.kcm_recentFiles as RecentFiles
+
 KCMUtils.SimpleKCM {
     id: root
+
+    header: KC.InlineMessage {
+        visible: root.KCMUtils.ConfigModule.showError
+        position: KC.InlineMessage.Position.Header
+        text: i18ndc("kcm_recentFiles", "@error", "Unable to change recent file history settings")
+        type: KC.MessageType.Error
+    }
 
     Forms.Form {
         Forms.FormGroup {
             Forms.FormEntry {
                 contentItem: QQC2.CheckBox {
                     text: i18ndc("kcm_recentFiles", "@label", "Keep history")
-                    checked: kcm.settings.whatToRemember === 0
-                    onClicked: kcm.settings.whatToRemember = checked ? 0 : 2
+                    checked: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications
+                    onClicked: kcm.settings.whatToRemember = checked ? RecentFiles.WhatToRemember.AllApplications : RecentFiles.WhatToRemember.NoApplications
 
                     KCMUtils.SettingStateBinding {
                         configObject: kcm.settings
@@ -32,7 +42,7 @@ KCMUtils.SimpleKCM {
                 }
             }
             Forms.FormEntry {
-                enabled: kcm.settings.whatToRemember === 0
+                enabled: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications
                 title: i18ndc("kcm_recentFiles", "@label", "Keep history for:")
                 subtitle: i18ndc("kcm_recentFiles", "@label", "This setting only applies to applications that support recent file tracking via KActivityManager")
                 contentItem: QQC2.SpinBox {

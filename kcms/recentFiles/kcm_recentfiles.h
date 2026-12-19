@@ -23,13 +23,24 @@ class RecentFilesKcm : public KQuickManagedConfigModule
 
     Q_PROPERTY(KActivityManagerdPluginsSettings *settings READ settings CONSTANT)
 
+    Q_PROPERTY(bool showError READ showError NOTIFY showErrorChanged)
+
 public:
     explicit RecentFilesKcm(QObject *parent, const KPluginMetaData &data);
 
-    KActivityManagerdPluginsSettings *settings() const;
+    [[nodiscard]] KActivityManagerdPluginsSettings *settings() const;
+    [[nodiscard]] bool showError() const;
+
+    void load() override;
+    void save() override;
+    void defaults() override;
 
     Q_INVOKABLE void forget(int count, const QString &what);
 
+Q_SIGNALS:
+    void showErrorChanged();
+
 private:
     KActivitiesData *m_data;
+    bool m_showError = false;
 };

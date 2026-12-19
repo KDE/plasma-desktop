@@ -7,9 +7,23 @@ kcmutils_add_qml_kcm(kcm_recentFiles
     SOURCES
         kcm_recentfiles.cpp
         kcm_recentfiles.h
+        recentdocumentssettings.cpp
 )
 
-kconfig_target_kcfg_file(kcm_recentFiles
+add_library(kcm_recentFiles_settings STATIC)
+set_property(TARGET kcm_recentFiles_settings PROPERTY POSITION_INDEPENDENT_CODE ON)
+target_link_libraries(kcm_recentFiles_settings PUBLIC
+    Qt::Quick
+    Qt::DBus
+    KF6::ConfigCore
+    KF6::I18n
+    KF6::KCMUtils
+    KF6::KIOCore
+    KF6::Service
+    Plasma::Activities
+)
+
+kconfig_target_kcfg_file(kcm_recentFiles_settings
     GENERATE_MOC
     FILE kactivitymanagerd_plugins_settings.kcfg
     HEADER kactivitymanagerd_plugins_settings.h
@@ -28,10 +42,17 @@ qt_add_dbus_interface(kcm_recentFiles_DBUS_SRCS ${CMAKE_CURRENT_SOURCE_DIR}/org.
 target_sources(kcm_recentFiles PRIVATE ${kcm_recentFiles_DBUS_SRCS})
 
 target_link_libraries (kcm_recentFiles
-   Qt::Quick
-   Qt::DBus
-   KF6::KCMUtils
-   KF6::I18n
-   KF6::Service
-   Plasma::Activities
+    Qt::Quick
+    Qt::DBus
+    KF6::KCMUtils
+    KF6::ConfigCore
+    KF6::I18n
+    KF6::Service
+    Plasma::Activities
+    kcm_recentFiles_settings
 )
+
+add_executable(plasma-recent-files-use-recent plasma-recent-files-use-recent.cpp recentdocumentssettings.cpp)
+target_link_libraries(plasma-recent-files-use-recent PRIVATE KF6::ConfigCore KF6::KIOCore kcm_recentFiles_settings)
+install(TARGETS plasma-recent-files-use-recent DESTINATION ${KDE_INSTALL_LIBDIR}/kconf_update_bin)
+install(FILES plasma-recent-files-use-recent.upd DESTINATION ${KDE_INSTALL_KCONFUPDATEDIR})

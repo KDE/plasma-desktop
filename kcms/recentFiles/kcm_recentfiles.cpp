@@ -8,7 +8,10 @@
 
 #include "kcm_recentfiles.h"
 
+#include <qqml.h>
+
 #include "kactivitiesdata.h"
+#include "recentdocumentssettings.h"
 #include "resourcescoring_interface.h"
 
 using namespace Qt::StringLiterals;
@@ -25,11 +28,52 @@ RecentFilesKcm::RecentFilesKcm(QObject *parent, const KPluginMetaData &data)
     : KQuickManagedConfigModule(parent, data)
     , m_data(new KActivitiesData(this))
 {
+    const auto uri = "org.kde.plasma.private.kcm_recentFiles";
+    qmlRegisterUncreatableMetaObject(RecentFiles::WhatToRemember::staticMetaObject, uri, 1, 0, "WhatToRemember", {});
+}
+
+void RecentFilesKcm::load()
+{
+    if (m_showError) {
+        m_showError = false;
+        Q_EMIT showErrorChanged();
+    }
+    KQuickManagedConfigModule::load();
+}
+
+void RecentFilesKcm::save()
+{
+    const auto whatToRemember = static_cast<RecentFiles::WhatToRemember::WhatToRemember>(m_data->settings()->whatToRemember());
+    const auto globalDocumentRecordingSetting = RecentFiles::gloablDocumentRecordingSetting();
+    if (globalDocumentRecordingSetting != whatToRemember
+        && !RecentFiles::setRecentDocumentRecording(static_cast<RecentFiles::WhatToRemember::WhatToRemember>(m_data->settings()->whatToRemember()))) {
+        m_showError = true;
+        Q_EMIT showErrorChanged();
+        QTimer::singleShot(100, this, [this]() {
+            setNeedsSave(true);
+        });
+        return;
+    }
+    KQuickManagedConfigModule::save();
+}
+
+void RecentFilesKcm::defaults()
+{
+    KQuickManagedConfigModule::defaults();
+    if (m_showError) {
+        m_showError = false;
+        Q_EMIT showErrorChanged();
+    }
 }
 
 KActivityManagerdPluginsSettings *RecentFilesKcm::settings() const
 {
     return m_data->settings();
+}
+
+bool RecentFilesKcm::showError() const
+{
+    return m_showError;
 }
 
 void RecentFilesKcm::forget(int count, const QString &what)
