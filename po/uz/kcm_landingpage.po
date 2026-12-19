@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_landingpage\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2026-11-20 15:35+0500\n"
 "Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
@@ -54,16 +54,18 @@ msgstr "Qöşimça global taşqi köriniş töplami"
 msgid "Animation speed"
 msgstr "Animatsiya tezligi"
 
-#: ui/LookAndFeelBox.qml:173
+#: ui/LookAndFeelBox.qml:174
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
 msgstr "Umumiy mavzu"
 
-#: ui/main.qml:30
-#, kde-format
+#: ui/main.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@title:group for light/dark quick switch"
+#| msgid "Theme"
 msgctxt "@title:group for light/dark quick switch"
-msgid "Theme"
+msgid "Theme:"
 msgstr "Mavzu"
 
 #: ui/main.qml:99
@@ -80,80 +82,82 @@ msgctxt ""
 msgid "Use “%1” during the day and “%2” at night"
 msgstr "Kunduzi “%1” va tunda “%2” dan foydalaniş"
 
-#: ui/main.qml:134
-#, kde-format
+#: ui/main.qml:135
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More appearance settings"
 msgctxt "@title:group translate as short as possible"
-msgid "More appearance settings"
+msgid "More appearance settings:"
 msgstr "Boşqa taşqi köriniş sozlamalari"
 
-#: ui/main.qml:150
-#, kde-format
-msgctxt "@title:group translate as short as possible"
-msgid "Behavior"
-msgstr "Xatti-harakat"
-
-#: ui/main.qml:191
+#: ui/main.qml:201
 #, kde-format
 msgctxt "@title:slider"
 msgid "Animation speed:"
 msgstr "Animatsiya tezligi:"
 
-#: ui/main.qml:201
+#: ui/main.qml:211
 #, kde-format
 msgctxt "Animation speed"
 msgid "Slow"
 msgstr "Sekin"
 
-#: ui/main.qml:208
+#: ui/main.qml:218
 #, kde-format
 msgctxt "Animation speed"
 msgid "Instant"
 msgstr "Darhol"
 
-#: ui/main.qml:218
+#: ui/main.qml:228
 #, kde-format
 msgctxt ""
 "part of a sentence: 'Clicking files or folders [opens them/selects them]'"
 msgid "Clicking files or folders:"
 msgstr "Fayl yoki jildlarni bosiş:"
 
-#: ui/main.qml:223
+#: ui/main.qml:233
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders selects them'"
 msgid "Selects them"
 msgstr "Ularni tanlaydi"
 
-#: ui/main.qml:229
+#: ui/main.qml:239
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Open by double-clicking instead"
 msgstr "Buning örniga ikki marta bosiş orqali oçiş"
 
-#: ui/main.qml:245
+#: ui/main.qml:255
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders opens them'"
 msgid "Opens them"
 msgstr "Ularni oçadi"
 
-#: ui/main.qml:250
+#: ui/main.qml:260
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "Elementning tanlaş belgisini bosiş orqali tanlaş"
 
-#: ui/main.qml:261
+#: ui/main.qml:272
 #, fuzzy, kde-format
 #| msgctxt "@title:group translate as short as possible"
 #| msgid "More behavior settings:"
 msgctxt "@title:group translate as short as possible"
-msgid "More behavior settings"
+msgid "More behavior settings:"
 msgstr "Boşqa xatti-harakat sozlamalari:"
 
-#: ui/main.qml:273
-#, kde-format
+#: ui/main.qml:283
+#, fuzzy, kde-format
+#| msgctxt "@title:group for grid of buttons opening kcms"
+#| msgid "Most used pages"
 msgctxt "@title:group for grid of buttons opening kcms"
-msgid "Most used pages"
+msgid "Most used pages:"
 msgstr "Eng köp işlatiladigan sahifalar"
+
+#~ msgctxt "@title:group translate as short as possible"
+#~ msgid "Behavior"
+#~ msgstr "Xatti-harakat"
 
 #~ msgctxt "@action:button"
 #~ msgid "Change global theme"

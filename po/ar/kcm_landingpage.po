@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-17 01:02+0000\n"
+"POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2026-12-17 11:02+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -56,16 +56,18 @@ msgstr "حزمة الشكل والمظهر الشامل البديلة"
 msgid "Animation speed"
 msgstr "سرعة التحريك"
 
-#: ui/LookAndFeelBox.qml:173
+#: ui/LookAndFeelBox.qml:174
 #, kde-format
 msgctxt "@label accessible"
 msgid "Global theme"
 msgstr "سمة عامة"
 
-#: ui/main.qml:30
-#, kde-format
+#: ui/main.qml:31
+#, fuzzy, kde-format
+#| msgctxt "@title:group for light/dark quick switch"
+#| msgid "Theme"
 msgctxt "@title:group for light/dark quick switch"
-msgid "Theme"
+msgid "Theme:"
 msgstr "السمة"
 
 #: ui/main.qml:99
@@ -82,80 +84,82 @@ msgctxt ""
 msgid "Use “%1” during the day and “%2” at night"
 msgstr "استخدم \"%1\" خلال النهار و\"%2\" في الليل"
 
-#: ui/main.qml:134
-#, kde-format
+#: ui/main.qml:135
+#, fuzzy, kde-format
+#| msgctxt "@title:group translate as short as possible"
+#| msgid "More appearance settings"
 msgctxt "@title:group translate as short as possible"
-msgid "More appearance settings"
+msgid "More appearance settings:"
 msgstr "إعدادات المظهر"
 
-#: ui/main.qml:150
-#, kde-format
-msgctxt "@title:group translate as short as possible"
-msgid "Behavior"
-msgstr "السلوك"
-
-#: ui/main.qml:191
+#: ui/main.qml:201
 #, kde-format
 msgctxt "@title:slider"
 msgid "Animation speed:"
 msgstr "سرعة التحريك:"
 
-#: ui/main.qml:201
+#: ui/main.qml:211
 #, kde-format
 msgctxt "Animation speed"
 msgid "Slow"
 msgstr "بطيء"
 
-#: ui/main.qml:208
+#: ui/main.qml:218
 #, kde-format
 msgctxt "Animation speed"
 msgid "Instant"
 msgstr "فوري"
 
-#: ui/main.qml:218
+#: ui/main.qml:228
 #, kde-format
 msgctxt ""
 "part of a sentence: 'Clicking files or folders [opens them/selects them]'"
 msgid "Clicking files or folders:"
 msgstr "النقر على الملفات و المجلدات:"
 
-#: ui/main.qml:223
+#: ui/main.qml:233
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders selects them'"
 msgid "Selects them"
 msgstr "يحددها"
 
-#: ui/main.qml:229
+#: ui/main.qml:239
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Open by double-clicking instead"
 msgstr "فتح بواسطة النقر المزدوج  بدلا عن ذلك"
 
-#: ui/main.qml:245
+#: ui/main.qml:255
 #, kde-format
 msgctxt "part of a sentence: 'Clicking files or folders opens them'"
 msgid "Opens them"
 msgstr "يفتحها"
 
-#: ui/main.qml:250
+#: ui/main.qml:260
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Select by clicking on item's selection marker"
 msgstr "تحديد بواسطة النقر على علامة التحديد في العنصر"
 
-#: ui/main.qml:261
+#: ui/main.qml:272
 #, fuzzy, kde-format
 #| msgctxt "@title:group translate as short as possible"
 #| msgid "More behavior settings:"
 msgctxt "@title:group translate as short as possible"
-msgid "More behavior settings"
+msgid "More behavior settings:"
 msgstr "المزيد من إعدادات السلوك:"
 
-#: ui/main.qml:273
-#, kde-format
+#: ui/main.qml:283
+#, fuzzy, kde-format
+#| msgctxt "@title:group for grid of buttons opening kcms"
+#| msgid "Most used pages"
 msgctxt "@title:group for grid of buttons opening kcms"
-msgid "Most used pages"
+msgid "Most used pages:"
 msgstr "الصفحات الأكثر استخدامًا"
+
+#~ msgctxt "@title:group translate as short as possible"
+#~ msgid "Behavior"
+#~ msgstr "السلوك"
 
 #~ msgctxt "@action:button"
 #~ msgid "Change global theme"
