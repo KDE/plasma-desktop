@@ -30,7 +30,6 @@ target_sources(kcm_recentFiles PRIVATE ${kcm_recentFiles_DBUS_SRCS})
 target_link_libraries (kcm_recentFiles
    Qt::Quick
    Qt::DBus
-   Qt::Sql
    KF6::KCMUtils
    KF6::I18n
    KF6::Service
