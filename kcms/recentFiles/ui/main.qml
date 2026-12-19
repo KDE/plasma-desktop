@@ -20,37 +20,46 @@ KCMUtils.SimpleKCM {
     Forms.Form {
         Forms.FormGroup {
             Forms.FormEntry {
-                title: i18ndc("kcm_recentFiles", "@label", "Keep History:")
+                contentItem: QQC2.CheckBox {
+                    text: i18ndc("kcm_recentFiles", "@label", "Keep history")
+                    checked: kcm.settings.whatToRemember === 0
+                    onClicked: kcm.settings.whatToRemember = checked ? 0 : 2
+
+                    KCMUtils.SettingStateBinding {
+                        configObject: kcm.settings
+                        settingName: "whatToRemember"
+                    }
+                }
+            }
+            Forms.FormEntry {
+                enabled: kcm.settings.whatToRemember === 0
+                title: i18ndc("kcm_recentFiles", "@label", "Keep history for:")
                 subtitle: i18ndc("kcm_recentFiles", "@label", "This setting only applies to applications that support recent file tracking via KActivityManager")
                 contentItem: QQC2.SpinBox {
                     implicitWidth: Platform.Units.gridUnit * 8
                     from: 0
-                    to: 61
                     wrap: true
                     value: kcm.settings.keepHistoryFor
-                    onValueModified: {
-                        if (value === 0) {
-                            // 2 = no applications
-                            kcm.settings.whatToRemember = 2;
-                        } else if (kcm.settings.whatToRemember === 2) {
-                            // 0 = all applications
-                            kcm.settings.whatToRemember = 0;
-                        }
-                        // There is no real infinite so we set it to int max.
-                        kcm.settings.keepHistoryFor = value === 61 ? 2147483647 : value;
-                    }
+                    onValueModified: kcm.settings.keepHistoryFor = value
 
                     readonly property regexp numberExtractionRegExp: /\D*?(-?\d*\.?\d*)\D*$/
-                    textFromValue: (value) => {
+                    readonly property string foreverString: i18ndc("kcm_recentFiles", "@option unlimited number of months", "Forever")
+                    textFromValue: (value, locale) => {
                         if (value === 0) {
-                            return i18ndc("kcm_recentFiles", "@option Do not remember file history", "Never");
-                        } else if (value === 61) {
-                            return i18ndc("kcm_recentFiles", "@option unlimited number of months", "Forever");
+                            return foreverString;
                         }
-                        return i18ndcp("kcm_recentFiles", "@option The number of months to remember recent file history", "For %1 month", "For %1 months", value)
+                        return i18ndcp("kcm_recentFiles", "@option The number of months to remember recent file history", "For %1 month", "For %1 months", Number(value).toLocaleString(locale, 'f', 0))
                     }
                     valueFromText: (text, locale) => {
-                        return Number.fromLocaleString(locale, numberExtractionRegExp.exec(text)[1])
+                        if (text.toLocaleLowerCase(locale.name) === foreverString.toLocaleLowerCase(locale.name)) {
+                            return 0;
+                        }
+                        const num = Number.fromLocaleString(locale, numberExtractionRegExp.exec(text)[1]);
+                        // If the value is not valid return the current value.
+                        if (Number.isNaN(num)) {
+                            return value;
+                        }
+                        return num;
                     }
 
                     KCMUtils.SettingStateBinding {
