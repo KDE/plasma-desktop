@@ -11,6 +11,7 @@ import org.kde.kirigami as Kirigami
 import org.kde.ksvg as KSvg
 import org.kde.plasma.components as PlasmaComponents
 import org.kde.plasma.extras as PlasmaExtras
+import org.kde.plasma.private.kicker as Kicker
 
 FocusScope {
     id: itemGrid
@@ -235,9 +236,9 @@ FocusScope {
                 onInteractionConcluded: itemGrid.interactionConcluded()
                 hoverEnabled: itemGrid.hoverEnabled
                 onHoveredChanged: {
-                    if (hovered && !ActionMenu.opened) {
+                    if (hovered && !Kicker.ActionMenu.opened) {
                         gridView.currentIndex = index
-                    } else if (GridView.isCurrentItem && !ActionMenu.opened) {
+                    } else if (GridView.isCurrentItem && !Kicker.ActionMenu.opened) {
                             gridView.currentIndex = -1;
                     }
                 }
@@ -246,7 +247,7 @@ FocusScope {
             }
 
             Connections {
-                target: ActionMenu
+                target: Kicker.ActionMenu
                 enabled: !!gridView.currentItem
                 function onClosed() {
                     if ((!gridView.currentItem as ItemGridDelegate)?.hovered) {

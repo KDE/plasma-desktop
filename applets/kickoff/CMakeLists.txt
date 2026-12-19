@@ -5,7 +5,6 @@ QML_SOURCES
     config.qml
     main.xml
     AbstractKickoffItemDelegate.qml
-    ActionMenu.qml
     ApplicationsPage.qml
     BasePage.qml
     ConfigGeneral.qml
@@ -34,5 +33,3 @@ RESOURCES
     main.xml
 GENERATE_APPLET_CLASS
 )
-
-ecm_target_qml_sources(org.kde.plasma.kickoff SOURCES code/tools.js PATH code)

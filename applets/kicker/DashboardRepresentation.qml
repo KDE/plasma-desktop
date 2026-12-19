@@ -904,7 +904,7 @@ Kicker.DashboardWindow {
                             onClicked: filterList.applyFilter()
 
                             onHoveredChanged: {
-                                if (hovered && !isSeparator && !ActionMenu.opened) {
+                                if (hovered && !isSeparator && !Kicker.ActionMenu.opened) {
                                     filterList.currentIndex = index
                                     filterList.forceActiveFocus()
                                     switchFilterTimer.restart()

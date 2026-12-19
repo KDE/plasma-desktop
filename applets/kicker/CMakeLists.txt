@@ -4,7 +4,6 @@ set_source_files_properties(ActionMenu.qml
 plasma_add_applet(org.kde.plasma.kicker
     QML_SOURCES
     config.qml
-    ActionMenu.qml
     ConfigGeneral.qml
     DashboardRepresentation.qml
     HoverBlocker.qml
@@ -26,5 +25,3 @@ plasma_add_applet(org.kde.plasma.kicker
 
     GENERATE_APPLET_CLASS
 )
-
-ecm_target_qml_sources(org.kde.plasma.kicker SOURCES code/tools.js PATH code)

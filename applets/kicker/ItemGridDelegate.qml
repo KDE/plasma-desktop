@@ -134,6 +134,6 @@ ItemAbstractDelegate {
 
     PlasmaComponents3.ToolTip {
         text: root.model.description ?? ""
-        visible: root.hovered && !ActionMenu.opened
+        visible: root.hovered && !Kicker.ActionMenu.opened
     }
 }

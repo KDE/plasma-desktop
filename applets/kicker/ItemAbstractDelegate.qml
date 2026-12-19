@@ -8,8 +8,7 @@ import QtQuick
 
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.components as PlasmaComponents3
-
-import "code/tools.js" as Tools
+import org.kde.plasma.private.kicker as Kicker
 
 PlasmaComponents3.ItemDelegate {
     id: item
@@ -54,13 +53,16 @@ PlasmaComponents3.ItemDelegate {
 
     function openActionMenu(x: real, y: real) : void {
         const actionList = item.hasActionList ? model.actionList : [];
-        Tools.fillActionMenu(i18n, ActionMenu, model.actionList, item.favoritesModel, item.favoriteId);
-        if (!ActionMenu.actionList.length) {
+        Kicker.ActionMenu.fillActionMenu(actionList, item.favoritesModel, item.favoriteId);
+        if (!Kicker.ActionMenu.actionList.length) {
             return
         }
-        ActionMenu.visualParent = item;
-        ActionMenu.delegate = item;
-        ActionMenu.open(x, y);
+        Kicker.ActionMenu.parentDelegate = item;
+        if (x !== undefined && y !== undefined) {
+            Kicker.ActionMenu.menu.open(x, y);
+        } else {
+            Kicker.ActionMenu.menu.openRelative();
+        }
     }
 
     MouseArea {

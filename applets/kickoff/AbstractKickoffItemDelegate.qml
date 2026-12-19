@@ -17,8 +17,8 @@ import QtQuick.Templates as T
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.components as PC3
 import org.kde.plasma.extras as PlasmaExtras
+import org.kde.plasma.private.kicker as Kicker
 import org.kde.kirigami as Kirigami
-import "code/tools.js" as Tools
 import org.kde.plasma.plasmoid
 
 T.ItemDelegate {
@@ -62,49 +62,32 @@ T.ItemDelegate {
 
     property Item dragIconItem: null
 
-    readonly property bool actionMenuOpen: ActionMenu.menu.status === PlasmaExtras.Menu.Open
-        && ActionMenu.menu.visualParent === root
+    readonly property var baseModel: view?.model ?? null
+    signal interactionConcluded
+    onInteractionConcluded: {
+        if (kickoff.hideOnWindowDeactivate) {
+            kickoff.expanded = false
+        }
+    }
+
+    readonly property bool actionMenuOpen: Kicker.ActionMenu.opened && Kicker.ActionMenu.parentDelegate === root
 
     down: (mouseArea.pressed && (mouseArea.pressedButtons & Qt.LeftButton))
         || dragHandler.active || actionMenuOpen
 
     function openActionMenu(x = undefined, y = undefined) {
-        if (!hasActionList) { return; }
+        const actionList = root.hasActionList ? root.model.actionList : [];
 
-        let actions = model.actionList;
-        const favoriteActions = Tools.createFavoriteActions(
-            i18n, //i18n() function callback
-            root.view.model.favoritesModel,
-            model.favoriteId,
-        );
-        if (favoriteActions) {
-            if (actions && actions.length > 0) {
-                // same logic as in kicker's fillActionMenu()
-                // Insert favoriteActions after the "Add to" actions (called
-                // "addLauncherActions" by libkicker)
-                const firstAddToActionIndex = actions.findIndex((action) =>
-                    ["addToDesktop", "addToTaskManager", "addToPanel"].includes(action?.actionId),
-                );
-                if (firstAddToActionIndex >= 0) {
-                    actions.splice(firstAddToActionIndex, 0, ...favoriteActions);
-                } else {
-                    // Or at the end (with a separator) if they're not found
-                    actions.push({ type: "separator" }, ...favoriteActions);
-                }
-            } else {
-                actions = favoriteActions;
-            }
+        Kicker.ActionMenu.fillActionMenu(actionList, kickoff.rootModel.favoritesModel, root.model.favoriteId);
+        if (!Kicker.ActionMenu.actionList.length) {
+            return
         }
 
-        if (actions && actions.length > 0) {
-            ActionMenu.plasmoid = kickoff;
-            ActionMenu.menu.visualParent = root;
-            ActionMenu.actionList = actions;
-            if (x !== undefined && y !== undefined) {
-                ActionMenu.menu.open(x, y);
-            } else {
-                ActionMenu.menu.openRelative();
-            }
+        Kicker.ActionMenu.parentDelegate = root;
+        if (x !== undefined && y !== undefined) {
+            Kicker.ActionMenu.menu.open(x, y);
+        } else {
+            Kicker.ActionMenu.menu.openRelative();
         }
     }
 

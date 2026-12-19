@@ -53,7 +53,7 @@ PlasmaComponents3.ScrollView {
     }
 
     function subMenuForCurrentItem() {
-        if (!kicker.expanded || !itemList.model || itemList.currentIndex === -1 || ActionMenu.opened) {
+        if (!kicker.expanded || !itemList.model || itemList.currentIndex === -1 || Kicker.ActionMenu.opened) {
             return;
         }
         if (itemList && !(itemList.currentItem as ItemListDelegate).hasChildren) {
@@ -93,7 +93,7 @@ PlasmaComponents3.ScrollView {
             parentItem.ListView.view.currentIndex = parentItem.index
         }
         Qt.callLater( () =>{
-            if (ActionMenu.opened) {
+            if (Kicker.ActionMenu.opened) {
                 return
             } else if (hovered || (listView.currentItem as ItemListDelegate).dragActive || (listView.currentItem as ItemListDelegate).containsMouse) {
                 resetIndexTimer.stop();
@@ -153,7 +153,7 @@ PlasmaComponents3.ScrollView {
                 if (keyboardInitiated) { itemList.childDialog.mainItem.currentIndex = 0; }
             }
             onContainsMouseChanged: {
-                if (containsMouse && itemList.hoverEnabled && !isSeparator && !ActionMenu.opened) {
+                if (containsMouse && itemList.hoverEnabled && !isSeparator && !Kicker.ActionMenu.opened) {
                     listView.currentIndex = index
                     itemList.forceActiveFocus()
                     dialogSpawnTimer.restart()
@@ -196,7 +196,7 @@ PlasmaComponents3.ScrollView {
         }
 
         Connections {
-            target: ActionMenu
+            target: Kicker.ActionMenu
             function onClosed() {
                 resetIndexTimer.restart()
             }
