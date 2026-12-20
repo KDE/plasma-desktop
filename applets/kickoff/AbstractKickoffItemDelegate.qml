@@ -39,6 +39,11 @@ T.ItemDelegate {
     required property string description
     required property bool isMultilineText
 
+    readonly property bool isFlatpak: {
+        const desktopFile = url.toString();
+        return desktopFile.endsWith(".desktop") && desktopFile.includes("/flatpak/");
+    }
+
     readonly property Flickable view: ListView.view ?? GridView.view
     property bool isCategoryListItem: false
     property bool removalPlaceholderActive: false
