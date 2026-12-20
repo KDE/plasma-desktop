@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 11:02+0400\n"
+"PO-Revision-Date: 2026-12-19 07:25+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -63,12 +63,10 @@ msgid "Global theme"
 msgstr "سمة عامة"
 
 #: ui/main.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme:"
-msgstr "السمة"
+msgstr "السمة:"
 
 #: ui/main.qml:99
 #, kde-format
@@ -85,12 +83,10 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "استخدم \"%1\" خلال النهار و\"%2\" في الليل"
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings:"
-msgstr "إعدادات المظهر"
+msgstr "المزيد من إعدادات المظهر:"
 
 #: ui/main.qml:201
 #, kde-format
@@ -144,18 +140,16 @@ msgstr "تحديد بواسطة النقر على علامة التحديد في
 #: ui/main.qml:272
 #, fuzzy, kde-format
 #| msgctxt "@title:group translate as short as possible"
-#| msgid "More behavior settings:"
+#| msgid "More behavior settings"
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings:"
-msgstr "المزيد من إعدادات السلوك:"
+msgstr "المزيد من إعدادات السلوك"
 
 #: ui/main.qml:283
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages:"
-msgstr "الصفحات الأكثر استخدامًا"
+msgstr "أكثر الصفحات استخدامًا:"
 
 #~ msgctxt "@title:group translate as short as possible"
 #~ msgid "Behavior"

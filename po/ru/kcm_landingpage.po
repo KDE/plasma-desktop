@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:02+0000\n"
-"PO-Revision-Date: 2026-12-16 07:47+0200\n"
+"PO-Revision-Date: 2026-12-19 07:45+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -64,12 +64,10 @@ msgid "Global theme"
 msgstr "Оформление рабочей среды"
 
 #: ui/main.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme:"
-msgstr "Оформление"
+msgstr "Оформление:"
 
 #: ui/main.qml:99
 #, kde-format
@@ -86,12 +84,10 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "Использовать «%1» днём и «%2» ночью"
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings:"
-msgstr "Другие параметры оформления"
+msgstr "Другие параметры оформления:"
 
 #: ui/main.qml:201
 #, kde-format
@@ -143,20 +139,16 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Выбирать щелчком по метке выделения"
 
 #: ui/main.qml:272
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More behavior settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings:"
-msgstr "Другие параметры поведения"
+msgstr "Другие параметры поведения:"
 
 #: ui/main.qml:283
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages:"
-msgstr "Часто используемые страницы"
+msgstr "Часто используемые страницы:"
 
 #~ msgctxt "@title:group translate as short as possible"
 #~ msgid "Behavior"

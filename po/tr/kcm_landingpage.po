@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:02+0000\n"
-"PO-Revision-Date: 2026-12-17 21:18+0300\n"
+"PO-Revision-Date: 2026-12-19 17:36+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: label, entry (colorScheme), group (General)
 #: landingpage_kdeglobalssettings.kcfg:9
@@ -64,12 +64,10 @@ msgid "Global theme"
 msgstr "Global tema"
 
 #: ui/main.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme:"
-msgstr "Tema"
+msgstr "Tema:"
 
 #: ui/main.qml:99
 #, kde-format
@@ -86,12 +84,10 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "Gündüz “%1”, gece “%2” kullanılır"
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings:"
-msgstr "Ek Görünüş Ayarları"
+msgstr "Ek görünüş ayarları:"
 
 #: ui/main.qml:201
 #, kde-format
@@ -143,20 +139,16 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Seçmek için ögenin seçim imleyicisine tıklayın"
 
 #: ui/main.qml:272
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More behavior settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings:"
-msgstr "Daha Fazla Davranış Ayarı"
+msgstr "Ek davranış ayarları:"
 
 #: ui/main.qml:283
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages:"
-msgstr "Sık Kullanılan Sayfalar"
+msgstr "En çok kullanılan sayfalar:"
 
 #~ msgctxt "@title:group translate as short as possible"
 #~ msgid "Behavior"
