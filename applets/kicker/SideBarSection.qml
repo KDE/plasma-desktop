@@ -15,7 +15,10 @@ DropArea {
     implicitWidth: repeater.count ? repeater.itemAt(0).implicitWidth : (Kirigami.Units.iconSizes.medium + Kirigami.Units.smallSpacing * 2)
     implicitHeight: contentHeight
 
-    property int contentHeight: model ? (model.count * implicitWidth) + ((model.count - 1) * flow.spacing) : 0
+    property int contentHeight: {
+        let buttonHeight = repeater.itemAt(0)?.implicitHeight ?? 0
+        return model ? (model.count * buttonHeight) + ((model.count - 1) * flow.spacing) : 0
+    }
 
     property alias model: repeater.model
 
