@@ -20,7 +20,10 @@ DropArea {
         KAStats
     }
 
-    property int contentHeight: model ? (model.count * implicitWidth) + ((model.count - 1) * flow.spacing) : 0
+    property int contentHeight: {
+        let buttonHeight = repeater.itemAt(0)?.implicitHeight ?? 0
+        return model ? (model.count * buttonHeight) + ((model.count - 1) * flow.spacing) : 0
+    }
     property /*FavoriteType*/ int favoriteType
 
     property alias model: repeater.model
