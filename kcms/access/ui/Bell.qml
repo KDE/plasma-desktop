@@ -24,12 +24,12 @@ Kirigami.Form {
     }
 
     Kirigami.FormGroup {
+        title: i18nc("@title", "Audible Bell")
         Kirigami.FormEntry {
-            title: i18nc("@label prefix for checkbox", "Audible bell:")
             contentItem: QQC2.CheckBox {
                 id: systemBell
 
-                text: i18nc("Enable the system bell", "Enable")
+                text: i18nc("@option: Enable the system bell", "Enable audible bell")
                 KCMUtils.SettingStateBinding {
                     configObject: kcm.bellSettings
                     settingName: "SystemBell"
@@ -87,12 +87,12 @@ Kirigami.Form {
     }
 
     Kirigami.FormGroup {
+        title: i18nc("@title", "Visual Bell")
         Kirigami.FormEntry {
-            title: i18nc("@label prefix for checkbox", "Visual bell:")
             contentItem: QQC2.CheckBox {
                 id: visibleBell
 
-                text: i18nc("@option:check Enable visual bell", "Enable")
+                text: i18nc("@option:check Enable visual bell", "Enable visual bell")
 
                 KCMUtils.SettingStateBinding {
                     configObject: kcm.bellSettings

@@ -13,8 +13,8 @@ import org.kde.kirigami as Kirigami
 
 Kirigami.Form {
     Kirigami.FormGroup {
+        title: i18nc("@title", "Sticky Keys")
         Kirigami.FormEntry {
-            title: i18nc("@option:check", "Sticky keys:")
             contentItem: QQC2.CheckBox {
                 Layout.fillWidth: true
                 text: i18nc("@option:check Enable sticky keys", "Enable")
@@ -84,11 +84,10 @@ Kirigami.Form {
                 onToggled: kcm.keyboardSettings.stickyKeysBeep = checked
             }
         }
-
-        Kirigami.FormSeparator {}
-
+    }
+    Kirigami.FormGroup {
+        title: i18nc("@title", "Feedback")
         Kirigami.FormEntry {
-            title: i18nc("@option:check Feedback options:", "Feedback:")
             contentItem: QQC2.CheckBox {
                 Layout.fillWidth: true
                 text: i18nc("@option:check", "Ring system bell when locking keys are used")

@@ -225,10 +225,9 @@ Item {
 
             Kirigami.FormGroup {
                 Kirigami.FormEntry {
-                    title: i18ndc("kcm_tablet", "@label prefix for checkbox", "Left-handed mode:")
                     contentItem: QQC2.CheckBox {
                         id: leftHandedCheckbox
-                        text: i18nc("@option:check Enable left-handed mode", "Enable")
+                        text: i18nc("@option:check Enable left-handed mode", "Enable left-handed mode")
                         enabled: root.device && root.device.supportsLeftHanded
                         checked: root.device && root.device.leftHanded
                         onCheckedChanged: root.device.leftHanded = checked

@@ -14,11 +14,10 @@ import org.kde.kirigami as Kirigami
 Kirigami.Form {
     Kirigami.FormGroup {
         Kirigami.FormEntry {
-            title: i18nc("@label", "Invert:")
             subtitle: i18nc("@label Hint for invert effect enable button", "Use shortcuts to toggle inverting display and window colors")
             contentItem: QQC2.CheckBox {
                 id: invertBox
-                text: i18nc("@option check, Enable invert effect", "Enable")
+                text: i18nc("@option check, Enable invert effect", "Enable invert")
 
                 KCM.SettingStateBinding {
                     configObject: kcm.invertSettings

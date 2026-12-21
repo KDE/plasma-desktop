@@ -16,9 +16,8 @@ Kirigami.Form {
 
     Kirigami.FormGroup {
         Kirigami.FormEntry {
-            title: i18nc("@label", "Click when pointer remains still:")
             contentItem: QQC2.CheckBox {
-                text: i18nc("@option check, Enable dwell clicker effect", "Enable")
+                text: i18nc("@option check, Enable dwell clicker effect", "Enable click when pointer remains still")
 
                 KCMUtils.SettingStateBinding {
                     configObject: kcm.dwellClickerSettings

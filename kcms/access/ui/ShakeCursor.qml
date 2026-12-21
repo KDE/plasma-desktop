@@ -13,9 +13,8 @@ import org.kde.kirigami as Kirigami
 Kirigami.Form {
     Kirigami.FormGroup {
         Kirigami.FormEntry {
-            title: i18nc("@label", "Shake pointer to find it:")
             contentItem: QQC2.CheckBox {
-                text: i18nc("@option check, Enable shake pointer effect", "Enable")
+                text: i18nc("@option check, Enable shake pointer effect", "Enable shake pointer to find it")
 
                 KCMUtils.SettingStateBinding {
                     configObject: kcm.shakeCursorSettings

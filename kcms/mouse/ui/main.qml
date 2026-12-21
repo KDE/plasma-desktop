@@ -81,7 +81,6 @@ KCMUtils.SimpleKCM {
             // General
             Kirigami.FormEntry {
                 enabled: root.device?.supportsDisableEvents ?? false
-                title: i18ndc("kcmmouse", "@title:group", "General:")
                 contentItem: QQC2.CheckBox {
                     id: deviceEnabled
                     text: i18ndc("kcmmouse", "@option:check enable this mouse device", "Enable device")
@@ -98,9 +97,8 @@ KCMUtils.SimpleKCM {
             Kirigami.FormSeparator {}
 
             Kirigami.FormEntry {
-                title: i18ndc("kcmmouse", "@title:group", "Left and right buttons:")
                 contentItem: QQC2.CheckBox {
-                    text: i18ndc("kcmmouse", "@option:check Left and right buttons", "Swap (left-handed mode)")
+                    text: i18ndc("kcmmouse", "@option:check Left and right buttons", "Swap left and right buttons (left-handed mode)")
                     enabled: root.device?.supportsLeftHanded ?? false
                     checked: enabled && (root.device?.leftHanded ?? false)
 

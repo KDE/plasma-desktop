@@ -187,11 +187,10 @@ KCM.SimpleKCM {
             }
 
             Kirigami.FormEntry {
-                title: i18nc("@label for checkbox, part of a complete sentence: 'Middle-click pastes selected text'", "Middle-click:")
                 visible: KWindowSystem.isPlatformWayland
                 contentItem: QQC2.CheckBox {
                     id: primarySelectionRadio
-                    text: i18nc("@option:check part of a complete sentence: 'Middle click pastes selected text'", "Pastes selected text")
+                    text: i18nc("@option:check part of a complete sentence: 'Middle click pastes selected text'", "Middle-click pastes selected text")
                     checked: kcm.kwinSettings.primarySelection
                     onToggled: kcm.kwinSettings.primarySelection = checked
 

@@ -14,11 +14,11 @@ import org.kde.plasma.access.kcm
 
 Kirigami.Form {
     Kirigami.FormGroup {
+        title: i18nc("@title:group prefix", "Slow Keys")
         Kirigami.FormEntry {
-            title: i18nc("@title:group prefix", "Slow keys:")
             contentItem: QQC2.CheckBox {
                 id: slowKeys
-                text: i18nc("@option:check Enable slow keys", "Enable")
+                text: i18nc("@option:check Enable slow keys", "Enable slow keys")
 
                 KCMUtils.SettingStateBinding {
                     configObject: kcm.keyboardFiltersSettings
@@ -119,12 +119,12 @@ Kirigami.Form {
         }
     }
     Kirigami.FormGroup {
+        title: i18nc("@title:group prefix", "Bounce Keys")
         Kirigami.FormEntry {
-            title: i18nc("@title:group prefix", "Bounce keys:")
             contentItem: QQC2.CheckBox {
                 id: bounceKeys
 
-                text: i18nc("@option:check Bounce keys enable", "Enable");
+                text: i18nc("@option:check Bounce keys enable", "Enable bounce keys");
 
                 KCMUtils.SettingStateBinding {
                     configObject: kcm.keyboardFiltersSettings

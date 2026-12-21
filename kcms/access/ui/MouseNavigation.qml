@@ -14,9 +14,8 @@ import org.kde.plasma.access.kcm
 Kirigami.Form {
     Kirigami.FormGroup {
         Kirigami.FormEntry {
-            title: i18nc("@option:check", "Use number pad to move pointer:")
             contentItem: QQC2.CheckBox {
-                text: i18nc("@option:check Enable mouse navigation", "Enable")
+                text: i18nc("@option:check Enable mouse navigation", "Use number pad to move pointer")
 
                 KCMUtils.SettingStateBinding {
                     configObject: kcm.mouseSettings

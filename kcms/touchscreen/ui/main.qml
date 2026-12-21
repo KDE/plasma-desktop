@@ -55,7 +55,6 @@ KCMUtils.SimpleKCM {
                 }
             }
             Kirigami.FormEntry {
-                title: i18nc("@title:group currently only entry 'Enable device'", "General:")
                 contentItem: QQC2.CheckBox {
                     text: i18nc("@option:check prefix touchscreen device is enabled", "Enable device")
 

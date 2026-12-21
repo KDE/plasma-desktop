@@ -42,10 +42,9 @@ KCM.SimpleKCM {
     Kirigami.Form {
         Kirigami.FormGroup {
             Kirigami.FormEntry {
-                title: i18nc("@label beginning of the logical sentence 'Ask for confirmation on shutdown, restart, and logout.'", "Ask for confirmation:")
                 contentItem: CheckBox {
                     id: logoutScreenCheckbox
-                    text: i18nc("@option:check end of the logical sentence 'Ask for confirmation on shutdown, restart, and logout.'", "On shutdown, restart, and logout")
+                    text: i18nc("@option:check end of the logical sentence 'Ask for confirmation on shutdown, restart, and logout.'", "Ask for confirmation on shutdown, restart, and logout")
                     checked: kcm.settings.confirmLogout
                     onToggled: kcm.settings.confirmLogout = checked
                     KCM.SettingStateBinding {
@@ -57,11 +56,10 @@ KCM.SimpleKCM {
 
             Kirigami.FormEntry {
                 visible: kcm.canFirmwareSetup
-                title: i18nc("@label:check part of a sentence: After next restart enter UEFI/Firmware setup screen", "After next restart:")
                 contentItem: Switch {
                     id: uefi
-                    text: kcm.isUefi ? i18nc("@option:check", "Enter UEFI firmware settings")
-                                    : i18nc("@option:check", "Enter firmware setup screen")
+                    text: kcm.isUefi ? i18nc("@option:check", "Enter UEFI firmware settings after next restart")
+                                    : i18nc("@option:check", "Enter firmware setup screen after next restart")
                     checked: kcm.restartInSetupScreen
                     onToggled: kcm.restartInSetupScreen = checked
                 }

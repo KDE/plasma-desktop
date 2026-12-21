@@ -105,7 +105,6 @@ KCMUtils.SimpleKCM {
 
             // General settings
             Kirigami.FormEntry {
-                title: i18ndc("kcm_touchpad", "@title:group prefix for checkbox group", "General:")
                 contentItem: QQC2.CheckBox {
                     id: deviceEnabled
                     text: i18ndc("kcm_touchpad", "@option:check", "Enable device")
@@ -251,10 +250,9 @@ KCMUtils.SimpleKCM {
             Kirigami.FormSeparator {}
 
             Kirigami.FormEntry {
-                title: i18ndc("kcm_touchpad", "@title:group", "Left and right buttons:")
                 contentItem: QQC2.CheckBox {
                     id: leftHanded
-                    text: i18ndc("kcm_touchpad", "@option:check", "Swap (left-handed mode)")
+                    text: i18ndc("kcm_touchpad", "@option:check", "Swap left and right buttons (left-handed mode)")
                     enabled: root.device?.supportsLeftHanded ?? false
                     checked: enabled && (root.device?.leftHanded ?? false)
 
