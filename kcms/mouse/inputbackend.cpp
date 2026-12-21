@@ -73,6 +73,12 @@ bool InputBackend::save()
 {
     KConfigGroup buttonGroup = mouseButtonRebindsConfigGroup();
 
+    for (auto it = m_loadedButtonMapping.cbegin(); it != m_loadedButtonMapping.cend(); ++it) {
+        if (!m_buttonMapping.contains(it.key())) {
+            buttonGroup.deleteEntry(it.key(), KConfig::Notify);
+        }
+    }
+
     for (const auto &[buttonName, variant] : std::as_const(m_buttonMapping).asKeyValueRange()) {
         if (const auto keySequence = variant.value<QKeySequence>(); !keySequence.isEmpty()) {
             const auto value = QStringList{u"Key"_s, keySequence.toString(QKeySequence::PortableText)};
@@ -106,6 +112,7 @@ bool InputBackend::load()
 
 bool InputBackend::defaults()
 {
+    setButtonMapping({});
     return forAllDevices(&KWinWaylandDevice::defaults);
 }
 
