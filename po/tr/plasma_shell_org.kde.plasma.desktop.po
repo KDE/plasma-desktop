@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 20:50+0000\n"
-"PO-Revision-Date: 2026-12-10 17:50+0300\n"
+"PO-Revision-Date: 2026-12-20 15:01+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: contents/activitymanager/ActivityItem.qml:206
 #, kde-format
@@ -1050,9 +1050,11 @@ msgstr "Kilidi Aç"
 msgid "Installing software updates and restarting in 1 second"
 msgid_plural "Installing software updates and restarting in %1 seconds"
 msgstr[0] ""
-"Yazılım güncellemeleri kuruluyor ve 1 saniye içinde yeniden başlatılacak…"
+"1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve yeniden "
+"başlatılacak…"
 msgstr[1] ""
-"Yazılım güncellemeleri kuruluyor ve %1 saniye içinde yeniden başlatılacak…"
+"%1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve yeniden "
+"başlatılacak…"
 
 #: contents/logout/LogoutControls.qml:99
 #, kde-format
@@ -1072,15 +1074,19 @@ msgstr[1] "Oturum, %1 saniye içinde kapatılacak…"
 #, kde-format
 msgid "Installing software updates and shutting down in 1 second"
 msgid_plural "Installing software updates and shutting down in %1 seconds"
-msgstr[0] "Yazılım güncellemeleri kuruluyor ve 1 saniye içinde kapatılacak…"
-msgstr[1] "Yazılım güncellemeleri kuruluyor ve %1 saniye içinde kapatılacak…"
+msgstr[0] ""
+"1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve sistem "
+"kapatılacak…"
+msgstr[1] ""
+"%1 saniye içinde yazılım güncellemeleri kurulmaya başlanacak ve sistem "
+"kapatılacak…"
 
 #: contents/logout/LogoutControls.qml:105
 #, kde-format
 msgid "Shutting down in 1 second"
 msgid_plural "Shutting down in %1 seconds"
-msgstr[0] "1 saniye içinde kapatılacak…"
-msgstr[1] "%1 saniye içinde kapatılacak…"
+msgstr[0] "1 saniye içinde sistem kapatılacak…"
+msgstr[1] "%1 saniye içinde sistem kapatılacak…"
 
 #: contents/logout/LogoutControls.qml:120
 #, kde-format
@@ -1100,24 +1106,24 @@ msgstr[1] ""
 #: contents/logout/LogoutControls.qml:151
 #, kde-format
 msgid "When restarted, the computer will enter UEFI firmware settings."
-msgstr "Yeniden başlatıldığında bilgisayar, UEFI ayarlarına girecek."
+msgstr "Yeniden başlatıldığında, bilgisayar, UEFI ayarlarına girecek."
 
 #: contents/logout/LogoutControls.qml:153
 #, kde-format
 msgid "When restarted, the computer will enter the firmware setup screen."
 msgstr ""
-"Yeniden başlatıldığında bilgisayar, donanım yazılımı ayar ekranına girecek."
+"Yeniden başlatıldığında, bilgisayar, donanım yazılımı ayar ekranına girecek."
 
 #: contents/logout/LogoutControls.qml:168
 #, kde-format
 msgid "When restarted, the computer will enter the boot loader menu."
-msgstr "Yeniden başlatıldığında bilgisayar, önyükleyici menüsüne girecek."
+msgstr "Yeniden başlatıldığında, bilgisayar, ön yükleyici menüsüne girecek."
 
 #: contents/logout/LogoutControls.qml:181
 #, kde-format
 msgctxt "%1 is a boot loader entry"
 msgid "When restarted, the computer will switch to %1."
-msgstr "Yeniden başlatıldığında bilgisayar, %1 girdisine giriş yapacak."
+msgstr "Yeniden başlatıldığında, bilgisayar, %1 ortamına girecek."
 
 #: contents/logout/LogoutControls.qml:204
 #, kde-format
