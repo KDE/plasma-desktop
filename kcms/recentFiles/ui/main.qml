@@ -90,43 +90,6 @@ KCMUtils.SimpleKCM {
                         settingName: "keepHistoryFor"
                     }
                 }
-                trailingItems: QQC2.Button {
-                    id: clearButton
-                    Accessible.role: Accessible.ButtonMenu
-                    text: i18ndc("kcm_recentFiles", "@label", "Clear history")
-                    icon.source: "edit-clear-all-symbolic"
-                    onClicked: {
-                        (clearMenuComponent.createObject(clearButton) as QQC2.Menu).open();
-                    }
-
-                    Component {
-                        id: clearMenuComponent
-                        QQC2.Menu {
-                            id: clearMenu
-                            y: clearButton.implicitHeight
-                            QQC2.Action {
-                                text: i18ndc("kcm_recentFiles", "@option", "Forget the last hour")
-                                onTriggered: clearMenu.forget(1, "h")
-                            }
-                            QQC2.Action {
-                                text: i18ndc("kcm_recentFiles", "@option", "Forget the last two hours")
-                                onTriggered: clearMenu.forget(2, "h")
-                            }
-                            QQC2.Action {
-                                text: i18ndc("kcm_recentFiles", "@option", "Forget the last day")
-                                onTriggered: clearMenu.forget(1, "d")
-                            }
-                            QQC2.Action {
-                                text: i18ndc("kcm_recentFiles", "@option", "Forget everything")
-                                onTriggered: clearMenu.forget(0, "everything")
-                            }
-
-                            function forget(amount, type): void {
-                                kcm.forget(amount, type);
-                            }
-                        }
-                    }
-                }
             }
             Forms.FormEntry {
                 contentItem: QQC2.RadioButton {
@@ -139,6 +102,42 @@ KCMUtils.SimpleKCM {
 
                     KCMUtils.SettingHighlighter {
                         highlight: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.NoApplications || kcm.settings.keepHistoryFor === 0
+                    }
+                }
+            }
+            Forms.FormAction {
+                id: clearButton
+                Accessible.role: Accessible.ButtonMenu
+                visible: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications
+                action: QQC2.Action {
+                    text: i18ndc("kcm_recentFiles", "@action", "Clear history")
+                    icon.source: "edit-clear-all-symbolic"
+                    onTriggered: {
+                        clearButton.QQC2.ContextMenu.menu.popup();
+                    }
+                }
+
+                QQC2.ContextMenu.menu: QQC2.Menu {
+                    id: clearMenu
+                    QQC2.Action {
+                        text: i18ndc("kcm_recentFiles", "@option", "Forget the last hour")
+                        onTriggered: clearMenu.forget(1, "h")
+                    }
+                    QQC2.Action {
+                        text: i18ndc("kcm_recentFiles", "@option", "Forget the last two hours")
+                        onTriggered: clearMenu.forget(2, "h")
+                    }
+                    QQC2.Action {
+                        text: i18ndc("kcm_recentFiles", "@option", "Forget the last day")
+                        onTriggered: clearMenu.forget(1, "d")
+                    }
+                    QQC2.Action {
+                        text: i18ndc("kcm_recentFiles", "@option", "Forget everything")
+                        onTriggered: clearMenu.forget(0, "everything")
+                    }
+
+                    function forget(amount, type): void {
+                        kcm.forget(amount, type);
                     }
                 }
             }
