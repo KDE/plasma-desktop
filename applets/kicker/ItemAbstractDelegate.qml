@@ -5,6 +5,7 @@
  */
 
 import QtQuick
+import QtQuick.Controls as QQC2
 
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.components as PlasmaComponents3
@@ -52,6 +53,12 @@ PlasmaComponents3.ItemDelegate {
         }
     }
 
+    QQC2.ContextMenu.onRequested: position => {
+        if (item.hasActionList || item.favoriteId !== null) {
+            openActionMenu(position.x, position.y)
+        }
+    }
+
     function openActionMenu(x: real, y: real) : void {
         const actionList = item.hasActionList ? model.actionList : [];
         Tools.fillActionMenu(i18n, ActionMenu, model.actionList, item.favoritesModel, item.favoriteId);
@@ -61,20 +68,6 @@ PlasmaComponents3.ItemDelegate {
         ActionMenu.visualParent = item;
         ActionMenu.delegate = item;
         ActionMenu.open(x, y);
-    }
-
-    MouseArea {
-        id: mouseArea
-
-        anchors.fill: parent
-
-        acceptedButtons: Qt.RightButton
-
-        onPressed: mouse => {
-            if (item.hasActionList || item.favoriteId !== null) {
-                item.openActionMenu(mouse.x, mouse.y);
-            }
-        }
     }
 
     contentItem: null
