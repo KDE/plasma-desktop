@@ -30,40 +30,53 @@ KCMUtils.SimpleKCM {
     Forms.Form {
         Forms.FormGroup {
             Forms.FormEntry {
-                contentItem: QQC2.CheckBox {
-                    text: i18ndc("kcm_recentFiles", "@label", "Keep history")
-                    checked: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications
-                    onClicked: kcm.settings.whatToRemember = checked ? RecentFiles.WhatToRemember.AllApplications : RecentFiles.WhatToRemember.NoApplications
+                contentItem: QQC2.Label {
+                    Layout.fillWidth: true
+                    text: i18ndc("kcm_recentFiles", "@label", "The recent file history setting only applies to applications that support recent file tracking via KActivityManager")
+                    wrapMode: QQC2.Label.Wrap
+                }
+            }
+            Forms.FormEntry {
+                title: i18ndc("kcm_recentFiles", "@label", "Keep history:")
+                contentItem: QQC2.RadioButton {
+                    text: i18ndc("kcm_recentFiles", "@option", "Never")
+                    checked: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.NoApplications
+                    onToggled: if (checked) {
+                        kcm.settings.whatToRemember = RecentFiles.WhatToRemember.NoApplications;
+                    }
 
-                    KCMUtils.SettingStateBinding {
-                        configObject: kcm.settings
-                        settingName: "whatToRemember"
+                    KCMUtils.SettingHighlighter {
+                        highlight: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.NoApplications || kcm.settings.keepHistoryFor === 0
                     }
                 }
             }
             Forms.FormEntry {
-                enabled: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications
-                title: i18ndc("kcm_recentFiles", "@label", "Keep history for:")
-                subtitle: i18ndc("kcm_recentFiles", "@label", "This setting only applies to applications that support recent file tracking via KActivityManager")
+                contentItem: QQC2.RadioButton {
+                    text: i18ndc("kcm_recentFiles", "@option", "Fixed period")
+                    checked: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications && kcm.settings.keepHistoryFor !== 0
+                    onToggled: if (checked) {
+                        kcm.settings.whatToRemember = RecentFiles.WhatToRemember.AllApplications;
+                        kcm.settings.keepHistoryFor = kcm.settings.defaultKeepHistoryForValue;
+                    }
+
+                    KCMUtils.SettingHighlighter {
+                        highlight: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.NoApplications || kcm.settings.keepHistoryFor === 0
+                    }
+                }
+            }
+            Forms.FormEntry {
+                visible: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications && kcm.settings.keepHistoryFor !== 0
                 contentItem: QQC2.SpinBox {
                     implicitWidth: Platform.Units.gridUnit * 8
-                    from: 0
-                    wrap: true
+                    from: 1
                     value: kcm.settings.keepHistoryFor
                     onValueModified: kcm.settings.keepHistoryFor = value
 
                     readonly property regexp numberExtractionRegExp: /\D*?(-?\d*\.?\d*)\D*$/
-                    readonly property string foreverString: i18ndc("kcm_recentFiles", "@option unlimited number of months", "Forever")
                     textFromValue: (value, locale) => {
-                        if (value === 0) {
-                            return foreverString;
-                        }
                         return i18ndcp("kcm_recentFiles", "@option The number of months to remember recent file history", "For %1 month", "For %1 months", Number(value).toLocaleString(locale, 'f', 0))
                     }
                     valueFromText: (text, locale) => {
-                        if (text.toLocaleLowerCase(locale.name) === foreverString.toLocaleLowerCase(locale.name)) {
-                            return 0;
-                        }
                         const num = Number.fromLocaleString(locale, numberExtractionRegExp.exec(text)[1]);
                         // If the value is not valid return the current value.
                         if (Number.isNaN(num)) {
@@ -79,6 +92,7 @@ KCMUtils.SimpleKCM {
                 }
                 trailingItems: QQC2.Button {
                     id: clearButton
+                    Accessible.role: Accessible.ButtonMenu
                     text: i18ndc("kcm_recentFiles", "@label", "Clear history")
                     icon.source: "edit-clear-all-symbolic"
                     onClicked: {
@@ -111,6 +125,20 @@ KCMUtils.SimpleKCM {
                                 kcm.forget(amount, type);
                             }
                         }
+                    }
+                }
+            }
+            Forms.FormEntry {
+                contentItem: QQC2.RadioButton {
+                    text: i18ndc("kcm_recentFiles", "@option", "Forever")
+                    checked: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.AllApplications && kcm.settings.keepHistoryFor == 0
+                    onToggled: if (checked) {
+                        kcm.settings.whatToRemember = RecentFiles.WhatToRemember.AllApplications;
+                        kcm.settings.keepHistoryFor = 0;
+                    }
+
+                    KCMUtils.SettingHighlighter {
+                        highlight: kcm.settings.whatToRemember === RecentFiles.WhatToRemember.NoApplications || kcm.settings.keepHistoryFor === 0
                     }
                 }
             }
