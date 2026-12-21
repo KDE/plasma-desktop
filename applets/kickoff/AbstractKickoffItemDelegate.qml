@@ -206,7 +206,7 @@ T.ItemDelegate {
             && !root.view.movedWithWheel
             // Fix VerticalStackView animation causing view currentIndex
             // to change while delegates are moving under the mouse cursor
-            && kickoff.fullRepresentationItem && !kickoff.fullRepresentationItem.contentItem.busy && !kickoff.fullRepresentationItem.blockingHoverFocus
+            && kickoff.fullRepresentationItem && !kickoff.fullRepresentationItem.contentItem.busy && !kickoff.fullRepresentationItem.blockingHoverFocus && ActionMenu.menu.status !== PlasmaExtras.Menu.Open
         acceptedButtons: Qt.LeftButton | Qt.RightButton
 
         onEntered: {
@@ -261,7 +261,7 @@ T.ItemDelegate {
         }
         return ""
     }
-    PC3.ToolTip.visible: mouseArea.containsMouse && PC3.ToolTip.text.length > 0
+    PC3.ToolTip.visible: mouseArea.containsMouse && PC3.ToolTip.text.length > 0 && !ActionMenu.menu.status === PlasmaExtras.Menu.Open
     PC3.ToolTip.delay: Kirigami.Units.toolTipDelay
 
     background: Loader {
