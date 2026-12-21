@@ -290,81 +290,8 @@ Item {
         }
 
         containment.parent = containmentParent
-
-        if (switchAnim.running) {
-            //If the animation was still running, stop it and reset
-            //everything so that a consistent state can be kept
-            switchAnim.running = false;
-            internal.newContainment.visible = false;
-            internal.oldContainment.visible = false;
-            internal.oldContainment = null;
-        }
-
-        internal.newContainment = containment;
         containment.visible = true;
-
-        if (internal.oldContainment !== null && internal.oldContainment !== containment) {
-            switchAnim.running = true;
-        } else {
-            containment.anchors.left = containmentParent.left;
-            containment.anchors.top = containmentParent.top;
-            containment.anchors.right = containmentParent.right;
-            containment.anchors.bottom = containmentParent.bottom;
-            if (internal.oldContainment) {
-                internal.oldContainment.visible = false;
-            }
-            internal.oldContainment = containment;
-        }
-    }
-
-    //some properties that shouldn't be accessible from elsewhere
-    QtObject {
-        id: internal
-
-        property Item oldContainment: null
-        property Item newContainment: null
-    }
-
-    SequentialAnimation {
-        id: switchAnim
-        ScriptAction {
-            script: {
-                if (containment) {
-                    containment.z = 1;
-                    containment.x = root.width;
-                }
-                if (internal.oldContainment) {
-                    internal.oldContainment.z = 0;
-                    internal.oldContainment.x = 0;
-                }
-            }
-        }
-        ParallelAnimation {
-            NumberAnimation {
-                target: internal.oldContainment
-                properties: "x"
-                to: internal.newContainment != null ? -root.width : 0
-                duration: Kirigami.Units.veryLongDuration
-                easing.type: Easing.InOutQuad
-            }
-            NumberAnimation {
-                target: internal.newContainment
-                properties: "x"
-                to: 0
-                duration: Kirigami.Units.longDuration
-                easing.type: Easing.InOutQuad
-            }
-        }
-        ScriptAction {
-            script: {
-                if (internal.oldContainment) {
-                    internal.oldContainment.visible = false;
-                }
-                if (containment) {
-                    internal.oldContainment = containment;
-                }
-            }
-        }
+        containment.anchors.fill = containmentParent;
     }
 
     Loader {
