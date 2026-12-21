@@ -47,15 +47,28 @@ SimpleKCM {
 
     function checkUnsavedChanges() {
         const wallpaperConfig = configDialog.wallpaperConfiguration
-        appearanceRoot.unsavedChanges = configDialog.currentWallpaper != appearanceRoot.originalWallpaper ||
-                                        wallpaperConfig.keys().some(key => {
+        if (!wallpaperConfig) {
+            return
+        }
+
+        const previewSettings = {}
+        let configurationChanged = false
+        const currentItem = main.currentItem
+        wallpaperConfig.keys().forEach(key => {
             const cfgKey = "cfg_" + key
-            if (!(cfgKey in main.currentItem) || key.startsWith("PreviewImage") || key.endsWith("Default") || (main.currentItem[cfgKey] == null) || (wallpaperConfig[key] == null)) {
-                return false
+            if (currentItem && cfgKey in currentItem && currentItem[cfgKey] != null) {
+                const value = currentItem[cfgKey]
+                const changed = wallpaperConfig[key] != null && value != wallpaperConfig[key] && value.toString() != wallpaperConfig[key].toString()
+                if (!key.startsWith("PreviewImage") && !key.endsWith("Default")) {
+                    configurationChanged = configurationChanged || changed
+                }
+                if (changed) {
+                    previewSettings[key] = value
+                }
             }
-            return main.currentItem[cfgKey] != wallpaperConfig[key] &&
-                   main.currentItem[cfgKey].toString() != wallpaperConfig[key].toString()
         })
+        appearanceRoot.unsavedChanges = configDialog.currentWallpaper != appearanceRoot.originalWallpaper || configurationChanged
+        configDialog.previewWallpaper(previewSettings)
     }
 
     actions: [
@@ -194,6 +207,7 @@ SimpleKCM {
                 } else {
                     replace(emptyConfig)
                 }
+                // TODO checkUnsavedChanges()?
             }
         }
 
