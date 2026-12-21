@@ -26,6 +26,7 @@ AudioInfo::AudioInfo()
 {
     connect(PulseAudioQt::Context::instance(), &PulseAudioQt::Context::sinkInputAdded, this, [this](PulseAudioQt::SinkInput *stream) {
         connect(stream, &PulseAudioQt::SinkInput::mutedChanged, this, &AudioInfo::mutedChanged);
+        connect(stream, &PulseAudioQt::SinkInput::clientChanged, this, &AudioInfo::update);
         connect(stream, &PulseAudioQt::SinkInput::corkedChanged, this, &AudioInfo::update);
         connect(stream, &PulseAudioQt::SinkInput::volumeChanged, this, &AudioInfo::volumeChanged);
     });
@@ -175,6 +176,9 @@ QList<PulseAudioQt::SinkInput *> AudioInfo::streamsForAppId(const QString &appId
     QList<PulseAudioQt::SinkInput *> ret;
     const auto streams = PulseAudioQt::Context::instance()->sinkInputs();
     for (auto *stream : streams) {
+        if (!stream->client()) {
+            continue;
+        }
         if (stream->client()->properties().value(u"pipewire.access.portal.app_id"_s) == appId) {
             ret << stream;
         }
@@ -189,6 +193,9 @@ QList<PulseAudioQt::SinkInput *> AudioInfo::streamsForPid(qint64 pid) const
 
     const auto streams = PulseAudioQt::Context::instance()->sinkInputs();
     for (auto *stream : streams) {
+        if (!stream->client()) {
+            continue;
+        }
         // skip stream that has portalAppId
         // app using portal may have a sandbox pid
         if (!stream->client()->properties().value(u"pipewire.access.portal.app_id"_s).toString().isEmpty()) {
@@ -216,6 +223,9 @@ QList<PulseAudioQt::SinkInput *> AudioInfo::streamsForAppName(const QString &app
     QList<PulseAudioQt::SinkInput *> ret;
     const auto streams = PulseAudioQt::Context::instance()->sinkInputs();
     for (auto *stream : streams) {
+        if (!stream->client()) {
+            continue;
+        }
         if (stream->client()->properties().value(u"application.name"_s) == appName) {
             ret << stream;
         }
