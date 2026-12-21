@@ -6,7 +6,6 @@
 */
 
 import QtQuick
-import QtQuick.Effects
 import QtQuick.Layouts
 
 import org.kde.plasma.core as PlasmaCore
@@ -280,26 +279,6 @@ Item {
             NumberAnimation {
                 duration: Kirigami.Units.longDuration
                 easing.type: Easing.InOutQuad
-            }
-        }
-
-        MultiEffect {
-            anchors.fill: parent
-            source: containment
-            layer.enabled: true
-            layer.smooth: true
-            layer.effect: Kirigami.ShadowedTexture {
-                width: editModeItem.roundedRootWidth
-                height: editModeItem.roundedRootHeight
-                color: "transparent"
-
-                radius: editModeItem.open ? Kirigami.Units.cornerRadius : 0
-                Behavior on radius {
-                    NumberAnimation {
-                        duration: Kirigami.Units.longDuration
-                        easing.type: Easing.InOutQuad
-                    }
-                }
             }
         }
     }

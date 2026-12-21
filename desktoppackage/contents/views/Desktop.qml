@@ -108,6 +108,19 @@ Item {
         onClicked: root.containment.plasmoid.corona.editMode = false
     }
 
+    Loader {
+        id: editModeLoader
+        anchors.fill: parent
+        sourceComponent: DesktopEditMode {}
+        active: root.containment?.plasmoid.corona.editMode || editModeUiTimer.running || (item?.transitionRunning ?? false)
+        Timer {
+            id: editModeUiTimer
+            property bool editMode: root.containment?.plasmoid.corona.editMode ?? false
+            onEditModeChanged: restart()
+            interval: 200
+        }
+    }
+
     // Coverts the edit mode area and consumes the click events inside it so that
     // edit mode is not exited when clicking inside the edit area
     // Touch events are handled in plasma-workspace appletslayout.cpp
@@ -120,19 +133,6 @@ Item {
         readonly property real extraScale: desktop.configuredPanel || sidePanel.visible ? 0.95 : 0.9
         property real scaleFactor: Math.min(editModeRect.width / root.width, editModeRect.height / root.height) * extraScale
         scale: editModeLoader.item?.animationReady ? editModeLoader.item.desktopScale : 1
-    }
-
-    Loader {
-        id: editModeLoader
-        anchors.fill: parent
-        sourceComponent: DesktopEditMode {}
-        active: root.containment?.plasmoid.corona.editMode || editModeUiTimer.running || (item?.transitionRunning ?? false)
-        Timer {
-            id: editModeUiTimer
-            property bool editMode: root.containment?.plasmoid.corona.editMode ?? false
-            onEditModeChanged: restart()
-            interval: 200
-        }
     }
 
     Connections {
