@@ -2,14 +2,15 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: libkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-10 10:01+0000\n"
 "PO-Revision-Date: 2006-04-07 18:03+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -18,93 +19,85 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: package/contents/config/config.qml:17
-#, fuzzy, kde-format
-#| msgid "Ac&tions"
+#, kde-format
 msgctxt "@title:group for configuration dialog page"
 msgid "Location"
-msgstr "&Amallar"
+msgstr "Joylaşuv"
 
 #: package/contents/config/config.qml:24
 #, kde-format
 msgctxt "@title:group for configuration dialog page"
 msgid "Icons"
-msgstr ""
+msgstr "Belgilar (ikonkalar)"
 
 #: package/contents/config/config.qml:31
 #, kde-format
 msgctxt "@title:group for configuration dialog page"
 msgid "Filter"
-msgstr ""
+msgstr "Filtr"
 
 #: package/contents/ui/BackButtonItem.qml:90
 #, kde-format
 msgctxt "@action:button"
 msgid "Back"
-msgstr ""
+msgstr "Orqaga"
 
 #: package/contents/ui/ConfigFilter.qml:63
-#, fuzzy, kde-format
-#| msgid "File name:"
+#, kde-format
 msgctxt "@label:listbox filter mode"
 msgid "Files:"
-msgstr "Faylning nomi:"
+msgstr "Fayllar:"
 
 #: package/contents/ui/ConfigFilter.qml:64
-#, fuzzy, kde-format
-#| msgid "Shred Files"
+#, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Show all"
-msgstr "Faylni qirib tashlash"
+msgstr "Hammasini körsatiş"
 
 #: package/contents/ui/ConfigFilter.qml:64
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Show matching"
-msgstr ""
+msgstr "Mos keluvçilarni körsatiş"
 
 #: package/contents/ui/ConfigFilter.qml:64
 #, kde-format
 msgctxt "@item:inlistbox filter mode"
 msgid "Hide matching"
-msgstr ""
+msgstr "Mos keluvçilarni yaşiriş"
 
 #: package/contents/ui/ConfigFilter.qml:69
-#, fuzzy, kde-format
-#| msgid "File name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "File name pattern:"
-msgstr "Faylning nomi:"
+msgstr "Fayl nomi andozasi:"
 
 #: package/contents/ui/ConfigFilter.qml:76
-#, fuzzy, kde-format
-#| msgid "File name:"
+#, kde-format
 msgctxt "@label:textbox filter list by"
 msgid "File types:"
-msgstr "Faylning nomi:"
+msgstr "Fayl turlari:"
 
 #: package/contents/ui/ConfigFilter.qml:82
-#, fuzzy, kde-format
-#| msgid "Shred Files"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files:"
-msgstr "Faylni qirib tashlash"
+msgstr "Yaşirin fayllarni körsatiş:"
 
 #: package/contents/ui/ConfigFilter.qml:111
-#, fuzzy, kde-format
-#| msgid "File name:"
+#, kde-format
 msgctxt "@title:column"
 msgid "File Type"
-msgstr "Faylning nomi:"
+msgstr "Fayl turi"
 
 #: package/contents/ui/ConfigFilter.qml:112
 #, kde-format
 msgctxt "@title:column"
 msgid "Description"
-msgstr ""
+msgstr "Taʼrifi"
 
 #: package/contents/ui/ConfigFilter.qml:182
-#, fuzzy, kde-format
-#| msgid "New Folder"
+#, kde-format
 msgctxt "@action:button tooltip only Select all filetypes"
 msgid "Select All"
 msgstr "Yangi jild"
@@ -113,384 +106,367 @@ msgstr "Yangi jild"
 #, kde-format
 msgctxt "@action:button tooltip only Deselect all filetypes"
 msgid "Deselect All"
-msgstr ""
+msgstr "Tanlaşni bekor qiliş"
 
 #: package/contents/ui/ConfigFilter.qml:201
 #, kde-format
 msgctxt "@action:button tooltip only, ascending/descending"
 msgid "Switch Sort Order"
-msgstr ""
+msgstr "Saralaş tartibini almaştiriş"
 
 #: package/contents/ui/ConfigIcons.qml:61
 #, kde-format
 msgctxt "@title:group prefix for checkbox + button"
 msgid "Panel button:"
-msgstr ""
+msgstr "Panel tugmasi:"
 
 #: package/contents/ui/ConfigIcons.qml:67
 #, kde-format
 msgctxt "@option:check"
 msgid "Use a custom icon"
-msgstr ""
+msgstr "Moslaştirilgan belgidan foydalaniş"
 
 #: package/contents/ui/ConfigIcons.qml:100
 #, kde-format
 msgctxt "@item:inmenu Open icon chooser dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Tanlaş…"
 
 #: package/contents/ui/ConfigIcons.qml:106
-#, fuzzy, kde-format
-#| msgid "Enlarge Icons"
+#, kde-format
 msgctxt "@item:inmenu Reset icon to default"
 msgid "Clear Icon"
-msgstr "Nishonchalarni kattalashtirish"
+msgstr "Belgini tozalaş"
 
 #: package/contents/ui/ConfigIcons.qml:126
 #, kde-format
 msgctxt "@label:listbox columns/rows"
 msgid "Arrangement:"
-msgstr ""
+msgstr "Joylaşuv:"
 
 #: package/contents/ui/ConfigIcons.qml:129
 #, kde-format
 msgctxt "@item:inlistbox arrangement of icons"
 msgid "In Rows"
-msgstr ""
+msgstr "Qatorlarda"
 
 #: package/contents/ui/ConfigIcons.qml:130
 #, kde-format
 msgctxt "@item:inlistbox arrangement of icons"
 msgid "In Columns"
-msgstr ""
+msgstr "Ustunlarda"
 
 #: package/contents/ui/ConfigIcons.qml:139
 #, kde-format
 msgctxt "@label:listbox, LtR/RtL"
 msgid "Sort Alignment:"
-msgstr ""
+msgstr "Saralaş tekislanişi:"
 
 #: package/contents/ui/ConfigIcons.qml:142
 #, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Left-to-Right"
-msgstr ""
+msgstr "Çapdan öngga"
 
 #: package/contents/ui/ConfigIcons.qml:143
 #, kde-format
 msgctxt "@item:inlistbox alignment of icons"
 msgid "Right-to-Left"
-msgstr ""
+msgstr "Öngdan çapga"
 
 #: package/contents/ui/ConfigIcons.qml:165
 #, kde-format
 msgctxt "@option:check lock icon positions"
 msgid "Lock in place"
-msgstr ""
+msgstr "Öz joyida qulflaş"
 
 #: package/contents/ui/ConfigIcons.qml:179
 #, kde-format
 msgctxt "@label:listbox sort items by field"
 msgid "Sort by:"
-msgstr ""
+msgstr "Quyidagiça saralaş:"
 
 #: package/contents/ui/ConfigIcons.qml:189
 #, kde-format
 msgctxt "@item:inlistbox sort icons manually"
 msgid "Manual"
-msgstr ""
+msgstr "Qölda"
 
 #: package/contents/ui/ConfigIcons.qml:190
 #, kde-format
 msgctxt "@item:inlistbox sort icons by name"
 msgid "Name"
-msgstr ""
+msgstr "Ism"
 
 #: package/contents/ui/ConfigIcons.qml:191
 #, kde-format
 msgctxt "@item:inlistbox sort icons by size"
 msgid "Size"
-msgstr ""
+msgstr "Hajm"
 
 #: package/contents/ui/ConfigIcons.qml:192
 #, kde-format
 msgctxt "@item:inlistbox sort icons by file type"
 msgid "Type"
-msgstr ""
+msgstr "Turi"
 
 #: package/contents/ui/ConfigIcons.qml:193
 #, kde-format
 msgctxt "@item:inlistbox sort icons by date"
 msgid "Date"
-msgstr ""
+msgstr "Yangilaş"
 
 #: package/contents/ui/ConfigIcons.qml:209
 #, kde-format
 msgctxt "@option:check sort icons in descending order"
 msgid "Descending"
-msgstr ""
+msgstr "Kamayiş tartibida"
 
 #: package/contents/ui/ConfigIcons.qml:217
 #, kde-format
 msgctxt "@option:check sort icons with folders first"
 msgid "Folders first"
-msgstr ""
+msgstr "Avval jildlar"
 
 #: package/contents/ui/ConfigIcons.qml:231
 #, kde-format
 msgctxt "whether to use icon or list view"
 msgid "View mode:"
-msgstr ""
+msgstr "Köriniş rejimi:"
 
 #: package/contents/ui/ConfigIcons.qml:233
 #, kde-format
 msgctxt "@item:inlistbox show icons in a list"
 msgid "List"
-msgstr ""
+msgstr "Röyxat"
 
 #: package/contents/ui/ConfigIcons.qml:234
 #, kde-format
 msgctxt "@item:inlistbox show icons in a grid"
 msgid "Grid"
-msgstr ""
+msgstr "Tör"
 
 #: package/contents/ui/ConfigIcons.qml:245
 #, kde-format
 msgctxt "@label:slider"
 msgid "Icon size:"
-msgstr ""
+msgstr "Belgi hajmi:"
 
 #: package/contents/ui/ConfigIcons.qml:260
-#, fuzzy, kde-format
-#| msgid "&Small"
+#, kde-format
 msgctxt "@item:inrange smallest icon size"
 msgid "Small"
-msgstr "&Kichik"
+msgstr "Kiçik"
 
 #: package/contents/ui/ConfigIcons.qml:269
-#, fuzzy, kde-format
-#| msgid "&Large"
+#, kde-format
 msgctxt "@item:inrange largest icon size"
 msgid "Large"
-msgstr "K&atta"
+msgstr "Katta"
 
 #: package/contents/ui/ConfigIcons.qml:278
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Label width:"
-msgstr ""
+msgstr "Yorliq kengligi:"
 
 #: package/contents/ui/ConfigIcons.qml:281
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Narrow"
-msgstr ""
+msgstr "Tor"
 
 #: package/contents/ui/ConfigIcons.qml:282
-#, fuzzy, kde-format
-#| msgid "&Medium"
+#, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Medium"
-msgstr "Oʻr&ta"
+msgstr "Örtaça"
 
 #: package/contents/ui/ConfigIcons.qml:283
 #, kde-format
 msgctxt "@item:inlistbox how long a text label should be"
 msgid "Wide"
-msgstr ""
+msgstr "Keng"
 
 #: package/contents/ui/ConfigIcons.qml:291
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Text lines:"
-msgstr ""
+msgstr "Matn qatorlari:"
 
 #: package/contents/ui/ConfigIcons.qml:307
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "When hovering over icons:"
-msgstr ""
+msgstr "Belgilar ustiga borganda:"
 
 #: package/contents/ui/ConfigIcons.qml:309
 #, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show tooltips"
-msgstr ""
+msgstr "Maslahatlarni körsatiş"
 
 #: package/contents/ui/ConfigIcons.qml:316
 #, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show selection markers"
-msgstr ""
+msgstr "Tanlaş belgilarini körsatiş"
 
 #: package/contents/ui/ConfigIcons.qml:323
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show folder preview popups"
-msgstr "Koʻrib chiqish"
+msgstr "Jildni oldindan köriş oynalarini körsatiş"
 
 #: package/contents/ui/ConfigIcons.qml:335
 #, kde-format
 msgctxt "@title:group"
 msgid "Typing on the desktop:"
-msgstr ""
+msgstr "Iş stolida yoziş:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgid "New Folder"
+#, kde-format
 msgctxt "@option:radio Typing on the desktop selects items"
 msgid "Selects items"
-msgstr "Yangi jild"
+msgstr "Elementlarni tanlaydi"
 
 #: package/contents/ui/ConfigIcons.qml:347
 #, kde-format
 msgctxt "@option:radio Typing on the desktop activates KRunner"
 msgid "Activates KRunner"
-msgstr ""
+msgstr "KRunner ni faollaştiradi"
 
 #: package/contents/ui/ConfigIcons.qml:363
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label prefix for checkbox"
 msgid "Rename:"
-msgstr "&Bekor qilish: Bogʻlash"
+msgstr "Nomini özgartiriş:"
 
 #: package/contents/ui/ConfigIcons.qml:367
 #, kde-format
 msgctxt "@option:check"
 msgid "Rename inline by clicking selected item's text"
-msgstr ""
+msgstr "Tanlangan element matnini bosiş orqali joyida nomini özgartiriş"
 
 #: package/contents/ui/ConfigIcons.qml:378
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgctxt "@title:group prefix for checkbox and button"
 msgid "Previews:"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan köriş:"
 
 #: package/contents/ui/ConfigIcons.qml:380
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show preview thumbnails"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan köriş eskizlarini körsatiş"
 
 #: package/contents/ui/ConfigIcons.qml:388
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure Preview Plugins…"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan köriş plaginlarini sozlaş…"
 
 #: package/contents/ui/ConfigLocation.qml:81
-#, fuzzy, kde-format
-#| msgid "Shred Files"
+#, kde-format
 msgctxt "@title:group form label for radiobutton group"
 msgid "Show:"
-msgstr "Faylni qirib tashlash"
+msgstr "Körsatiş:"
 
 #: package/contents/ui/ConfigLocation.qml:83
-#, fuzzy, kde-format
-#| msgid "New Folder"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Desktop folder"
-msgstr "Yangi jild"
+msgstr "Iş stoli jildi"
 
 #: package/contents/ui/ConfigLocation.qml:91
 #, kde-format
 msgctxt "@option:radio"
 msgid "Files linked to the current activity"
-msgstr ""
+msgstr "Joriy faoliyatga boğlangan fayllar"
 
 #: package/contents/ui/ConfigLocation.qml:100
 #, kde-format
 msgctxt "@option:radio also label for combobox"
 msgid "Places panel item:"
-msgstr ""
+msgstr "Joylar paneli elementi:"
 
 #: package/contents/ui/ConfigLocation.qml:137
-#, fuzzy, kde-format
-#| msgid "Ac&tions"
+#, kde-format
 msgctxt "@option:radio also label for text field"
 msgid "Custom location:"
-msgstr "&Amallar"
+msgstr "Moslaştirilgan joylaşuv:"
 
 #: package/contents/ui/ConfigLocation.qml:145
 #, kde-format
 msgctxt "@info:placeholder custom location"
 msgid "Type path or URL…"
-msgstr ""
+msgstr "Yöl yoki URL manzilini kiriting…"
 
 #: package/contents/ui/ConfigLocation.qml:188
 #, kde-format
 msgctxt "@label:textbox custom widget title"
 msgid "Title:"
-msgstr ""
+msgstr "Sarlavha:"
 
 #: package/contents/ui/ConfigLocation.qml:197
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@item:inlistbox no title"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #: package/contents/ui/ConfigLocation.qml:198
-#, fuzzy, kde-format
-#| msgid "&Default Size"
+#, kde-format
 msgctxt "@item:inlistbox default title"
 msgid "Default"
-msgstr "&Andoza oʻlcham"
+msgstr "Standart"
 
 #: package/contents/ui/ConfigLocation.qml:199
 #, kde-format
 msgctxt "@item:inlistbox full path as title"
 msgid "Full path"
-msgstr ""
+msgstr "Töliq yöl"
 
 #: package/contents/ui/ConfigLocation.qml:200
 #, kde-format
 msgctxt "@item:inlistbox title from text input field"
 msgid "Custom"
-msgstr ""
+msgstr "Moslaştirilgan"
 
 #: package/contents/ui/ConfigLocation.qml:209
 #, kde-format
 msgctxt "@info:placeholder custom window title"
 msgid "Enter title…"
-msgstr ""
+msgstr "Sarlavhani kiriting…"
 
 #: package/contents/ui/ConfigOverlay.qml:97
 #, kde-format
 msgctxt "@action:button tooltip rotate widget"
 msgid "Click and drag to rotate"
-msgstr ""
+msgstr "Aylantiriş uçun bosing va sudrang"
 
 #: package/contents/ui/ConfigOverlay.qml:183
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@action:button tooltip hide widget background"
 msgid "Hide Background"
-msgstr "Orqa fon"
+msgstr "Fonni yaşiriş"
 
 #: package/contents/ui/ConfigOverlay.qml:183
-#, fuzzy, kde-format
-#| msgid "Background"
+#, kde-format
 msgctxt "@action:button tooltip"
 msgid "Show Background"
-msgstr "Orqa fon"
+msgstr "Fonni körsatiş"
 
 #: package/contents/ui/ConfigOverlay.qml:231
 #, kde-format
 msgctxt "@action:button tooltip remove widget"
 msgid "Remove"
-msgstr ""
+msgstr "Olib taşlaş"
 
 #: package/contents/ui/FolderItemPreviewPluginsDialog.qml:18
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgctxt "@title:window"
 msgid "Preview Plugins"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan köriş plaginlari"
 
 #: package/contents/ui/FolderView.qml:1205
 #, kde-format
@@ -499,41 +475,42 @@ msgid ""
 "There are a lot of files and folders on the desktop. This can cause bugs and "
 "performance issues. Please consider moving some of them elsewhere."
 msgstr ""
+"Iş stolida juda köp fayl va jildlar mavjud. Bu xatolarga va sekinlaşuvga "
+"olib kelişi mumkin. Iltimos, ularning bir qismini boşqa joyga köçirişni "
+"körib çiqing."
 
 #: package/contents/ui/FolderViewDialog.qml:92
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Folder is empty"
-msgstr ""
+msgstr "Jild böş"
 
 #: package/contents/ui/FolderViewLayer.qml:357
 #, kde-format
 msgctxt "@item:inmenu opens submenu with view options like sorting"
 msgid "Icons"
-msgstr ""
+msgstr "Belgilar (ikonkalar)"
 
 #: package/contents/ui/main.qml:459
-#, fuzzy, kde-format
-#| msgid "Configure Background..."
+#, kde-format
 msgctxt "@action:inmenu opens config dialog"
 msgid "Desktop and Wallpaper"
-msgstr "Orqa fonni moslash"
+msgstr "Iş stoli va fon rasmi"
 
 #: plugins/folder/directorypicker.cpp:32
-#, fuzzy, kde-format
-#| msgid "New Folder"
+#, kde-format
 msgid "Select Folder"
-msgstr "Yangi jild"
+msgstr "Jildni tanlaş"
 
 #: plugins/folder/foldermodel.cpp:541
 #, kde-format
 msgid "&Refresh Desktop"
-msgstr ""
+msgstr "Iş stolini &yangilaş"
 
 #: plugins/folder/foldermodel.cpp:541 plugins/folder/foldermodel.cpp:1788
 #, kde-format
 msgid "&Refresh View"
-msgstr ""
+msgstr "Körinişni &yangilaş"
 
 #: plugins/folder/foldermodel.cpp:904
 #, kde-format
@@ -541,7 +518,7 @@ msgctxt ""
 "@title:notifications Here 'link' refers to a symbolic link to another file "
 "or folder"
 msgid "Link Target Not Found"
-msgstr ""
+msgstr "Havola nişoni topilmadi"
 
 #: plugins/folder/foldermodel.cpp:906
 #, kde-kuit-format
@@ -550,49 +527,48 @@ msgid ""
 "<filename>%1</filename> points to <filename>%2</filename>, but that could "
 "not be found. It may have been moved or deleted."
 msgstr ""
+"<filename>%1</filename> havola qilayotgan <filename>%2</filename> topilmadi. "
+"U köçirilgan yoki öçirib taşlangan bölişi mumkin."
 
 #: plugins/folder/foldermodel.cpp:1797
-#, fuzzy, kde-format
-#| msgid "&Empty Trash Bin"
+#, kde-format
 msgid "&Empty Trash"
-msgstr "Chiqindilar qutisini &boʻshatish"
+msgstr "Çiqindilar qutisini &tozalaş"
 
 #: plugins/folder/foldermodel.cpp:1800
 #, kde-format
 msgctxt "Restore from trash"
 msgid "Restore to Former Location"
-msgstr ""
+msgstr "Avvalgi joyiga qaytariş"
 
 #: plugins/folder/foldermodel.cpp:1803
 #, kde-format
 msgid "&Open"
-msgstr "&Ochish"
+msgstr "&Oçiş"
 
 #: plugins/folder/foldermodel.cpp:1807
-#, fuzzy, kde-format
-#| msgid "Shred Files"
+#, kde-format
 msgctxt ""
 "@action:inmenu open file manager showing the target file or folder that this "
 "link points to"
 msgid "Show Target"
-msgstr "Faylni qirib tashlash"
+msgstr "Nişonni körsatiş"
 
 #: plugins/folder/foldermodel.cpp:1913
 #, kde-format
 msgctxt "@action:inmenu Removes the trash icon on the desktop"
 msgid "Remove Trash Icon"
-msgstr ""
+msgstr "Çiqindilar qutisi belgisini olib taşlaş"
 
 #: plugins/folder/foldermodel.cpp:1916
-#, fuzzy, kde-format
-#| msgid "Move to Trash"
+#, kde-format
 msgid "&Move to Trash"
-msgstr "Chiqindilar qutisiga olib tashlash"
+msgstr "Çiqindilar qutisiga &taşlaş"
 
 #: plugins/folder/foldermodel.cpp:1949
 #, kde-format
 msgid "&Paste"
-msgstr ""
+msgstr "&Qöyiş"
 
 #: plugins/folder/foldermodel.cpp:2100
 #, kde-format
@@ -602,150 +578,142 @@ msgstr "&Xossalari"
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format
 msgid "Sort By"
-msgstr ""
+msgstr "Saralaş"
 
 #: plugins/folder/viewpropertiesmenu.cpp:24
 #, kde-format
 msgctxt "@item:inmenu Sort icons manually"
 msgid "Unsorted"
-msgstr ""
+msgstr "Saralanmagan"
 
 #: plugins/folder/viewpropertiesmenu.cpp:28
 #, kde-format
 msgctxt "@item:inmenu Sort icons by name"
 msgid "Name"
-msgstr ""
+msgstr "Ism"
 
 #: plugins/folder/viewpropertiesmenu.cpp:32
 #, kde-format
 msgctxt "@item:inmenu Sort icons by size"
 msgid "Size"
-msgstr ""
+msgstr "Hajm"
 
 #: plugins/folder/viewpropertiesmenu.cpp:36
 #, kde-format
 msgctxt "@item:inmenu Sort icons by file type"
 msgid "Type"
-msgstr ""
+msgstr "Turi"
 
 #: plugins/folder/viewpropertiesmenu.cpp:40
 #, kde-format
 msgctxt "@item:inmenu Sort icons by date"
 msgid "Date"
-msgstr ""
+msgstr "Yangilaş"
 
 #: plugins/folder/viewpropertiesmenu.cpp:45
 #, kde-format
 msgctxt "@item:inmenu Sort icons in descending order"
 msgid "Descending"
-msgstr ""
+msgstr "Kamayiş tartibida"
 
 #: plugins/folder/viewpropertiesmenu.cpp:47
 #, kde-format
 msgctxt "@item:inmenu Sort icons with folders first"
 msgid "Folders First"
-msgstr ""
+msgstr "Avval jildlar"
 
 #: plugins/folder/viewpropertiesmenu.cpp:50
 #, kde-format
 msgid "Icon Size"
-msgstr ""
+msgstr "Belgi hajmi"
 
 #: plugins/folder/viewpropertiesmenu.cpp:53
-#, fuzzy, kde-format
-#| msgid "&Tiny"
+#, kde-format
 msgctxt "@item:inmenu size of the icons"
 msgid "Tiny"
-msgstr "&Juda kichik"
+msgstr "Juda kiçik"
 
 #: plugins/folder/viewpropertiesmenu.cpp:54
-#, fuzzy, kde-format
-#| msgid "&Small"
+#, kde-format
 msgctxt "@item:inmenu size of the icons"
 msgid "Very Small"
-msgstr "&Kichik"
+msgstr "Ança kiçik"
 
 #: plugins/folder/viewpropertiesmenu.cpp:55
-#, fuzzy, kde-format
-#| msgid "&Small"
+#, kde-format
 msgctxt "@item:inmenu size of the icons"
 msgid "Small"
-msgstr "&Kichik"
+msgstr "Kiçik"
 
 #: plugins/folder/viewpropertiesmenu.cpp:56
-#, fuzzy, kde-format
-#| msgid "&Medium"
+#, kde-format
 msgctxt "@item:inmenu size of the icons"
 msgid "Small-Medium"
-msgstr "Oʻr&ta"
+msgstr "Kiçik-örta"
 
 #: plugins/folder/viewpropertiesmenu.cpp:57
-#, fuzzy, kde-format
-#| msgid "&Medium"
+#, kde-format
 msgctxt "@item:inmenu size of the icons"
 msgid "Medium"
-msgstr "Oʻr&ta"
+msgstr "Örta"
 
 #: plugins/folder/viewpropertiesmenu.cpp:58
-#, fuzzy, kde-format
-#| msgid "&Large"
+#, kde-format
 msgctxt "@item:inmenu size of the icons"
 msgid "Large"
-msgstr "K&atta"
+msgstr "Katta"
 
 #: plugins/folder/viewpropertiesmenu.cpp:59
-#, fuzzy, kde-format
-#| msgid "&Huge"
+#, kde-format
 msgctxt "@item:inmenu size of the icons"
 msgid "Huge"
-msgstr "&Bahaybat"
+msgstr "Bahaybat"
 
 #: plugins/folder/viewpropertiesmenu.cpp:67
 #, kde-format
 msgctxt "@item:inmenu arrangement of icons"
 msgid "Arrange"
-msgstr ""
+msgstr "Tartiblaş"
 
 #: plugins/folder/viewpropertiesmenu.cpp:70
 #, kde-format
 msgctxt "@item:inmenu arrangement of icons"
 msgid "In Rows"
-msgstr ""
+msgstr "Qatorlarda"
 
 #: plugins/folder/viewpropertiesmenu.cpp:74
 #, kde-format
 msgctxt "@item:inmenu arrangement of icons"
 msgid "In Columns"
-msgstr ""
+msgstr "Ustunlarda"
 
 #: plugins/folder/viewpropertiesmenu.cpp:79
 #, kde-format
 msgid "Sort Alignment"
-msgstr ""
+msgstr "Saralaş tekislanişi"
 
 #: plugins/folder/viewpropertiesmenu.cpp:83
 #, kde-format
 msgctxt "@item:inmenu alignment of icons"
 msgid "Left-to-Right"
-msgstr ""
+msgstr "Çapdan öngga"
 
 #: plugins/folder/viewpropertiesmenu.cpp:84
 #, kde-format
 msgctxt "@item:inmenu alignment of icons"
 msgid "Right-to-Left"
-msgstr ""
+msgstr "Öngdan çapga"
 
 #: plugins/folder/viewpropertiesmenu.cpp:94
-#, fuzzy, kde-format
-#| msgid "Preview"
+#, kde-format
 msgid "Show Previews"
-msgstr "Koʻrib chiqish"
+msgstr "Oldindan körişni körsatiş"
 
 #: plugins/folder/viewpropertiesmenu.cpp:98
 #, kde-format
 msgctxt "@item:inmenu lock icon positions in place"
 msgid "Locked"
-msgstr ""
+msgstr "Qulflangan"
 
 #, fuzzy
 #~| msgid "&Restore"

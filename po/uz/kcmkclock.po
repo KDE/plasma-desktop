@@ -3,14 +3,15 @@
 # Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
 #
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-09 03:00+0000\n"
 "PO-Revision-Date: 2005-10-09 00:05+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -21,38 +22,36 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: dateandtime.ui:37
 #, kde-format
 msgid "Date and Time"
-msgstr ""
+msgstr "Sana va vaqt"
 
 #. i18n: ectx: property (text), widget (QCheckBox, setDateTimeAuto)
 #: dateandtime.ui:61
-#, fuzzy, kde-format
-#| msgid "Set date and time &automatically:"
+#, kde-format
 msgid "Set date and time &automatically"
-msgstr "Sana va vaqtni &avto-oʻrnatish:"
+msgstr "Sana va vaqtni &avtomatik örnatiş"
 
 #. i18n: ectx: property (whatsThis), widget (KDatePicker, cal)
 #: dateandtime.ui:91
 #, kde-format
 msgid "Here you can change the system date's day of the month, month and year."
-msgstr "Bu yerda tizimning sanasini (kun, oy, yil) oʻzgartirishingiz mumkin."
+msgstr "Bu yerda tizimning sanasini (kun, oy, yil) özgartirişingiz mumkin."
 
 #. i18n: ectx: attribute (title), widget (QQuickWidget, timezoneViewer)
 #: dateandtime.ui:140
-#, fuzzy, kde-format
-#| msgid "Timezone Error"
+#, kde-format
 msgid "Time Zone"
-msgstr "Vaqt zona xatosi"
+msgstr "Vaqt mintaqasi"
 
 #: dtime.cpp:71
 #, kde-format
@@ -61,19 +60,12 @@ msgid ""
 "seconds field to change the relevant value, either using the up and down "
 "buttons to the right or by entering a new value."
 msgstr ""
-"Bu yerda tizimning vaqtini oʻzgartirishingiz mumkin. Kerakli maydonning "
-"qiymatini oʻzgartirish uchun \"pastga\", \"yuqoriga\" tugmalaridan "
-"foydalaning yoki yangi qiymatni toʻgʻridan-toʻgʻri maydonga kiriting."
+"Bu yerda tizimning vaqtini özgartirişingiz mumkin. Kerakli maydonning "
+"qiymatini özgartiriş uçun \"pastga\", \"yuqoriga\" tugmalaridan foydalaning "
+"yoki yangi qiymatni töğridan-töğri maydonga kiriting."
 
 #: dtime.cpp:194
-#, fuzzy, kde-format
-#| msgid ""
-#| "<h1>Date & Time</h1> This control module can be used to set the system "
-#| "date and time. As these settings do not only affect you as a user, but "
-#| "rather the whole system, you can only change these settings when you "
-#| "start the Control Center as root. If you do not have the root password, "
-#| "but feel the system time should be corrected, please contact your system "
-#| "administrator."
+#, kde-format
 msgid ""
 "<h1>Date & Time</h1> This system settings module can be used to set the "
 "system date and time. As these settings do not only affect you as a user, "
@@ -82,25 +74,27 @@ msgid ""
 "feel the system time should be corrected, please contact your system "
 "administrator."
 msgstr ""
-"<h1>Sana va vaqt</h1> Ushbu boshqaruv moduli yordamida butun tizimning sana "
-"va vaqtini moslash mumkin. Ushbu amalni bajarish uchun boshqaruvchining "
-"maxfiy soʻzi kerak. Agar sana yoki vaqt notoʻgʻri boʻlsa, iltimos tizimning "
-"boshqaruvchisiga xabar bering."
+"<h1>Sana va vaqt</h1> Uşbu tizim sozlamalari moduli yordamida butun "
+"tizimning sana va vaqtini sozlaş mumkin. Bu sozlamalar nafaqat sizga, balki "
+"butun tizimga taʼsir qilgani uçun ularni faqat Tizim sozlamalarini root "
+"sifatida işga tuşirganingizdagina özgartira olasiz. Agar sizda root paroli "
+"bölmasa, lekin tizim vaqti töğrilanişi kerak deb hisoblasangiz, iltimos "
+"tizim maʼmuriga murojaat qiling."
 
 #: main.cpp:78
 #, kde-format
 msgid "Unable to change NTP settings"
-msgstr ""
+msgstr "NTP sozlamalarini özgartirib bölmadi"
 
 #: main.cpp:89
 #, kde-format
 msgid "Unable to set current time"
-msgstr ""
+msgstr "Joriy vaqtni örnatib bölmadi"
 
 #: main.cpp:101
 #, kde-format
 msgid "Unable to set timezone"
-msgstr ""
+msgstr "Vaqt mintaqasini örnatib bölmadi"
 
 #, fuzzy
 #~| msgid ""

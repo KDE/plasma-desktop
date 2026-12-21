@@ -2,14 +2,15 @@
 # Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
 #
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# Mirzobek Idiyev <idiyevmh@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kxkb\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-06-19 00:46+0000\n"
 "PO-Revision-Date: 2006-10-01 21:32+0000\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,58 +21,56 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Mashrab Quvatov"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kmashrab@uni-bremen.de"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
 
 #: bindings.cpp:24
-#, fuzzy, kde-format
+#, kde-format
 msgid "Keyboard Layout Switcher"
-msgstr "Tugmatag"
+msgstr "Klaviatura tartibini almaştirgiç"
 
 #: bindings.cpp:26
 #, kde-format
 msgid "Switch to Next Keyboard Layout"
-msgstr "Keyingi tugmalar tartibiga oʻtish"
+msgstr "Keyingi tugmalar tartibiga ötiş"
 
 #: bindings.cpp:30
-#, fuzzy, kde-format
-#| msgid "Switch to Next Keyboard Layout"
+#, kde-format
 msgid "Switch to Last-Used Keyboard Layout"
-msgstr "Keyingi tugmalar tartibiga oʻtish"
+msgstr "Sönggi işlatilgan klaviatura tartibiga ötiş"
 
 #: bindings.cpp:60
-#, fuzzy, kde-format
-#| msgid "Switch to Next Keyboard Layout"
+#, kde-format
 msgid "Switch keyboard layout to %1"
-msgstr "Keyingi tugmalar tartibiga oʻtish"
+msgstr "Klaviatura tartibini %1 ga almaştiriş"
 
 #: keyboardmodel.cpp:35
 #, kde-format
 msgctxt "unknown keyboard model vendor"
 msgid "Unknown"
-msgstr ""
+msgstr "Nomaʼlum"
 
 #: keyboardmodel.cpp:39
 #, kde-format
 msgctxt "vendor | keyboard model"
 msgid "%1 | %2"
-msgstr ""
+msgstr "%1 | %2"
 
 #: tastenbrett/main.cpp:52
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "app display name"
 msgid "Keyboard Preview"
-msgstr "Tugmatag"
+msgstr "Klaviaturani oldindan köriş"
 
 #: tastenbrett/main.cpp:54
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "app description"
 msgid "Keyboard layout visualization"
-msgstr "Tugmatag"
+msgstr "Klaviatura tartibi vizualizatsiyasi"
 
 #: tastenbrett/main.cpp:139
 #, kde-format
@@ -85,56 +84,61 @@ msgid ""
 "not supported and  will also trigger this message. These might still work "
 "fine if applied"
 msgstr ""
+"Klaviatura geometriyasini yuklab bölmadi. Bu köpinça tanlangan model maʼlum "
+"bir joylaşuvni yoki joylaşuv variantini qöllab-quvvatlamasligini bildiradi. "
+"Bu muammo model, joylaşuv va variantning uşbu kombinatsiyasidan foydalanişga "
+"uringaningizda ham yuzaga kelişi mumkin.\n"
+"Tizimingizning xkb katalogidan taşqarida belgilangan joylaşuvlarni oldindan "
+"köriş qöllab-quvvatlanmaydi va bu xabarni keltirib çiqaradi. Qöllanilganda "
+"ular baribir yaxşi işlaşi mumkin"
 
 #: ui/KeyBindings.qml:18
-#, fuzzy, kde-format
-#| msgid "Active layouts:"
+#, kde-format
 msgctxt "@title"
 msgid "Key Bindings"
-msgstr "Aktiv tugmalar tartibi:"
+msgstr "Tugmalar birikmasi"
 
 #: ui/KeyBindings.qml:62
-#, fuzzy, kde-format
-#| msgid "&Enable keyboard layouts"
+#, kde-format
 msgctxt "@label:checkbox"
 msgid "Configure keyboard options"
-msgstr "Tugmalar tart&ibini yoqish"
+msgstr "Klaviatura parametrlarini sozlaş"
 
 #: ui/KeyBindings.qml:134
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset"
-msgstr ""
+msgstr "Tiklaş"
 
 #: ui/KeyBindings.qml:138
 #, kde-format
 msgctxt "@info accessible"
 msgid "Reset selected options for this group"
-msgstr ""
+msgstr "Uşbu guruh uçun tanlangan parametrlarni tiklaş"
 
 #: ui/KeyBindings.qml:139
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Reset selected options for this group"
-msgstr ""
+msgstr "Uşbu guruh uçun tanlangan parametrlarni tiklaş"
 
 #: ui/LayoutDialog.qml:22
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Set Layout"
-msgstr "Laoscha"
+msgstr "Tartibni örnatiş"
 
 #: ui/LayoutDialog.qml:22
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Add Layout"
-msgstr "Laoscha"
+msgstr "Tartib qöşiş"
 
 #: ui/LayoutDialog.qml:121
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Short layout name"
-msgstr "Laoscha"
+msgstr "Tartibning qisqa nomi"
 
 #: ui/LayoutDialog.qml:131
 #, kde-format
@@ -143,245 +147,238 @@ msgid ""
 "The abbreviated name of the selected layout, which will be displayed in the "
 "system tray. You can change this setting yourself."
 msgstr ""
+"Tanlangan tartibning tizim lotogida körsatiladigan qisqartirilgan nomi. Bu "
+"sozlamani özingiz özgartirişingiz mumkin."
 
 #: ui/LayoutDialog.qml:139
 #, kde-format
 msgctxt "@option:textbox"
 msgid "Shortcut:"
-msgstr ""
+msgstr "Tezkor tugma:"
 
 #: ui/LayoutDialog.qml:150 ui/main.qml:287
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Preview"
-msgstr "Tugmatag"
+msgstr "Oldindan köriş"
 
 #: ui/main.qml:37
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Switching…"
-msgstr ""
+msgstr "Almaştirişni sozlaş…"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Active layouts:"
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Configure Switching"
-msgstr "Aktiv tugmalar tartibi:"
+msgstr "Almaştirişni sozlaş"
 
 #: ui/main.qml:44
 #, kde-format
 msgctxt "@action:button"
 msgid "Key Bindings"
-msgstr ""
+msgstr "Tugmalar birikmasi"
 
 #: ui/main.qml:45
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Key Bindings"
-msgstr ""
+msgstr "Tugmalar birikmasi"
 
 #: ui/main.qml:51
 #, kde-format
 msgctxt "@action:button Layout"
 msgid "Add…"
-msgstr ""
+msgstr "Qöşiş…"
 
 #: ui/main.qml:52
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Add layout"
-msgstr "Laoscha"
+msgstr "Tartib qöşiş"
 
 #: ui/main.qml:59
 #, kde-format
 msgctxt "@label:checkbox configure layouts option"
 msgid "Enable"
-msgstr ""
+msgstr "Yoqiş"
 
 #: ui/main.qml:60
-#, fuzzy, kde-format
-#| msgid "Active layouts:"
+#, kde-format
 msgctxt "@label:checkbox accessible"
 msgid "Configure Layouts"
-msgstr "Aktiv tugmalar tartibi:"
+msgstr "Tugmalar tartibini sozlaş"
 
 #: ui/main.qml:76
 #, kde-format
 msgctxt "@label:listbox Keyboard model"
 msgid "Model:"
-msgstr ""
+msgstr "Model:"
 
 #: ui/main.qml:104
 #, kde-format
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
-msgstr ""
+msgstr "Tizim işga tuşganda NumLock:"
 
 #: ui/main.qml:112
-#, fuzzy, kde-format
-#| msgid "T&urn on"
+#, kde-format
 msgctxt "@item:inlistbox Turn on \"NumLock\" on startup"
 msgid "Turn on"
-msgstr "Yoq&ish"
+msgstr "Yoqiş"
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Turn o&ff"
+#, kde-format
 msgctxt "@item:inlistbox Turn off \"NumLock\" on startup"
 msgid "Turn off"
-msgstr "Oʻ&chirish"
+msgstr "Öçiriş"
 
 #: ui/main.qml:120
-#, fuzzy, kde-format
-#| msgid "Leave unchan&ged"
+#, kde-format
 msgctxt ""
 "@item:inlistbox Leave \"NumLock\" at whatever it was set to before Plasma "
 "started up"
 msgid "Leave unchanged"
-msgstr "Oʻ&zgartirilmasin"
+msgstr "Özgarişsiz qoldiriş"
 
 #: ui/main.qml:146
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:checkbox"
 msgid "Key repeat:"
-msgstr "Tugmatag"
+msgstr "Tugma takrorlanişi:"
 
 #: ui/main.qml:155 ui/main_phone.qml:115
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:checkbox accessible"
 msgid "Key repeat"
-msgstr "Tugmatag"
+msgstr "Tugma takrorlanişi"
 
 #: ui/main.qml:166 ui/main_phone.qml:131
-#, fuzzy, kde-format
-#| msgid "&Delay:"
+#, kde-format
 msgctxt "@label:textbox Key repeat delay"
 msgid "Delay:"
-msgstr "K&echikish:"
+msgstr "Keçikiş:"
 
 #: ui/main.qml:180 ui/main_phone.qml:135
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat delay %1"
-msgstr ""
+msgstr "Tugma takrorlanişi keçikişi %1"
 
 #: ui/main.qml:188 ui/main_phone.qml:143
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "%1 ms"
-msgstr ""
+msgstr "%1 ms"
 
 #: ui/main.qml:192 ui/main_phone.qml:147
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "ms"
-msgstr ""
+msgstr "ms"
 
 #: ui/main.qml:205 ui/main_phone.qml:162
 #, kde-format
 msgctxt "@label:textbox Key repeat rate"
 msgid "Rate:"
-msgstr ""
+msgstr "Tezlik:"
 
 #: ui/main.qml:219 ui/main_phone.qml:169
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat rate %1"
-msgstr ""
+msgstr "Tugma takrorlanişi tezligi %1"
 
 #: ui/main.qml:227 ui/main_phone.qml:177
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "%1 repeats/s"
-msgstr ""
+msgstr "%1 takror/s"
 
 #: ui/main.qml:231 ui/main_phone.qml:181
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "repeats/s"
-msgstr ""
+msgstr "takror/s"
 
 #: ui/main.qml:243
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Test area:"
-msgstr ""
+msgstr "Sinov maydoni:"
 
 #: ui/main.qml:245
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to test settings"
-msgstr ""
+msgstr "Sozlamalarni sinaş uçun şu yerga yozing"
 
 #: ui/main.qml:256
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:view"
 msgid "Layouts"
-msgstr "Laoscha"
+msgstr "Tartiblar"
 
 #: ui/main.qml:270
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Up"
-msgstr ""
+msgstr "Yuqoriga köçiriş"
 
 #: ui/main.qml:271
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout up"
-msgstr ""
+msgstr "%1 tartibini yuqoriga köçiriş"
 
 #: ui/main.qml:277
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Down"
-msgstr ""
+msgstr "Pastga köçiriş"
 
 #: ui/main.qml:278
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout Down"
-msgstr ""
+msgstr "%1 tartibini pastga köçiriş"
 
 #: ui/main.qml:288
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button accessible"
 msgid "Preview"
-msgstr "Tugmatag"
+msgstr "Oldindan köriş"
 
 #: ui/main.qml:296
-#, fuzzy, kde-format
-#| msgid "<< Remove"
+#, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr "<< Olib tashlash"
+msgstr "Olib taşlaş"
 
 #: ui/main.qml:297
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Remove layout %1"
-msgstr ""
+msgstr "%1 tartibini olib taşlaş"
 
 #: ui/main.qml:309
-#, fuzzy, kde-format
-#| msgid "Available layouts:"
+#, kde-format
 msgctxt "@label:checkbox"
 msgid "Spare layouts:"
-msgstr "Mavjud tugmalar tartibi:"
+msgstr "Zaxira tartiblar:"
 
 #: ui/main.qml:346
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Number of spared main layouts"
-msgstr ""
+msgstr "Zaxiradagi asosiy tartiblar soni"
 
 #: ui/main.qml:378
-#, fuzzy, kde-format
-#| msgid "Available layouts:"
+#, kde-format
 msgctxt "@label:textbox completes spinbox, x main layouts"
 msgid "main layouts"
-msgstr "Mavjud tugmalar tartibi:"
+msgstr "asosiy tartiblar"
 
 #: ui/main.qml:382
 #, kde-format
@@ -392,131 +389,130 @@ msgid ""
 "accessed through the keyboard indicator applet or by setting a custom "
 "shortcut."
 msgstr ""
+"Sizda 4 tagaça asosiy tartib bölişi mumkin, qolgan barça tartiblar zaxira "
+"hisoblanadi. Zaxira tartiblar tartiblarni aylantirib almaştirişda iştirok "
+"etmaydi, lekin ularga klaviatura indikatori appleti orqali yoki maxsus "
+"tezkor tugma örnatiş orqali kiriş mumkin."
 
 #: ui/main.qml:387
-#, fuzzy, kde-format
-#| msgid "Available layouts:"
+#, kde-format
 msgctxt "@label:group Shortcut to change the keyboard layout. Keep it short"
 msgid "Change layout shortcut:"
-msgstr "Mavjud tugmalar tartibi:"
+msgstr "Tartibni özgartiriş tezkor tugmasi:"
 
 #: ui/main.qml:410
 #, kde-format
 msgctxt "@label Change layout shortcut or \"Configure Switching\""
 msgid "or"
-msgstr ""
+msgstr "yoki"
 
 #: ui/main_phone.qml:36
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title form header"
 msgid "Model & Layout"
-msgstr "Laoscha"
+msgstr "Model va tartib"
 
 #: ui/main_phone.qml:43
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:listbox"
 msgid "Keyboard Model"
-msgstr "KDE uchun tugmatag vositasi"
+msgstr "Klaviatura modeli"
 
 #: ui/main_phone.qml:72
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@option:check"
 msgid "Custom Layout"
-msgstr "Laoscha"
+msgstr "Ixtiyoriy tartib"
 
 #: ui/main_phone.qml:96
-#, fuzzy, kde-format
-#| msgid "Available layouts:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Change Layout..."
-msgstr "Mavjud tugmalar tartibi:"
+msgstr "Tartibni özgartiriş..."
 
 #: ui/main_phone.qml:103
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:group"
 msgid "Key Repeat"
-msgstr "Tugmatag"
+msgstr "Tugma takrorlanişi"
 
 #: ui/main_phone.qml:109
 #, kde-format
 msgctxt "@option:check"
 msgid "Customize Repeat"
-msgstr ""
+msgstr "Takrorlanişni moslaştiriş"
 
 #: ui/Switching.qml:17
-#, fuzzy, kde-format
-#| msgid "Active layouts:"
+#, kde-format
 msgctxt "@title"
 msgid "Configure Switching"
-msgstr "Aktiv tugmalar tartibi:"
+msgstr "Almaştirişni sozlaş"
 
 #: ui/Switching.qml:23
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior"
-msgstr ""
+msgstr "Xulq-atvor"
 
 #: ui/Switching.qml:28
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Switching layout affects:"
-msgstr ""
+msgstr "Tartibni almaştiriş quyidagilarga taʼsir qiladi:"
 
 #: ui/Switching.qml:35
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All windows"
-msgstr ""
+msgstr "Barça oynalar"
 
 #: ui/Switching.qml:39
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All windows on current desktop"
-msgstr ""
+msgstr "Joriy iş stolidagi barça oynalar"
 
 #: ui/Switching.qml:43
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "All windows of current application"
-msgstr ""
+msgstr "Joriy ilovaning barça oynalari"
 
 #: ui/Switching.qml:47
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Current window only"
-msgstr ""
+msgstr "Faqat joriy oyna"
 
 #: ui/Switching.qml:74
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Show OSD popup on layout change"
-msgstr ""
+msgstr "Tartib özgarganda OSD qalqib çiquvçi oynasini körsatiş"
 
 #: ui/Switching.qml:86
 #, kde-format
 msgctxt "@title:group"
 msgid "Shortcuts"
-msgstr ""
+msgstr "Tezkor tugmalar"
 
 #: ui/Switching.qml:91 ui/Switching.qml:151
-#, fuzzy, kde-format
-#| msgid "Available layouts:"
+#, kde-format
 msgctxt "@option:textbox"
 msgid "Change layout:"
-msgstr "Mavjud tugmalar tartibi:"
+msgstr "Tartibni özgartiriş:"
 
 #: ui/Switching.qml:111
-#, fuzzy, kde-format
-#| msgid "Switch to Next Keyboard Layout"
+#, kde-format
 msgctxt "@option:textbox"
 msgid "Switch to last used layout:"
-msgstr "Keyingi tugmalar tartibiga oʻtish"
+msgstr "Sönggi işlatilgan tartibga ötiş:"
 
 #: ui/Switching.qml:131
 #, kde-format
 msgctxt "@title:group"
 msgid "Legacy Shortcuts"
-msgstr ""
+msgstr "Eski turdagi tezkor tugmalar"
 
 #: ui/Switching.qml:139
 #, kde-kuit-format
@@ -527,12 +523,17 @@ msgid ""
 "Wayland.<nl/><nl/>Setting these shortcuts will take you to the Key bindings "
 "page."
 msgstr ""
+"Eski X11 tezkor tugmalari faqat modifikatorlardan iborat tezkor tugmalarni "
+"aniqroq boşqariş imkonini beradi va murakkab holatlarda X11 da biroz "
+"yaxşiroq qöllab-quvvatlanadi. Ulardan Wayland da ham foydalaniş mumkin.<nl/"
+"><nl/>Uşbu tezkor tugmalarni sozlaş sizni Tugmalar birikmasi sahifasiga olib "
+"ötadi."
 
 #: ui/Switching.qml:180
 #, kde-format
 msgctxt "@option:textbox"
 msgid "Alternative symbols:"
-msgstr ""
+msgstr "Muqobil belgilar:"
 
 #: ui/Switching.qml:206
 #, kde-format
@@ -541,19 +542,21 @@ msgid ""
 "Modifier keys can be used to type additional characters, symbols, and "
 "diacritical marks."
 msgstr ""
+"Modifikator tugmalaridan qöşimça harflar, belgilar va diakritik belgilarni "
+"yoziş uçun foydalaniş mumkin."
 
 #: xkboptionsmodel.cpp:163
 #, kde-format
 msgid "%1 shortcut"
 msgid_plural "%1 shortcuts"
-msgstr[0] ""
+msgstr[0] "%1 ta tugmalar birikmasi"
+msgstr[1] "%1 ta tugmalar birikmasi"
 
 #: xkboptionsmodel.cpp:166
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "no shortcuts defined"
 msgid "None"
-msgstr "Yoʻq"
+msgstr "Yöq"
 
 #, fuzzy
 #~| msgid "Turn o&ff"
