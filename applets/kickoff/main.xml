@@ -73,5 +73,9 @@
             <label>Whether to highlight newly-installed applications</label>
             <default>true</default>
         </entry>
+        <entry name="showFlatpakEmblem" type="Bool">
+            <label>Whether to show the Flatpak emblem on Flatpak application icons</label>
+            <default>false</default>
+        </entry>
     </group>
 </kcfg>

@@ -56,7 +56,7 @@ AbstractKickoffItemDelegate {
             source: root.removalPlaceholderActive ? "list-remove" : (root.decoration || root.icon.name || root.icon.source)
 
             Kirigami.Icon {
-                visible: root.isFlatpak && !root.removalPlaceholderActive
+                visible: root.isFlatpak && Plasmoid.configuration.showFlatpakEmblem && !root.removalPlaceholderActive
                 anchors.right: parent.right
                 anchors.bottom: parent.bottom
                 anchors.rightMargin: -Math.round(implicitWidth / 4)

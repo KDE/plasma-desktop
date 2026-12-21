@@ -35,6 +35,7 @@ KCM.SimpleKCM {
     property alias cfg_showActionButtonCaptions: showActionButtonCaptions.checked
     property alias cfg_compactMode: compactModeCheckbox.checked
     property alias cfg_highlightNewlyInstalledApps: highlightNewlyInstalledAppsEntry.highlight
+    property alias cfg_showFlatpakEmblem: showFlatpakEmblemCheckbox.checked
     property alias cfg_switchCategoryOnHover: switchCategoryOnHoverCheckbox.checked
 
     onCfg_menuLabelChanged: {
@@ -65,6 +66,12 @@ KCM.SimpleKCM {
             }
             Kicker.HighlightNewEntry {
                 id: highlightNewlyInstalledAppsEntry
+            }
+            Kirigami.FormEntry {
+                contentItem: QQC2.CheckBox {
+                    id: showFlatpakEmblemCheckbox
+                    text: i18nc("@option:check", "Show Flatpak emblem on application icons")
+                }
             }
             Kirigami.FormEntry {
                 contentItem: QQC2.CheckBox {
