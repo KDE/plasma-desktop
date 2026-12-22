@@ -193,6 +193,7 @@ PlasmaCore.ToolTipArea {
             }
         }
         margin: (Plasmoid.containmentDisplayHints & PlasmaCore.Types.ContainmentPrefersFloatingApplets) ? Kirigami.Units.largeSpacing : 0
+        extraSize: root.vertical ? Qt.size(1,0) : Qt.size(0,1)
 
         Behavior on margin {
             NumberAnimation {
@@ -245,21 +246,18 @@ PlasmaCore.ToolTipArea {
                 root.plasmoidItem.expanded = false;
             }
 
-            property real extraWidth: 0
-            property real extraHeight: 0
+            Layout.minimumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.minimumWidth  : 0
+            Layout.minimumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.minimumHeight : 0
 
-            Layout.minimumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.minimumWidth + extraWidth : 0
-            Layout.minimumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.minimumHeight + extraHeight : 0
-
-            Layout.maximumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.maximumWidth + extraWidth : Infinity
-            Layout.maximumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.maximumHeight + extraHeight : Infinity
+            Layout.maximumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.maximumWidth : Infinity
+            Layout.maximumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.maximumHeight : Infinity
 
             implicitWidth: {
                 if (root.fullRepresentation !== null) {
                     /****/ if (root.fullRepresentation.Layout.preferredWidth > 0) {
-                        return root.fullRepresentation.Layout.preferredWidth + extraWidth;
+                        return root.fullRepresentation.Layout.preferredWidth;
                     } else if (root.fullRepresentation.implicitWidth > 0) {
-                        return root.fullRepresentation.implicitWidth + extraWidth;
+                        return root.fullRepresentation.implicitWidth;
                     }
                 }
                 return Kirigami.Units.iconSizes.sizeForLabels * 35;
@@ -267,9 +265,9 @@ PlasmaCore.ToolTipArea {
             implicitHeight: {
                 if (root.fullRepresentation !== null) {
                     /****/ if (root.fullRepresentation.Layout.preferredHeight > 0) {
-                        return root.fullRepresentation.Layout.preferredHeight + extraHeight;
+                        return root.fullRepresentation.Layout.preferredHeight;
                     } else if (root.fullRepresentation.implicitHeight > 0) {
-                        return root.fullRepresentation.implicitHeight + extraHeight;
+                        return root.fullRepresentation.implicitHeight;
                     }
                 }
                 return Kirigami.Units.iconSizes.sizeForLabels * 25;
@@ -309,8 +307,6 @@ PlasmaCore.ToolTipArea {
                         }
                         PropertyChanges {
                             separator.height: 1
-                            appletParent.extraHeight: 1
-                            appletParent.extraWidth: 0
                         }
                     },
                     State {
@@ -325,8 +321,6 @@ PlasmaCore.ToolTipArea {
                         }
                         PropertyChanges {
                             separator.width: 1
-                            appletParent.extraHeight: 0
-                            appletParent.extraWidth: 1
                         }
                     },
                     State {
@@ -341,8 +335,6 @@ PlasmaCore.ToolTipArea {
                         }
                         PropertyChanges {
                             separator.width: 1
-                            appletParent.extraHeight: 0
-                            appletParent.extraWidth: 1
                         }
                     },
                     State {
@@ -357,8 +349,6 @@ PlasmaCore.ToolTipArea {
                         }
                         PropertyChanges {
                             separator.height: 1
-                            appletParent.extraHeight: 1
-                            appletParent.extraWidth: 0
                         }
                     }
                 ]
