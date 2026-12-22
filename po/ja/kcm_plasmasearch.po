@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_search\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-27 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 12:15+0000\n"
 "PO-Revision-Date: 2026-05-10 14:37+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-i18n-doc@kde.org>\n"
@@ -125,14 +125,14 @@ msgctxt "@info"
 msgid "No PackageKit support"
 msgstr "PackageKit サポートなし"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:23
-#: plugininstaller/ScriptConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:25
+#: plugininstaller/ScriptConfirmationDialog.h:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Installation"
 msgstr "インストールの確認"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:26
+#: plugininstaller/PackageKitConfirmationDialog.h:28
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -142,14 +142,14 @@ msgstr ""
 "バイナリパッケージをインストールしようとしています。信頼できる作者/パッケージ"
 "作成者からのみインストールしてください。"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:33
-#: plugininstaller/ScriptConfirmationDialog.h:94
+#: plugininstaller/PackageKitConfirmationDialog.h:35
+#: plugininstaller/ScriptConfirmationDialog.h:96
 #, kde-format
 msgctxt "@action:button"
 msgid "Accept Risk And Continue"
 msgstr "リスクを受け入れて継続"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:39
 #, kde-format
 msgctxt "@action:button"
 msgid "View File"
@@ -161,7 +161,7 @@ msgctxt "@info"
 msgid "The mime type %1 is not supported by the packagekit backend"
 msgstr "MIME タイプ %1 は packagekit バックエンドでサポートされていません"
 
-#: plugininstaller/ScriptConfirmationDialog.h:44
+#: plugininstaller/ScriptConfirmationDialog.h:46
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -171,7 +171,7 @@ msgstr ""
 "このプラグインは「%1」サービスを開始するために次のコマンドを実行します:<nl/>"
 "%2"
 
-#: plugininstaller/ScriptConfirmationDialog.h:47
+#: plugininstaller/ScriptConfirmationDialog.h:49
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -184,7 +184,7 @@ msgstr ""
 "作に不安がある場合は、今すぐ<interface>キャンセル</interface>をクリックしてく"
 "ださい。"
 
-#: plugininstaller/ScriptConfirmationDialog.h:52
+#: plugininstaller/ScriptConfirmationDialog.h:54
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -198,7 +198,7 @@ msgstr ""
 "については README を参照してください。<nl/>この操作に不安がある場合は、今すぐ"
 "<interface>キャンセル</interface>をクリックしてください。"
 
-#: plugininstaller/ScriptConfirmationDialog.h:58
+#: plugininstaller/ScriptConfirmationDialog.h:60
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -211,7 +211,7 @@ msgstr ""
 "が不安な場合は、今すぐ<interface>キャンセル</interface>をクリックしてくださ"
 "い。"
 
-#: plugininstaller/ScriptConfirmationDialog.h:63
+#: plugininstaller/ScriptConfirmationDialog.h:65
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -225,7 +225,7 @@ msgstr ""
 "は README を参照してください。<nl/>この作業が不安な場合は、今すぐ<interface>"
 "キャンセル</interface>をクリックしてください。"
 
-#: plugininstaller/ScriptConfirmationDialog.h:69
+#: plugininstaller/ScriptConfirmationDialog.h:71
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -240,7 +240,7 @@ msgstr ""
 "信がない場合は、今すぐ<interface>キャンセル</interface>をクリックしてくださ"
 "い。"
 
-#: plugininstaller/ScriptConfirmationDialog.h:75
+#: plugininstaller/ScriptConfirmationDialog.h:77
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -255,31 +255,31 @@ msgstr ""
 "い。<nl/>この作業に自信がない場合は、今すぐ<interface>キャンセル</interface>"
 "をクリックしてください。"
 
-#: plugininstaller/ScriptConfirmationDialog.h:90
+#: plugininstaller/ScriptConfirmationDialog.h:92
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as uninstalled"
 msgstr "エントリをアンインストール済みとしてマーク"
 
-#: plugininstaller/ScriptConfirmationDialog.h:92
+#: plugininstaller/ScriptConfirmationDialog.h:94
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as installed"
 msgstr "エントリをインストール済みとしてマーク"
 
-#: plugininstaller/ScriptConfirmationDialog.h:100
+#: plugininstaller/ScriptConfirmationDialog.h:102
 #, kde-format
 msgctxt "@action:button"
 msgid "View Script"
 msgstr "スクリプトを表示"
 
-#: plugininstaller/ScriptConfirmationDialog.h:106
+#: plugininstaller/ScriptConfirmationDialog.h:108
 #, kde-format
 msgctxt "@action:button"
 msgid "View Source Directory"
 msgstr "ソースディレクトリを表示"
 
-#: plugininstaller/ScriptConfirmationDialog.h:117
+#: plugininstaller/ScriptConfirmationDialog.h:119
 #, kde-format
 msgctxt "@action:button"
 msgid "View %1"

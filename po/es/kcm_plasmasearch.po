@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_plasmasearch\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-27 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 12:15+0000\n"
 "PO-Revision-Date: 2026-01-09 00:33+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -131,14 +131,14 @@ msgctxt "@info"
 msgid "No PackageKit support"
 msgstr "No hay soporte de PackageKit"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:23
-#: plugininstaller/ScriptConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:25
+#: plugininstaller/ScriptConfirmationDialog.h:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Installation"
 msgstr "Confirme la instalación"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:26
+#: plugininstaller/PackageKitConfirmationDialog.h:28
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -148,14 +148,14 @@ msgstr ""
 "Está a punto de instalar un paquete binario. Solo debería instalarlo si "
 "procede de un autor o empaquetador de confianza."
 
-#: plugininstaller/PackageKitConfirmationDialog.h:33
-#: plugininstaller/ScriptConfirmationDialog.h:94
+#: plugininstaller/PackageKitConfirmationDialog.h:35
+#: plugininstaller/ScriptConfirmationDialog.h:96
 #, kde-format
 msgctxt "@action:button"
 msgid "Accept Risk And Continue"
 msgstr "Aceptar el riesgo y continuar"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:39
 #, kde-format
 msgctxt "@action:button"
 msgid "View File"
@@ -167,7 +167,7 @@ msgctxt "@info"
 msgid "The mime type %1 is not supported by the packagekit backend"
 msgstr "El motor de packagekit no puede usar el tipo MIME %1"
 
-#: plugininstaller/ScriptConfirmationDialog.h:44
+#: plugininstaller/ScriptConfirmationDialog.h:46
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -177,7 +177,7 @@ msgstr ""
 "Este complemento ejecuta la siguiente orden para iniciar el servicio «%1»:"
 "<nl/>%2"
 
-#: plugininstaller/ScriptConfirmationDialog.h:47
+#: plugininstaller/ScriptConfirmationDialog.h:49
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -190,7 +190,7 @@ msgstr ""
 "manual.<nl/>Si cree que no es capaz de hacerlo o no se siente cómodo con "
 "ello, pulse <interface>Cancelar</interface> ahora."
 
-#: plugininstaller/ScriptConfirmationDialog.h:52
+#: plugininstaller/ScriptConfirmationDialog.h:54
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -205,7 +205,7 @@ msgstr ""
 "<nl/>Si cree que no es capaz de hacerlo o no se siente cómodo con ello, "
 "pulse <interface>Cancelar</interface> ahora."
 
-#: plugininstaller/ScriptConfirmationDialog.h:58
+#: plugininstaller/ScriptConfirmationDialog.h:60
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -218,7 +218,7 @@ msgstr ""
 "cree que no es capaz de hacerlo o no se siente cómodo con ello, pulse "
 "<interface>Cancelar</interface> ahora."
 
-#: plugininstaller/ScriptConfirmationDialog.h:63
+#: plugininstaller/ScriptConfirmationDialog.h:65
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -233,7 +233,7 @@ msgstr ""
 "cree que no es capaz de hacerlo o no se siente cómodo con ello, pulse "
 "<interface>Cancelar</interface> ahora."
 
-#: plugininstaller/ScriptConfirmationDialog.h:69
+#: plugininstaller/ScriptConfirmationDialog.h:71
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -248,7 +248,7 @@ msgstr ""
 "no es capaz de hacerlo o no se siente cómodo con ello, pulse "
 "<interface>Cancelar</interface> ahora."
 
-#: plugininstaller/ScriptConfirmationDialog.h:75
+#: plugininstaller/ScriptConfirmationDialog.h:77
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -263,31 +263,31 @@ msgstr ""
 "guion.<nl/>Si cree que no es capaz de hacerlo o no se siente cómodo con "
 "ello, pulse <interface>Cancelar</interface> ahora."
 
-#: plugininstaller/ScriptConfirmationDialog.h:90
+#: plugininstaller/ScriptConfirmationDialog.h:92
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as uninstalled"
 msgstr "Marcar la entrada como desinstalada"
 
-#: plugininstaller/ScriptConfirmationDialog.h:92
+#: plugininstaller/ScriptConfirmationDialog.h:94
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as installed"
 msgstr "Marcar la entrada como instalada"
 
-#: plugininstaller/ScriptConfirmationDialog.h:100
+#: plugininstaller/ScriptConfirmationDialog.h:102
 #, kde-format
 msgctxt "@action:button"
 msgid "View Script"
 msgstr "Ver el guion"
 
-#: plugininstaller/ScriptConfirmationDialog.h:106
+#: plugininstaller/ScriptConfirmationDialog.h:108
 #, kde-format
 msgctxt "@action:button"
 msgid "View Source Directory"
 msgstr "Ver el directorio de origen"
 
-#: plugininstaller/ScriptConfirmationDialog.h:117
+#: plugininstaller/ScriptConfirmationDialog.h:119
 #, kde-format
 msgctxt "@action:button"
 msgid "View %1"

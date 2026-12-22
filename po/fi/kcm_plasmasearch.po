@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-27 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 12:15+0000\n"
 "PO-Revision-Date: 2026-02-25 20:33+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
@@ -126,14 +126,14 @@ msgctxt "@info"
 msgid "No PackageKit support"
 msgstr "Ei PackageKit-tukea"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:23
-#: plugininstaller/ScriptConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:25
+#: plugininstaller/ScriptConfirmationDialog.h:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Installation"
 msgstr "Vahvista asentaminen"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:26
+#: plugininstaller/PackageKitConfirmationDialog.h:28
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -143,14 +143,14 @@ msgstr ""
 "Ollaan asentamassa binaaripakettia. Näitä tulisi asentaa vain luotetuilta "
 "tekijöitä tai paketoijilta."
 
-#: plugininstaller/PackageKitConfirmationDialog.h:33
-#: plugininstaller/ScriptConfirmationDialog.h:94
+#: plugininstaller/PackageKitConfirmationDialog.h:35
+#: plugininstaller/ScriptConfirmationDialog.h:96
 #, kde-format
 msgctxt "@action:button"
 msgid "Accept Risk And Continue"
 msgstr "Hyväksy riskit ja jatka"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:39
 #, kde-format
 msgctxt "@action:button"
 msgid "View File"
@@ -162,7 +162,7 @@ msgctxt "@info"
 msgid "The mime type %1 is not supported by the packagekit backend"
 msgstr "PackageKit-taustaosa ei tue MIME-tyyppiä %1"
 
-#: plugininstaller/ScriptConfirmationDialog.h:44
+#: plugininstaller/ScriptConfirmationDialog.h:46
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -172,7 +172,7 @@ msgstr ""
 "Tämä liitännäinen suorittaa seuraavan komennon ”%1”-palvelua "
 "käynnistettäessä:<nl/>%2"
 
-#: plugininstaller/ScriptConfirmationDialog.h:47
+#: plugininstaller/ScriptConfirmationDialog.h:49
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -184,7 +184,7 @@ msgstr ""
 "tekijään. Liitännäisen voi yrittää poistaa itse.<nl/>Ellet osaa tai halua "
 "tehdä näin, napsauta <interface>Peru</interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:52
+#: plugininstaller/ScriptConfirmationDialog.h:54
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -198,7 +198,7 @@ msgstr ""
 "tiedostosta.<nl/>Ellet osaa tai halua tehdä näin, napsauta <interface>Peru</"
 "interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:58
+#: plugininstaller/ScriptConfirmationDialog.h:60
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -210,7 +210,7 @@ msgstr ""
 "Liitännäisen voi yrittää asentaa itse.<nl/>Ellet osaa tai halua tehdä näin, "
 "napsauta <interface>Peru</interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:63
+#: plugininstaller/ScriptConfirmationDialog.h:65
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -224,7 +224,7 @@ msgstr ""
 "tiedostosta.<nl/>Ellet osaa tai halua tehdä näin, napsauta <interface>Peru</"
 "interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:69
+#: plugininstaller/ScriptConfirmationDialog.h:71
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -238,7 +238,7 @@ msgstr ""
 "lähdekoodi.<nl/>Ellet osaa tai halua tehdä näin, napsauta <interface>Peru</"
 "interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:75
+#: plugininstaller/ScriptConfirmationDialog.h:77
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -252,31 +252,31 @@ msgstr ""
 "tiedosto ja skriptin lähdekoodi.<nl/>Ellet osaa tai halua tehdä näin, "
 "napsauta <interface>Peru</interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:90
+#: plugininstaller/ScriptConfirmationDialog.h:92
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as uninstalled"
 msgstr "Merkitse asentamattomaksi"
 
-#: plugininstaller/ScriptConfirmationDialog.h:92
+#: plugininstaller/ScriptConfirmationDialog.h:94
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as installed"
 msgstr "Merkitse asennetuksi"
 
-#: plugininstaller/ScriptConfirmationDialog.h:100
+#: plugininstaller/ScriptConfirmationDialog.h:102
 #, kde-format
 msgctxt "@action:button"
 msgid "View Script"
 msgstr "Näytä skripti"
 
-#: plugininstaller/ScriptConfirmationDialog.h:106
+#: plugininstaller/ScriptConfirmationDialog.h:108
 #, kde-format
 msgctxt "@action:button"
 msgid "View Source Directory"
 msgstr "Näytä lähdekansio"
 
-#: plugininstaller/ScriptConfirmationDialog.h:117
+#: plugininstaller/ScriptConfirmationDialog.h:119
 #, kde-format
 msgctxt "@action:button"
 msgid "View %1"

@@ -8,7 +8,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:02+0000\n"
 "PO-Revision-Date: 2026-03-07 09:52+0100\n"
-"Last-Translator: Kjetil Sorlund <translate@sorlund.no>\n"
+"Last-Translator: Kjetil Sørlund <translate@sorlund.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
 "Language: nb\n"
 "MIME-Version: 1.0\n"
@@ -65,9 +65,7 @@ msgid "Global theme"
 msgstr "Globalt tema"
 
 #: ui/main.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme:"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme:"
 msgstr "Tema:"
@@ -87,9 +85,7 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "Bruk «%1» på dagen og «%2» på natta"
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings:"
 msgstr "Flere innstillinger for utseende:"
@@ -144,21 +140,13 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Merk element ved å trykke på markeringsikonet"
 
 #: ui/main.qml:272
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings:"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings:"
-msgstr "Flere innstillinger for utseende:"
+msgstr "Flere innstillinger for programatferd:"
 
 #: ui/main.qml:283
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages:"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages:"
 msgstr "Mest brukte sider:"
-
-#~ msgctxt "@action:button"
-#~ msgid "Change global theme"
-#~ msgstr "Bytt tema globalt"

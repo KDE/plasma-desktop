@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_search\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-27 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 12:15+0000\n"
 "PO-Revision-Date: 2026-10-03 15:51+0200\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -127,14 +127,14 @@ msgctxt "@info"
 msgid "No PackageKit support"
 msgstr "Нема подршке за Пакиџ‑кит"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:23
-#: plugininstaller/ScriptConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:25
+#: plugininstaller/ScriptConfirmationDialog.h:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Installation"
 msgstr "Потврда инсталирања"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:26
+#: plugininstaller/PackageKitConfirmationDialog.h:28
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -144,14 +144,14 @@ msgstr ""
 "Управо ћете инсталирати бинарни пакет. Такве пакете инсталирајте само од "
 "поузданог аутора или пакетара."
 
-#: plugininstaller/PackageKitConfirmationDialog.h:33
-#: plugininstaller/ScriptConfirmationDialog.h:94
+#: plugininstaller/PackageKitConfirmationDialog.h:35
+#: plugininstaller/ScriptConfirmationDialog.h:96
 #, kde-format
 msgctxt "@action:button"
 msgid "Accept Risk And Continue"
 msgstr "Прихвати ризик и настави"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:39
 #, kde-format
 msgctxt "@action:button"
 msgid "View File"
@@ -163,7 +163,7 @@ msgctxt "@info"
 msgid "The mime type %1 is not supported by the packagekit backend"
 msgstr "Позадина Пакиџ‑кита не подржава МИМЕ тип %1"
 
-#: plugininstaller/ScriptConfirmationDialog.h:44
+#: plugininstaller/ScriptConfirmationDialog.h:46
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -172,7 +172,7 @@ msgid ""
 msgstr ""
 "Овај прикључак извршава следећу наредбу за покретање сервиса „%1“:<nl/>%2"
 
-#: plugininstaller/ScriptConfirmationDialog.h:47
+#: plugininstaller/ScriptConfirmationDialog.h:49
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -185,7 +185,7 @@ msgstr ""
 "способни за то или вам није пријатно, кликните сада на <interface>Одустани</"
 "interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:52
+#: plugininstaller/ScriptConfirmationDialog.h:54
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -199,7 +199,7 @@ msgstr ""
 "аутора.<nl/>Ако не осећате да сте способни за то или вам није пријатно, "
 "кликните сада на <interface>Одустани</interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:58
+#: plugininstaller/ScriptConfirmationDialog.h:60
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -212,7 +212,7 @@ msgstr ""
 "за то или вам није пријатно, кликните сада на <interface>Одустани</"
 "interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:63
+#: plugininstaller/ScriptConfirmationDialog.h:65
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -226,7 +226,7 @@ msgstr ""
 "аутора.<nl/>Ако не осећате да сте способни за то или вам није пријатно, "
 "кликните сада на <interface>Одустани</interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:69
+#: plugininstaller/ScriptConfirmationDialog.h:71
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -240,7 +240,7 @@ msgstr ""
 "бар прочитајте изворни код скрипте.<nl/>Ако не осећате да сте способни за то "
 "или вам није пријатно, кликните сада на <interface>Одустани</interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:75
+#: plugininstaller/ScriptConfirmationDialog.h:77
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -255,31 +255,31 @@ msgstr ""
 "способни за то или вам није пријатно, кликните сада на <interface>Одустани</"
 "interface>."
 
-#: plugininstaller/ScriptConfirmationDialog.h:90
+#: plugininstaller/ScriptConfirmationDialog.h:92
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as uninstalled"
 msgstr "Означи ставку као деинсталирану"
 
-#: plugininstaller/ScriptConfirmationDialog.h:92
+#: plugininstaller/ScriptConfirmationDialog.h:94
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as installed"
 msgstr "Означи ставку као инсталирану"
 
-#: plugininstaller/ScriptConfirmationDialog.h:100
+#: plugininstaller/ScriptConfirmationDialog.h:102
 #, kde-format
 msgctxt "@action:button"
 msgid "View Script"
 msgstr "Прикажи скрипту"
 
-#: plugininstaller/ScriptConfirmationDialog.h:106
+#: plugininstaller/ScriptConfirmationDialog.h:108
 #, kde-format
 msgctxt "@action:button"
 msgid "View Source Directory"
 msgstr "Прикажи изворну фасциклу"
 
-#: plugininstaller/ScriptConfirmationDialog.h:117
+#: plugininstaller/ScriptConfirmationDialog.h:119
 #, kde-format
 msgctxt "@action:button"
 msgid "View %1"

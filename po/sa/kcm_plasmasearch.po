@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-27 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 12:15+0000\n"
 "PO-Revision-Date: 2024-12-25 19:45+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -133,14 +133,14 @@ msgctxt "@info"
 msgid "No PackageKit support"
 msgstr "PackageKit समर्थनं नास्ति"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:23
-#: plugininstaller/ScriptConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:25
+#: plugininstaller/ScriptConfirmationDialog.h:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Installation"
 msgstr "संस्थापनस्य पुष्टिं कुर्वन्तु"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:26
+#: plugininstaller/PackageKitConfirmationDialog.h:28
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -150,14 +150,14 @@ msgstr ""
 "भवान् द्विचक्रीयसङ्कुलं संस्थापयितुं प्रवृत्तः अस्ति । एतानि भवद्भिः केवलं विश्वसनीयलेखकात्/पैकेजर् "
 "इत्यस्मात् संस्थापनीयानि ।"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:33
-#: plugininstaller/ScriptConfirmationDialog.h:94
+#: plugininstaller/PackageKitConfirmationDialog.h:35
+#: plugininstaller/ScriptConfirmationDialog.h:96
 #, kde-format
 msgctxt "@action:button"
 msgid "Accept Risk And Continue"
 msgstr "जोखिमं स्वीकृत्य निरन्तरं कुर्वन्तु"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:39
 #, kde-format
 msgctxt "@action:button"
 msgid "View File"
@@ -169,7 +169,7 @@ msgctxt "@info"
 msgid "The mime type %1 is not supported by the packagekit backend"
 msgstr "%1 इति mime प्रकारः packagekit पृष्ठभागेन समर्थितः नास्ति"
 
-#: plugininstaller/ScriptConfirmationDialog.h:44
+#: plugininstaller/ScriptConfirmationDialog.h:46
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -177,7 +177,7 @@ msgid ""
 "<nl/>%2"
 msgstr "एतत् प्लगिन् \"%1\" सेवायाः आरम्भार्थं निम्नलिखितम् आदेशं निष्पादयति:<nl/>%2"
 
-#: plugininstaller/ScriptConfirmationDialog.h:47
+#: plugininstaller/ScriptConfirmationDialog.h:49
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -189,7 +189,7 @@ msgstr ""
 "विस्थापयितुं प्रयतितुं शक्नोति।<nl/>यदि भवान् एतत् समर्थं वा सहजं वा न अनुभवति तर्हि इदानीं "
 "<interface>रद्दं</interface> नुदतु ।"
 
-#: plugininstaller/ScriptConfirmationDialog.h:52
+#: plugininstaller/ScriptConfirmationDialog.h:54
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -202,7 +202,7 @@ msgstr ""
 "विस्थापयितुं प्रयतितुं शक्नुवन्ति । लेखकस्य निर्देशान् प्राप्तुं कृपया README पश्यन्तु ।<nl/>यदि "
 "भवान् एतत् समर्थं वा सहजं वा न अनुभवति तर्हि इदानीं <interface>रद्दं</interface> नुदतु ।"
 
-#: plugininstaller/ScriptConfirmationDialog.h:58
+#: plugininstaller/ScriptConfirmationDialog.h:60
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -214,7 +214,7 @@ msgstr ""
 "संस्थापयितुं प्रयतितुं शक्नोति।<nl/>यदि भवान् एतत् समर्थं वा सहजं वा न अनुभवति तर्हि इदानीं "
 "<interface>रद्दं</interface> नुदतु ।"
 
-#: plugininstaller/ScriptConfirmationDialog.h:63
+#: plugininstaller/ScriptConfirmationDialog.h:65
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -227,7 +227,7 @@ msgstr ""
 "प्रयतितुं शक्नुवन्ति । लेखकस्य निर्देशान् प्राप्तुं कृपया README पश्यन्तु ।<nl/>यदि भवान् एतत् "
 "समर्थं वा सहजं वा न अनुभवति तर्हि इदानीं <interface>रद्दं</interface> नुदतु ।"
 
-#: plugininstaller/ScriptConfirmationDialog.h:69
+#: plugininstaller/ScriptConfirmationDialog.h:71
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -241,7 +241,7 @@ msgstr ""
 "<nl/>यदि भवान् एतत् समर्थं वा सहजं वा न अनुभवति तर्हि इदानीं <interface>रद्दं</"
 "interface> नुदतु"
 
-#: plugininstaller/ScriptConfirmationDialog.h:75
+#: plugininstaller/ScriptConfirmationDialog.h:77
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -255,31 +255,31 @@ msgstr ""
 "सङ्केतं च पठन्तु ।<nl/>यदि भवान् एतत् समर्थं वा सहजं वा न अनुभवति तर्हि इदानीं "
 "<interface>रद्दं</interface> नुदतु"
 
-#: plugininstaller/ScriptConfirmationDialog.h:90
+#: plugininstaller/ScriptConfirmationDialog.h:92
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as uninstalled"
 msgstr "प्रविष्टिं विस्थापितम् इति चिह्नितव्यम्"
 
-#: plugininstaller/ScriptConfirmationDialog.h:92
+#: plugininstaller/ScriptConfirmationDialog.h:94
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as installed"
 msgstr "प्रविष्टिं यथा संस्थापितम् इति चिह्नं कुर्वन्तु"
 
-#: plugininstaller/ScriptConfirmationDialog.h:100
+#: plugininstaller/ScriptConfirmationDialog.h:102
 #, kde-format
 msgctxt "@action:button"
 msgid "View Script"
 msgstr "स्क्रिप्ट् पश्यन्तु"
 
-#: plugininstaller/ScriptConfirmationDialog.h:106
+#: plugininstaller/ScriptConfirmationDialog.h:108
 #, kde-format
 msgctxt "@action:button"
 msgid "View Source Directory"
 msgstr "स्रोतनिर्देशिकां पश्यन्तु"
 
-#: plugininstaller/ScriptConfirmationDialog.h:117
+#: plugininstaller/ScriptConfirmationDialog.h:119
 #, kde-format
 msgctxt "@action:button"
 msgid "View %1"

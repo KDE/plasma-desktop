@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-08-27 00:47+0000\n"
+"POT-Creation-Date: 2026-12-21 12:15+0000\n"
 "PO-Revision-Date: 2026-11-14 14:53+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -131,14 +131,14 @@ msgctxt "@info"
 msgid "No PackageKit support"
 msgstr "Δεν υπάρχει υποστήριξη PackageKit"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:23
-#: plugininstaller/ScriptConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:25
+#: plugininstaller/ScriptConfirmationDialog.h:39
 #, kde-format
 msgctxt "@title:window"
 msgid "Confirm Installation"
 msgstr "Επιβεβαίωση εγκατάστασης"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:26
+#: plugininstaller/PackageKitConfirmationDialog.h:28
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -148,14 +148,14 @@ msgstr ""
 "Πρόκειται να εγκαταστήσετε ένα δυαδικό πακέτο. Θα πρέπει να τα εγκαθιστάτε "
 "μόνο από έναν αξιόπιστο συγγραφέα/συσκευαστή."
 
-#: plugininstaller/PackageKitConfirmationDialog.h:33
-#: plugininstaller/ScriptConfirmationDialog.h:94
+#: plugininstaller/PackageKitConfirmationDialog.h:35
+#: plugininstaller/ScriptConfirmationDialog.h:96
 #, kde-format
 msgctxt "@action:button"
 msgid "Accept Risk And Continue"
 msgstr "Αποδοχή κινδύνου και συνέχεια"
 
-#: plugininstaller/PackageKitConfirmationDialog.h:37
+#: plugininstaller/PackageKitConfirmationDialog.h:39
 #, kde-format
 msgctxt "@action:button"
 msgid "View File"
@@ -167,7 +167,7 @@ msgctxt "@info"
 msgid "The mime type %1 is not supported by the packagekit backend"
 msgstr "Ο τύπος mime %1 δεν υποστηρίζεται από το packagekit backend"
 
-#: plugininstaller/ScriptConfirmationDialog.h:44
+#: plugininstaller/ScriptConfirmationDialog.h:46
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -177,7 +177,7 @@ msgstr ""
 "Αυτό το πρόσθετο εκτελεί την ακόλουθη εντολή για την εκκίνηση της υπηρεσίας "
 "\"%1\": <nl/>%2"
 
-#: plugininstaller/ScriptConfirmationDialog.h:47
+#: plugininstaller/ScriptConfirmationDialog.h:49
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -190,7 +190,7 @@ msgstr ""
 "το πρόσθετο χειροκίνητα.<nl/>Αν δεν αισθάνεστε ικανοί ή άνετοι με αυτό, "
 "πατήστε <interface>Ακύρωση</interface> τώρα."
 
-#: plugininstaller/ScriptConfirmationDialog.h:52
+#: plugininstaller/ScriptConfirmationDialog.h:54
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -205,7 +205,7 @@ msgstr ""
 "τον συγγραφέα.<nl/>Αν δεν αισθάνεστε ικανοί ή άνετοι με αυτό, πατήστε "
 "<interface>Ακύρωση</interface> τώρα."
 
-#: plugininstaller/ScriptConfirmationDialog.h:58
+#: plugininstaller/ScriptConfirmationDialog.h:60
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -218,7 +218,7 @@ msgstr ""
 "χειροκίνητα.<nl/>Αν δεν αισθάνεστε ικανοί ή άνετοι με αυτό, πατήστε "
 "<interface>Ακύρωση</interface> τώρα."
 
-#: plugininstaller/ScriptConfirmationDialog.h:63
+#: plugininstaller/ScriptConfirmationDialog.h:65
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -233,7 +233,7 @@ msgstr ""
 "συγγραφέα. <nl/>Αν δεν αισθάνεστε ικανοί ή άνετοι με αυτό, πατήστε "
 "<interface>Ακύρωση</interface> τώρα."
 
-#: plugininstaller/ScriptConfirmationDialog.h:69
+#: plugininstaller/ScriptConfirmationDialog.h:71
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -248,7 +248,7 @@ msgstr ""
 "πηγαίο  κώδικα του σεναρίου.<nl/>Αν δεν αισθάνεστε ικανοί ή άνετοι με αυτό, "
 "πατήστε <interface>Ακύρωση</interface> τώρα."
 
-#: plugininstaller/ScriptConfirmationDialog.h:75
+#: plugininstaller/ScriptConfirmationDialog.h:77
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -263,31 +263,31 @@ msgstr ""
 "αρχείο README και τον πηγαίο κώδικα του σεναρίου.<nl/>Αν δεν αισθάνεστε "
 "ικανοί ή άνετοι με αυτό,πατήστε <interface>Ακύρωση</interface> τώρα."
 
-#: plugininstaller/ScriptConfirmationDialog.h:90
+#: plugininstaller/ScriptConfirmationDialog.h:92
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as uninstalled"
 msgstr "Επισήμανση καταχώρησης ως απεγκατεστημένη"
 
-#: plugininstaller/ScriptConfirmationDialog.h:92
+#: plugininstaller/ScriptConfirmationDialog.h:94
 #, kde-format
 msgctxt "@action:button"
 msgid "Mark entry as installed"
 msgstr "Επισήμανση καταχώρησης ως εγκατεστημένη"
 
-#: plugininstaller/ScriptConfirmationDialog.h:100
+#: plugininstaller/ScriptConfirmationDialog.h:102
 #, kde-format
 msgctxt "@action:button"
 msgid "View Script"
 msgstr "Προβολή σεναρίου"
 
-#: plugininstaller/ScriptConfirmationDialog.h:106
+#: plugininstaller/ScriptConfirmationDialog.h:108
 #, kde-format
 msgctxt "@action:button"
 msgid "View Source Directory"
 msgstr "Προβολή καταλόγου πηγών"
 
-#: plugininstaller/ScriptConfirmationDialog.h:117
+#: plugininstaller/ScriptConfirmationDialog.h:119
 #, kde-format
 msgctxt "@action:button"
 msgid "View %1"
