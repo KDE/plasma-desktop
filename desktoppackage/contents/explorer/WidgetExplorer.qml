@@ -377,6 +377,6 @@ PC3.Page {
         width: parent.width - (Kirigami.Units.gridUnit * 4)
         iconName: "edit-none"
         text: searchInput.text.length > 0 ? i18ndc("plasma_shell_org.kde.plasma.desktop", "@info placeholdermessage", "No widgets matched the search terms") : i18ndc("plasma_shell_org.kde.plasma.desktop", "@info placeholdermessage", "No widgets available")
-        visible: list.count == 0 && !setModelTimer.running
+        visible: list.count == 0
     }
 }
