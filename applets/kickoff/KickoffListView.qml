@@ -236,7 +236,10 @@ EmptyPage {
             interval: 750
             onTriggered: {
                 view.currentItem?.action.trigger();
-                currentItem.forceActiveFocus(Qt.ShortcutFocusReason);
+                const delegate = view.currentItem as AbstractKickoffItemDelegate;
+                if (delegate && !delegate.isSearchResult) {
+                    delegate.forceActiveFocus(Qt.ShortcutFocusReason);
+                }
             }
         }
 
