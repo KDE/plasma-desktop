@@ -44,8 +44,9 @@ PlasmaComponents3.ItemDelegate {
         onTriggered: source => {
             if (item.dragActive) { return }
             if (!item.hasChildren) {
-                item.baseModel.trigger(item.index, "", null);
-                item.interactionConcluded()
+                if (item.baseModel.trigger(item.index, "", null)) {
+                    item.interactionConcluded()
+                }
             } else {
                 item.openCategory(source instanceof KeyEvent)
             }

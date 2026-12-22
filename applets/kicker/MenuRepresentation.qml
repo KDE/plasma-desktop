@@ -409,6 +409,13 @@ PlasmaComponents3.ScrollView {
             }
         }
 
+        Connections {
+            target: root.runnerModel
+            function onRequestUpdateQuery(query) {
+                searchField.text = query;
+            }
+        }
+
         states: [
             State {
                 name: "right"
