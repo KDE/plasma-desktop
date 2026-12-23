@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.taskmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 14:35+0000\n"
-"PO-Revision-Date: 2026-12-17 09:44+0200\n"
+"PO-Revision-Date: 2026-12-22 09:43+0200\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: Hebrew <kde-l10n-he@kde.org>\n"
 "Language: he\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && "
 "n % 10 == 0) ? 2 : 3));\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: backend.cpp:336
 #, kde-format
@@ -132,53 +132,40 @@ msgid "Behavior"
 msgstr "התנהגות"
 
 #: qml/ConfigAppearance.qml:49
-#, fuzzy, kde-format
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr "הצג חלוניות מידע"
+msgstr "בחלוניות משימה צצות:"
 
 #: qml/ConfigAppearance.qml:53
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
-msgstr "מציגה חלוניות קטנות לתצוגה מקדימה"
+msgstr "להציג חלונות תצוגה מקדימה קטנים"
 
 #: qml/ConfigAppearance.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
-msgstr "הסתרת חלונות אחרים בעת ריחוף מעל תצוגות מקדימות"
+msgstr "הסתרת חלונות אחרים בעת ריחוף מעל תצוגה מקדימה"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr "הסתרת חלונות אחרים בעת ריחוף מעל חלוניות צצות"
+msgstr "הסתרת חלונות אחרים בעת ריחוף מעל משימה"
 
 #: qml/ConfigAppearance.qml:69
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "הצגת פקדי מדיה ועוצמת שמע בחלונית הצצה"
+msgstr "להציג פקדי מדיה ועוצמת שמע"
 
 #: qml/ConfigAppearance.qml:78
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "הצגת מחוון כשמשימה מנגנת שמע"
+msgstr "במשימות שמנגנות שמע:"
 
 #: qml/ConfigAppearance.qml:82
 #, kde-format

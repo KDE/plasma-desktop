@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 15:39+0000\n"
-"PO-Revision-Date: 2026-11-10 18:11+0100\n"
+"PO-Revision-Date: 2026-12-14 10:17+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: package/contents/config/config.qml:19
 #, kde-format
@@ -66,12 +66,10 @@ msgid "Hide matching"
 msgstr "Nascondi corrispondenti"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Mostra i file nascosti:"
+msgstr "Mostra i file nascosti"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -302,12 +300,10 @@ msgid "When hovering over icons:"
 msgstr "Quando si passa il puntatore sopra le icone:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Mostra i suggerimenti"
+msgstr "Mostra i dettagli nei suggerimenti"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -358,25 +354,19 @@ msgid "Previews:"
 msgstr "Anteprime:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Mostra le miniature di anteprima"
+msgstr "Mostra le miniature"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Configura le estensioni di anteprima..."
+msgstr "Configura…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Configura le estensioni di anteprima..."
@@ -545,18 +535,16 @@ msgstr ""
 "possibile trovarlo. Potrebbe essere stato spostato o eliminato."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "Posizione"
+msgstr "&Copia la posizione"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "&Duplica qui"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -607,7 +595,7 @@ msgstr "&Proprietà"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "Copia di %1"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format
