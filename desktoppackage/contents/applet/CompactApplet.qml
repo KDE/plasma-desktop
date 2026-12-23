@@ -245,21 +245,23 @@ PlasmaCore.ToolTipArea {
                 root.plasmoidItem.expanded = false;
             }
 
-            property real extraWidth: 0
-            property real extraHeight: 0
+            // Always conside the separator thickness for both the width and the height, regardless the
+            // separator is there or not. this will make the popup most of the times one pixel "too wide" or
+            // one pixel "too tall" compared to hints, but it always ensures that no matter the location and no matter
+            // wether is floating or not, the popup will never be resized cause the appearance or sisappearance of the separator
 
-            Layout.minimumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.minimumWidth + extraWidth : 0
-            Layout.minimumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.minimumHeight + extraHeight : 0
+            Layout.minimumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.minimumWidth + separator.thickness : 0
+            Layout.minimumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.minimumHeight + separator.thickness : 0
 
-            Layout.maximumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.maximumWidth + extraWidth : Infinity
-            Layout.maximumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.maximumHeight + extraHeight : Infinity
+            Layout.maximumWidth: root.fullRepresentation ? root.fullRepresentation.Layout.maximumWidth + separator.thickness : Infinity
+            Layout.maximumHeight: root.fullRepresentation ? root.fullRepresentation.Layout.maximumHeight + separator.thickness : Infinity
 
             implicitWidth: {
                 if (root.fullRepresentation !== null) {
                     /****/ if (root.fullRepresentation.Layout.preferredWidth > 0) {
-                        return root.fullRepresentation.Layout.preferredWidth + extraWidth;
+                        return root.fullRepresentation.Layout.preferredWidth + separator.thickness;
                     } else if (root.fullRepresentation.implicitWidth > 0) {
-                        return root.fullRepresentation.implicitWidth + extraWidth;
+                        return root.fullRepresentation.implicitWidth + separator.thickness;
                     }
                 }
                 return Kirigami.Units.iconSizes.sizeForLabels * 35;
@@ -267,9 +269,9 @@ PlasmaCore.ToolTipArea {
             implicitHeight: {
                 if (root.fullRepresentation !== null) {
                     /****/ if (root.fullRepresentation.Layout.preferredHeight > 0) {
-                        return root.fullRepresentation.Layout.preferredHeight + extraHeight;
+                        return root.fullRepresentation.Layout.preferredHeight+1;// + extraHeight;
                     } else if (root.fullRepresentation.implicitHeight > 0) {
-                        return root.fullRepresentation.implicitHeight + extraHeight;
+                        return root.fullRepresentation.implicitHeight+1;// + extraHeight;
                     }
                 }
                 return Kirigami.Units.iconSizes.sizeForLabels * 25;
@@ -284,6 +286,10 @@ PlasmaCore.ToolTipArea {
             // Draws a line between the applet dialog and the panel
             KSvg.SvgItem {
                 id: separator
+
+                readonly property real thickness: 1
+                width: thickness
+                height: thickness
                 // Only draw for popups of panel applets, not desktop applets
                 visible: [PlasmaCore.Types.TopEdge, PlasmaCore.Types.LeftEdge, PlasmaCore.Types.RightEdge, PlasmaCore.Types.BottomEdge]
                     .includes(Plasmoid.location) && !dialog.margin
@@ -307,11 +313,6 @@ PlasmaCore.ToolTipArea {
                                 right: separator.parent.right
                             }
                         }
-                        PropertyChanges {
-                            separator.height: 1
-                            appletParent.extraHeight: 1
-                            appletParent.extraWidth: 0
-                        }
                     },
                     State {
                         when: Plasmoid.location === PlasmaCore.Types.LeftEdge
@@ -322,11 +323,6 @@ PlasmaCore.ToolTipArea {
                                 top: separator.parent.top
                                 bottom: separator.parent.bottom
                             }
-                        }
-                        PropertyChanges {
-                            separator.width: 1
-                            appletParent.extraHeight: 0
-                            appletParent.extraWidth: 1
                         }
                     },
                     State {
@@ -339,11 +335,6 @@ PlasmaCore.ToolTipArea {
                                 bottom: separator.parent.bottom
                             }
                         }
-                        PropertyChanges {
-                            separator.width: 1
-                            appletParent.extraHeight: 0
-                            appletParent.extraWidth: 1
-                        }
                     },
                     State {
                         when: Plasmoid.location === PlasmaCore.Types.BottomEdge
@@ -354,11 +345,6 @@ PlasmaCore.ToolTipArea {
                                 right: separator.parent.right
                                 bottom: separator.parent.bottom
                             }
-                        }
-                        PropertyChanges {
-                            separator.height: 1
-                            appletParent.extraHeight: 1
-                            appletParent.extraWidth: 0
                         }
                     }
                 ]
