@@ -261,7 +261,7 @@ Item {
             color : Qt.rgba(0, 0, 0, 0.7)
             opacity: lockScreenRoot.uiVisible ? 0 : 1
             Behavior on opacity {
-                OpacityAnimator {
+                NumberAnimation {
                     duration: Kirigami.Units.veryLongDuration * 2
                     easing.type: Easing.InOutQuad
                 }
