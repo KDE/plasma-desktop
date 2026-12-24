@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 01:02+0000\n"
-"PO-Revision-Date: 2026-12-13 15:12+0100\n"
+"PO-Revision-Date: 2026-12-23 11:35+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
@@ -62,12 +62,10 @@ msgid "Global theme"
 msgstr "Глобална тема"
 
 #: ui/main.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme:"
-msgstr "Тема"
+msgstr "Тема:"
 
 #: ui/main.qml:99
 #, kde-format
@@ -84,12 +82,10 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "Користи „%1“ током дана и „%2“ ноћу"
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings:"
-msgstr "Више поставки изгледа"
+msgstr "Више поставки изгледа:"
 
 #: ui/main.qml:201
 #, kde-format
@@ -141,25 +137,13 @@ msgid "Select by clicking on item's selection marker"
 msgstr "Бирајте кликом на маркер избора ставке"
 
 #: ui/main.qml:272
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings:"
-msgstr "Више поставки изгледа"
+msgstr "Више поставки понашања:"
 
 #: ui/main.qml:283
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages:"
-msgstr "Најкоришћеније странице"
-
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "Behavior"
-#~ msgstr "Понашање"
-
-#~ msgctxt "@action:button"
-#~ msgid "Change global theme"
-#~ msgstr "Промени глобалну тему"
+msgstr "Најкоришћеније странице:"
