@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-21 22:50+0000\n"
-"PO-Revision-Date: 2026-12-11 10:23+0100\n"
+"PO-Revision-Date: 2026-12-24 13:06+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: contents/activitymanager/ActivityItem.qml:206
 #, kde-format
@@ -235,13 +235,10 @@ msgid "Add Action"
 msgstr "Добавяне на действие"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:68
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
-#| msgid "Type: %1"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr "Вид: %1"
+msgstr "Вид:"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:135
 #, kde-format
