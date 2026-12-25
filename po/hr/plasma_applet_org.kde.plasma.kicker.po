@@ -1,0 +1,295 @@
+# Hrvatski prijevod za Kicker.
+# This file is distributed under the same license as the plasma-desktop package.
+# SPDX-FileCopyrightText: 2026 Jerko Čilaš <jerko@cilas.me>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-desktop\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-26 04:39+0000\n"
+"PO-Revision-Date: 2026-12-13 16:25+0100\n"
+"Last-Translator: Jerko Čilaš <jerko@cilas.me>\n"
+"Language-Team: Croatian <kde-l10n-hr@kde.org>\n"
+"Language: hr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
+"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: code/tools.js:53
+#, kde-format
+msgid "Remove from Favorites"
+msgstr "Ukloni iz omiljenih"
+
+#: code/tools.js:57
+#, kde-format
+msgid "Add to Favorites"
+msgstr "Dodaj u omiljene"
+
+#: code/tools.js:83
+#, kde-format
+msgid "On All Activities"
+msgstr "Na svim aktivnostima"
+
+#: code/tools.js:133
+#, kde-format
+msgid "On the Current Activity"
+msgstr "Na trenutačnoj aktivnosti"
+
+#: code/tools.js:147
+#, kde-format
+msgid "Show in Favorites"
+msgstr "Prikaži u omiljenima"
+
+#: config.qml:13
+#, kde-format
+msgctxt "@title:group for configuration dialog page"
+msgid "General"
+msgstr "Općenito"
+
+#: ConfigGeneral.qml:51
+#, kde-format
+msgctxt "@label prefix for icon-only button"
+msgid "Icon:"
+msgstr ""
+
+#: ConfigGeneral.qml:138
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr ""
+
+#: ConfigGeneral.qml:143
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr ""
+
+#: ConfigGeneral.qml:164
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Show applications as:"
+msgstr ""
+
+#: ConfigGeneral.qml:166
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name only"
+msgstr ""
+
+#: ConfigGeneral.qml:166
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description only"
+msgstr ""
+
+#: ConfigGeneral.qml:167
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Name (Description)"
+msgstr ""
+
+#: ConfigGeneral.qml:167
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Description (Name)"
+msgstr ""
+
+#: ConfigGeneral.qml:177
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Behavior:"
+msgstr ""
+
+#: ConfigGeneral.qml:179
+#, kde-format
+msgctxt "@option:check"
+msgid "Sort applications alphabetically"
+msgstr ""
+
+#: ConfigGeneral.qml:187
+#, kde-format
+msgctxt "@option:check"
+msgid "Flatten sub-menus to a single level"
+msgstr "Prikaži sve podizbornike na jednoj razini"
+
+#: ConfigGeneral.qml:195
+#, kde-format
+msgctxt "@option:check"
+msgid "Show icons on the root level of the menu"
+msgstr "Prikaži ikone na najvišoj razini izbornika"
+
+#: ConfigGeneral.qml:201
+#, kde-format
+msgctxt "@option:check"
+msgid "Highlight newly-installed applications"
+msgstr ""
+
+#: ConfigGeneral.qml:211
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Show categories:"
+msgstr ""
+
+#: ConfigGeneral.qml:214
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent applications"
+msgstr "Nedavno korištene aplikacije"
+
+#: ConfigGeneral.qml:215
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used applications"
+msgstr "Često korištene aplikacije"
+
+#: ConfigGeneral.qml:222
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent files"
+msgstr "Nedavno korištene datoteke"
+
+#: ConfigGeneral.qml:223
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used files"
+msgstr "Često korištene datoteke"
+
+#: ConfigGeneral.qml:230
+#, kde-format
+msgctxt "@option:check"
+msgid "Recent places"
+msgstr "Nedavno korištena mjesta"
+
+#: ConfigGeneral.qml:231
+#, kde-format
+msgctxt "@option:check"
+msgid "Often used places"
+msgstr "Često korištena mjesta"
+
+#: ConfigGeneral.qml:237
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Sort items in categories by:"
+msgstr ""
+
+#: ConfigGeneral.qml:238
+#, kde-format
+msgctxt ""
+"@item:inlistbox Sort items in categories by [Recently used | Often used]"
+msgid "Recently used"
+msgstr ""
+
+#: ConfigGeneral.qml:238
+#, kde-format
+msgctxt ""
+"@item:inlistbox Sort items in categories by [Recently used | Often used]"
+msgid "Often used"
+msgstr ""
+
+#: ConfigGeneral.qml:248
+#, kde-format
+msgctxt "@title:group prefix for checkbox group"
+msgid "Search:"
+msgstr "Pretraživanje:"
+
+#: ConfigGeneral.qml:250
+#, kde-format
+msgctxt "@option:check"
+msgid "Expand search to bookmarks, files and emails"
+msgstr "U pretraživanje uključi knjižne oznake, datoteke i e-poštu"
+
+#: ConfigGeneral.qml:258
+#, kde-format
+msgctxt "@option:check"
+msgid "Align search results to bottom"
+msgstr "Poravnaj rezultate pretraživanja uz donji rub"
+
+#: ConfigGeneral.qml:263
+#, kde-format
+msgctxt "@label prefix for a checkbox toggling Dark Mode"
+msgid "Appearance:"
+msgstr "Izgled:"
+
+#: ConfigGeneral.qml:268
+#, kde-format
+msgctxt "@option:check"
+msgid "Prefer Dark Mode when available"
+msgstr "Daj prednost tamnom načinu rada kad je dostupan"
+
+#: ConfigGeneral.qml:272
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"This feature uses the complementary colors from your colorscheme, which "
+"usually feature a dark background."
+msgstr ""
+"Ova značajka koristi komplementarne boje iz vaše sheme boja, uz koje je "
+"pozadina obično tamna."
+
+#: DashboardRepresentation.qml:425
+#, kde-format
+msgctxt "@title:group for column with app and system action grids"
+msgid "Favorites"
+msgstr "Omiljeno"
+
+#: DashboardRepresentation.qml:951 ItemListDelegate.qml:97
+#, kde-format
+msgctxt "Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Novo!"
+
+#: DashboardRepresentation.qml:952 ItemListDelegate.qml:98
+#, kde-format
+msgctxt "@info:whatsthis Accessible description for badge"
+msgid "There is a newly-installed application in this category"
+msgstr "U ovoj se kategoriji nalazi novoinstalirana aplikacija"
+
+#: ItemGridDelegate.qml:85
+#, kde-format
+msgctxt "@label Newly-installed app, badge, keep short"
+msgid "New!"
+msgstr "Novo!"
+
+#: ItemGridDelegate.qml:87
+#, kde-format
+msgctxt "@label Accessible name for badge"
+msgid "Newly-installed application"
+msgstr "Novoinstalirana aplikacija"
+
+#: ItemListDelegate.qml:40
+#, kde-format
+msgctxt "@action:inmenu accessible description for opening submenu"
+msgid "Open category"
+msgstr "Otvori kategoriju"
+
+#: ItemListDelegate.qml:41
+#, kde-format
+msgctxt "@action:inmenu accessible description for opening app or file"
+msgid "Launch"
+msgstr "Pokreni"
+
+#: ItemListDelegate.qml:99
+#, kde-format
+msgctxt "@info:whatsthis Accessible description for badge"
+msgid "Newly-installed application"
+msgstr "Novoinstalirana aplikacija"
+
+#: main.qml:189
+#, kde-format
+msgctxt "@action:inmenu launches kmenuedit"
+msgid "Edit Applications…"
+msgstr "Uredi aplikacije…"
+
+#: MenuRepresentation.qml:198
+#, kde-format
+msgctxt "@title:group accessible name for favorite group in sidebar"
+msgid "Favorites"
+msgstr "Omiljeno"
+
+#: MenuRepresentation.qml:368
+#, kde-format
+msgctxt "@info:status"
+msgid "No matches"
+msgstr "Nema rezultata"
