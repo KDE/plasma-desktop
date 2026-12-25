@@ -83,8 +83,8 @@ PlasmaCore.ToolTipArea {
         }
 
         objectName: "expandApplet"
-        Accessible.name: root.mainText
-        Accessible.description: i18ndc("plasma_shell_org.kde.plasma.desktop", "@info:whatsthis Accessible description for panel widget %1",  "Open %1", root.subText)
+        Accessible.name: root.mainText || Plasmoid.title
+        Accessible.description: root.subText ?? ""
         Accessible.role: Accessible.Button
         Accessible.onPressAction: Plasmoid.activated()
 

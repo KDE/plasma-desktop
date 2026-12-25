@@ -58,7 +58,7 @@ Kirigami.Icon {
         }
     }
 
-    Accessible.name: Plasmoid.title
+    Accessible.name: plasmoidItem.toolTipMainText || Plasmoid.title
     Accessible.description: plasmoidItem.toolTipSubText ?? ""
     Accessible.role: Accessible.Button
 
