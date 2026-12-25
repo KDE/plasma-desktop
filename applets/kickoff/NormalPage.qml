@@ -25,6 +25,7 @@ EmptyPage {
             PlacesPage {
                 preferredSideBarWidth: root.preferredSideBarWidth + kickoff.backgroundMetrics.leftPadding
                 preferredSideBarHeight: applicationsPage.implicitSideBarHeight
+                initialSideBarHeight: applicationsPage.initialSideBarHeight
             }
         }
         Connections {
