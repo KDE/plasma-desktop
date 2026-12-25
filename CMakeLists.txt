@@ -72,7 +72,6 @@ find_package(KF6 ${KF6_MIN_VERSION} REQUIRED COMPONENTS
     CoreAddons
     GuiAddons
     DBusAddons
-    Config
     WidgetsAddons
     Codecs
     Sonnet
