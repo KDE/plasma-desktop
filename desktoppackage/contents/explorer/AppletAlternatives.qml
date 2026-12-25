@@ -87,7 +87,9 @@ PlasmaCore.Dialog {
         }
 
         function savePluginAndClose() {
-            dialog.alternativesHelper.loadAlternative(currentPlugin);
+            if (currentPlugin) {
+                dialog.alternativesHelper.loadAlternative(currentPlugin);
+            }
             dialog.close();
         }
 
