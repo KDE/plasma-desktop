@@ -86,9 +86,9 @@ PlasmaCore.Dialog {
             }
         }
 
-        function savePluginAndClose() {
-            if (currentPlugin) {
-                dialog.alternativesHelper.loadAlternative(currentPlugin);
+        function savePluginAndClose(plugin = currentPlugin) {
+            if (plugin) {
+                dialog.alternativesHelper.loadAlternative(plugin);
             }
             dialog.close();
         }
@@ -106,6 +106,7 @@ PlasmaCore.Dialog {
 
                 focus: dialog.visible
                 model: widgetExplorer.widgetsModel
+                currentIndex: -1
                 boundsBehavior: Flickable.StopAtBounds
                 highlight: PlasmaExtras.Highlight {
                     pressed: mainList.currentItem && mainList.currentItem.pressed
@@ -143,22 +144,11 @@ PlasmaCore.Dialog {
                         }
                     }
 
-                    onClicked: root.savePluginAndClose()
+                    onClicked: root.savePluginAndClose(model.pluginName)
 
                     Component.onCompleted: {
                         if (model.pluginName === dialog.alternativesHelper.currentPlugin) {
                             root.currentPlugin = model.pluginName
-                            setAsCurrent.restart()
-                        }
-                    }
-
-                    // we don't want to select any entry by default
-                    // this cannot be set in Component.onCompleted
-                    Timer {
-                        id: setAsCurrent
-                        interval: 100
-                        onTriggered: {
-                            mainList.currentIndex = index
                         }
                     }
 
@@ -204,6 +194,13 @@ PlasmaCore.Dialog {
                                 elide: Text.ElideRight
                                 color: labelLayout.textColor
                             }
+                        }
+
+                        Kirigami.Icon {
+                            implicitWidth: Kirigami.Units.iconSizes.smallMedium
+                            implicitHeight: Kirigami.Units.iconSizes.smallMedium
+                            source: "emblem-checked"
+                            visible: model.pluginName === dialog.alternativesHelper.currentPlugin
                         }
                     }
                 }
