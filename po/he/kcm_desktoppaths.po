@@ -18,7 +18,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_desktoppaths\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-04-30 13:42+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -31,84 +31,133 @@ msgstr ""
 "X-Generator: Lokalize 26.04.0\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "שולחן עבודה"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "תיקיית שולחן העבודה:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "התיקייה הזאת מכילה את כל הקבצים שמופיעים על שולחן העבודה שלך."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "נתיב עבור מסמכים:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "תיקיית המסמכים:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr "תיקייה זו תשמש כברירת מחדל לפתיחה או לשמירה של מסמכים."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "נתיב עבור הורדות:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "תיקיית הורדות:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr "תיקייה זו תשמש כברירת מחדל לשמירה של פריטים שלך שהורדו."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Videos"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "סרטונים"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "תיקיית סרטונים:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr "תיקייה זו תשמש כברירת מחדל לפתיחה או לשמירה של קובצי וידאו."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "תמונות"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "תיקיית תמונות:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr "תיקייה זו תשמש כברירת מחדל לפתיחה או לשמירה של קובצי תמונות."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "מוזיקה"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "תיקיית מוזיקה:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr "תיקייה זו תשמש כברירת מחדל לפתיחה או לשמירה של קובצי מוזיקה."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "Public"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "ציבורי"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "תיקייה ציבורית:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -116,25 +165,40 @@ msgid ""
 "sharing is enabled."
 msgstr "תיקייה זו תשמש כברירת מחדל לקבצים לשיתוף ציבורי כששיתוף ברשת פעיל."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "Templates path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "נתיב תבניות:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "תיקיית תבניות:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr "תיקייה זו תשמש כברירת המחדל לפתיחת או שמירת תבניות ממנה או אליה."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "תיקיית המיזמים:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "תיקיית המיזמים:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -154,36 +218,12 @@ msgstr "נא לבחור במקום חדש"
 #~ "תיקייה זו מכילה את כל הקבצים שמופיעים על שולחן העבודה שלך. אפשר לשנות את "
 #~ "מקומה של תיקייה זו לבחירתך, ואז גם תועבר תכולתה אוטומטית למקום החדש."
 
-#~ msgid "Documents path:"
-#~ msgstr "נתיב עבור מסמכים:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "נתיב עבור הורדות:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr "תיקייה זו תשמש כברירת מחדל לטעינה ולשמירה של תמונות."
 
 #~ msgid "Music path:"
 #~ msgstr "נתיב עבור מוזיקה:"
-
-#~ msgid "Templates path:"
-#~ msgstr "נתיב תבניות:"
-
-#~ msgid "Desktop"
-#~ msgstr "שולחן עבודה"
-
-#~ msgid "Music"
-#~ msgstr "מוזיקה"
-
-#~ msgid "Pictures"
-#~ msgstr "תמונות"
-
-#~ msgid "Videos"
-#~ msgstr "סרטונים"
-
-#~ msgid "Public"
-#~ msgstr "ציבורי"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

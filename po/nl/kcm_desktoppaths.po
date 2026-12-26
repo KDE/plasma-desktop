@@ -22,7 +22,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-04-30 10:39+0200\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -34,49 +34,77 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Bureaublad"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Bureaubladmap:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "Deze map bevat alle bestanden die u ziet op uw bureaublad."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Documentenpad:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Documentenmap:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr ""
 "Deze map wordt standaard gebruikt om documenten te openen of in op te slaan."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Downloadpad:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Map voor downloads:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr "Deze map wordt standaard gebruikt om gedownloade items in op te slaan."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Videos"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Video's"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Map voor video's:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
@@ -84,13 +112,20 @@ msgstr ""
 "Deze map wordt standaard gebruikt om videobestanden te openen of in op te "
 "slaan."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Afbeeldingen"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Afbeeldingenmap:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
@@ -98,13 +133,20 @@ msgstr ""
 "Deze map wordt standaard gebruikt om afbeeldingsbestanden te openen of in op "
 "te slaan."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Muziek"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "Muziekmap:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
@@ -112,13 +154,20 @@ msgstr ""
 "Deze map wordt standaard gebruikt om muziekbestanden te openen of in op te "
 "slaan."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "Public"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Publiek"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Publieke map:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -128,13 +177,20 @@ msgstr ""
 "Deze map wordt standaard gebruikt voor publieke gedeelde mappen wanneer "
 "delen via het netwerk is ingeschakeld."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "Templates path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Pad voor sjablonen:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Sjabloonmap:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
@@ -142,13 +198,21 @@ msgstr ""
 "Deze map wordt standaard gebruikt om bestandssjablonen te openen of in op te "
 "slaan."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Projectenmap:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Projectenmap:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -170,12 +234,6 @@ msgstr "Nieuwe locatie kiezen"
 #~ "wilt kunt u de locatie hiervan wijzigen. De inhoud van het bureaublad "
 #~ "verhuist dan automatisch mee naar de nieuwe locatie."
 
-#~ msgid "Documents path:"
-#~ msgstr "Documentenpad:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "Downloadpad:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr ""
@@ -184,24 +242,6 @@ msgstr "Nieuwe locatie kiezen"
 
 #~ msgid "Music path:"
 #~ msgstr "Muziekpad:"
-
-#~ msgid "Templates path:"
-#~ msgstr "Pad voor sjablonen:"
-
-#~ msgid "Desktop"
-#~ msgstr "Bureaublad"
-
-#~ msgid "Music"
-#~ msgstr "Muziek"
-
-#~ msgid "Pictures"
-#~ msgstr "Afbeeldingen"
-
-#~ msgid "Videos"
-#~ msgstr "Video's"
-
-#~ msgid "Public"
-#~ msgstr "Publiek"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

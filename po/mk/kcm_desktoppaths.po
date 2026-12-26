@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2010-01-29 22:27+0100\n"
 "Last-Translator: Bozidar Proevski <bobibobi@freemail.com.mk>\n"
 "Language-Team: Macedonian <mkde-l10n@lists.sourceforge.net>\n"
@@ -22,25 +22,39 @@ msgstr ""
 
 #: ui/main.qml:38
 #, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Површина"
+
+#: ui/main.qml:42
+#, fuzzy, kde-format
 #| msgid "Desktop path:"
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Патека до површината:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr ""
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Патека до документите:"
+
+#: ui/main.qml:55
 #, fuzzy, kde-format
 #| msgid "Documents"
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Документи"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -50,14 +64,21 @@ msgstr ""
 "Оваа папка ќе се користи како стандардна папка во која ќе се снимаат и од "
 "која ќе се вчитуваат документи."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Патека до симнувањата:"
+
+#: ui/main.qml:68
 #, fuzzy, kde-format
 #| msgid "Downloads"
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Симнувања"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, fuzzy, kde-format
 #| msgid "This folder will be used by default to save your downloaded items."
 msgctxt "@info:tooltip and accessible description"
@@ -66,14 +87,21 @@ msgstr ""
 "Оваа папка ќе се користи како стандардна папка за зачувување на вашите "
 "симнувања."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Movies path:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Патека до филмови:"
+
+#: ui/main.qml:81
 #, fuzzy, kde-format
 #| msgid "Movies path:"
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Патека до филмови:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save movies from or to."
@@ -83,14 +111,21 @@ msgstr ""
 "Оваа папка ќе се користи како стандардна папка во која ќе се зачувуваат "
 "филмови."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Слики"
+
+#: ui/main.qml:94
 #, fuzzy, kde-format
 #| msgid "Pictures path:"
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Патека до слики:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save movies from or to."
@@ -100,13 +135,20 @@ msgstr ""
 "Оваа папка ќе се користи како стандардна папка во која ќе се зачувуваат "
 "филмови."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Музика"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr ""
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save music from or to."
@@ -115,14 +157,21 @@ msgid "This folder will be used by default to open or save music files."
 msgstr ""
 "Оваа папка ќе се користи како стандардна папка во која ќе се зачувува музика."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "Music path:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Патека до музика:"
+
+#: ui/main.qml:120
 #, fuzzy, kde-format
 #| msgid "Music path:"
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Патека до музика:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save pictures from or to."
@@ -134,14 +183,21 @@ msgstr ""
 "Оваа папка ќе се користи како стандардна папка во која ќе се зачувуваат "
 "слики."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "Pictures path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Патека до слики:"
+
+#: ui/main.qml:133
 #, fuzzy, kde-format
 #| msgid "Pictures path:"
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Патека до слики:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save pictures from or to."
@@ -151,14 +207,21 @@ msgstr ""
 "Оваа папка ќе се користи како стандардна папка во која ќе се зачувуваат "
 "слики."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgid "Pictures path:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Патека до слики:"
+
+#: ui/main.qml:146
 #, fuzzy, kde-format
 #| msgid "Pictures path:"
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Патека до слики:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -183,12 +246,6 @@ msgstr ""
 #~ "сакате, може да ја промените локацијата на папката и тогаш нејзината "
 #~ "содржина автоматски ќе се премести на новата локација."
 
-#~ msgid "Documents path:"
-#~ msgstr "Патека до документите:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "Патека до симнувањата:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr ""
@@ -197,20 +254,6 @@ msgstr ""
 
 #~ msgid "Music path:"
 #~ msgstr "Патека до музика:"
-
-#~ msgid "Desktop"
-#~ msgstr "Површина"
-
-#~ msgid "Music"
-#~ msgstr "Музика"
-
-#~ msgid "Pictures"
-#~ msgstr "Слики"
-
-#, fuzzy
-#~| msgid "Movies path:"
-#~ msgid "Videos"
-#~ msgstr "Патека до филмови:"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

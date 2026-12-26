@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-02-11 00:00+0000\n"
 "Last-Translator: César A. P. Cláudio <cesarapclaudio@gmail.com>\n"
 "Language-Team: pt\n"
@@ -96,12 +96,6 @@ msgstr "Copiar para a área de transferência"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Ver detalhes do erro..."
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Abrir %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1225,6 +1219,10 @@ msgstr "Sair do Modo de Edição"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indicador de foco do painel"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Abrir %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

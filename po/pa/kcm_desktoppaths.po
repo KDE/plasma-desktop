@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-11-26 12:39-0500\n"
 "Last-Translator: A S Alam <aman@punlinux.org>\n"
 "Language-Team: pa\n"
@@ -17,84 +17,134 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "ਡੈਸਕਟਾਪ"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "ਡੈਸਕਟਾਪ ਫੋਲਡਰ:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "ਇਹ ਫੋਲਡਰ ਤੁਹਾਡੇ ਡੈਸਕਟਾਪ ਉੱਤੇ ਤੁਹਾਨੂੰ ਦਿਸਣ ਵਾਲੀਆਂ ਸਾਰੀਆਂ ਫਾਇਲਾਂ ਰੱਖਦਾ ਹੈ।"
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "ਡੌਕੂਮੈਂਟ ਪਾਥ:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "ਡੌਕੂਮੈਂਟ ਫੋਲਡਰ:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਡੌਕੂਮੈਂਟ ਖੋਲ੍ਹਣ ਜਾਂ ਸੰਭਾਲਣ ਲਈ ਵਰਤਿਆ ਜਾਵੇਗਾ।"
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "ਡਾਊਨਲੋਡ ਪਾਥ:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "ਡਾਊਨਲੋਡ ਫੋਲਡਰ:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਤੁਹਾਡੀਆਂ ਡਾਊਨਲੋਡ ਆਈਟਮਾਂ ਨੂੰ ਸੰਭਾਲਣ ਥਈ ਵਰਤਿਆ ਜਾਵੇਗਾ।"
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Videos"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "ਵਿਡੀਓ"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "ਵੀਡਿਓ ਫੋਲਡਰ:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਵੀਡਿਓ ਫਾਇਲਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਜਾਂ ਸੰਭਾਲਣ ਲਈ ਵਰਤਿਆ ਜਾਵੇਗਾ।"
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "ਤਸਵੀਰਾਂ"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "ਤਸਵੀਰ ਫੋਲਡਰ:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਚਿੱਤਰ ਫਾਈਲਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਜਾਂ ਸੰਭਾਲਣ ਲਈ ਵਰਤਿਆ ਜਾਵੇਗਾ।"
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "ਸੰਗੀਤ"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "ਸੰਗੀਤ ਫੋਲਡਰ:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਸੰਗੀਤ ਫਾਈਲਾਂ ਨੂੰ ਖੋਲ੍ਹਣ ਜਾਂ ਸੰਭਾਲਣ ਲਈ ਵਰਤਿਆ ਜਾਵੇਗਾ।"
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "ਪਬਲਿਕ ਫੋਲਡਰ:"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "ਪਬਲਿਕ ਫੋਲਡਰ:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -104,25 +154,41 @@ msgstr ""
 "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਪਬਲਿਕ ਰੂਪ ਵਿੱਚ ਸਾਂਝਾ ਕੀਤੀਆਂ ਫਾਇਲਾਂ ਵਲੋਂ ਵਰਤਿਆ ਜਾਵੇਗਾ, ਜਦੋ ਕਿ "
 "ਨੈੱਟਵਰਕ ਸ਼ੇਅਰਿੰਗ ਸਮਰੱਥ ਹੈ।"
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "ਟੈਪਲੇਂਟ ਫੋਲਡਰ:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "ਟੈਪਲੇਂਟ ਫੋਲਡਰ:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਫਾਇਲ ਟੈਂਪਲੇਟ ਖੋਲ੍ਹਣ ਜਾਂ ਸੰਭਾਲਣ ਲਈ ਵਰਤਿਆ ਜਾਵੇਗਾ।"
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "ਪਰੋਜੈਕਟ ਫੋਲਡਰ:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "ਪਰੋਜੈਕਟ ਫੋਲਡਰ:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -143,30 +209,12 @@ msgstr "ਨਵਾਂ ਟਿਕਾਣਾ ਚੁਣੋ"
 #~ "ਟਿਕਾਣਾ ਬਦਲ ਸਕਦੇ ਹੋ, ਜੇ ਤੁਹਾਨੂੰ ਲੋੜ ਪਵੇ, ਅਤੇ ਸਮੱਗਰੀ ਨੂੰ ਵੀ ਆਟੋਮੈਟਿਕ ਨਵੇਂ ਟਿਕਾਣੇ ਉੱਤੇ ਭੇਜ ਦਿੱਤਾ "
 #~ "ਜਾਵੇਗਾ।"
 
-#~ msgid "Documents path:"
-#~ msgstr "ਡੌਕੂਮੈਂਟ ਪਾਥ:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "ਡਾਊਨਲੋਡ ਪਾਥ:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr "ਇਸ ਫੋਲਡਰ ਨੂੰ ਮੂਲ ਰੂਪ ਵਿੱਚ ਤਸਵੀਰਾਂ ਸੰਭਾਲਣ ਜਾਂ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਵਰਤਿਆ ਜਾਵੇਗਾ।"
 
 #~ msgid "Music path:"
 #~ msgstr "ਸੰਗੀਤ ਪਾਥ:"
-
-#~ msgid "Desktop"
-#~ msgstr "ਡੈਸਕਟਾਪ"
-
-#~ msgid "Music"
-#~ msgstr "ਸੰਗੀਤ"
-
-#~ msgid "Pictures"
-#~ msgstr "ਤਸਵੀਰਾਂ"
-
-#~ msgid "Videos"
-#~ msgstr "ਵਿਡੀਓ"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

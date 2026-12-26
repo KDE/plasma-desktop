@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2004-07-03 17:50+0100\n"
 "Last-Translator: KD at KGyfieithu <kyfieithu@dotmon.com>\n"
 "Language-Team: Cymraeg <cy@li.org>\n"
@@ -26,25 +26,39 @@ msgstr ""
 
 #: ui/main.qml:38
 #, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Penbwrdd"
+
+#: ui/main.qml:42
+#, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Penbwrdd %1:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr ""
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:55
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Llwybr do&gfennau:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -54,14 +68,21 @@ msgstr ""
 "Defnyddir y blygell yma yn ragosod i lwytho dogfennau ohono, neu i gadw "
 "dogfennau ynddo."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:68
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Llwybr do&gfennau:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -71,14 +92,21 @@ msgstr ""
 "Defnyddir y blygell yma yn ragosod i lwytho dogfennau ohono, neu i gadw "
 "dogfennau ynddo."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:81
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Llwybr do&gfennau:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -88,14 +116,21 @@ msgstr ""
 "Defnyddir y blygell yma yn ragosod i lwytho dogfennau ohono, neu i gadw "
 "dogfennau ynddo."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:94
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Llwybr do&gfennau:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -105,13 +140,20 @@ msgstr ""
 "Defnyddir y blygell yma yn ragosod i lwytho dogfennau ohono, neu i gadw "
 "dogfennau ynddo."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr ""
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -121,14 +163,21 @@ msgstr ""
 "Defnyddir y blygell yma yn ragosod i lwytho dogfennau ohono, neu i gadw "
 "dogfennau ynddo."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:120
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Llwybr do&gfennau:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -140,14 +189,21 @@ msgstr ""
 "Defnyddir y blygell yma yn ragosod i lwytho dogfennau ohono, neu i gadw "
 "dogfennau ynddo."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:133
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Llwybr do&gfennau:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -157,14 +213,21 @@ msgstr ""
 "Defnyddir y blygell yma yn ragosod i lwytho dogfennau ohono, neu i gadw "
 "dogfennau ynddo."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Llwybr do&gfennau:"
+
+#: ui/main.qml:146
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Llwybr do&gfennau:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, fuzzy, kde-format
 #| msgid ""
 #| "This folder will be used by default to load or save documents from or to."
@@ -195,16 +258,6 @@ msgstr ""
 #~ "cynnwys i'r lleoliad newydd hefyd yn ymysgogol."
 
 #, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Documents path:"
-#~ msgstr "Llwybr do&gfennau:"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Downloads path:"
-#~ msgstr "Llwybr do&gfennau:"
-
-#, fuzzy
 #~| msgid ""
 #~| "This folder will be used by default to load or save documents from or to."
 #~ msgid ""
@@ -216,24 +269,6 @@ msgstr ""
 #, fuzzy
 #~| msgid "D&ocuments path:"
 #~ msgid "Music path:"
-#~ msgstr "Llwybr do&gfennau:"
-
-#~ msgid "Desktop"
-#~ msgstr "Penbwrdd"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Music"
-#~ msgstr "Llwybr do&gfennau:"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Pictures"
-#~ msgstr "Llwybr do&gfennau:"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Videos"
 #~ msgstr "Llwybr do&gfennau:"
 
 #, fuzzy

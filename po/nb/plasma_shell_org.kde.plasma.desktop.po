@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-03-03 11:59+0100\n"
 "Last-Translator: Kjetil Sørlund <translate@sorlund.no>\n"
 "Language-Team: Norwegian Bokmål <l10n-no@nuug.no>\n"
@@ -99,12 +99,6 @@ msgstr "Kopier til utklippstavla"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Vis feildetaljer …"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Åpne %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1223,3 +1217,7 @@ msgstr "Avslutt tilpasning"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Panelfokus-indikator"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Åpne %1"

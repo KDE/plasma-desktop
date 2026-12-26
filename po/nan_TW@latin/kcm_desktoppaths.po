@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-10-06 00:27+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Min Nan Chinese Latin <zh-l10n@lists.slat.org>\n"
@@ -18,25 +18,41 @@ msgstr ""
 "X-Generator: Lokalize 26.11.70\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Desktop folder:"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Toh-bīn tsu-liāu-giap-á:"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Toh-bīn tsu-liāu-giap-á:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr ""
 "Tsit ê tsu-liāu-giap-á iōng-lâi khǹg ē tī toh-bīn khuànn tio̍h ê tòng-àn."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Documents folder:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Bûn-kiānn tsu-liāu-giap-á:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Bûn-kiānn tsu-liāu-giap-á:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
@@ -44,26 +60,42 @@ msgstr ""
 "Tsit ê tsu-liāu-giap-á ē iōng tsò phah-khui á-sī tû-tsûn bûn-kiānn ê ū-siat "
 "uī-tì."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Downloads folder:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Hā-tsài tsu-liāu-giap-á:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Hā-tsài tsu-liāu-giap-á:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr ""
 "Tsit ê tsu-liāu-giap-á ē iōng tsò hā-tsài mi̍h-kiānn ê sî-tsūn ê ū-siat uī-tì."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Videos folder:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Iánn-phìnn tsu-liāu-giap-á:"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Iánn-phìnn tsu-liāu-giap-á:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
@@ -71,13 +103,21 @@ msgstr ""
 "Tsit ê tsu-liāu-giap-á ē iōng tsò phah-khui á-sī tû-tsûn iánn-phìnn tóng-àn "
 "ê ū-siat uī-tì."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Pictures folder:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Tôo-phìnn tsu-liāu-giap-á:"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Tôo-phìnn tsu-liāu-giap-á:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
@@ -85,13 +125,21 @@ msgstr ""
 "Tsit ê tsu-liāu-giap-á ē iōng tsò phah-khui á-sī tû-tsûn tôo-phìnn tóng-àn ê "
 "ū-siat uī-tì."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Music folder:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Im-ga̍k tsu-liāu-giap-á:"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "Im-ga̍k tsu-liāu-giap-á:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
@@ -99,13 +147,21 @@ msgstr ""
 "Tsit ê tsu-liāu-giap-á ē iōng tsò phah-khui á-sī tû-tsûn im-ga̍k tóng-àn ê ū-"
 "siat uī-tì."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Kong-khai tsu-liāu-giap-á:"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Kong-khai tsu-liāu-giap-á:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -115,13 +171,21 @@ msgstr ""
 "Tsit ê tsu-liāu-giap-á ē tī khé-iōng  bāng-lōo hun-hiáng ê sî-tsūn iōng tsò "
 "kong-khai hun-hiáng ê tóng-àn ê ū-siat uī-tì."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Pang-bôo tsu-liāu-giap-á:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Pang-bôo tsu-liāu-giap-á:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
@@ -129,13 +193,21 @@ msgstr ""
 "Tsit ê tsu-liāu-giap-á ē iōng tsò phah-khui á-sī tû-tsûn tóng-àn pang-bôo ê "
 "ū-siat uī-tì."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Tsuan-àn tsu-liāu-giap-á:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Tsuan-àn tsu-liāu-giap-á:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."

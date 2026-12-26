@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # SPDX-FileCopyrightText: 2023-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 01:07+0000\n"
-"PO-Revision-Date: 2026-10-15 12:47+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: inputsequence.cpp:191
 #, kde-format
@@ -64,7 +65,7 @@ msgstr "Vidējā peles poga"
 #, kde-format
 msgctxt "@action:button"
 msgid "Application-defined"
-msgstr "Nosaka programma"
+msgstr "Nosaka lietotne"
 
 #: inputsequence.cpp:233
 #, kde-format
@@ -179,7 +180,7 @@ msgstr "Izvēlieties darbību, nospiežot „%1“:"
 #, kde-format
 msgctxt "@option:radio Set this action to an application-defined type"
 msgid "Defer to application"
-msgstr "Nodot programmai"
+msgstr "Nodot lietotnei"
 
 #: ui/ActionDialog.qml:113
 #, kde-format
@@ -224,7 +225,7 @@ msgid ""
 "This tablet button is forwarded to the focused application, which can decide "
 "how to handle it."
 msgstr ""
-"Šī grafiskās planšetes poga tiek nosūtīta uz fokusā esošo programmu, kas "
+"Šī grafiskās planšetes poga tiek nosūtīta uz fokusā esošo lietotni, kas "
 "izlems tās apstrādi."
 
 #: ui/ActionDialog.qml:244
@@ -728,7 +729,7 @@ msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
 "the pressure values received by applications."
 msgstr ""
-"Šī līkne kontrolē attiecību starp zīmuļa spiedienu un programmu saņemtajām "
+"Šī līkne kontrolē attiecību starp zīmuļa spiedienu un lietotņu saņemtajām "
 "spiediena vērtībām."
 
 #: ui/StylusTab.qml:438

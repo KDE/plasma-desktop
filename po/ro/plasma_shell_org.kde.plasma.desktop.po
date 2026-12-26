@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-06-15 16:28+0100\n"
 "Last-Translator: Sergiu Bivol <sergiu@cip.md>\n"
 "Language-Team: Romanian <kde-i18n-ro@kde.org>\n"
@@ -96,12 +96,6 @@ msgstr "Copiază în clipboard"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Vezi detaliile erorii…"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Deschide %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1235,6 +1229,10 @@ msgstr "Ieși din regim de modificare"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indicator de focalizare a panoului"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Deschide %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

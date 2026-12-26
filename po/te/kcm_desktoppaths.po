@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2009-01-16 22:16+0530\n"
 "Last-Translator: Krishna Babu K <kkrothap@redhat.com>\n"
 "Language-Team: Telugu <en@li.org>\n"
@@ -20,89 +20,138 @@ msgstr ""
 
 #: ui/main.qml:38
 #, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "రంగస్ఠలం"
+
+#: ui/main.qml:42
+#, fuzzy, kde-format
 #| msgid "Des&ktop path:"
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "(&k) రంగస్థలం దారి:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr ""
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:55
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "(&o) పత్రముల దారి:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr ""
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:68
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "(&o) పత్రముల దారి:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr ""
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:81
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "(&o) పత్రముల దారి:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr ""
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:94
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "(&o) పత్రముల దారి:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr ""
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr ""
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:120
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "(&o) పత్రముల దారి:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -110,27 +159,41 @@ msgid ""
 "sharing is enabled."
 msgstr ""
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:133
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "(&o) పత్రముల దారి:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr ""
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "(&o) పత్రముల దారి:"
+
+#: ui/main.qml:146
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "(&o) పత్రముల దారి:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -144,35 +207,7 @@ msgstr ""
 
 #, fuzzy
 #~| msgid "D&ocuments path:"
-#~ msgid "Documents path:"
-#~ msgstr "(&o) పత్రముల దారి:"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Downloads path:"
-#~ msgstr "(&o) పత్రముల దారి:"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
 #~ msgid "Music path:"
-#~ msgstr "(&o) పత్రముల దారి:"
-
-#~ msgid "Desktop"
-#~ msgstr "రంగస్ఠలం"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Music"
-#~ msgstr "(&o) పత్రముల దారి:"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Pictures"
-#~ msgstr "(&o) పత్రముల దారి:"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Videos"
 #~ msgstr "(&o) పత్రముల దారి:"
 
 #, fuzzy

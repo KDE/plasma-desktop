@@ -13,7 +13,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_desktoppaths\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2025-05-30 20:34+0200\n"
 "Last-Translator: Lucia Mrenica <lucia.mrenica@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -25,25 +25,39 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Plocha"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Priečinok plocha:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr ""
 "Tento priečinok obsahuje všetky súbory, ktoré vidíte na pracovnej ploche."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Cesta k dokumentom:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Priečinok s dokumentami:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
@@ -51,26 +65,40 @@ msgstr ""
 "Tento priečinok bude použitý ako štandardný pre načítavanie a ukladanie "
 "vašich dokumentov."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Cesta k stiahnutým súborom:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Priečinok preberania:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr ""
 "Tento priečinok bude použitý ako štandardný pre ukladanie stiahnutých vecí."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Videos"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Videá"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Priečinok s videami:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
@@ -78,13 +106,20 @@ msgstr ""
 "Tento priečinok bude použitý ako štandardný pre načítavanie a ukladanie "
 "filmov."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Obrázky"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Priečinok s obrázkami:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
@@ -92,13 +127,20 @@ msgstr ""
 "Tento priečinok bude použitý ako štandardný pre načítavanie a ukladanie "
 "obrázkov."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Hudba"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "Priečinok s hudbou:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
@@ -106,13 +148,20 @@ msgstr ""
 "Tento priečinok bude použitý ako štandardný pre načítavanie a ukladanie "
 "hudby."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "Public"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Verejné"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Verejný priečinok:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -122,13 +171,20 @@ msgstr ""
 "Tento priečinok bude použitý ako štandardný pre načítavanie a ukladanie "
 "zdieľaných súborov v sieti."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "Templates path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Cesta k šablónam:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Priečinok so šablónami:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
@@ -136,13 +192,21 @@ msgstr ""
 "Tento priečinok bude použitý ako štandardný pre načítavanie a ukladanie "
 "šablón."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Priečinok s projektmi:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Priečinok s projektmi:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -165,12 +229,6 @@ msgstr "Vybrať nové umiestenie"
 #~ "budete chcieť, môžete zmeniť jeho umiestnenie. Jeho obsah bude potom "
 #~ "automaticky presunutý do nového umiestnenia."
 
-#~ msgid "Documents path:"
-#~ msgstr "Cesta k dokumentom:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "Cesta k stiahnutým súborom:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr ""
@@ -179,24 +237,6 @@ msgstr "Vybrať nové umiestenie"
 
 #~ msgid "Music path:"
 #~ msgstr "Cesta k hudbe:"
-
-#~ msgid "Templates path:"
-#~ msgstr "Cesta k šablónam:"
-
-#~ msgid "Desktop"
-#~ msgstr "Plocha"
-
-#~ msgid "Music"
-#~ msgstr "Hudba"
-
-#~ msgid "Pictures"
-#~ msgstr "Obrázky"
-
-#~ msgid "Videos"
-#~ msgstr "Videá"
-
-#~ msgid "Public"
-#~ msgstr "Verejné"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

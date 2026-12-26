@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -18,84 +18,140 @@ msgstr ""
 "X-Crowdin-File-ID: 42453\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Desktop folder:"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "桌面文件夹："
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "桌面文件夹："
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "此文件夹包含您在桌面上看到的所有文件。"
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Documents folder:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "文档文件夹："
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "文档文件夹："
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr "该文件夹将被默认用来打开或者保存文档。"
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Downloads folder:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "下载文件夹："
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "下载文件夹："
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr "该文件夹将被默认用来保存下载到本机的内容。"
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Videos folder:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "视频文件夹："
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "视频文件夹："
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr "该文件夹将被默认用来打开或者保存视频。"
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Pictures folder:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "图片文件夹："
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "图片文件夹："
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr "该文件夹将被默认用来打开或者保存图片。"
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Music folder:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "音乐文件夹："
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "音乐文件夹："
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr "该文件夹将被默认用来打开或者保存音乐。"
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "公共文件夹："
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "公共文件夹："
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -103,25 +159,41 @@ msgid ""
 "sharing is enabled."
 msgstr "启用网络共享时，此文件夹将默认用于公开共享的文件。"
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "模板文件夹："
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "模板文件夹："
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr "该文件夹将被默认用来打开或者保存文件模板。"
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "项目文件夹："
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "项目文件夹："
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."

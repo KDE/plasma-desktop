@@ -3,13 +3,14 @@
 #
 # Maris Nartiss <maris.kde@gmail.com>, 2019.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 12:26+0000\n"
-"PO-Revision-Date: 2026-08-12 11:55+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: code/tools.js:50
 #, kde-format
@@ -48,27 +49,23 @@ msgstr "Rādīt izlasē"
 #, kde-format
 msgctxt "@title:group for configuration dialog page"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt "@label match translation with Kicker's metadata.json"
 msgid "Application Menu"
-msgstr "Programmas"
+msgstr "Lietotņu izvēlne"
 
 #: ConfigGeneral.qml:56
-#, fuzzy, kde-format
-#| msgid "Applications"
+#, kde-format
 msgctxt ""
 "@label match translation with Kickerdash's metadata.json in kdeplasma-addons"
 msgid "Application Dashboard"
-msgstr "Programmas"
+msgstr "Lietotņu panelis"
 
 #: ConfigGeneral.qml:65
-#, fuzzy, kde-format
-#| msgctxt "@title:group prefix for checkbox group"
-#| msgid "Behavior:"
+#, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
 msgstr "Uzvedība:"
@@ -92,9 +89,7 @@ msgid "Expand search to bookmarks, files and emails"
 msgstr "Meklēšanā ietvert grāmatzīmes, datnes un e-pasta vēstules"
 
 #: ConfigGeneral.qml:94
-#, fuzzy, kde-format
-#| msgctxt "@label prefix for a checkbox toggling Dark Mode"
-#| msgid "Appearance:"
+#, kde-format
 msgctxt "@title:group pair of checkboxes"
 msgid "Appearance:"
 msgstr "Izskats:"
@@ -130,29 +125,23 @@ msgid ""
 "This feature uses the complementary colors from your colorscheme, which "
 "usually feature a dark background."
 msgstr ""
-"Šī iespēja izmanto papildu krāsas no ierīces krāsu shēmas, kurām parasti ir "
-"tumšs fons."
+"Šī iespēja izmanto papildkrāsas no jūsu krāsu shēmas, kurām parasti ir tumšs "
+"fons."
 
 #: ConfigGeneral.qml:126
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Show menu entries for:"
-msgstr ""
+msgstr "Rādīt izvēlnes ierakstus:"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Recently used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Recently used"
 msgstr "Nesen lietotie"
 
 #: ConfigGeneral.qml:127
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Sort items in categories by [Recently used | Often used]"
-#| msgid "Often used"
+#, kde-format
 msgctxt "@item:inlistbox Show menu entries for [Recently used | Often used]"
 msgid "Often used"
 msgstr "Biežāk lietotie"
@@ -161,13 +150,13 @@ msgstr "Biežāk lietotie"
 #, kde-format
 msgctxt "@option:check"
 msgid "Recent applications"
-msgstr "Nesenās programmas"
+msgstr "Nesenās lietotnes"
 
 #: ConfigGeneral.qml:136
 #, kde-format
 msgctxt "@option:check"
 msgid "Often used applications"
-msgstr "Biežāk lietotās programmas"
+msgstr "Biežāk lietotās lietotnes"
 
 #: ConfigGeneral.qml:144
 #, kde-format
@@ -209,7 +198,7 @@ msgstr "Jauna!"
 #, kde-format
 msgctxt "@info:whatsthis Accessible description for badge"
 msgid "There is a newly-installed application in this category"
-msgstr "Šī kategorijas satur nesen ieinstalētu programmu"
+msgstr "Šajā kategorijā ir nesen instalēta lietotne"
 
 #: ItemGridDelegate.qml:85
 #, kde-format
@@ -221,7 +210,7 @@ msgstr "Jauna!"
 #, kde-format
 msgctxt "@label Accessible name for badge"
 msgid "Newly-installed application"
-msgstr "Nesen ieinstalēta programma"
+msgstr "Nesen ieinstalēta lietotne"
 
 #: ItemListDelegate.qml:40
 #, kde-format
@@ -239,13 +228,13 @@ msgstr "Palaist"
 #, kde-format
 msgctxt "@info:whatsthis Accessible description for badge"
 msgid "Newly-installed application"
-msgstr "Nesen ieinstalēta programma"
+msgstr "Nesen ieinstalēta lietotne"
 
 #: main.qml:217
 #, kde-format
 msgctxt "@action:inmenu launches kmenuedit"
 msgid "Edit Applications…"
-msgstr "Rediģēt programmas…"
+msgstr "Rediģēt lietotnes…"
 
 #: MenuRepresentation.qml:198
 #, kde-format
@@ -331,7 +320,6 @@ msgstr "Nav atbilstību"
 #~ msgstr "Biežāk lietotie kontakti"
 
 #, fuzzy
-#~| msgid "Search:"
 #~ msgid "Search…"
 #~ msgstr "Meklēt:"
 
@@ -455,7 +443,6 @@ msgstr "Nav atbilstību"
 #~ msgstr "Hibernēt"
 
 #, fuzzy
-#~| msgid "Restart computer"
 #~ msgid "Restart"
 #~ msgstr "Pārstartē datoru"
 

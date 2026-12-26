@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2024-12-20 21:53+0530\n"
 "Last-Translator: kali <skkalwar999@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -107,13 +107,6 @@ msgstr "क्लिप्बोर्ड् प्रति प्रतिल�
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "त्रुटिविवरणं पश्यन्तु..."
-
-#: contents/applet/CompactApplet.qml:87
-#, fuzzy, kde-format
-#| msgid "Open %1"
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "%1 उद्घाटयन्तु"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, fuzzy, kde-format
@@ -1352,6 +1345,12 @@ msgstr "सम्पादन मोडतः निर्गच्छन्त�
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "फलक फोकस सूचक"
+
+#, fuzzy
+#~| msgid "Open %1"
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "%1 उद्घाटयन्तु"
 
 #, fuzzy
 #~| msgid "Wallpaper type:"

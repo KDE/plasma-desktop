@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: KDE 5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-12-24 09:53+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -93,12 +93,6 @@ msgstr "انسخ إلى الحافظة"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "استعرض تفاصيل الخطأ…"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "افتح %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1250,6 +1244,10 @@ msgstr "اخرج من نمط التحرير"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "مؤشر التركيز على اللوحة"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "افتح %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

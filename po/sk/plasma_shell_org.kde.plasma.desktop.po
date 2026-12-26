@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -94,12 +94,6 @@ msgstr "Kopírovať do schránky"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Zobraziť podrobnosti chyby..."
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Otvoriť %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1220,6 +1214,10 @@ msgstr "Ukončiť režim úprav"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indikátor zamerania panela"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Otvoriť %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-12-22 07:44+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -100,12 +100,6 @@ msgstr "Скопировать в буфер обмена"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Подробные сведения об ошибке…"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Открыть %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1245,6 +1239,10 @@ msgstr "Выйти из режима редактирования"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Индикатор получения фокуса панелью"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Открыть %1"
 
 #~ msgctxt ""
 #~ "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"

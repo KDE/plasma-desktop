@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-09-14 17:07+0200\n"
 "Last-Translator: giovanni <g.sora@tiscali.it>\n"
 "Language-Team: Interlingua <kde-i18n-doc@kde.org>\n"
@@ -90,12 +90,6 @@ msgstr "Copia in area de transferentia"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Vide detalios de error..."
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Aperi %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1220,6 +1214,10 @@ msgstr "Exi modo de modificar"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indicator de foco de pannello"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Aperi %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

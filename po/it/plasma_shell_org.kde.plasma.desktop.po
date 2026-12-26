@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-12-22 14:15+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -91,12 +91,6 @@ msgstr "Copia negli appunti"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Visualizza i dettagli dell'errore..."
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Apri %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1221,6 +1215,10 @@ msgstr "Esci dalla modalità di modifica"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indicatore di messa a fuoco dei pannelli"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Apri %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

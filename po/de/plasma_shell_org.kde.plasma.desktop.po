@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-11-29 17:50+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
@@ -94,12 +94,6 @@ msgstr "In die Zwischenablage kopieren"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Fehlerdetails anzeigen …"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "„%1“ öffnen"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1222,6 +1216,10 @@ msgstr "Bearbeitungsmodus verlassen"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indikator für den Fokus der Kontrollleiste"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "„%1“ öffnen"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

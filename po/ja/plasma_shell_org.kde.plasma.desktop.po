@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-07-12 18:32+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-i18n-doc@kde.org>\n"
@@ -97,12 +97,6 @@ msgstr "クリップボードにコピー"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "エラーの詳細を表示..."
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "%1 を開く"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1206,6 +1200,10 @@ msgstr "編集モードを終了"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "パネルフォーカスインジケータ"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "%1 を開く"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

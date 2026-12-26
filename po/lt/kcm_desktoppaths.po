@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_desktoppaths\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-05-01 13:35+0300\n"
 "Last-Translator: Moo <<>>\n"
 "Language-Team: lt <kde-i18n-lt@kde.org>\n"
@@ -21,50 +21,78 @@ msgstr ""
 "X-Generator: Poedit 3.8\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Darbalaukis"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Darbalaukio aplankas:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "Šiame aplanke yra visi failai, kuriuos matote darbalaukyje."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Dokumentų kelias:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Dokumentų aplankas:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr ""
 "Šis aplankas, pagal numatymą, bus naudojamas dokumentų atvėrimui ar įrašymui."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Atsiuntimų kelias:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Atsiuntimų aplankas:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr ""
 "Šis aplankas, pagal numatymą, bus naudojamas atsiųstų elementų įrašymui."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Videos"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Vaizdo įrašai"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Vaizdo įrašų aplankas:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
@@ -72,26 +100,40 @@ msgstr ""
 "Šis aplankas, pagal numatymą, bus naudojamas vaizdo įrašų atvėrimui ar "
 "įrašymui."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Paveikslai"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Paveikslų aplankas:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr ""
 "Šis aplankas, pagal numatymą, bus naudojamas paveikslų atvėrimui ar įrašymui."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Muzika"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "Muzikos aplankas:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
@@ -99,13 +141,20 @@ msgstr ""
 "Šis aplankas, pagal numatymą, bus naudojamas muzikinių failų atvėrimui ar "
 "įrašymui."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "Public"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Vieša"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Viešinių aplankas:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -115,13 +164,20 @@ msgstr ""
 "Šis aplankas, kai yra įjungtas tinklo bendrinimas, pagal numatymą, bus "
 "naudojamas viešai bendrinamiems failams."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "Templates path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Šablonų kelias:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Šablonų aplankas:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
@@ -129,13 +185,21 @@ msgstr ""
 "Šis aplankas, pagal numatymą, bus naudojamas failų šablonų atvėrimui ar "
 "įrašymui."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Projektų aplankas:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Projektų aplankas:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -157,12 +221,6 @@ msgstr "Pasirinkti naują vietą"
 #~ "galite pakeisti šio aplanko vietą. Tuomet ir visas turinys bus taip pat "
 #~ "automatiškai perkeltas į naująją vietą."
 
-#~ msgid "Documents path:"
-#~ msgstr "Dokumentų kelias:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "Atsiuntimų kelias:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr ""
@@ -171,24 +229,6 @@ msgstr "Pasirinkti naują vietą"
 
 #~ msgid "Music path:"
 #~ msgstr "Muzikos kelias:"
-
-#~ msgid "Templates path:"
-#~ msgstr "Šablonų kelias:"
-
-#~ msgid "Desktop"
-#~ msgstr "Darbalaukis"
-
-#~ msgid "Music"
-#~ msgstr "Muzika"
-
-#~ msgid "Pictures"
-#~ msgstr "Paveikslai"
-
-#~ msgid "Videos"
-#~ msgstr "Vaizdo įrašai"
-
-#~ msgid "Public"
-#~ msgstr "Vieša"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

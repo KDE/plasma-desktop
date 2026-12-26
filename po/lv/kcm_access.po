@@ -5,21 +5,22 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007, 2008.
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2007, 2008.
 # SPDX-FileCopyrightText: 2023-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmaccess\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:05+0000\n"
-"PO-Revision-Date: 2026-10-15 13:02+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.1\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcmaccess.cpp:117 kcmaccess.cpp:145
 #, kde-format
@@ -69,7 +70,7 @@ msgstr "Pārvietot peli uz centru"
 #: kcmaccess.cpp:246
 #, kde-format
 msgid "Could not set gsettings for Orca: \"%1\" failed"
-msgstr "Neizdevās iestatīt „gsettings“ priekš „Orca“: „%1“ neizdevās"
+msgstr "Neizdevās iestatīt „Orca“ gsettings: „%1“ neizdevās"
 
 #: kcmaccess.cpp:253
 #, kde-format
@@ -128,7 +129,7 @@ msgstr "Vai ir ieslēgta krāsu akluma korekcija"
 #: kcmaccessibilitydwellclicker.kcfg:13
 #, kde-format
 msgid "Whether Dwell Clicker is enabled"
-msgstr "Vai ir ieslēgts peles klikšķi uz rādītāja apstāšanos"
+msgstr "Vai ir ieslēgta automātiskā klikšķināšana"
 
 #. i18n: ectx: label, entry (DwellClickerDelayTime), group (Effect-dwellclicker)
 #: kcmaccessibilitydwellclicker.kcfg:19
@@ -140,13 +141,13 @@ msgstr "Aizkaves ilgums"
 #: kcmaccessibilitydwellclicker.kcfg:24
 #, kde-format
 msgid "Dwell Time"
-msgstr "Uzturēšanās laiks"
+msgstr "Aiztures laiks"
 
 #. i18n: ectx: label, entry (DwellClickerDwellColor), group (Effect-dwellclicker)
 #: kcmaccessibilitydwellclicker.kcfg:29
 #, kde-format
 msgid "Dwell Color"
-msgstr "Uzturēšanās krāsa"
+msgstr "Aiztures krāsa"
 
 #. i18n: ectx: label, entry (DwellClickerMotionThreshold), group (Effect-dwellclicker)
 #: kcmaccessibilitydwellclicker.kcfg:33
@@ -182,19 +183,19 @@ msgstr "Izslēgt lipīgos taustiņus, kad vienlaicīgi ir nospiesti divi tausti�
 #: kcmaccessibilitykeyboard.kcfg:21
 #, kde-format
 msgid "Beep on a sticky key press"
-msgstr "Pīkstiens, nospiežot lipīgo taustiņu"
+msgstr "Skaņas signāls, nospiežot lipīgo taustiņu"
 
 #. i18n: ectx: label, entry (ToggleKeysBeep), group (Keyboard)
 #: kcmaccessibilitykeyboard.kcfg:25
 #, kde-format
 msgid "Toggle keys beep"
-msgstr "Pārslēgt taustiņu pīkstienus"
+msgstr "Pārslēgt taustiņu skaņas signālus"
 
 #. i18n: ectx: label, entry (KeyboardNotifyModifiers), group (Keyboard)
 #: kcmaccessibilitykeyboard.kcfg:29
 #, kde-format
 msgid "Notify when a keyboard modifier is pressed"
-msgstr "Paziņot, kad ir nospiests tastatūras mēmais taustiņš"
+msgstr "Paziņot, kad ir nospiests tastatūras modificētājtaustiņš"
 
 #. i18n: ectx: label, entry (SlowKeys), group (Keyboard)
 #: kcmaccessibilitykeyboardfilters.kcfg:9
@@ -212,19 +213,19 @@ msgstr "Aizkave, nospiežot taustiņu"
 #: kcmaccessibilitykeyboardfilters.kcfg:17
 #, kde-format
 msgid "Beep on a slow keypress"
-msgstr "Pīkstiens lēnai taustiņu nospiešanai"
+msgstr "Skaņas signāls, lēni nospiežot taustiņu"
 
 #. i18n: ectx: label, entry (SlowKeysAcceptBeep), group (Keyboard)
 #: kcmaccessibilitykeyboardfilters.kcfg:21
 #, kde-format
 msgid "Beep on an accepted keypress"
-msgstr "Pīkstiens, pieņemot taustiņa spiedienu"
+msgstr "Skaņas signāls, pieņemot taustiņa nospiedienu"
 
 #. i18n: ectx: label, entry (SlowKeysRejectBeep), group (Keyboard)
 #: kcmaccessibilitykeyboardfilters.kcfg:25
 #, kde-format
 msgid "Beep on a rejected keypress"
-msgstr "Pīkstiens, noraidot taustiņa spiedienu"
+msgstr "Skaņas signāls, noraidot taustiņa nospiedienu"
 
 #. i18n: ectx: label, entry (BounceKeys), group (Keyboard)
 #: kcmaccessibilitykeyboardfilters.kcfg:29
@@ -242,7 +243,7 @@ msgstr "Lietot aizkavi atkalnospiešanai"
 #: kcmaccessibilitykeyboardfilters.kcfg:37
 #, kde-format
 msgid "Beep if a bounce key event is rejected"
-msgstr "Pīkstēt, ja tiek noraidīts atlecošais taustiņš"
+msgstr "Atskaņot skaņas signālu, ja tiek noraidīts atlecošais taustiņš"
 
 #. i18n: ectx: label, entry (MouseKeys), group (Mouse)
 #: kcmaccessibilitymouse.kcfg:9
@@ -350,7 +351,7 @@ msgstr "Izvēlieties skaņas datni"
 #, kde-format
 msgctxt "@info:usagetip accessible description for button"
 msgid "Opens dialog"
-msgstr "Atver lodziņu"
+msgstr "Atver dialoglodziņu"
 
 #: ui/Bell.qml:91
 #, kde-format
@@ -464,7 +465,7 @@ msgstr "Intensitāte:"
 #, kde-format
 msgctxt "@label Mild color blindness correction intensity"
 msgid "Mild"
-msgstr "Vidēja"
+msgstr "Viegla"
 
 #: ui/ColorblindnessCorrection.qml:104
 #, kde-format
@@ -564,7 +565,7 @@ msgstr[2] "%1 ms"
 #, kde-format
 msgctxt "@label:spinbox Dwell clicker dwell time"
 msgid "Dwell Time:"
-msgstr "Uzturēšanās laiks:"
+msgstr "Aiztures laiks:"
 
 #: ui/DwellClicker.qml:117
 #, kde-format
@@ -579,7 +580,7 @@ msgstr[2] "%1 ms"
 #, kde-format
 msgctxt "@label:button Dwell clicker dwell color"
 msgid "Dwell Color:"
-msgstr "Uzturēšanās krāsa:"
+msgstr "Aiztures krāsa:"
 
 #: ui/Invert.qml:17
 #, kde-format
@@ -591,7 +592,7 @@ msgstr "Invertēt:"
 #, kde-format
 msgctxt "@label Hint for invert effect enable button"
 msgid "Use shortcuts to toggle inverting display and window colors"
-msgstr "Lai pārslēgt displeja un logu krāsu invertēšanu, izmantojiet saīsnes"
+msgstr "Lai pārslēgtu displeja un logu krāsu invertēšanu, izmantojiet saīsnes"
 
 #: ui/Invert.qml:21
 #, kde-format
@@ -717,13 +718,13 @@ msgstr "Noraidīšanas brīdī atskaņot sistēmas zvanu"
 #, kde-format
 msgctxt "@title Category name in sidebar"
 msgid "Zoom & Magnifier"
-msgstr "Tuvinājums un lupa"
+msgstr "Tālummaiņa un lupa"
 
 #: ui/main.qml:34
 #, kde-format
 msgctxt "@title Category name in sidebar"
 msgid "Text Size"
-msgstr ""
+msgstr "Teksta izmērs"
 
 #: ui/main.qml:39
 #, kde-format
@@ -735,7 +736,7 @@ msgstr "Sistēmas zvans"
 #, kde-format
 msgctxt "@title Category name in sidebar"
 msgid "Modifier Keys"
-msgstr "Mēmie taustiņi"
+msgstr "Modificētājtaustiņi"
 
 #: ui/main.qml:51
 #, kde-format
@@ -753,7 +754,7 @@ msgstr "Navigācija ar peli"
 #, kde-format
 msgctxt "@title Category name in sidebar"
 msgid "Dwell Clicker"
-msgstr "Uzturēšanās klikšķinātājs"
+msgstr "Automātiskā klikšķināšana"
 
 #: ui/main.qml:69
 #, kde-format
@@ -799,9 +800,9 @@ msgid ""
 "though they “stick in place” and no longer need to be held down when typing "
 "a keyboard shortcut."
 msgstr ""
-"Modifikācijas taustiņš, piemēram, „Ctrl“, „Shift“, „Alt“ un „Meta“/„Super“/"
-"„Windows“ taustiņš, darbojas tā it kā būtu iesprūdis savā vietā, tāpēc, "
-"mēģinot nospiest taustiņu kombināciju, tas nebūs jātur."
+"Modificētājtaustiņi, piemēram, „Ctrl“, „Shift“, „Alt“ un „Meta“/„Super“/"
+"„Windows“ taustiņš, darbojas tā, it kā būtu iesprūduši savā vietā, tāpēc, "
+"nospiežot taustiņu kombināciju, tie vairs nav jātur."
 
 #: ui/ModifierKeys.qml:39
 #, kde-format
@@ -816,7 +817,7 @@ msgid ""
 "Pressing a modifier key twice will keep it in active state until pressed "
 "again."
 msgstr ""
-"Modifikatora taustiņa nospiešana divas reizes to aktivizēs līdz nākamajai "
+"Modificētājtaustiņa nospiešana divas reizes to aktivizēs līdz nākamajai "
 "nospiešanai."
 
 #: ui/ModifierKeys.qml:60
@@ -829,7 +830,7 @@ msgstr "Izslēgt, nospiežot reizē divus taustiņus"
 #, kde-format
 msgctxt "@option:check"
 msgid "Ring system bell when modifier keys are used"
-msgstr "Kad ir nospiests mēmais taustiņš, atskaņot sistēmas zvanu"
+msgstr "Kad ir nospiests modificētājtaustiņš, atskaņot sistēmas zvanu"
 
 #: ui/ModifierKeys.qml:91
 #, kde-format
@@ -848,14 +849,14 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "The locking keys are Caps Lock, Num Lock, and Scroll Lock."
-msgstr "Slēgtaustiņi ir „Caps Lock“, „Num Lock“ and „Scroll Lock“."
+msgstr "Slēgtaustiņi ir „Caps Lock“, „Num Lock“ un „Scroll Lock“."
 
 #: ui/ModifierKeys.qml:112
 #, kde-format
 msgctxt "@option:check"
 msgid "Show notification when modifier or locking keys are used"
 msgstr ""
-"Parādīt paziņojumu, kad ir nospiests modificēšanas taustiņš vai fiksēšanas "
+"Parādīt paziņojumu, kad ir nospiests modificētājtaustiņš vai fiksēšanas "
 "taustiņš"
 
 #: ui/ModifierKeys.qml:126
@@ -888,14 +889,14 @@ msgid ""
 "<shortcut>1</shortcut>, <shortcut>3</shortcut>, <shortcut>7</shortcut>, and "
 "<shortcut>9</shortcut> allow for diagonal movement."
 msgstr ""
-"Cipartastatūras taustiņš <shortcut>5</shortcut> darbojas kā peles klikškis, "
+"Cipartastatūras taustiņš <shortcut>5</shortcut> darbojas kā peles klikšķis, "
 "ko taustiņš <shortcut>/</shortcut> pārslēdz peles vidējās pogas klikšķim, "
 "<shortcut>*</shortcut> peles labās pogas klikšķim, bet <shortcut>NumLock</"
 "shortcut> peles kreisās pogas klikšķim. Taustiņi <shortcut>2</shortcut>, "
 "<shortcut>4</shortcut>, <shortcut>6</shortcut> un <shortcut>8</shortcut> "
-"ļauj pārvietot peles rādītāju (lejup, pa kreisi, pa labi, augšup). "
-"Taustiņi<shortcut>1</shortcut>, <shortcut>3</shortcut>, <shortcut>7</"
-"shortcut>un <shortcut>9</shortcut> ļauj rādītāju pārvietot diagonāli."
+"ļauj pārvietot peles rādītāju (lejup, pa kreisi, pa labi, augšup). Taustiņi "
+"<shortcut>1</shortcut>, <shortcut>3</shortcut>, <shortcut>7</shortcut> un "
+"<shortcut>9</shortcut> ļauj rādītāju pārvietot diagonāli."
 
 #: ui/MouseNavigation.qml:37
 #, kde-format
@@ -946,7 +947,7 @@ msgstr "Paātrinājuma laiks:"
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Maximum speed:"
-msgstr "Maksimālais ātrums"
+msgstr "Maksimālais ātrums:"
 
 #: ui/MouseNavigation.qml:132
 #, kde-format
@@ -1000,7 +1001,7 @@ msgstr "Tuvinājums:"
 #, kde-format
 msgctxt "@label Normal pointer size"
 msgid "Normal"
-msgstr "Normāls"
+msgstr "Parasts"
 
 #: ui/ShakeCursor.qml:67
 #, kde-format
@@ -1016,14 +1017,15 @@ msgid ""
 "keeps their proportions; on low-resolution screens, some small graphics may "
 "look slightly blurry."
 msgstr ""
+"Ieteicams vairumā gadījumu. Palielina tekstu un visu pārējo, saglabājot "
+"proporcijas; ekrānos ar zemu izšķirtspēju dažas sīkas grafikas var "
+"izskatīties nedaudz izplūdušas."
 
 #: ui/TextSize.qml:18
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Shortcuts…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Display Scale…"
-msgstr "Konfigurēt saīsnes…"
+msgstr "Konfigurēt displeja mērogu…"
 
 #: ui/TextSize.qml:25
 #, kde-format
@@ -1033,14 +1035,15 @@ msgid ""
 "changes can make text no longer fit or look good next to icons and other "
 "elements."
 msgstr ""
+"Piemērots tikai nelielām izmēra izmaiņām. Maina tikai tekstu, tāpēc pēc "
+"lielām izmaiņām teksts var vairs neietilpt vai neizskatīties labi blakus "
+"ikonām un citiem elementiem."
 
 #: ui/TextSize.qml:27
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Shortcuts…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Fonts…"
-msgstr "Konfigurēt saīsnes…"
+msgstr "Konfigurēt fontus…"
 
 #: ui/ZoomMagnifier.qml:24
 #, kde-format
@@ -1064,7 +1067,7 @@ msgstr "Proporcionāli"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Zoom area moves in sync with pointer"
-msgstr "Tuvinājuma apgabali pārvietojas līdz ar peles rādītāju"
+msgstr "Tuvinājuma apgabals pārvietojas līdz ar peles rādītāju"
 
 #: ui/ZoomMagnifier.qml:87
 #, kde-format
@@ -1094,13 +1097,13 @@ msgstr "Peles rādītājs paliek centrēts ekrānā arī pie ekrāna malām"
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Push"
-msgstr "Spiest"
+msgstr "Stumt"
 
 #: ui/ZoomMagnifier.qml:98
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Pointer pushes zoom area at screen edges"
-msgstr "Peles rādītājs spiež tuvinājuma apgabalu pie ekrāna malām"
+msgstr "Peles rādītājs stumj tuvinājuma apgabalu pie ekrāna malām"
 
 #: ui/ZoomMagnifier.qml:102
 #, kde-format
@@ -1124,7 +1127,7 @@ msgstr "Asināt ekrāna saturu, to tuvinot"
 #, kde-format
 msgctxt "@option:check"
 msgid "Zoom all screens at the same time"
-msgstr ""
+msgstr "Tuvināt visus ekrānus vienlaicīgi"
 
 #: ui/ZoomMagnifier.qml:151
 #, kde-format
@@ -1193,13 +1196,13 @@ msgstr "Tālummaiņas koeficients:"
 #, kde-format
 msgctxt "@label"
 msgid "Scroll gesture modifier keys:"
-msgstr "Ritināšanas žestu modifikatora taustiņi:"
+msgstr "Ritināšanas žestu modificētājtaustiņi:"
 
 #: ui/ZoomMagnifier.qml:318
 #, kde-format
 msgctxt "@label Hint for scroll gestures"
 msgid "Scroll while modifier keys are pressed to zoom"
-msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
+msgstr "Lai tuvinātu, ritiniet, turot nospiestus modificētājtaustiņus"
 
 #~ msgctxt "@label:valuesuffix acceleration time spinbox %1 is value"
 #~ msgid "%1 ms"
@@ -1463,7 +1466,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ "sistēmu"
 
 #, fuzzy
-#~| msgid "Acceptance dela&y:"
 #~ msgid "Acceleration profile:"
 #~ msgstr "Aiztures &ilgums:"
 
@@ -1476,7 +1478,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ msgstr "andris.m@delfi.lv, locale@aleksejs.id.lv"
 
 #, fuzzy
-#~| msgid "KDE Accessibility Tool"
 #~ msgid "Accessibility"
 #~ msgstr "KDE pieejamības nodrošināšanas rīki"
 
@@ -1490,10 +1491,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ msgstr "Autors"
 
 #, fuzzy
-#~| msgid ""
-#~| "If this option is checked, the default system bell will be used. See the "
-#~| "\"System Bell\" control module for how to customize the system bell. "
-#~| "Normally, this is just a \"beep\"."
 #~ msgid ""
 #~ "If this option is checked, the default system bell will be used. Usually, "
 #~ "this is just a \"beep\"."
@@ -1503,12 +1500,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ "Parasti, tasvienkārši \"pīkst\"."
 
 #, fuzzy
-#~| msgid ""
-#~| "<p>Check this option if you want to use a customized bell, playing a "
-#~| "sound file. If you do this, you will probably want to turn off the "
-#~| "system bell.</p><p> Please note that on slow machines this may cause a "
-#~| "\"lag\" between the event causing the bell and the sound being played.</"
-#~| "p>"
 #~ msgid ""
 #~ "Check this option if you want to use a customized bell, playing a sound "
 #~ "file. If you do this, you will probably want to turn off the system bell."
@@ -1538,10 +1529,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ msgstr "Izvēlēties..."
 
 #, fuzzy
-#~| msgid ""
-#~| "This option will turn on the \"visible bell\", i.e. a visible "
-#~| "notification shown every time that normally just a bell would occur. "
-#~| "This is especially useful for deaf people."
 #~ msgid ""
 #~ "This option will turn on the \"visual bell\", i.e. a visual notification "
 #~ "shown every time that normally just a bell would occur. This is "
@@ -1552,7 +1539,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ "cilvēkiem ar dzirdes traucējumiem."
 
 #, fuzzy
-#~| msgid "&Use visible bell"
 #~ msgid "&Use visual bell"
 #~ msgstr "&Lietot redzamo zvanu"
 
@@ -1600,14 +1586,10 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ msgstr "Lietot atkal&nospiešanas aizturi"
 
 #, fuzzy
-#~| msgid "Activation Gestures"
 #~ msgid "Activation &Gestures"
 #~ msgstr "Aktivācijas žesti"
 
 #, fuzzy
-#~| msgid ""
-#~| "Use the system bell whenever a gesture is used to turn an accessibility "
-#~| "feature on or off"
 #~ msgid ""
 #~ "Use the system bell whenever a gesture is used to toggle an accessibility "
 #~ "feature"
@@ -1627,9 +1609,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ "tiks vienmēr piemēroti bez apstiprināšanas."
 
 #, fuzzy
-#~| msgid ""
-#~| "Show a confirmation dialog whenever a keyboard accessibility feature is "
-#~| "turned on or off"
 #~ msgid ""
 #~ "Show a confirmation dialog whenever a keyboard accessibility feature is "
 #~ "toggled"
@@ -1638,9 +1617,6 @@ msgstr "Tālummaiņai ritiniet, turiet nospiestus modifikatora taustiņus"
 #~ "tastatūras pieejamības iespēja"
 
 #, fuzzy
-#~| msgid ""
-#~| "Use KDE's system notification mechanism whenever a keyboard "
-#~| "accessibility feature is turned on or off"
 #~ msgid ""
 #~ "Use Plasma's notification mechanism whenever a keyboard accessibility "
 #~ "feature is toggled"

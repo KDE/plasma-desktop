@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2006-10-01 21:18+0000\n"
 "Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
@@ -19,89 +19,138 @@ msgstr ""
 
 #: ui/main.qml:38
 #, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Иш столи"
+
+#: ui/main.qml:42
+#, fuzzy, kde-format
 #| msgid "Desktop Menu"
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Иш столи менюси"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr ""
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Desktop %1:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Иш столи %1:"
+
+#: ui/main.qml:55
 #, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Иш столи %1:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr ""
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Desktop %1:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Иш столи %1:"
+
+#: ui/main.qml:68
 #, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Иш столи %1:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr ""
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Desktop %1:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Иш столи %1:"
+
+#: ui/main.qml:81
 #, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Иш столи %1:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr ""
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Desktop %1:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Иш столи %1:"
+
+#: ui/main.qml:94
 #, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Иш столи %1:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Autostart"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Авто-бошлаш"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr ""
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr ""
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "Autostart"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Авто-бошлаш"
+
+#: ui/main.qml:120
 #, fuzzy, kde-format
 #| msgid "Autostart"
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Авто-бошлаш"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -109,27 +158,41 @@ msgid ""
 "sharing is enabled."
 msgstr ""
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "Desktop %1:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Иш столи %1:"
+
+#: ui/main.qml:133
 #, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Иш столи %1:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr ""
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgid "Desktop %1:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Иш столи %1:"
+
+#: ui/main.qml:146
 #, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Иш столи %1:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -147,37 +210,9 @@ msgstr ""
 #~ msgstr "Иш столи %1:"
 
 #, fuzzy
-#~| msgid "Desktop %1:"
-#~ msgid "Documents path:"
-#~ msgstr "Иш столи %1:"
-
-#, fuzzy
-#~| msgid "Desktop %1:"
-#~ msgid "Downloads path:"
-#~ msgstr "Иш столи %1:"
-
-#, fuzzy
 #~| msgid "Autostart"
 #~ msgid "Music path:"
 #~ msgstr "Авто-бошлаш"
-
-#~ msgid "Desktop"
-#~ msgstr "Иш столи"
-
-#, fuzzy
-#~| msgid "Autostart"
-#~ msgid "Music"
-#~ msgstr "Авто-бошлаш"
-
-#, fuzzy
-#~| msgid "Desktop %1:"
-#~ msgid "Pictures"
-#~ msgstr "Иш столи %1:"
-
-#, fuzzy
-#~| msgid "Desktop %1:"
-#~ msgid "Videos"
-#~ msgstr "Иш столи %1:"
 
 #, fuzzy
 #~| msgid "Autostart"

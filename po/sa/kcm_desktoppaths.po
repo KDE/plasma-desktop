@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2024-12-25 19:45+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -20,84 +20,140 @@ msgstr ""
 "X-Generator: Lokalize 24.08.2\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Desktop folder:"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "डेस्कटॉप् पुटम् :"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "डेस्कटॉप् पुटम् :"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "अस्मिन् पुटे भवता भवतः डेस्कटॉप् मध्ये दृश्यमानानि सर्वाणि सञ्चिकानि सन्ति ।"
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Documents folder:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "दस्तावेजपुटम् :"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "दस्तावेजपुटम् :"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr "दस्तावेजान् उद्घाटयितुं वा रक्षितुं वा पूर्वनिर्धारितरूपेण एतत् पुटं उपयुज्यते ।"
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Downloads folder:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "डाउनलोड्स् समुच्चय:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "डाउनलोड्स् समुच्चय:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr "भवतः डाउनलोड् कृतानि वस्तूनि रक्षितुं पूर्वनिर्धारितरूपेण एतत् पुटं उपयुज्यते ।"
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Videos folder:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Videos पुटम् :"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Videos पुटम् :"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr "एतत् पुटं पूर्वनिर्धारितरूपेण विडियो सञ्चिकाः उद्घाटयितुं वा रक्षितुं वा उपयुज्यते ।"
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Pictures folder:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "चित्रपुटम् :"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "चित्रपुटम् :"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr "इदं पुटं पूर्वनिर्धारितरूपेण चित्रसञ्चिकाः उद्घाटयितुं वा रक्षितुं वा उपयुज्यते ।"
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Music folder:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "संगीतपुटम् :"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "संगीतपुटम् :"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr "एतत् पुटं पूर्वनिर्धारितरूपेण सङ्गीतसञ्चिकाः उद्घाटयितुं वा रक्षितुं वा उपयुज्यते ।"
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "सार्वजनिकपुटम् :"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "सार्वजनिकपुटम् :"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -107,19 +163,35 @@ msgstr ""
 "यदा संजालसाझेदारी सक्षमा भवति तदा सार्वजनिकरूपेण साझासञ्चिकानां कृते एतत् पुटं "
 "पूर्वनिर्धारितरूपेण उपयुज्यते ।"
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "टेम्पलेट्स फोल्डर:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "टेम्पलेट्स फोल्डर:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr "सञ्चिकासारूप्याणि उद्घाटयितुं वा रक्षितुं वा पूर्वनिर्धारितरूपेण एतत् पुटं उपयुज्यते ।"
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Pictures folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "चित्रपुटम् :"
+
+#: ui/main.qml:146
 #, fuzzy, kde-format
 #| msgctxt "@label:textbox"
 #| msgid "Pictures folder:"
@@ -127,7 +199,7 @@ msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "चित्रपुटम् :"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip and accessible description"
 #| msgid "This folder will be used by default to open or save documents."

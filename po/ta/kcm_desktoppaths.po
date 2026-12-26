@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-05-02 18:41+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -18,84 +18,133 @@ msgstr ""
 "X-Generator: Lokalize 26.04.0\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "பணிமேடை"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "பணிமேடை அடைவு:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "பணிமேடையில் காட்டப்படும் கோப்புகளை இது கொண்டிருக்கும்."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "ஆவணங்களுக்கான பாதை:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "ஆவணங்களுக்கான அடைவு:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr "ஆவணங்களை ஏற்ற/சேமிக்க பயன்படும் இயல்பிருப்பு அடைவிது."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "பதிவிறக்கங்களுக்கான பாதை:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "பதிவிறக்க அடைவு:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr "உங்கள் பதிவிறக்கங்களை சேமிக்க பயன்படும் இயல்பிருப்பு அடைவிது."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Videos"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "ஒளிக்காட்சிகள்"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "நிகழ்பட அடைவு:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr "நிகழ்படங்களை ஏற்ற/சேமிக்க பயன்படும் இயல்பிருப்பு அடைவிது."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "படங்கள்"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "படங்களுக்கான அடைவு:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr "படங்களை ஏற்ற/சேமிக்க பயன்படும் இயல்பிருப்பு அடைவிது."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "பாடல்கள்"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "பாடல் அடைவு:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr "பாடல்களை ஏற்ற/சேமிக்க பயன்படும் இயல்பிருப்பு அடைவிது."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "Public"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "பொதுவானவை"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "பொது அடைவு:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -105,25 +154,40 @@ msgstr ""
 "பிணையப் பகிர்வு இயக்கப்பட்டிருக்கையில் பொதுவாகப் பகிரப்படும் கோப்புகளுக்கு இவ்வடைவு "
 "பயன்படுத்தப்படும்."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "Templates path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "வார்ப்புருகளுக்கான பாதை:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "வார்ப்புரு அடைவு:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr "வார்ப்புருகளை ஏற்ற/சேமிக்க பயன்படும் இயல்பிருப்பு அடைவிது."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "திட்டப்பணிகளுக்கான அடைவு:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "திட்டப்பணிகளுக்கான அடைவு:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -146,36 +210,12 @@ msgstr "புதிய இடத்தைத் தேர்ந்தெடு"
 #~ "பணிமேடையில் காட்டப்படும் கோப்புகளை இந்த அடைவு கொண்டிருக்கும். இந்த அடைவின் "
 #~ "இருப்பிடத்தை மாற்றினால், அதில் உள்ள உருப்படிகள் தானாகவே புது இடத்திற்கு நகர்த்தப்படும்."
 
-#~ msgid "Documents path:"
-#~ msgstr "ஆவணங்களுக்கான பாதை:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "பதிவிறக்கங்களுக்கான பாதை:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr "படங்களை ஏற்ற/சேமிக்க பயன்படும் இயல்பிருப்பு அடைவாக இவ்வடைவு பயன்படுத்தப்படும்."
 
 #~ msgid "Music path:"
 #~ msgstr "பாடல்களுக்கான பாதை:"
-
-#~ msgid "Templates path:"
-#~ msgstr "வார்ப்புருகளுக்கான பாதை:"
-
-#~ msgid "Desktop"
-#~ msgstr "பணிமேடை"
-
-#~ msgid "Music"
-#~ msgstr "பாடல்கள்"
-
-#~ msgid "Pictures"
-#~ msgstr "படங்கள்"
-
-#~ msgid "Videos"
-#~ msgstr "ஒளிக்காட்சிகள்"
-
-#~ msgid "Public"
-#~ msgstr "பொதுவானவை"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

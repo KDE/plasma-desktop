@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-12-22 17:18+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
@@ -92,12 +92,6 @@ msgstr "Panoya Kopyala"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Hata Ayrıntılarını Görüntüle…"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Aç: %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1215,6 +1209,10 @@ msgstr "Düzenleme Kipinden Çık"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Panel Odağı Göstergesi"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Aç: %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

@@ -3,13 +3,14 @@
 #
 # Maris Nartiss <maris.kde@gmail.com>, 2019.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-23 00:50+0000\n"
-"PO-Revision-Date: 2026-01-16 18:23+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ConfigOverlay.qml:368
 #, kde-format
@@ -44,12 +45,10 @@ msgid "Spacer width"
 msgstr "Atdalītāja platums"
 
 #: ConfigOverlay.qml:410
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Spacer width"
+#, kde-format
 msgctxt "@label:spinbox"
 msgid "Spacer height"
-msgstr "Atdalītāja platums"
+msgstr "Atdalītāja augstums"
 
 #: ConfigOverlay.qml:433
 #, kde-format
@@ -70,4 +69,4 @@ msgstr "Atvērt paneļa konfigurēšanas saskarni"
 #, kde-format
 msgctxt "@action:button opens widget explorer"
 msgid "Add Widgets…"
-msgstr "Pievienot logdaļas…"
+msgstr "Pievienot logrīkus…"

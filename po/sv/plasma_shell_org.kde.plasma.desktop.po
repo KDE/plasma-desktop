@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-08-21 19:54+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -90,12 +90,6 @@ msgstr "Kopiera till klippbordet"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Visa felinformation…"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Öppna %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1216,6 +1210,10 @@ msgstr "Avsluta redigeringsläge"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Panelfokuseringsindikator"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Öppna %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # SPDX-FileCopyrightText: 2023-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-10-15 12:52+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Poedit 3.10\n"
 
 #: kcm.cpp:57
 #, kde-format
@@ -52,8 +53,8 @@ msgid ""
 "Error while loading default values. Failed to set some options to their "
 "default values."
 msgstr ""
-"Kļūda, ielādējot noklusējuma vērtības. Neizdevās iestatīt to noklusējuma "
-"vērtības."
+"Kļūda, ielādējot noklusējuma vērtības. Neizdevās dažām opcijām iestatīt "
+"noklusējuma vērtības."
 
 #: kcm.cpp:149
 #, kde-format
@@ -67,7 +68,7 @@ msgstr ""
 #: kcm.cpp:162
 #, kde-format
 msgid "Pointer device disconnected. Closed its setting dialog."
-msgstr "Rādītājierīce ir atvienota. Aizvērts tās iestatījumu lodziņš."
+msgstr "Rādītājierīce ir atvienota. Aizvērts tās iestatījumu dialoglodziņš."
 
 #: kcm.cpp:164
 #, kde-format
@@ -102,7 +103,7 @@ msgstr "Ierīce:"
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "General:"
-msgstr "Pamata:"
+msgstr "Vispārīgi:"
 
 #: ui/main.qml:111
 #, kde-format
@@ -111,26 +112,22 @@ msgid "Enable device"
 msgstr "Ieslēgt ierīci"
 
 #: ui/main.qml:128
-#, fuzzy, kde-format
-#| msgctxt "option:check"
-#| msgid "Disable while typing"
+#, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "Disable while:"
-msgstr "Izslēgt rakstīšanas laikā"
+msgstr "Izslēgt:"
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Disable while mouse is connected"
+#, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Mouse is connected"
-msgstr "Izslēgt, kad ir pievienota pele"
+msgstr "Kad ir pievienota pele"
 
 #: ui/main.qml:149
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Typing; re-enable after:"
-msgstr ""
+msgstr "Rakstot; atkal ieslēgt pēc:"
 
 #: ui/main.qml:150
 #, kde-format
@@ -143,27 +140,27 @@ msgstr "Šis iestatījums var traucēt videospēlēs."
 msgctxt "short for millisecond(s)"
 msgid "%1 ms"
 msgid_plural "%1 ms"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%1 ms"
+msgstr[1] "%1 ms"
+msgstr[2] "%1 ms"
 
 #: ui/main.qml:181 ui/main.qml:235
 #, kde-format
 msgctxt "short for millisecond(s)"
 msgid "ms"
-msgstr ""
+msgstr "ms"
 
 #: ui/main.qml:204
 #, kde-format
 msgctxt "@option:check Completes the sentence 'Disable while:'"
 msgid "Using trackpoint; re-enable after:"
-msgstr ""
+msgstr "Lietojot „TrackPoint“; atkal ieslēgt pēc:"
 
 #: ui/main.qml:254
 #, kde-format
 msgctxt "@title:group"
 msgid "Left and right buttons:"
-msgstr "Kreisa un labā poga:"
+msgstr "Kreisā un labā poga:"
 
 #: ui/main.qml:257
 #, kde-format
@@ -175,7 +172,7 @@ msgstr "Mainīt vietām (kreisās rokas režīms)"
 #, kde-format
 msgctxt "@option:check 'both' refers to the left and right buttons'"
 msgid "Press both simultaneously to middle-click"
-msgstr "Spiest kopā kreiso un labo taustiņu kā peles vidējo pogu"
+msgstr "Vidējais klikšķis, vienlaicīgi nospiežot abas pogas"
 
 #: ui/main.qml:288
 #, kde-format
@@ -185,8 +182,7 @@ msgid ""
 "needed to correctly detect simultaneous left and right button presses."
 msgstr ""
 "Šis iestatījums par 50 ms palielinās peles klikšķa aizturi. Garāka aizture "
-"ir nepieciešama, lai korekti noteiktu reizē nospiestu kreiso un labo "
-"taustiņu."
+"ir nepieciešama, lai korekti noteiktu reizē nospiestu kreiso un labo pogu."
 
 #: ui/main.qml:289
 #, kde-format
@@ -195,8 +191,8 @@ msgid ""
 "This setting is not available while “Right-click by pressing anywhere with "
 "two fingers” is selected."
 msgstr ""
-"Šis iestatījums nav pieejams, kad ir atlasīts „Labais klikšķis ar divu "
-"pirkstu pieskārienu jebkurā vietā“."
+"Šis iestatījums nav pieejams, kad ir atlasīts „Labais klikšķis, nospiežot ar "
+"diviem pirkstiem jebkurā vietā“."
 
 #: ui/main.qml:298
 #, kde-format
@@ -313,7 +309,7 @@ msgctxt ""
 "@option:radio Completes the sentence 'right-click by pressing with two "
 "fingers'"
 msgid "Pressing anywhere with two fingers"
-msgstr "Pieskaroties uz jebkur skārienpaliktņa ar diviem pirkstiem"
+msgstr "Nospiežot ar diviem pirkstiem jebkurā vietā"
 
 #: ui/main.qml:600
 #, kde-format

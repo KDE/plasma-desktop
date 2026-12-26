@@ -4,21 +4,22 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2023, 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:27+0000\n"
-"PO-Revision-Date: 2026-03-03 13:23+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.12.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
 #: smserversettings.kcfg:9
@@ -30,19 +31,19 @@ msgstr "Apstiprināt izrakstīšanos"
 #: smserversettings.kcfg:13
 #, kde-format
 msgid "Default leave option"
-msgstr "Noklusētā iziešanas darbība"
+msgstr "Noklusējuma iziešanas darbība"
 
 #. i18n: ectx: label, entry (loginMode), group (General)
 #: smserversettings.kcfg:22
 #, kde-format
 msgid "On login"
-msgstr "Ierakstoties"
+msgstr "Pierakstoties"
 
 #. i18n: ectx: label, entry (excludeApps), group (General)
 #: smserversettings.kcfg:26
 #, kde-format
 msgid "Applications to be excluded from session"
-msgstr "Programmas, kuras neiekļaut sesijā"
+msgstr "Lietotnes, kuras neiekļaut sesijā"
 
 #: ui/main.qml:30
 #, kde-format
@@ -72,7 +73,7 @@ msgstr ""
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart Now"
-msgstr "Pārstartēt"
+msgstr "Pārstartēt tagad"
 
 #: ui/main.qml:45
 #, kde-format
@@ -117,18 +118,16 @@ msgid "Session Restore"
 msgstr "Atjaunot sesiju"
 
 #: ui/main.qml:79
-#, fuzzy, kde-format
-#| msgid "On login"
+#, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
-msgstr "Ierakstoties"
+msgstr "Pierakstoties:"
 
 #: ui/main.qml:82
-#, fuzzy, kde-format
-#| msgid "Restore &manually saved session"
+#, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
-msgstr "Atjaunot &manuāli saglabāto sesiju"
+msgstr "Atjaunot lietotnes no iepriekšējās sesijas"
 
 #: ui/main.qml:93
 #, kde-format
@@ -137,22 +136,17 @@ msgid ""
 "When you log back in, Plasma will automatically reopen applications and "
 "windows that were running when you last logged out."
 msgstr ""
+"Kad atkal pierakstāties, „Plasma“ automātiski no jauna atver lietotnes un "
+"logus, kas bija atvērti, kad pēdējo reizi izrakstījāties."
 
 #: ui/main.qml:101
-#, fuzzy, kde-format
-#| msgid "Restore &manually saved session"
+#, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
-msgstr "Atjaunot &manuāli saglabāto sesiju"
+msgstr "Atjaunot manuāli saglabāto sesiju"
 
 #: ui/main.qml:112
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <interface>Save Session</interface> button will appear in the "
-#| "<interface>Application Launcher</interface> menu. When you click it, "
-#| "Plasma will remember the apps that are open and restore them on the next "
-#| "login. Click it again to replace the set of remembered apps."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Adds a <interface>Save Session</interface> button to the "
@@ -160,29 +154,22 @@ msgid ""
 "will remember the open apps and restore them on the next login. Click it "
 "again to replace the set of remembered apps."
 msgstr ""
-"Izvēlnē <interface>Programmu palaidējs</interface> parādīsies poga "
-"<interface>Saglabāt sesiju</interface>. Uz tās nospiežot, „Plasma“ "
-"atcerēsies atvērtās programmas un tās atjaunos nākamajā ieslēgšanās reizē. "
-"Spiediet vēlreiz, lai nomainīt atjaunojamās programmas."
+"Pievieno izvēlnei <interface>Lietotņu palaidējs</interface> pogu "
+"<interface>Saglabāt sesiju</interface>. Kad uz tās noklikšķināt, „Plasma“ "
+"atceras atvērtās lietotnes un atjauno tās nākamajā pierakstīšanās reizē. "
+"Noklikšķiniet vēlreiz, lai aizstātu atcerēto lietotņu kopu."
 
 #: ui/main.qml:121
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:radio Here 'session' refers to the technical concept of session "
-#| "restoration, whereby the windows that were open on logout are re-opened "
-#| "on the next login"
-#| msgid "Start with an empty session"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Sākt ar tukšu sesiju"
 
 #: ui/main.qml:134
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
-msgstr "Ignorētās programmas:"
+msgstr "Konfigurēt ignorētās lietotnes…"
 
 #: ui/main.qml:148
 #, kde-format
@@ -192,54 +179,52 @@ msgid ""
 "apps. Use each application's desktop file identifier (e.g. org.kde.kate."
 "desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgstr ""
+"Neļauj norādītajām lietotnēm automātiski palaisties kopā ar citām sesijā "
+"atjaunotajām lietotnēm. Norādiet lietotnes darbvirsmas datnes identifikatoru "
+"(piem., org.kde.kate.desktop) vai — XWayland lietotnēm — tās izpildāmās "
+"datnes nosaukumu (piem., xterm)."
 
 #: ui/main.qml:158
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
-msgstr "Ignorētās programmas:"
+msgstr "Ignorētās lietotnes"
 
 #: ui/main.qml:171
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr ""
+msgstr "Ievadiet lietotni (piem., org.kde.kate.desktop vai xterm)"
 
 #: ui/main.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
-msgstr "Ignorētās programmas:"
+msgstr "Ignorēt šo lietotni"
 
 #: ui/main.qml:179
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
-msgstr "Ignorētās programmas:"
+msgstr "Pievienot „%1“ ignorēto lietotņu sarakstam"
 
 #: ui/main.qml:180
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
-msgstr ""
+msgstr "Pievienot lietotni ignorēto lietotņu sarakstam"
 
 #: ui/main.qml:214
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "Noņemt"
 
 #: ui/main.qml:215
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
-msgstr ""
+msgstr "Noņemt „%1“ no ignorēto lietotņu saraksta"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"
@@ -321,24 +306,20 @@ msgstr ""
 #~ "atslēgšanās pēc noklusējuma."
 
 #, fuzzy
-#~| msgid "Default Leave Option"
 #~ msgid "Default option:"
 #~ msgstr "Noklusētā pamešanas darbība"
 
 #, fuzzy
-#~| msgid "&Restart computer"
 #~ msgctxt "@option:radio"
 #~ msgid "Restart"
 #~ msgstr "&Pārstartēt datoru"
 
 #, fuzzy
-#~| msgid "Conf&irm logout"
 #~ msgctxt "@option:check"
 #~ msgid "Confirm logout"
 #~ msgstr "Apst&iprināt atslēgšanos"
 
 #, fuzzy
-#~| msgid "&End current session"
 #~ msgctxt ""
 #~ "@option:radio Here 'session' refers to the technical concept of session "
 #~ "restoration, whereby the windows that were open on logout are re-opened "
@@ -347,19 +328,16 @@ msgstr ""
 #~ msgstr "&Beigt pašreizējo sesiju"
 
 #, fuzzy
-#~| msgid "&Restart computer"
 #~ msgctxt "@option:radio"
 #~ msgid "Restart computer"
 #~ msgstr "&Pārstartēt datoru"
 
 #, fuzzy
-#~| msgid "&Turn off computer"
 #~ msgctxt "@option:radio"
 #~ msgid "Turn off computer"
 #~ msgstr "&Izslēgt datoru"
 
 #, fuzzy
-#~| msgid "Restore &manually saved session"
 #~ msgctxt ""
 #~ "@option:radio Here 'session' refers to the technical concept of session "
 #~ "restoration, whereby the windows that were open on logout are re-opened "
@@ -377,18 +355,15 @@ msgstr ""
 #~ "netiks palaistas. Piemēram 'xterm:konsole' vai 'xterm,konsole'."
 
 #, fuzzy
-#~| msgid "O&ffer shutdown options"
 #~ msgctxt "@option:check"
 #~ msgid "Offer shutdown options"
 #~ msgstr "&Piedāvāt izslēgšanas variantus"
 
 #, fuzzy
-#~| msgid "O&ffer shutdown options"
 #~ msgid "Offer shutdown options"
 #~ msgstr "&Piedāvāt izslēgšanas variantus"
 
 #, fuzzy
-#~| msgid "Restore &previous session"
 #~ msgid "Desktop Session"
 #~ msgstr "Atjaunot ie&priekšējo sesiju"
 
@@ -445,6 +420,5 @@ msgstr ""
 #~ msgstr "Programmas, kuras &neiekļaut sesijās:"
 
 #, fuzzy
-#~| msgid "Session Manager"
 #~ msgid "Window Manager"
 #~ msgstr "Sesiju pārvaldnieks"

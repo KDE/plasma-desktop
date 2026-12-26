@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2025-03-15 07:18+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -108,13 +108,6 @@ msgstr "Salin ke Papan Klip"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Tampilan Detail Galat..."
-
-#: contents/applet/CompactApplet.qml:87
-#, fuzzy, kde-format
-#| msgid "Open %1"
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Buka %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, fuzzy, kde-format
@@ -1343,6 +1336,12 @@ msgstr "Keluar Mode Edit"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indikator Fokus Panel"
+
+#, fuzzy
+#~| msgid "Open %1"
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Buka %1"
 
 #, fuzzy
 #~| msgid "Wallpaper type:"

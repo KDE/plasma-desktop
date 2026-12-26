@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # SPDX-FileCopyrightText: 2023-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-08-12 11:48+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:25
 #, kde-format
@@ -50,7 +51,7 @@ msgstr "Ļaut „Plasma“ parādīt:"
 #, kde-format
 msgctxt "Part of the sentence 'Allow Plasma to show panel and widget tooltips'"
 msgid "Panel and widget tooltips"
-msgstr "Paneļu un logdaļu paskaidres"
+msgstr "Paneļu un logrīku rīkpadomus"
 
 #: ui/main.qml:63
 #, kde-format
@@ -61,9 +62,9 @@ msgid ""
 "tooltips displayed when hovering over individual buttons and other user "
 "interface elements."
 msgstr ""
-"Atļauj „Plasma“ paneļiem un darbvirsmas logdaļām, pārliekot peles rādītāju, "
-"parādīt aprakstošas paskaidres. Šis iestatījums neietekmē mazās paskaidres, "
-"kas redzamas, pārliekot peles rādītāju pāri atsevišķām pogām un citiem "
+"Atļauj „Plasma“ paneļiem un darbvirsmas logrīkiem, pārliekot peles rādītāju, "
+"parādīt aprakstošus rīkpadomus. Šis iestatījums neietekmē mazos rīkpadomus, "
+"kas redzami, pārliekot peles rādītāju pāri atsevišķām pogām un citiem "
 "saskarnes elementiem."
 
 #: ui/main.qml:70
@@ -71,7 +72,7 @@ msgstr ""
 msgctxt ""
 "Part of the sentence 'Allow Plasma to show OSD popups for status changes'"
 msgid "OSD popups for status changes"
-msgstr "Mainot statusu, rādīt virsekrāna paziņojumus (OSD)"
+msgstr "Virsekrāna paziņojumus (OSD) par statusa izmaiņām"
 
 #: ui/main.qml:81
 #, kde-format
@@ -80,8 +81,8 @@ msgid ""
 "Allows all Plasma widgets to show on-screen display (OSD) popups for changes "
 "like volume and brightness level, or audio device switching."
 msgstr ""
-"Ļaut „Plasma“ logdaļai parādīt virsekrāna paziņojumus, kad maināt skaļumu, "
-"ekrāna gaišumu, pārslēdzat audio ierīci u.c."
+"Ļauj visiem „Plasma“ logrīkiem parādīt virsekrāna paziņojumus (OSD), kad "
+"mainās skaļums, ekrāna spilgtums, tiek pārslēgta audio ierīce u.c."
 
 #: ui/main.qml:88
 #, kde-format
@@ -115,7 +116,7 @@ msgstr "Ritina vienu lapu augšup vai lejup"
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Middle-click to scroll to clicked location"
-msgstr "Vidējais klikšķis pārvieto un noklikšķinātās vietas"
+msgstr "Vidējais klikšķis ritina līdz noklikšķinātajai vietai"
 
 #: ui/main.qml:129
 #, kde-format
@@ -133,7 +134,7 @@ msgid ""
 "setting for enabling and disabling it."
 msgstr ""
 "Šis iestatījums ieslēdz vai izslēdz pārejas animāciju, kad ritināt ar peles "
-"rullīti vai tastatūru. Dažas programmas šo iestatījumu var ignorēt, jo "
+"rullīti vai tastatūru. Dažas lietotnes šo iestatījumu var ignorēt, jo "
 "neatbalsta gludo ritināšanu vai tām ir savi iestatījumi šīs funkcijas "
 "ieslēgšanai vai izslēgšanai."
 
@@ -219,7 +220,7 @@ msgid ""
 "applications may not honor this setting."
 msgstr ""
 "Divi klikšķi šī intervāla ietvaros ir uzskatāmi par dubultklikšķi. "
-"Atsevišķas programmas šos iestatījumus var ignorēt."
+"Atsevišķas lietotnes šos iestatījumus var ignorēt."
 
 #: ui/main.qml:262
 #, kde-format
@@ -235,22 +236,19 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Text Cursor"
-msgstr ""
+msgstr "Teksta kursors"
 
 #: ui/main.qml:314
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Double-click interval:"
+#, kde-format
 msgctxt "@option:check followed by a spinbox"
 msgid "Blink with interval:"
-msgstr "Dubultklikšķa intervāls:"
+msgstr "Mirgot ar intervālu:"
 
 #: ui/main.qml:347
-#, fuzzy, kde-format
-#| msgid "Double click interval"
+#, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Text cursor blink interval"
-msgstr "Dubultklikšķa intervāls"
+msgstr "Teksta kursora mirgošanas intervāls"
 
 #: ui/main.qml:358
 #, kde-format
@@ -260,6 +258,9 @@ msgid ""
 "browsers. May be ignored by apps with their own cursor settings, such as "
 "some terminals and code editors."
 msgstr ""
+"Attiecas uz KDE, Qt un GTK lietotnēm, tostarp Firefox un Chromium bāzes "
+"pārlūkiem. Lietotnes ar saviem kursora iestatījumiem, piemēram, daži "
+"termināļi un koda redaktori, to var ignorēt."
 
 #: ui/main.qml:364
 #, kde-format
@@ -338,10 +339,9 @@ msgid ""
 "touchscreen but no mouse or touchpad. For example: when a transformable "
 "laptop's keyboard is flipped around or detached."
 msgstr ""
-"Skārienjutīgais režīms automātiski ieslēdzas, kad sistēma konstatē "
-"pievienotu skārienjutīgu ekrānu un nepievienotu peli vai skārienpaliktni. "
-"Piemēram, ja pārveidojama portatīvā datora tastatūra tiek apgriezta otrādi "
-"vai atvienota."
+"Planšetdatora režīms automātiski ieslēdzas, kad sistēma konstatē pievienotu "
+"skārienekrānu un nepievienotu peli vai skārienpaliktni. Piemēram, ja "
+"pārveidojama portatīvā datora tastatūra tiek apgriezta otrādi vai atvienota."
 
 #: ui/main.qml:437
 #, kde-format
@@ -399,7 +399,7 @@ msgstr "Dubultklikšķa intervāls"
 #: workspaceoptions_kdeglobalssettings.kcfg:35
 #, kde-format
 msgid "Text cursor blink rate, 0 disables blinking"
-msgstr ""
+msgstr "Teksta kursora mirgošanas ātrums; 0 izslēdz mirgošanu"
 
 #. i18n: ectx: label, entry (tabletMode), group (Input)
 #: workspaceoptions_kwinsettings.kcfg:9
@@ -417,7 +417,7 @@ msgstr "Ieslēgt atlases vidējā klikšķa ielīmēšanu"
 #: workspaceoptions_plasmasettings.kcfg:9
 #, kde-format
 msgid "Display large panel and widget tooltips"
-msgstr "Rādīt lielas paneļu un logdaļu paskaidres"
+msgstr "Rādīt lielus paneļu un logrīku rīkpadomus"
 
 #. i18n: ectx: tooltip, entry (delay), group (PlasmaToolTips)
 #: workspaceoptions_plasmasettings.kcfg:10
@@ -425,14 +425,14 @@ msgstr "Rādīt lielas paneļu un logdaļu paskaidres"
 msgid ""
 "Allow Plasma widgets to display large panel and widget tooltips on hover"
 msgstr ""
-"Pārliekot peles rādītāju, ļaut „Plasma“ logdaļām parādīt lielas paneļu un "
-"logdaļu paskaidres"
+"Pārliekot peles rādītāju, ļaut „Plasma“ logrīkiem parādīt lielus paneļu un "
+"logrīku rīkpadomus"
 
 #. i18n: ectx: label, entry (osdEnabled), group (OSD)
 #: workspaceoptions_plasmasettings.kcfg:16
 #, kde-format
 msgid "Display small popups for status changes"
-msgstr "Mainot statusu, rādīt mazas paskaidres"
+msgstr "Rādīt mazus uznirstošos logus par statusa izmaiņām"
 
 #. i18n: ectx: tooltip, entry (osdEnabled), group (OSD)
 #: workspaceoptions_plasmasettings.kcfg:17
@@ -441,8 +441,8 @@ msgid ""
 "Allow Plasma widgets to display small popups for status changes such as "
 "brightness or volume"
 msgstr ""
-"Atļaut „Plasma“ logdaļām statusa izmaiņu gadījumā, piemēram, mainot ekrāna "
-"gaišumu vai skaļumu, parādīt mazas paskaidres."
+"Atļaut „Plasma“ logrīkiem parādīt mazus uznirstošos logus par statusa "
+"izmaiņām, piemēram, ekrāna spilgtuma vai skaļuma maiņu"
 
 #. i18n: ectx: label, entry (osdKbdLayoutChangedEnabled), group (OSD)
 #: workspaceoptions_plasmasettings.kcfg:21

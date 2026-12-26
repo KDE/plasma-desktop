@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2023-02-19 16:55+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -105,13 +105,6 @@ msgstr "Mübadilə yaddaşına kopyalayın"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Xətaya nəzər salın..."
-
-#: contents/applet/CompactApplet.qml:87
-#, fuzzy, kde-format
-#| msgid "Open %1"
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "%1 açın"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, fuzzy, kde-format
@@ -1324,6 +1317,12 @@ msgstr ""
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr ""
+
+#, fuzzy
+#~| msgid "Open %1"
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "%1 açın"
 
 #, fuzzy
 #~| msgid "Wallpaper type:"

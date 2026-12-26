@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2004-09-21 18:50+0200\n"
 "Last-Translator: Thierry Vignaud <tvignaud.com>\n"
 "Language-Team: Brezhoneg <Suav.Icb.fr>\n"
@@ -16,89 +16,138 @@ msgstr ""
 
 #: ui/main.qml:38
 #, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Burev"
+
+#: ui/main.qml:42
+#, fuzzy, kde-format
 #| msgid "Desktop %1:"
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Burev %1 :"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr ""
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:55
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Hent an &teulioù :"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr ""
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:68
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Hent an &teulioù :"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr ""
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:81
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Hent an &teulioù :"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr ""
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:94
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Hent an &teulioù :"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr ""
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr ""
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr ""
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:120
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Hent an &teulioù :"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -106,27 +155,41 @@ msgid ""
 "sharing is enabled."
 msgstr ""
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:133
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Hent an &teulioù :"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr ""
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgid "D&ocuments path:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Hent an &teulioù :"
+
+#: ui/main.qml:146
 #, fuzzy, kde-format
 #| msgid "D&ocuments path:"
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Hent an &teulioù :"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -145,35 +208,7 @@ msgstr ""
 
 #, fuzzy
 #~| msgid "D&ocuments path:"
-#~ msgid "Documents path:"
-#~ msgstr "Hent an &teulioù :"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Downloads path:"
-#~ msgstr "Hent an &teulioù :"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
 #~ msgid "Music path:"
-#~ msgstr "Hent an &teulioù :"
-
-#~ msgid "Desktop"
-#~ msgstr "Burev"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Music"
-#~ msgstr "Hent an &teulioù :"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Pictures"
-#~ msgstr "Hent an &teulioù :"
-
-#, fuzzy
-#~| msgid "D&ocuments path:"
-#~ msgid "Videos"
 #~ msgstr "Hent an &teulioù :"
 
 #, fuzzy

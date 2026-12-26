@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # SPDX-FileCopyrightText: 2023, 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:53+0000\n"
-"PO-Revision-Date: 2024-10-18 19:57+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #. i18n: ectx: label, entry (keepHistoryFor), group (Plugin-org.kde.ActivityManager.Resources.Scoring)
 #: kactivitymanagerd_plugins_settings.kcfg:10
@@ -34,13 +35,13 @@ msgstr "Kādus datus paturēt aktivitāšu vēsturē"
 #: kactivitymanagerd_plugins_settings.kcfg:21
 #, kde-format
 msgid "List of Applications whose activity history to save"
-msgstr "Programmu saraksts, kuru aktivitāšu vēsturi saglabāt"
+msgstr "Lietotņu saraksts, kuru aktivitāšu vēsturi saglabāt"
 
 #. i18n: ectx: label, entry (blockedApplications), group (Plugin-org.kde.ActivityManager.Resources.Scoring)
 #: kactivitymanagerd_plugins_settings.kcfg:24
 #, kde-format
 msgid "List of Applications whose activity history not to save"
-msgstr "Programmu saraksts, kuru aktivitāšu vēsturi nesaglabāt"
+msgstr "Lietotņu saraksts, kuru aktivitāšu vēsturi nesaglabāt"
 
 #: kcm_recentFiles.cpp:74
 #, kde-format
@@ -99,13 +100,13 @@ msgstr "Paturēt vēsturi:"
 #: ui/RecentFiles.ui:47
 #, kde-format
 msgid "Clear History"
-msgstr "Dzēst vēsturi"
+msgstr "Notīrīt vēsturi"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioRememberAllApplications)
 #: ui/RecentFiles.ui:68
 #, kde-format
 msgid "For a&ll applications"
-msgstr "&Visām programmām"
+msgstr "&Visām lietotnēm"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioDontRememberApplications)
 #: ui/RecentFiles.ui:78
@@ -117,7 +118,7 @@ msgstr "&Neatcerēties"
 #: ui/RecentFiles.ui:85
 #, kde-format
 msgid "O&nly for specific applications:"
-msgstr "&Tikai noteiktām programmām:"
+msgstr "&Tikai noteiktām lietotnēm:"
 
 #. i18n: ectx: property (text), widget (QLabel, labelRememberDocuments)
 #: ui/RecentFiles.ui:95
@@ -129,4 +130,4 @@ msgstr "Atcerēties atvērtos dokumentus:"
 #: ui/RecentFiles.ui:128
 #, kde-format
 msgid "Exclude applications not on the list"
-msgstr "Ignorēt programmas, kas nav sarakstā"
+msgstr "Ignorēt lietotnes, kas nav sarakstā"

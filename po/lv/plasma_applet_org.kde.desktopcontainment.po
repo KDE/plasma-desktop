@@ -13,16 +13,16 @@ msgstr ""
 "Project-Id-Version: plasma_applet_folderview\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 15:39+0000\n"
-"PO-Revision-Date: 2026-12-16 10:15+0200\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.1\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: package/contents/config/config.qml:19
 #, kde-format
@@ -184,7 +184,7 @@ msgstr "Kolonnās"
 #, kde-format
 msgctxt "@label:listbox, LtR/RtL"
 msgid "Sort Alignment:"
-msgstr "Kārtošana:"
+msgstr "Kārtošanas virziens:"
 
 #: package/contents/ui/ConfigIcons.qml:143
 #, kde-format
@@ -274,7 +274,7 @@ msgstr "Lielas"
 #, kde-format
 msgctxt "@label:listbox"
 msgid "Label width:"
-msgstr "Nosaukuma platums:"
+msgstr "Etiķešu platums:"
 
 #: package/contents/ui/ConfigIcons.qml:259
 #, kde-format
@@ -304,7 +304,7 @@ msgstr "Teksta rindas:"
 #, kde-format
 msgctxt "@title:group prefix for checkbox group"
 msgid "When hovering over icons:"
-msgstr "Velkot peli pāri ikonām:"
+msgstr "Novietojot kursoru virs ikonām:"
 
 #: package/contents/ui/ConfigIcons.qml:284
 #, kde-format
@@ -352,7 +352,7 @@ msgstr "Pārdēvēt:"
 #, kde-format
 msgctxt "@option:check"
 msgid "Rename inline by clicking selected item's text"
-msgstr "Pārdēvēt rindā, klikšķinot uz atlasītā vienuma teksta"
+msgstr "Pārdēvēt uz vietas, noklikšķinot uz atlasītā vienuma teksta"
 
 #: package/contents/ui/ConfigIcons.qml:338
 #, kde-format
@@ -424,7 +424,7 @@ msgstr "Nosaukums:"
 #, kde-format
 msgctxt "@item:inlistbox no title"
 msgid "None"
-msgstr "Nekas"
+msgstr "Nav"
 
 #: package/contents/ui/ConfigLocation.qml:206
 #, kde-format
@@ -478,7 +478,7 @@ msgstr "Noņemt"
 #, kde-format
 msgctxt "@title:window"
 msgid "Preview Plugins"
-msgstr "Priekšskatīt spraudņus"
+msgstr "Priekšskatījuma spraudņi"
 
 #: package/contents/ui/FolderView.qml:1227
 #, kde-format
@@ -487,14 +487,14 @@ msgid ""
 "There are a lot of files and folders on the desktop. This can cause bugs and "
 "performance issues. Please consider moving some of them elsewhere."
 msgstr ""
-"Uz darbvirsmas ir daudz mapju un datņu. Tas var samazināt ierīces "
-"veiktspēju, tāpēc ir ieteicams tās pārvietot citur."
+"Darbvirsmā ir ļoti daudz datņu un mapju. Tas var radīt kļūdas un veiktspējas "
+"problēmas. Apsveriet iespēju dažas no tām pārvietot citur."
 
 #: package/contents/ui/FolderViewDialog.qml:92
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Folder is empty"
-msgstr "Šī mape ir tukša"
+msgstr "Mape ir tukša"
 
 #: package/contents/ui/FolderViewLayer.qml:357
 #, kde-format
@@ -613,7 +613,7 @@ msgstr "Kārtot pēc"
 #, kde-format
 msgctxt "@item:inmenu Sort icons manually"
 msgid "Unsorted"
-msgstr "Nekārtots"
+msgstr "Nekārtoti"
 
 #: plugins/folder/viewpropertiesmenu.cpp:28
 #, kde-format
@@ -737,7 +737,7 @@ msgstr "Kolonnās"
 #: plugins/folder/viewpropertiesmenu.cpp:82
 #, kde-format
 msgid "Sort Alignment"
-msgstr "Kārtošana"
+msgstr "Kārtošanas virziens"
 
 #: plugins/folder/viewpropertiesmenu.cpp:86
 #, kde-format
@@ -830,23 +830,18 @@ msgstr "Slēgts"
 #~ msgstr "Atjaunot"
 
 #, fuzzy
-#~| msgctxt "On a camera"
-#~| msgid "Aperture:"
 #~ msgid "Features:"
 #~ msgstr "Atvērtums:"
 
 #, fuzzy
-#~| msgid "Search file type"
 #~ msgid "Search…"
 #~ msgstr "Meklēt failu tipu"
 
 #, fuzzy
-#~| msgid "Create &Folder..."
 #~ msgid "&Create Folder"
 #~ msgstr "Izveidot &mapi..."
 
 #, fuzzy
-#~| msgid "Show the Desktop folder"
 #~ msgid "Show the desktop toolbox"
 #~ msgstr "Rādīt darbvirsmas mapi"
 
@@ -854,20 +849,14 @@ msgstr "Slēgts"
 #~ msgstr "Izmērs:"
 
 #, fuzzy
-#~| msgid "Desktop Folder"
 #~ msgid "Desktop Layout"
 #~ msgstr "Darbvirsmas mape"
 
 #, fuzzy
-#~| msgid "Arrangement:"
 #~ msgid "Arrange in"
 #~ msgstr "Izkārtojums:"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "Title of the page that lets the user choose which location should the "
-#~| "folderview show"
-#~| msgid "Location"
 #~ msgid "Location:"
 #~ msgstr "Vieta"
 
@@ -884,12 +873,10 @@ msgstr "Slēgts"
 #~ msgstr "&Dzēst"
 
 #, fuzzy
-#~| msgid "Align to grid:"
 #~ msgid "Align:"
 #~ msgstr "Izkārtot režģī:"
 
 #, fuzzy
-#~| msgid "Sorting:"
 #~ msgid "Sorting"
 #~ msgstr "Kārtība:"
 
@@ -900,12 +887,10 @@ msgstr "Slēgts"
 #~ msgstr "Parādīt orģinālo mapi"
 
 #, fuzzy
-#~| msgid "Show All Files"
 #~ msgid "Show Original File"
 #~ msgstr "Rādīt visus failus"
 
 #, fuzzy
-#~| msgid "&Empty Trash Bin"
 #~ msgid "&Configure Trash Bin"
 #~ msgstr "&Iztukšot miskasti"
 
@@ -933,13 +918,11 @@ msgstr "Slēgts"
 #~ msgstr "Pārvietot uz"
 
 #, fuzzy
-#~| msgid "Desktop Folder"
 #~ msgctxt "@title:menu"
 #~ msgid "Home Folder"
 #~ msgstr "Darbvirsmas mape"
 
 #, fuzzy
-#~| msgid "Desktop Folder"
 #~ msgctxt "@title:menu"
 #~ msgid "Root Folder"
 #~ msgstr "Darbvirsmas mape"
@@ -960,7 +943,6 @@ msgstr "Slēgts"
 #~ msgstr "Kopīgot"
 
 #, fuzzy
-#~| msgid "Icons"
 #~ msgid "Icon:"
 #~ msgstr "Ikonas"
 
@@ -968,7 +950,6 @@ msgstr "Slēgts"
 #~ msgstr "Jūs nevarat iemest mapi pašu sevī"
 
 #, fuzzy
-#~| msgid "File name pattern:"
 #~ msgid "File name for dropped contents:"
 #~ msgstr "Faila nosaukuma paraugs:"
 
@@ -1007,13 +988,11 @@ msgstr "Slēgts"
 #~ msgstr "Izveidot slēptu mapi?"
 
 #, fuzzy
-#~| msgid "Desktop Folder"
 #~ msgctxt "@label Default name when creating a folder"
 #~ msgid "New Folder"
 #~ msgstr "Darbvirsmas mape"
 
 #, fuzzy
-#~| msgid "Desktop Folder"
 #~ msgctxt "@title:window"
 #~ msgid "New Folder"
 #~ msgstr "Darbvirsmas mape"
@@ -1023,7 +1002,6 @@ msgstr "Slēgts"
 #~ msgstr "Ievadiet mapes nosaukumu:"
 
 #, fuzzy
-#~| msgid "Desktop Folder"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Paste One Folder"
 #~ msgstr "Darbvirsmas mape"
@@ -1037,7 +1015,6 @@ msgstr "Slēgts"
 #~ msgstr "Ielīmēt starpliktuves saturu..."
 
 #, fuzzy
-#~| msgid "&Paste"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Paste"
 #~ msgstr "&Ielīmēt"
@@ -1056,12 +1033,10 @@ msgstr "Slēgts"
 #~ "vecāka mapē."
 
 #, fuzzy
-#~| msgid "Click to view folder:"
 #~ msgid "Click to view folder"
 #~ msgstr "Klikšķis, lai skatītu mapi:"
 
 #, fuzzy
-#~| msgid "Icons"
 #~ msgctxt ""
 #~ "Title of the page that lets the user choose how the folderview should be "
 #~ "shown"
@@ -1105,10 +1080,6 @@ msgstr "Slēgts"
 #~ msgstr "Izmantojiet šo, lai izvēlētos ikonu kārtošanas kritēriju skatā."
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this option if you want folder previews to appear only when "
-#~| "clicked. When this option is turned off, folder previews will appear "
-#~| "automatically when the mouse hovers over a folder."
 #~ msgid ""
 #~ "Check this option if you want folders to have sorting precedence. When "
 #~ "this option is turned off, folders will be treated like regular files "
@@ -1119,18 +1090,12 @@ msgstr "Slēgts"
 #~ "rādīti katru reizi, kad peles kursors atrodas virs konkrētās mapes."
 
 #, fuzzy
-#~| msgid ""
-#~| "Use this control to choose the criteria by which the icons will be "
-#~| "sorted in the view."
 #~ msgid ""
 #~ "Use this control to choose whether the icons will be arranged "
 #~ "horizontally (in rows) or vertically (in columns)."
 #~ msgstr "Izmantojiet šo, lai izvēlētos ikonu kārtošanas kritēriju skatā."
 
 #, fuzzy
-#~| msgid ""
-#~| "Use this control to choose the criteria by which the icons will be "
-#~| "sorted in the view."
 #~ msgid ""
 #~ "Use this control to choose whether the icons will be aligned to the left "
 #~ "or to the right side of the screen."
@@ -1231,9 +1196,6 @@ msgstr "Slēgts"
 #~ "nevis mest ēnu.</i></p></body></html>"
 
 #, fuzzy
-#~| msgid ""
-#~| "Check this option if you want to see previews of the file contents in "
-#~| "the icons."
 #~ msgid ""
 #~ "Check this option if you want the icons to be sorted in a descending "
 #~ "order."

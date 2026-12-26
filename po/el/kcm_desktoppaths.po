@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-10-20 11:46+0300\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -26,12 +26,19 @@ msgstr ""
 "X-Generator: Lokalize 25.12.3\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Επιφάνεια εργασίας"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Φάκελος επιφάνειας εργασίας:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
@@ -39,13 +46,20 @@ msgstr ""
 "Αυτός ο φάκελος περιέχει όλα τα αρχεία που βλέπετε στην επιφάνεια εργασίας "
 "σας."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Διαδρομή εγγράφων:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Φάκελος εγγράφων:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
@@ -53,13 +67,20 @@ msgstr ""
 "Αυτός ο φάκελος χρησιμοποιείται από προεπιλογή για το άνοιγμα ή την "
 "αποθήκευση εγγράφων."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Διαδρομή λήψεων:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Φάκελος λήψεων:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
@@ -67,13 +88,20 @@ msgstr ""
 "Αυτός ο φάκελος χρησιμοποιείται από προεπιλογή για την αποθήκευση των "
 "στοιχείων που λαμβάνετε."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Movies path:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Διαδρομή ταινιών:"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Φάκελος βίντεο:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
@@ -81,13 +109,20 @@ msgstr ""
 "Αυτός ο φάκελος χρησιμοποιείται από προεπιλογή για το άνοιγμα ή την "
 "αποθήκευση αρχείων βίντεο."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Εικόνες"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Φάκελος εικόνων:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
@@ -95,13 +130,20 @@ msgstr ""
 "Αυτός ο φάκελος χρησιμοποιείται από προεπιλογή για το άνοιγμα ή την "
 "αποθήκευση αρχείων εικόνας."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Μουσική"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "Φάκελος μουσικής:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
@@ -109,13 +151,21 @@ msgstr ""
 "Αυτός ο φάκελος χρησιμοποιείται από προεπιλογή για το άνοιγμα ή την "
 "αποθήκευση αρχείων μουσικής."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Φάκελος δημόσιων:"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Φάκελος δημόσιων:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -125,13 +175,21 @@ msgstr ""
 "Αυτός ο φάκελος θα χρησιμοποιείται από προεπιλογή για δημόσια κοινόχρηστα "
 "αρχεία όταν είναι ενεργοποιημένη η κοινή χρήση δικτύου."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Φάκελος προτύπων:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Φάκελος προτύπων:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
@@ -139,13 +197,21 @@ msgstr ""
 "Αυτός ο φάκελος χρησιμοποιείται από προεπιλογή για το άνοιγμα ή την "
 "αποθήκευση προτύπων αρχείων."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Φάκελος έργων:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Φάκελος έργων:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -172,12 +238,6 @@ msgstr "Επιλογή νέας τοποθεσίας"
 #~ "φακέλου, οπότε τα περιεχόμενά του θα μετακινηθούν αυτόματα στη νέα "
 #~ "τοποθεσία."
 
-#~ msgid "Documents path:"
-#~ msgstr "Διαδρομή εγγράφων:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "Διαδρομή λήψεων:"
-
 #~ msgid ""
 #~ "This folder will be used by default to load or save pictures from or to."
 #~ msgstr ""
@@ -186,20 +246,6 @@ msgstr "Επιλογή νέας τοποθεσίας"
 
 #~ msgid "Music path:"
 #~ msgstr "Διαδρομή μουσικής:"
-
-#~ msgid "Desktop"
-#~ msgstr "Επιφάνεια εργασίας"
-
-#~ msgid "Music"
-#~ msgstr "Μουσική"
-
-#~ msgid "Pictures"
-#~ msgstr "Εικόνες"
-
-#, fuzzy
-#~| msgid "Movies path:"
-#~ msgid "Videos"
-#~ msgstr "Διαδρομή ταινιών:"
 
 #~ msgid ""
 #~ "<h1>Paths</h1>\n"

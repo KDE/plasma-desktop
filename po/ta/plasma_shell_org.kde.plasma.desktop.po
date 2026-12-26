@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-05-02 18:43+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -95,12 +95,6 @@ msgstr "பிடிப்புப்பலகைக்கு நகலெட�
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "சிக்கலின் விவரங்களை காட்டு…"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "%1 தனை திற"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1218,6 +1212,10 @@ msgstr "திருத்தும் பயன்முறையிலிர�
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "பலகைக் குவியக்காட்டி"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "%1 தனை திற"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

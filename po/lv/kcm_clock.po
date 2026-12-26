@@ -6,21 +6,22 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2023, 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkclock\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-14 01:10+0000\n"
-"PO-Revision-Date: 2024-01-23 08:29+0200\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.08.4\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: dateandtime.cpp:213 dateandtime.cpp:252
 #, kde-format
@@ -28,54 +29,50 @@ msgid "Unable to change NTP settings"
 msgstr "Neizdodas mainīt NTP iestatījumus"
 
 #: dateandtime.cpp:254
-#, fuzzy, kde-format
-#| msgid "Unable to change NTP settings"
+#, kde-format
 msgid "Permission to change NTP setting denied"
-msgstr "Neizdodas mainīt NTP iestatījumus"
+msgstr "Nav atļaujas mainīt NTP iestatījumu"
 
 #: dateandtime.cpp:266
 #, kde-format
 msgid "Unable to set current time"
-msgstr "Nav iespējams pieslēgties laika serverim."
+msgstr "Neizdodas iestatīt pašreizējo laiku"
 
 #: dateandtime.cpp:268
 #, kde-format
 msgid "Permission to change date and time setting denied"
-msgstr ""
+msgstr "Nav atļaujas mainīt datuma un laika iestatījumu"
 
 #: dateandtime.cpp:279
-#, fuzzy, kde-format
-#| msgid "Unable to set timezone"
+#, kde-format
 msgid "Unable to set time zone"
-msgstr "Neizdodas saglabāt laika zonu"
+msgstr "Neizdodas iestatīt laika joslu"
 
 #: dateandtime.cpp:281
 #, kde-format
 msgid "Permission to change time zone denied"
-msgstr ""
+msgstr "Nav atļaujas mainīt laika joslu"
 
 #: ui/main.qml:39
-#, fuzzy, kde-format
-#| msgid "Set date and time &automatically"
+#, kde-format
 msgctxt "@option"
 msgid "Set date and time automatically"
-msgstr "&Automātiski iestatīt datumu un laiku"
+msgstr "Automātiski iestatīt datumu un laiku"
 
 #: ui/main.qml:54
 #, kde-format
 msgctxt "@action:button as in set the current time on the machine"
 msgid "Set Time"
-msgstr ""
+msgstr "Iestatīt laiku"
 
 #: ui/main.qml:68
 #, kde-format
 msgctxt "@action:button as in set the current date on the machine"
 msgid "Set Date"
-msgstr ""
+msgstr "Iestatīt datumu"
 
 #: ui/main.qml:85
-#, fuzzy, kde-format
-#| msgid "Time Zone"
+#, kde-format
 msgctxt "@title"
 msgid "Time Zone"
 msgstr "Laika josla"

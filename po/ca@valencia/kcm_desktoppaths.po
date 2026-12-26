@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-04-30 09:12+0200\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -25,24 +25,40 @@ msgstr ""
 "X-Accelerator-Marker: &\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Desktop folder:"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Carpeta d'escriptori:"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Carpeta d'escriptori:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "Esta carpeta conté tots els fitxers que veeu en l'escriptori."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Documents folder:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Carpeta de documents:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Carpeta de documents:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
@@ -50,13 +66,21 @@ msgstr ""
 "Esta carpeta s'utilitzarà de manera predeterminada per a obrir o guardar els "
 "documents."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Downloads folder:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Carpeta de baixades:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Carpeta de baixades:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
@@ -64,13 +88,21 @@ msgstr ""
 "Esta carpeta s'utilitzarà de manera predeterminada per a guardar els "
 "elements baixats."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Videos folder:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Carpeta de vídeos:"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Carpeta de vídeos:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
@@ -78,13 +110,21 @@ msgstr ""
 "Esta carpeta s'utilitzarà de manera predeterminada per a obrir o guardar "
 "fitxers de vídeo."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Pictures folder:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Carpeta d'imatges:"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Carpeta d'imatges:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
@@ -92,13 +132,21 @@ msgstr ""
 "Esta carpeta s'utilitzarà de manera predeterminada per a obrir o guardar "
 "imatges."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Music folder:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Carpeta de música:"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "Carpeta de música:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
@@ -106,13 +154,21 @@ msgstr ""
 "Esta carpeta s'utilitzarà de manera predeterminada per a obrir o guardar "
 "fitxers de música."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Carpeta pública:"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Carpeta pública:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -122,13 +178,21 @@ msgstr ""
 "Esta carpeta s'utilitzarà de manera predeterminada per als fitxers "
 "compartits públicament quan estiga activada la compartició de xarxa."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Carpeta de plantilles:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Carpeta de plantilles:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
@@ -136,13 +200,21 @@ msgstr ""
 "Esta carpeta s'utilitzarà de manera predeterminada per a obrir o guardar "
 "plantilles de fitxers."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Carpeta dels projectes:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Carpeta dels projectes:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."

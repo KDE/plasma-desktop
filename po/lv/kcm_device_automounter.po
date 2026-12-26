@@ -6,21 +6,22 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2010.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011.
 # SPDX-FileCopyrightText: 2024, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kcm_device_automounter\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-19 01:09+0000\n"
-"PO-Revision-Date: 2026-03-03 13:22+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.12.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -41,10 +42,10 @@ msgid ""
 "\"Mount all removable media at login\" is unchecked. The same applies for "
 "\"Automount on Attach\"."
 msgstr ""
-"Šis saraksts satur zināmās glabāšanas ierīces. Ja ir ieslēgts „Automātiski "
-"piemontēt ierakstoties, ierīce tiks automātiski piemontēta arī ja, "
-"„Ierakstoties piemontēt visas noņemamās ierīces“ ir izslēgts. Tas pats "
-"attiecas uz „Automātiski piemontēt pieslēdzot“."
+"Šis saraksts satur sistēmai zināmās glabāšanas ierīces. Ja ir ieslēgts "
+"„Automātiski piemontēt pierakstoties“, ierīces tiks automātiski piemontētas "
+"arī tad, ja „Pierakstoties piemontēt visas noņemamās ierīces“ ir izslēgts. "
+"Tas pats attiecas uz „Automātiski piemontēt pieslēdzot“."
 
 #. i18n: ectx: property (whatsThis), widget (QPushButton, forgetDevice)
 #: DeviceAutomounterKCM.ui:54
@@ -56,11 +57,11 @@ msgid ""
 "system is set to only automatically mount familiar devices, the device will "
 "not be automatically mounted."
 msgstr ""
-"Nospiežot šo pogu, tiks „aizmirsts“, ka šīs ierīces jebkad bijušas "
-"pieslēgtas. Tas ir noderīgi tikai, ja ir ieslēgts „Automātiski montēt tikai "
-"tos noņemamos datu nesējus, kas iepriekš pašrocīgi piemontēti“. Līdzko "
-"ierīce ir aizmirsta un ir iestatīta tikai pazīstamu ierīču automātiska "
-"montēšana, šī ierīce vairs netiks automātiski montēta."
+"Nospiežot šo pogu, atlasītās ierīces tiks „aizmirstas“. Tas ir noderīgi "
+"tikai tad, ja ir ieslēgts „Automātiski piemontēt tikai tos noņemamos datu "
+"nesējus, kas iepriekš ir pašrocīgi piemontēti“. Kad ierīce ir aizmirsta un "
+"ir iestatīta tikai pazīstamu ierīču automātiska piemontēšana, šī ierīce "
+"vairs netiks automātiski piemontēta."
 
 #. i18n: ectx: property (text), widget (QPushButton, forgetDevice)
 #: DeviceAutomounterKCM.ui:57
@@ -81,7 +82,7 @@ msgid ""
 msgstr ""
 "Kad šis nav atzīmēts, automātiski piemontētas tiks tikai ierīces, kuras "
 "sistēma „atceras“. Ierīci „atceras“, ja tā kādreiz iepriekš ir bijusi "
-"piemontēta. Piemēram, USB mūzikas atskaņotāja iespraušana, lai tu uzlādētu, "
+"piemontēta. Piemēram, USB mūzikas atskaņotāja iespraušana, lai to uzlādētu, "
 "nav pietiekama, lai šo ierīci „atcerētos“ — ja jūs nepiekļuvāt ierīcē "
 "esošajiem datiem, tā netiks piemontēta nākamo reizi pēc iespraušanas. Kad "
 "reiz datiem piekļūstat, tad ierīces saturs arī nākamreiz būs automātiski "
@@ -104,7 +105,7 @@ msgstr "Automātiski piemontēt ierīci"
 #, kde-format
 msgctxt "As in automount on login"
 msgid "On Login"
-msgstr "Ierakstoties"
+msgstr "Pierakstoties"
 
 #: DeviceModel.cpp:59
 #, kde-format
@@ -133,37 +134,35 @@ msgid "Disconnected Devices"
 msgstr "Atvienotās ierīces"
 
 #: DeviceModel.cpp:317 DeviceModel.cpp:326
-#, fuzzy, kde-format
-#| msgid "UDI: %1"
+#, kde-format
 msgctxt "@info:tooltip %1 is a UUID or device identifier"
 msgid "Device ID: %1"
-msgstr "UDI: %1"
+msgstr "Ierīces ID: %1"
 
 #: DeviceModel.cpp:337
 #, kde-format
 msgid "This device will be automatically mounted at login."
-msgstr "Šī ierīce tiks automātiski piemontēta ierakstoties."
+msgstr "Šī ierīce tiks automātiski piemontēta, pierakstoties."
 
 #: DeviceModel.cpp:337
 #, kde-format
 msgid "This device will not be automatically mounted at login."
-msgstr "Šī ierīce netiks automātiski piemontēta ierakstoties."
+msgstr "Šī ierīce netiks automātiski piemontēta, pierakstoties."
 
 #: DeviceModel.cpp:345
 #, kde-format
 msgid "This device will be automatically mounted when attached."
-msgstr "Šī ierīce tiks automātiski piemontēta to pieslēdzot."
+msgstr "Šī ierīce tiks automātiski piemontēta, to pieslēdzot."
 
 #: DeviceModel.cpp:346
 #, kde-format
 msgid "This device will not be automatically mounted when attached."
-msgstr "Šī ierīce netiks automātiski piemontēta to pieslēdzot."
+msgstr "Šī ierīce netiks automātiski piemontēta, to pieslēdzot."
 
 #~ msgid "Device Automounter"
 #~ msgstr "Ierīču automātisks montētājs"
 
 #, fuzzy
-#~| msgid "(c) 2009 Trever Fischer"
 #~ msgid "(c) 2009 Trever Fischer, (c) 2015 Kai Uwe Broulik"
 #~ msgstr "(c) 2009 Trever Fischer"
 
@@ -180,7 +179,6 @@ msgstr "Šī ierīce netiks automātiski piemontēta to pieslēdzot."
 #~ "nolasīt."
 
 #, fuzzy
-#~| msgid "Mount all removable media at login"
 #~ msgid "Automatically mount removable medias at login"
 #~ msgstr "Piesakoties piemontēt visus noņemamos datu nesējus"
 
@@ -193,7 +191,6 @@ msgstr "Šī ierīce netiks automātiski piemontēta to pieslēdzot."
 #~ "automātiskibūs pieejamas sistēmai to pieslēgšanas brīdī."
 
 #, fuzzy
-#~| msgid "Automatically mount removable media when attached"
 #~ msgid "Automatically mount removable medias when attached"
 #~ msgstr ""
 #~ "Automātiski montēt tikai tos noņemamos datu nesējus, kas iepriekš "

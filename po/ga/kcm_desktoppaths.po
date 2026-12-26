@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-01-20 12:01+0000\n"
 "Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@yahoo.com>\n"
 "Language-Team: Irish <http://weblate.amgelocalnet.duckdns.org/projects/kde-"
@@ -20,24 +20,40 @@ msgstr ""
 "3 : 4\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Desktop folder:"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "Fillteán deisce:"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "Fillteán deisce:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "Tá na comhaid go léir a fheiceann tú ar do dheasc sa fhillteán seo."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Documents folder:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "Fillteán na ndoiciméad:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "Fillteán na ndoiciméad:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
@@ -45,13 +61,21 @@ msgstr ""
 "Úsáidfear an fillteán seo de réir réamhshocraithe chun doiciméid a oscailt "
 "nó a shábháil."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Downloads folder:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "Fillteán íoslódálacha:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "Fillteán íoslódálacha:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
@@ -59,13 +83,21 @@ msgstr ""
 "Úsáidfear an fillteán seo de réir réamhshocraithe chun do mhíreanna "
 "íoslódáilte a shábháil."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Videos folder:"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "Fillteán físeáin:"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "Fillteán físeáin:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
@@ -73,13 +105,21 @@ msgstr ""
 "Úsáidfear an fillteán seo de réir réamhshocraithe chun comhaid físe a "
 "oscailt nó a shábháil."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Pictures folder:"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "Fillteán pictiúr:"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "Fillteán pictiúr:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
@@ -87,13 +127,21 @@ msgstr ""
 "Úsáidfear an fillteán seo de réir réamhshocraithe chun comhaid íomhá a "
 "oscailt nó a shábháil."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Music folder:"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "Fillteán ceoil:"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "Fillteán ceoil:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
@@ -101,13 +149,21 @@ msgstr ""
 "Úsáidfear an fillteán seo de réir réamhshocraithe chun comhaid cheoil a "
 "oscailt nó a shábháil."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "Fillteán poiblí:"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "Fillteán poiblí:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -117,13 +173,21 @@ msgstr ""
 "Úsáidfear an fillteán seo de réir réamhshocraithe le haghaidh comhad a "
 "roinntear go poiblí nuair a bheidh comhroinnt líonra cumasaithe."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "Fillteán teimpléid:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "Fillteán teimpléid:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
@@ -131,7 +195,15 @@ msgstr ""
 "Úsáidfear an fillteán seo de réir réamhshocraithe chun teimpléid comhad a "
 "oscailt nó a shábháil."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Pictures folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "Fillteán pictiúr:"
+
+#: ui/main.qml:146
 #, fuzzy, kde-format
 #| msgctxt "@label:textbox"
 #| msgid "Pictures folder:"
@@ -139,7 +211,7 @@ msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "Fillteán pictiúr:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip and accessible description"
 #| msgid "This folder will be used by default to open or save documents."

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_desktoppaths\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-18 19:35+0000\n"
+"POT-Creation-Date: 2026-12-25 02:54+0000\n"
 "PO-Revision-Date: 2026-09-23 06:56+0900\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
@@ -19,87 +19,137 @@ msgstr ""
 "X-Generator: Poedit 3.9\n"
 
 #: ui/main.qml:38
+#, fuzzy, kde-format
+#| msgid "Desktop"
+msgctxt "@label:textbox Desktop folder"
+msgid "Desktop:"
+msgstr "ئۈستەلئۈستى"
+
+#: ui/main.qml:42
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Desktop folder:"
 msgstr "ئۈستەلئۈستى قىسقۇچى:"
 
-#: ui/main.qml:42
+#: ui/main.qml:43
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder contains all the files you see on your desktop."
 msgstr "بۇ قىسقۇچتا ئۈستەلئۈستىدە كۆرۈنگەن بارلىق ھۆججەتلەر بار."
 
-#: ui/main.qml:50
+#: ui/main.qml:51
+#, fuzzy, kde-format
+#| msgid "Documents path:"
+msgctxt "@label:textbox Documents folder"
+msgid "Documents:"
+msgstr "پۈتۈك يولى:"
+
+#: ui/main.qml:55
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Documents folder:"
 msgstr "پۈتۈك قىسقۇچى:"
 
-#: ui/main.qml:54
+#: ui/main.qml:56
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save documents."
 msgstr "بۇ قىسقۇچ پۈتۈك ئېچىش ۋە ساقلاشقا ئىشلىتىلىدۇ."
 
-#: ui/main.qml:62
+#: ui/main.qml:64
+#, fuzzy, kde-format
+#| msgid "Downloads path:"
+msgctxt "@label:textbox Downloads folder"
+msgid "Downloads:"
+msgstr "يۈك يولى:"
+
+#: ui/main.qml:68
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Downloads folder:"
 msgstr "چۈشۈرۈش قىسقۇچى:"
 
-#: ui/main.qml:66
+#: ui/main.qml:69
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to save your downloaded items."
 msgstr "بۇ قىسقۇچ كۆڭۈلدىكى ئەھۋالدا چۈشۈرۈلگەن تۈرلەرنى ساقلاشقا ئىشلىتىلىدۇ."
 
-#: ui/main.qml:74
+#: ui/main.qml:77
+#, fuzzy, kde-format
+#| msgid "Videos"
+msgctxt "@label:textbox Videos folder"
+msgid "Videos:"
+msgstr "كىنو يولى:"
+
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Videos folder:"
 msgstr "سىن قىسقۇچى:"
 
-#: ui/main.qml:78
+#: ui/main.qml:82
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save video files."
 msgstr ""
 "بۇ قىسقۇچ كۆڭۈلدىكى ئەھۋالدا سىن ھۆججەتنى ئېچىش ۋە ساقلاشقا ئىشلىتىلىدۇ."
 
-#: ui/main.qml:86
+#: ui/main.qml:90
+#, fuzzy, kde-format
+#| msgid "Pictures"
+msgctxt "@label:textbox Pictures folder"
+msgid "Pictures:"
+msgstr "سۈرەتلەر"
+
+#: ui/main.qml:94
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Pictures folder:"
 msgstr "رەسىم قىسقۇچى:"
 
-#: ui/main.qml:90
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save image files."
 msgstr ""
 "بۇ قىسقۇچ كۆڭۈلدىكى ئەھۋالدا سۈرەت ھۆججەتنى ئېچىش ۋە ساقلاشقا ئىشلىتىلىدۇ."
 
-#: ui/main.qml:98
+#: ui/main.qml:103
+#, fuzzy, kde-format
+#| msgid "Music"
+msgctxt "@label:textbox Music folder"
+msgid "Music:"
+msgstr "مۇزىكا"
+
+#: ui/main.qml:107
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Music folder:"
 msgstr "نەغمە قىسقۇچى:"
 
-#: ui/main.qml:102
+#: ui/main.qml:108
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save music files."
 msgstr ""
 "بۇ قىسقۇچ كۆڭۈلدىكى ئەھۋالدا نەغمە ھۆججەتنى ئېچىش ۋە ساقلاشقا ئىشلىتىلىدۇ."
 
-#: ui/main.qml:110
+#: ui/main.qml:116
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Public folder:"
+msgctxt "@label:textbox Public folder"
+msgid "Public:"
+msgstr "ئاممىۋى قىسقۇچ:"
+
+#: ui/main.qml:120
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Public folder:"
 msgstr "ئاممىۋى قىسقۇچ:"
 
-#: ui/main.qml:114
+#: ui/main.qml:121
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid ""
@@ -109,26 +159,42 @@ msgstr ""
 "تور ھەمبەھىرلەش قوزغىتىلغاندا بۇ قىسقۇچ كۆڭۈلدىكى ئەھۋالدا ھەمبەھىرلەنگەن "
 "ھۆججەتنى ئاشكارا كۆرسىتىشكە ئىشلىتىلىدۇ."
 
-#: ui/main.qml:122
+#: ui/main.qml:129
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Templates folder:"
+msgctxt "@label:textbox Templates folder"
+msgid "Templates:"
+msgstr "قېلىپ قىسقۇچى:"
+
+#: ui/main.qml:133
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Templates folder:"
 msgstr "قېلىپ قىسقۇچى:"
 
-#: ui/main.qml:126
+#: ui/main.qml:134
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save file templates."
 msgstr ""
 "بۇ قىسقۇچ كۆڭۈلدىكى ئەھۋالدا ھۆججەت قېلىپىنى ئېچىش ۋە ساقلاشقا ئىشلىتىلىدۇ."
 
-#: ui/main.qml:134
+#: ui/main.qml:142
+#, fuzzy, kde-format
+#| msgctxt "@label:textbox"
+#| msgid "Projects folder:"
+msgctxt "@label:textbox Projects folder"
+msgid "Projects:"
+msgstr "قۇرۇلۇش قىسقۇچى:"
+
+#: ui/main.qml:146
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Projects folder:"
 msgstr "قۇرۇلۇش قىسقۇچى:"
 
-#: ui/main.qml:138
+#: ui/main.qml:147
 #, kde-format
 msgctxt "@info:tooltip and accessible description"
 msgid "This folder will be used by default to open or save projects."
@@ -140,27 +206,8 @@ msgctxt "@action:button"
 msgid "Choose new location"
 msgstr "يېڭى ئورۇن تاللا"
 
-#~ msgid "Documents path:"
-#~ msgstr "پۈتۈك يولى:"
-
-#~ msgid "Downloads path:"
-#~ msgstr "يۈك يولى:"
-
 #~ msgid "Music path:"
 #~ msgstr "مۇزىكا يولى:"
-
-#~ msgid "Desktop"
-#~ msgstr "ئۈستەلئۈستى"
-
-#~ msgid "Music"
-#~ msgstr "مۇزىكا"
-
-#~ msgid "Pictures"
-#~ msgstr "سۈرەتلەر"
-
-#~| msgid "Movies path:"
-#~ msgid "Videos"
-#~ msgstr "كىنو يولى:"
 
 #~ msgid "Autostart path:"
 #~ msgstr "ئاپتوماتىك باشلاش يولى:"

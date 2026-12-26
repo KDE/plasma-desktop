@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-21 22:50+0000\n"
+"POT-Creation-Date: 2026-12-25 18:58+0000\n"
 "PO-Revision-Date: 2026-11-22 20:27+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -95,12 +95,6 @@ msgstr "Copia a dins del porta-retalls"
 msgctxt "@action:button opens dialog"
 msgid "View Error Details…"
 msgstr "Visualitza els detalls de l'error…"
-
-#: contents/applet/CompactApplet.qml:87
-#, kde-format
-msgctxt "@info:whatsthis Accessible description for panel widget %1"
-msgid "Open %1"
-msgstr "Obri %1"
 
 #: contents/configuration/AboutPlugin.qml:20
 #, kde-format
@@ -1218,6 +1212,10 @@ msgstr "Ix del mode edició"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indicador de focus del quadro"
+
+#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
+#~ msgid "Open %1"
+#~ msgstr "Obri %1"
 
 #~ msgctxt "@label:listbox"
 #~ msgid "Wallpaper type:"

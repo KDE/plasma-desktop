@@ -3,13 +3,14 @@
 #
 # Maris Nartiss <maris.kde@gmail.com>, 2019.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 21:09+0000\n"
-"PO-Revision-Date: 2026-08-12 11:55+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Poedit 3.10\n"
 
 #: code/tools.js:23
 #, kde-format
@@ -48,21 +49,19 @@ msgstr "Rādīt izlasē"
 #, kde-format
 msgctxt "@title:group for configuration dialog page"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: ConfigGeneral.qml:55
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Change Application Launcher's icon"
+#, kde-format
 msgctxt "@label match translation with Kickoff's metadata.json"
 msgid "Application Launcher"
-msgstr "Mainīt programmu palaidēja ikonu"
+msgstr "Lietotņu palaidējs"
 
 #: ConfigGeneral.qml:64
 #, kde-format
 msgctxt "@title:group"
 msgid "Behavior:"
-msgstr ""
+msgstr "Uzvedība:"
 
 #: ConfigGeneral.qml:72
 #, kde-format
@@ -122,7 +121,7 @@ msgstr "Sarakstā"
 #, kde-format
 msgctxt "@title:group prefix for radio button group"
 msgid "Show other applications:"
-msgstr "Rādīt citas programmas:"
+msgstr "Rādīt citas lietotnes:"
 
 #: ConfigGeneral.qml:157
 #, kde-format
@@ -140,15 +139,13 @@ msgstr "Sarakstā"
 #, kde-format
 msgctxt "@option"
 msgid "List items:"
-msgstr ""
+msgstr "Saraksta vienumi:"
 
 #: ConfigGeneral.qml:177
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Use compact list item style"
+#, kde-format
 msgctxt "@option:check"
 msgid "Use compact style"
-msgstr "Izmantot kompakta saraksta stilu"
+msgstr "Izmantot kompaktu stilu"
 
 #: ConfigGeneral.qml:193
 #, kde-format
@@ -172,19 +169,19 @@ msgstr "Sesijai"
 #, kde-format
 msgctxt "@option:radio Show buttons for"
 msgid "Power and session"
-msgstr "Izslēgšana un sesijai"
+msgstr "Izslēgšanai un sesijai"
 
 #: ConfigGeneral.qml:226
 #, kde-format
 msgctxt "@option:check"
 msgid "Show action button captions"
-msgstr "Rādīt aktīvās pogas parakstus"
+msgstr "Rādīt darbību pogu parakstus"
 
 #: Footer.qml:101
 #, kde-format
 msgctxt "@title:tab kickoff sidebar tab"
 msgid "Applications"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: Footer.qml:117
 #, kde-format
@@ -222,7 +219,7 @@ msgstr "Jauna!"
 #, kde-format
 msgctxt "@label Accessible name for badge"
 msgid "Newly-installed application"
-msgstr "Nesen ieinstalēta programma"
+msgstr "Nesen ieinstalēta lietotne"
 
 #: KickoffGridView.qml:107
 #, kde-format
@@ -239,12 +236,12 @@ msgstr "Jauna!"
 #: KickoffListDelegate.qml:125
 #, kde-format
 msgid "There is a newly-installed application in this category"
-msgstr "Šī kategorijas satur nesen ieinstalētu programmu"
+msgstr "Šajā kategorijā ir nesen instalēta lietotne"
 
 #: KickoffListDelegate.qml:126
 #, kde-format
 msgid "Newly-installed application"
-msgstr "Nesen ieinstalēta programma"
+msgstr "Nesen ieinstalēta lietotne"
 
 #: LeaveButtons.qml:175
 #, kde-format
@@ -274,7 +271,7 @@ msgstr "Sesija un izslēgšana"
 #, kde-format
 msgctxt "@action:inmenu launches kmenuedit"
 msgid "Edit Applications…"
-msgstr "Rediģēt programmas…"
+msgstr "Rediģēt lietotnes…"
 
 #: PlacesPage.qml:61
 #, kde-format
@@ -410,17 +407,14 @@ msgstr "Biežāk izmantotās"
 #~ msgstr "Notīrīt ikonu"
 
 #, fuzzy
-#~| msgid "Search..."
 #~ msgid "Search…"
 #~ msgstr "Meklēt..."
 
 #, fuzzy
-#~| msgid "Leave"
 #~ msgid "Leave…"
 #~ msgstr "Atstāt"
 
 #, fuzzy
-#~| msgid "Edit Applications..."
 #~ msgid "Updating applications…"
 #~ msgstr "Rediģēt programmas..."
 
@@ -431,13 +425,10 @@ msgstr "Biežāk izmantotās"
 #~ msgstr "%1@%2"
 
 #, fuzzy
-#~| msgid "Leave"
 #~ msgid "Leave..."
 #~ msgstr "Atstāt"
 
 #, fuzzy
-#~| msgctxt "@item:inmenu Open icon chooser dialog"
-#~| msgid "Choose..."
 #~ msgid "More..."
 #~ msgstr "Izvēlēties..."
 
