@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.taskmanager\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-18 14:20+0000\n"
-"PO-Revision-Date: 2026-08-22 14:09+0200\n"
+"PO-Revision-Date: 2026-12-24 12:23+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: backend.cpp:339
 #, kde-format
@@ -293,7 +293,7 @@ msgstr ""
 #, kde-format
 msgctxt "@label:listbox how to group tasks"
 msgid "Group:"
-msgstr "Gruppe:"
+msgstr "Gruppieren:"
 
 #: qml/ConfigBehavior.qml:70
 #, kde-format
@@ -305,7 +305,7 @@ msgstr "Nicht gruppieren"
 #, kde-format
 msgctxt "@item:inlistbox how to group tasks"
 msgid "By program name"
-msgstr "Nach Programmname"
+msgstr "Nach Anwendungsnamen"
 
 #: qml/ConfigBehavior.qml:77
 #, kde-format
@@ -447,7 +447,7 @@ msgstr "Bei Mittelklick auf eine Anwendung:"
 msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task does nothing'"
 msgid "Does nothing"
-msgstr "Tut nichts"
+msgstr "Nichts tun"
 
 #: qml/ConfigBehavior.qml:193
 #, kde-format
@@ -455,7 +455,7 @@ msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task closes window "
 "or group'"
 msgid "Closes window or group"
-msgstr "Schließt Fenster oder Gruppe"
+msgstr "Fenster oder Gruppe schließen"
 
 #: qml/ConfigBehavior.qml:194
 #, kde-format
@@ -463,7 +463,7 @@ msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task opens a new "
 "window'"
 msgid "Opens a new window"
-msgstr "Öffnet ein neues Fenster"
+msgstr "Ein neues Fenster öffnen"
 
 #: qml/ConfigBehavior.qml:195
 #, kde-format
@@ -471,7 +471,7 @@ msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task minimizes/"
 "restores window or group'"
 msgid "Minimizes/Restores window or group"
-msgstr "Minimiert/stellt Fenster oder Gruppe wieder her"
+msgstr "Fenster oder Gruppe minimieren/wiederherstellen"
 
 #: qml/ConfigBehavior.qml:196
 #, kde-format
@@ -479,7 +479,7 @@ msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task toggles "
 "grouping'"
 msgid "Toggles grouping"
-msgstr "Schaltet Gruppierung um"
+msgstr "Gruppierung umschalten"
 
 #: qml/ConfigBehavior.qml:197
 #, kde-format
@@ -487,7 +487,7 @@ msgctxt ""
 "@item:inlistbox Part of a sentence: 'Middle-clicking any task brings it to "
 "the current virtual desktop'"
 msgid "Brings it to the current virtual desktop"
-msgstr "Verschiebt es auf die aktuelle virtuelle Arbeitsfläche"
+msgstr "Auf die aktuelle virtuelle Arbeitsfläche verschieben"
 
 #: qml/ConfigBehavior.qml:207
 #, kde-format
@@ -502,7 +502,7 @@ msgstr "Scroll-Verhalten:"
 #, kde-format
 msgctxt "@item:inlistbox Part of a sentence: 'Scrolling behavior does nothing'"
 msgid "Does nothing"
-msgstr "Tut nichts"
+msgstr "Nichts tun"
 
 #: qml/ConfigBehavior.qml:212
 #, kde-format
@@ -545,19 +545,19 @@ msgstr "Nur Anwendungen anzeigen:"
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current desktop"
-msgstr "Von aktueller Arbeitsfläche"
+msgstr "Der aktuellen Arbeitsfläche"
 
 #: qml/ConfigBehavior.qml:238
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current activity"
-msgstr "Von aktueller Aktivität"
+msgstr "Der aktuellen Aktivität"
 
 #: qml/ConfigBehavior.qml:243
 #, kde-format
 msgctxt "@option:check completes sentence: show only tasks"
 msgid "From the current screen"
-msgstr "Vom aktuellen Bildschirm"
+msgstr "Des aktuellen Bildschirms"
 
 #: qml/ConfigBehavior.qml:248
 #, kde-format
@@ -594,13 +594,13 @@ msgstr "Unten"
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the right"
-msgstr "An der rechten Seite"
+msgstr "Auf der rechten Seite"
 
 #: qml/ConfigBehavior.qml:283 qml/ConfigBehavior.qml:298
 #, kde-format
 msgctxt "@option:check completes sentence: New tasks appear"
 msgid "To the left"
-msgstr "An der linken Seite"
+msgstr "Auf der linken Seite"
 
 #: qml/ConfigBehavior.qml:294
 #, kde-format
