@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-05-03 23:06+0200\n"
+"PO-Revision-Date: 2026-12-26 15:14+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -17,15 +17,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Desktop folder:"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Složka plochy:"
+msgstr "Plocha:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -40,12 +38,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "Tato složka obsahuje všechny soubory, které uvidíte na pracovní ploše."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Documents folder:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Složka s dokumenty:"
+msgstr "Dokumenty:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -61,12 +57,10 @@ msgstr ""
 "Tato složka bude použita jako výchozí pro otevírání či ukládání dokumentů."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Downloads folder:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Složka pro stahování:"
+msgstr "Stahování:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -81,12 +75,10 @@ msgid "This folder will be used by default to save your downloaded items."
 msgstr "Tato složka bude použita jako výchozí pro ukládání stažených věcí."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Videos folder:"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Složka s videi:"
+msgstr "Videa:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -103,12 +95,10 @@ msgstr ""
 "souborů."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Pictures folder:"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Složka obrázků:"
+msgstr "Obrázky:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -125,12 +115,10 @@ msgstr ""
 "obrázků."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Music folder:"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Složka s hudbou:"
+msgstr "Hudba:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -147,12 +135,10 @@ msgstr ""
 "souborů."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Public folder:"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Veřejná složka:"
+msgstr "Veřejné:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -171,12 +157,10 @@ msgstr ""
 "povoleno sdílení na síti."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Templates folder:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Složka se šablonami:"
+msgstr "Šablony:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -192,12 +176,10 @@ msgstr ""
 "Tato složka bude použita jako výchozí pro otevírání či ukládání šablon."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Složka projektů:"
+msgstr "Projekty:"
 
 #: ui/main.qml:146
 #, kde-format

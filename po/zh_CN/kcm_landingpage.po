@@ -62,12 +62,10 @@ msgid "Global theme"
 msgstr "全局主题"
 
 #: ui/main.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@title:group for light/dark quick switch"
-#| msgid "Theme"
+#, kde-format
 msgctxt "@title:group for light/dark quick switch"
 msgid "Theme:"
-msgstr "主题"
+msgstr "主题："
 
 #: ui/main.qml:99
 #, kde-format
@@ -84,12 +82,10 @@ msgid "Use “%1” during the day and “%2” at night"
 msgstr "日间使用“%1”，夜间使用“%2”"
 
 #: ui/main.qml:135
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More appearance settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More appearance settings:"
-msgstr "更多外观设置"
+msgstr "更多外观设置…"
 
 #: ui/main.qml:201
 #, kde-format
@@ -141,21 +137,13 @@ msgid "Select by clicking on item's selection marker"
 msgstr "提示：单击对象的选择框可以选中"
 
 #: ui/main.qml:272
-#, fuzzy, kde-format
-#| msgctxt "@title:group translate as short as possible"
-#| msgid "More behavior settings"
+#, kde-format
 msgctxt "@title:group translate as short as possible"
 msgid "More behavior settings:"
-msgstr "更多行为设置"
+msgstr "更多行为设置："
 
 #: ui/main.qml:283
-#, fuzzy, kde-format
-#| msgctxt "@title:group for grid of buttons opening kcms"
-#| msgid "Most used pages"
+#, kde-format
 msgctxt "@title:group for grid of buttons opening kcms"
 msgid "Most used pages:"
-msgstr "最常用页面"
-
-#~ msgctxt "@title:group translate as short as possible"
-#~ msgid "Behavior"
-#~ msgstr "行为"
+msgstr "最常用页面："

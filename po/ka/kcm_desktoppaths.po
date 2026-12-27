@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-04-30 06:54+0200\n"
+"PO-Revision-Date: 2026-12-26 06:37+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -16,14 +16,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "სამუშაო მაგიდა"
+msgstr "სამუშაო მაგიდა:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -39,11 +38,10 @@ msgstr ""
 "ეს საქაღალდე შეიცავს ყველა ფაილს, რომელსაც ხედავთ თქვენს სამუშაო მაგიდაზე."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "დოკუმენტების ბილიკი:"
+msgstr "დოკუმენტები:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -60,11 +58,10 @@ msgstr ""
 "შესანახად."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "გადმოწერების ბილიკი:"
+msgstr "გადმოწერები:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -81,11 +78,10 @@ msgstr ""
 "შესანახად."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "ვიდეო"
+msgstr "ვიდეოები:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -102,11 +98,10 @@ msgstr ""
 "შესანახად."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "სურათები"
+msgstr "სურათები:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -123,11 +118,10 @@ msgstr ""
 "შესანახად."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "მუსიკა"
+msgstr "მუსიკა:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -144,11 +138,10 @@ msgstr ""
 "შესანახად."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "საჯარო"
+msgstr "საჯარო:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -167,11 +160,10 @@ msgstr ""
 "ფაილებისთვის, როცა ქსელში გაზიარება ჩართულია."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "შაბლონების ბილიკი:"
+msgstr "შაბლონები:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -188,12 +180,10 @@ msgstr ""
 "ან შესანახად."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "პროექტების საქაღალდე:"
+msgstr "პროექტები:"
 
 #: ui/main.qml:146
 #, kde-format

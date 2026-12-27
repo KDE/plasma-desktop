@@ -23,22 +23,21 @@ msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-04-30 10:39+0200\n"
+"PO-Revision-Date: 2026-12-26 10:03+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Bureaublad"
+msgstr "Bureaublad:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -53,11 +52,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "Deze map bevat alle bestanden die u ziet op uw bureaublad."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Documentenpad:"
+msgstr "Documenten:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -73,11 +71,10 @@ msgstr ""
 "Deze map wordt standaard gebruikt om documenten te openen of in op te slaan."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Downloadpad:"
+msgstr "Downloads:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -92,11 +89,10 @@ msgid "This folder will be used by default to save your downloaded items."
 msgstr "Deze map wordt standaard gebruikt om gedownloade items in op te slaan."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Video's"
+msgstr "Video's:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -113,11 +109,10 @@ msgstr ""
 "slaan."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Afbeeldingen"
+msgstr "Afbeeldingen:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -134,11 +129,10 @@ msgstr ""
 "te slaan."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Muziek"
+msgstr "Muziek:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -155,11 +149,10 @@ msgstr ""
 "slaan."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Publiek"
+msgstr "Publiek:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -178,11 +171,10 @@ msgstr ""
 "delen via het netwerk is ingeschakeld."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Pad voor sjablonen:"
+msgstr "Sjablonen:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -199,12 +191,10 @@ msgstr ""
 "slaan."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Projectenmap:"
+msgstr "Projecten:"
 
 #: ui/main.qml:146
 #, kde-format

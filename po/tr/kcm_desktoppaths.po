@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-11-23 18:16+0300\n"
+"PO-Revision-Date: 2026-12-26 21:24+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,14 +26,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Masaüstü"
+msgstr "Masaüstü:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -48,11 +47,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "Bu klasör, masaüstünüzde gördüğünüz tüm dosyaları içerir."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Belgeler yolu:"
+msgstr "Belgeler:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -68,11 +66,10 @@ msgstr ""
 "Bu klasör, belgeleri açmak/kaydetmek için varsayılan konum olarak kullanılır."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "İndirilenler yolu:"
+msgstr "İndirilenler:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -89,11 +86,10 @@ msgstr ""
 "kullanılır."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Videolar"
+msgstr "Videolar:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -110,11 +106,10 @@ msgstr ""
 "kullanılır."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Resimler"
+msgstr "Resimler:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -131,11 +126,10 @@ msgstr ""
 "kullanılır."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Müzik"
+msgstr "Müzik:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -152,11 +146,10 @@ msgstr ""
 "kullanılır."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Genel"
+msgstr "Genel:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -175,11 +168,10 @@ msgstr ""
 "dosyalar için kullanılır."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Şablonlar yolu:"
+msgstr "Şablonlar:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -196,12 +188,10 @@ msgstr ""
 "kullanılır."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Projeler klasörü:"
+msgstr "Projeler:"
 
 #: ui/main.qml:146
 #, kde-format

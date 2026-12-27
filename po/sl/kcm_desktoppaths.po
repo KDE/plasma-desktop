@@ -1,7 +1,7 @@
 # translation of kcmkonq.po to Slovenian
 # Translation of kcmkonq.po to Slovenian
 # SLOVENIAN TRANSLATION OF KCMKONQ.
-# $Id: kcm_desktoppaths.po 1756443 2026-12-26 02:00:15Z scripty $
+# $Id: kcm_desktoppaths.po 1756483 2026-12-27 01:48:07Z scripty $
 # $Source$
 #
 # Copyright (C) 2001, 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-04-30 07:03+0200\n"
+"PO-Revision-Date: 2026-12-26 08:54+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -24,14 +24,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Namizje"
+msgstr "Namizje:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -46,11 +45,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "Ta mapa vsebuje vse datoteke, ki jih vidite na namizju."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Pot do dokumentov:"
+msgstr "Dokumenti:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -66,11 +64,10 @@ msgstr ""
 "Ta mapa bo privzeto uporabljena za odpiranje in shranjevanje dokumentov."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Pot do prejemov:"
+msgstr "Prejemi:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -85,11 +82,10 @@ msgid "This folder will be used by default to save your downloaded items."
 msgstr "Ta mapa bo privzeto uporabljena za shranjevanje prejetih predmetov."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Videi"
+msgstr "Videi:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -105,11 +101,10 @@ msgstr ""
 "Ta mapa bo privzeto uporabljena za odpiranje in shranjevanje video datotek."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Slike"
+msgstr "Slike:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -126,11 +121,10 @@ msgstr ""
 "datotek."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Glasba"
+msgstr "Glasba:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -147,11 +141,10 @@ msgstr ""
 "datotek."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Javno"
+msgstr "Javno:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -170,11 +163,10 @@ msgstr ""
 "omogočena skupna raba omrežja."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Pot do predlog:"
+msgstr "Predloge:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -190,12 +182,10 @@ msgstr ""
 "Ta mapa bo privzeto uporabljena za odpiranje in shranjevanje predlog datotek."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Mapa projektov:"
+msgstr "Projekti:"
 
 #: ui/main.qml:146
 #, kde-format

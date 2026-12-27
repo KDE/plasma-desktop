@@ -228,13 +228,10 @@ msgid "Add Action"
 msgstr "添加操作"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:68
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@label:listbox Wallpaper plugin type, %1 is plugin name, keep short"
-#| msgid "Type: %1"
+#, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr "类型：%1"
+msgstr "类型："
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:135
 #, kde-format
@@ -1186,7 +1183,3 @@ msgstr "退出编辑模式"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "面板焦点指示器"
-
-#~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
-#~ msgid "Open %1"
-#~ msgstr "打开 %1"

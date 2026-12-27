@@ -17,8 +17,8 @@ msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-06-18 19:33+0200\n"
-"Last-Translator: Alexander Yavorskiy <kekcuha@gmail.com>\n"
+"PO-Revision-Date: 2026-12-26 07:48+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
 "MIME-Version: 1.0\n"
@@ -32,11 +32,10 @@ msgstr ""
 "X-Text-Markup: kde4\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Рабочий стол"
+msgstr "Рабочий стол:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -52,11 +51,10 @@ msgstr ""
 "Эта папка содержит все файлы, доступные для просмотра на рабочем столе."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Папка документов:"
+msgstr "Документы:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -73,11 +71,10 @@ msgstr ""
 "документов."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Папка загрузок:"
+msgstr "Загрузки:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -92,11 +89,10 @@ msgid "This folder will be used by default to save your downloaded items."
 msgstr "Эта папка будет использоваться по умолчанию для загружаемых файлов."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Видеозаписи"
+msgstr "Видео:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -113,11 +109,10 @@ msgstr ""
 "видеозаписей."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Рисунки"
+msgstr "Изображения:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -134,11 +129,10 @@ msgstr ""
 "изображений."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Музыка"
+msgstr "Музыка:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -155,11 +149,10 @@ msgstr ""
 "аудиозаписей."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Общая"
+msgstr "Общедоступные:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -178,11 +171,10 @@ msgstr ""
 "хранения совместно используемых сетевых ресурсов."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Папка шаблонов:"
+msgstr "Шаблоны:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -199,12 +191,10 @@ msgstr ""
 "шаблонов."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Папка проектов:"
+msgstr "Проекты:"
 
 #: ui/main.qml:146
 #, kde-format

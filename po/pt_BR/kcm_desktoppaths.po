@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kcm_desktoppaths\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-05-09 14:51-0300\n"
+"PO-Revision-Date: 2026-12-26 05:39-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -24,14 +24,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Área de trabalho"
+msgstr "Área de trabalho:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -47,11 +46,10 @@ msgstr ""
 "Esta pasta contém todos os arquivos que você vê na sua área de trabalho."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Caminho dos documentos:"
+msgstr "Documentos:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -66,11 +64,10 @@ msgid "This folder will be used by default to open or save documents."
 msgstr "Esta pasta será usada por padrão para abrir ou salvar documentos."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Caminho dos downloads:"
+msgstr "Downloads:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -85,11 +82,10 @@ msgid "This folder will be used by default to save your downloaded items."
 msgstr "Esta pasta será usada por padrão para salvar os itens baixados."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Vídeos"
+msgstr "Vídeos:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -105,11 +101,10 @@ msgstr ""
 "Esta pasta será usada por padrão para abrir ou salvar arquivos de vídeo."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Imagens"
+msgstr "Imagens:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -125,11 +120,10 @@ msgstr ""
 "Esta pasta será usada por padrão para abrir ou salvar arquivos de imagem."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Músicas"
+msgstr "Músicas:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -145,11 +139,10 @@ msgstr ""
 "Esta pasta será usada por padrão para abrir ou salvar arquivos de música."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Público"
+msgstr "Público:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -168,11 +161,10 @@ msgstr ""
 "quando o compartilhamento de rede estiver habilitado."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Caminho dos modelos:"
+msgstr "Modelos:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -188,12 +180,10 @@ msgstr ""
 "Esta pasta será usada por padrão para abrir ou salvar modelos de arquivo."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Pasta projetos:"
+msgstr "Projetos:"
 
 #: ui/main.qml:146
 #, kde-format
