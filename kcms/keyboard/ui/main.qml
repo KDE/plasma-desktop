@@ -35,14 +35,12 @@ KCM.ScrollViewKCM {
     readonly property Kirigami.Action switchingPageAction: Kirigami.Action {
         icon.name: "input-keyboard-symbolic"
         text: i18nc("@action:button", "Configure Switching…")
-        Accessible.name: i18nc("@action:button accessible", "Configure Switching")
         onTriggered: kcm.push("Switching.qml")
     }
 
     readonly property Kirigami.Action keyBindingsPageAction: Kirigami.Action {
         icon.name: "settings-configure-symbolic"
-        text: i18nc("@action:button", "Key Bindings")
-        Accessible.name: i18nc("@action:button accessible", "Key Bindings")
+        text: i18nc("@action:button", "Configure Key Bindings…")
         onTriggered: kcm.push("KeyBindings.qml")
     }
 
