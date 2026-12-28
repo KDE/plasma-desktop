@@ -3,11 +3,11 @@
 # This file is distributed under the same license as the plasma-desktop package.
 #
 # SPDX-FileCopyrightText: 2000-2003 Pablo de Vicente <vicente@oan.es>
-# SPDX-FileCopyrightText: 2003, 2007, 2008 Jaime Robles <jaime@kde.org>
+# SPDX-FileCopyrightText: 2003, 2007-2008 Jaime Robles <jaime@kde.org>
 # SPDX-FileCopyrightText: 2004 Miguel Revilla Rodríguez <yo@miguelrevilla.com>
-# SPDX-FileCopyrightText: 2004, 2005 Pablo de Vicente <p.devicente@wanadoo.es>
+# SPDX-FileCopyrightText: 2004-2005 Pablo de Vicente <p.devicente@wanadoo.es>
 # SPDX-FileCopyrightText: 2005 Juan Manuel Garcia Molina <juanma@superiodico.net>
-# SPDX-FileCopyrightText: 2005, 2006 Pablo de Vicente <pablo.devicente@gmail.com>
+# SPDX-FileCopyrightText: 2005-2006 Pablo de Vicente <pablo.devicente@gmail.com>
 # SPDX-FileCopyrightText: 2007 Enrique Matias Sanchez (aka Quique) <cronopios@gmail.com>
 # SPDX-FileCopyrightText: 2008-2009, 2014, 2017, 2020-2026 Eloy Cuadra <ecuadra@eloihr.net>
 # SPDX-FileCopyrightText: 2012 Javier Vinal <fjvinal@gmail.com>
@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kcm_desktoppaths\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-04-30 17:37+0100\n"
+"PO-Revision-Date: 2026-12-26 13:24+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -24,16 +24,14 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "First-Translator: Boris Wesslowski <Boris@Wesslowski.com>\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Desktop folder:"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Carpeta del escritorio:"
+msgstr "Escritorio:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -49,12 +47,10 @@ msgstr ""
 "Esta carpeta contiene todos los archivos que se pueden ver en el escritorio."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Documents folder:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Carpeta de documentos:"
+msgstr "Documentos:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -71,12 +67,10 @@ msgstr ""
 "documentos."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Downloads folder:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Carpeta de descargas:"
+msgstr "Descargas:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -93,12 +87,10 @@ msgstr ""
 "descargue."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Videos folder:"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Carpeta de vídeos:"
+msgstr "Vídeos:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -115,12 +107,10 @@ msgstr ""
 "de vídeo."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Pictures folder:"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Carpeta de imágenes:"
+msgstr "Imágenes:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -137,12 +127,10 @@ msgstr ""
 "de imagen."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Music folder:"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Carpeta de música"
+msgstr "Música:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -159,12 +147,10 @@ msgstr ""
 "de música."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Public folder:"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Carpeta pública:"
+msgstr "Pública:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -183,12 +169,10 @@ msgstr ""
 "públicamente cuando se active el uso de recursos compartidos en red."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Templates folder:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Carpeta de plantillas:"
+msgstr "Plantillas:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -205,12 +189,10 @@ msgstr ""
 "de plantilla."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Carpeta de proyectos:"
+msgstr "Proyectos:"
 
 #: ui/main.qml:146
 #, kde-format

@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-27 17:20+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -24,11 +24,10 @@ msgstr ""
 "X-Generator: Poedit 3.10\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Darbvirsma"
+msgstr "Darbvirsma:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -43,11 +42,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "Šī mape satur visas uz darbvirsmas redzamās datnes."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Dokumentu ceļš:"
+msgstr "Dokumenti:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -62,11 +60,10 @@ msgid "This folder will be used by default to open or save documents."
 msgstr "Šī mape ir noklusējuma mape dokumentu atvēršanai un saglabāšanai."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Lejupielāžu ceļš:"
+msgstr "Lejupielādes:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -81,10 +78,10 @@ msgid "This folder will be used by default to save your downloaded items."
 msgstr "Šī mape ir noklusējuma mape lejupielādēto datņu saglabāšanai."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Filmu ceļš:"
+msgstr "Video:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -99,11 +96,10 @@ msgid "This folder will be used by default to open or save video files."
 msgstr "Šī mape ir noklusējuma mape video datņu atvēršanai un saglabāšanai."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Attēli"
+msgstr "Attēli:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -118,11 +114,10 @@ msgid "This folder will be used by default to open or save image files."
 msgstr "Šī mape ir noklusējuma mape attēlu datņu atvēršanai un saglabāšanai."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Mūzika"
+msgstr "Mūzika:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -137,9 +132,7 @@ msgid "This folder will be used by default to open or save music files."
 msgstr "Šī mape ir noklusējuma mape mūzikas datņu atvēršanai un saglabāšanai."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Public folder:"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
 msgstr "Publiskā mape:"
@@ -161,12 +154,10 @@ msgstr ""
 "koplietošana tīklā."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Templates folder:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Veidņu mape:"
+msgstr "Veidnes:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -181,12 +172,10 @@ msgid "This folder will be used by default to open or save file templates."
 msgstr "Šī mape ir noklusējuma mape datņu veidņu atvēršanai un saglabāšanai."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Projektu mape:"
+msgstr "Projekti:"
 
 #: ui/main.qml:146
 #, kde-format
