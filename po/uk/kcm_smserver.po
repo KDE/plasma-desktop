@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcm_smserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-11-25 14:10+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -47,7 +47,7 @@ msgstr "При вході"
 msgid "Applications to be excluded from session"
 msgstr "Програми, що мають бути вилучені з сеансів"
 
-#: ui/main.qml:30
+#: ui/main.qml:32
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Failed to request restart to firmware setup: %1"
@@ -55,7 +55,7 @@ msgstr ""
 "Не вдалося створити запит щодо перезавантаження для налаштовування "
 "мікропрограми: %1"
 
-#: ui/main.qml:31
+#: ui/main.qml:33
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -64,7 +64,7 @@ msgstr ""
 "Під час наступного перезапуску комп'ютер запустить засіб налаштовування "
 "параметрів мікропрограми UEFI."
 
-#: ui/main.qml:32
+#: ui/main.qml:34
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -73,13 +73,13 @@ msgstr ""
 "Під час наступного перезапуску комп'ютер запустить засіб налаштовування "
 "мікропрограми."
 
-#: ui/main.qml:37
+#: ui/main.qml:39
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart Now"
 msgstr "Перезавантажити зараз"
 
-#: ui/main.qml:45
+#: ui/main.qml:47
 #, kde-format
 msgctxt ""
 "@label beginning of the logical sentence 'Ask for confirmation on shutdown, "
@@ -87,7 +87,7 @@ msgctxt ""
 msgid "Ask for confirmation:"
 msgstr "Запитувати про підтвердження:"
 
-#: ui/main.qml:48
+#: ui/main.qml:50
 #, kde-format
 msgctxt ""
 "@option:check end of the logical sentence 'Ask for confirmation on shutdown, "
@@ -95,7 +95,7 @@ msgctxt ""
 msgid "On shutdown, restart, and logout"
 msgstr "При вимиканні, перезапуску і виході"
 
-#: ui/main.qml:60
+#: ui/main.qml:62
 #, kde-format
 msgctxt ""
 "@label:check part of a sentence: After next restart enter UEFI/Firmware "
@@ -103,37 +103,37 @@ msgctxt ""
 msgid "After next restart:"
 msgstr "Після наступного перезапуску:"
 
-#: ui/main.qml:63
+#: ui/main.qml:65
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter UEFI firmware settings"
 msgstr "Увійти до параметрів мікропрограми UEFI"
 
-#: ui/main.qml:64
+#: ui/main.qml:66
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter firmware setup screen"
 msgstr "Налаштовувати мікропрограму"
 
-#: ui/main.qml:72
+#: ui/main.qml:74
 #, kde-format
 msgctxt "@title:group"
 msgid "Session Restore"
 msgstr "Відновлення сеансу"
 
-#: ui/main.qml:79
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
 msgstr "При вході:"
 
-#: ui/main.qml:82
+#: ui/main.qml:84
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
 msgstr "Відновлювати програми з попереднього збереженого сеансу"
 
-#: ui/main.qml:93
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -143,13 +143,13 @@ msgstr ""
 "Коли ви знову ввійдете в систему, Плазма автоматично відкриє програми та "
 "вікна, які були запущені на момент вашого останнього виходу із системи."
 
-#: ui/main.qml:101
+#: ui/main.qml:103
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
 msgstr "Відновлювати збережений вручну сеанс"
 
-#: ui/main.qml:112
+#: ui/main.qml:114
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -163,72 +163,86 @@ msgstr ""
 "було відкрито і відновить їх під час наступного входу до середовища. "
 "Натисніть кнопку ще раз, щоб замінити набір запам'ятованих програм."
 
-#: ui/main.qml:121
+#: ui/main.qml:123
 #, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Запускати з порожнім сеансом"
 
-#: ui/main.qml:134
+#: ui/main.qml:136
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
 msgstr "Налаштувати ігноровані програми…"
 
-#: ui/main.qml:148
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Prevent specified applications from autostarting with other session-"
+#| "restored apps. Use each application's desktop file identifier (e.g. org."
+#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
-"apps. Use each application's desktop file identifier (e.g. org.kde.kate."
-"desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+"apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Заборонити автоматичний запуск визначених програм разом з іншими програмами, "
 "що відновлюються після сеансу. Скористайтеся ідентифікатором файлу файла "
 "desktop відповідної програми (наприклад, `org.kde.kate.desktop`) або, для "
 "програм XWayland — назвою виконуваного файла (наприклад, `xterm`)."
 
-#: ui/main.qml:158
+#: ui/main.qml:160
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
 msgstr "Ігноровані програми"
 
-#: ui/main.qml:171
+#: ui/main.qml:168
 #, kde-format
-msgctxt "@info:placeholder"
-msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr "Вкажіть програму (приклади: org.kde.kate.desktop або xterm)"
+msgctxt "@action:button choose app to exclude, opens dialog"
+msgid "Choose…"
+msgstr ""
 
 #: ui/main.qml:177
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter XWayland app executable name (e.g. xterm)"
+msgstr ""
+
+#: ui/main.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
 msgstr "Ігнорувати цю програму"
 
-#: ui/main.qml:179
+#: ui/main.qml:185
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
 msgstr "Додати %1 до списку ігнорованих програм"
 
-#: ui/main.qml:180
+#: ui/main.qml:186
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
 msgstr "Додати програму до списку ігнорованих програм"
 
-#: ui/main.qml:214
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Вилучити"
 
-#: ui/main.qml:215
+#: ui/main.qml:227
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "Вилучити %1 зі списку ігнорованих програм"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
+#~ msgstr "Вкажіть програму (приклади: org.kde.kate.desktop або xterm)"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"

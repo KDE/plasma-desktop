@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 18:58+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-05-07 23:23+0200\n"
 "Last-Translator: Rasmus Rosendahl-Kaa <rasmus@rosendahl-kaa.name>\n"
 "Language-Team: Danish <kde-i18n-doc@kde.org>\n"
@@ -876,55 +876,45 @@ msgctxt "@info placeholdermessage"
 msgid "No widgets available"
 msgstr "Ingen widgets tilgængelige"
 
-#: contents/lockscreen/config.qml:23
-#, kde-format
-msgctxt "@title: group"
-msgid "Show clock:"
-msgstr "Vis ur"
-
-#: contents/lockscreen/config.qml:24
-#, kde-format
-msgctxt "@option:radio Clock always shown"
-msgid "Always"
-msgstr "Altid"
-
 #: contents/lockscreen/config.qml:25
-#, kde-format
-msgctxt "@option:radio"
-msgid "Always show clock"
+#, fuzzy, kde-format
+#| msgctxt "@title: group"
+#| msgid "Clock:"
+msgctxt "@label:listbox completes e.g. … Always show"
+msgid "Clock:"
+msgstr "Ur:"
+
+#: contents/lockscreen/config.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Always show clock"
+msgctxt "@item:inlistbox Clock always shown"
+msgid "Always show"
 msgstr "Vis altid ur"
 
-#: contents/lockscreen/config.qml:40
-#, kde-format
-msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-msgid "On unlocking prompt"
-msgstr "Ved oplåsningsprompt"
+#: contents/lockscreen/config.qml:29
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show under unlocking prompt"
+msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
+msgid "Show on unlocking prompt"
+msgstr "Vis under oplåsningsprompt"
 
-#: contents/lockscreen/config.qml:41
-#, kde-format
-msgctxt "@option:radio"
-msgid "Show clock only on unlocking prompt"
-msgstr "Vis kun ur ved oplåsningsprompt"
-
-#: contents/lockscreen/config.qml:54
-#, kde-format
-msgctxt "@option:radio Clock never shown"
-msgid "Never"
-msgstr "Aldrig"
-
-#: contents/lockscreen/config.qml:55
-#, kde-format
-msgctxt "@option:radio"
-msgid "Never show clock"
+#: contents/lockscreen/config.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Never show clock"
+msgctxt "@item:inlistbox Clock never shown"
+msgid "Never show"
 msgstr "Vis aldrig ur"
 
-#: contents/lockscreen/config.qml:70
+#: contents/lockscreen/config.qml:53
 #, kde-format
 msgctxt "@title: group UI controls for playback of multimedia content"
 msgid "Media controls:"
 msgstr "Mediekontrol:"
 
-#: contents/lockscreen/config.qml:73
+#: contents/lockscreen/config.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Show under unlocking prompt"
@@ -1230,6 +1220,26 @@ msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Fokusindikator for panel"
 
+#~ msgctxt "@title: group"
+#~ msgid "Show clock:"
+#~ msgstr "Vis ur"
+
+#~ msgctxt "@option:radio Clock always shown"
+#~ msgid "Always"
+#~ msgstr "Altid"
+
+#~ msgctxt "@option:radio Clock shown only while unlock prompt is visible"
+#~ msgid "On unlocking prompt"
+#~ msgstr "Ved oplåsningsprompt"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Show clock only on unlocking prompt"
+#~ msgstr "Vis kun ur ved oplåsningsprompt"
+
+#~ msgctxt "@option:radio Clock never shown"
+#~ msgid "Never"
+#~ msgstr "Aldrig"
+
 #~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
 #~ msgid "Open %1"
 #~ msgstr "Åbn %1"
@@ -1333,10 +1343,6 @@ msgstr "Fokusindikator for panel"
 
 #~ msgid "Open the widget selector to drag and drop widgets to the panel"
 #~ msgstr "Åbn widgetselektoren for at trække og slippe widgets til panelet"
-
-#~ msgctxt "@title: group"
-#~ msgid "Clock:"
-#~ msgstr "Ur:"
 
 #~ msgid "Undo uninstall"
 #~ msgstr "Fortryd afinstallation"

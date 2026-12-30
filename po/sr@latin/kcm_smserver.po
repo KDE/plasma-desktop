@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-12-11 18:18+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -47,14 +47,14 @@ msgstr "Po prijavljivanju"
 msgid "Applications to be excluded from session"
 msgstr "Programi koje treba isključiti iz sesije"
 
-#: ui/main.qml:30
+#: ui/main.qml:32
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Failed to request restart to firmware setup: %1"
 msgstr ""
 "Ne mogu da zatražim ponovno pokretanje u ekran za podešavanje firmvera: %1"
 
-#: ui/main.qml:31
+#: ui/main.qml:33
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -62,7 +62,7 @@ msgid ""
 msgstr ""
 "Pri sledećem ponovnom pokretanju računar će ući u postavke UEFI firmvera."
 
-#: ui/main.qml:32
+#: ui/main.qml:34
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -71,13 +71,13 @@ msgstr ""
 "Pri sledećem ponovnom pokretanju računar će ući u ekran za podešavanje "
 "firmvera."
 
-#: ui/main.qml:37
+#: ui/main.qml:39
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart Now"
 msgstr "Ponovo pokreni sada"
 
-#: ui/main.qml:45
+#: ui/main.qml:47
 #, kde-format
 msgctxt ""
 "@label beginning of the logical sentence 'Ask for confirmation on shutdown, "
@@ -85,7 +85,7 @@ msgctxt ""
 msgid "Ask for confirmation:"
 msgstr "Traži potvrdu:"
 
-#: ui/main.qml:48
+#: ui/main.qml:50
 #, kde-format
 msgctxt ""
 "@option:check end of the logical sentence 'Ask for confirmation on shutdown, "
@@ -93,7 +93,7 @@ msgctxt ""
 msgid "On shutdown, restart, and logout"
 msgstr "Pri gašenju, ponovnom pokretanju i odjavljivanju"
 
-#: ui/main.qml:60
+#: ui/main.qml:62
 #, kde-format
 msgctxt ""
 "@label:check part of a sentence: After next restart enter UEFI/Firmware "
@@ -101,37 +101,37 @@ msgctxt ""
 msgid "After next restart:"
 msgstr "Posle sledećeg ponovnog pokretanja:"
 
-#: ui/main.qml:63
+#: ui/main.qml:65
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter UEFI firmware settings"
 msgstr "Uđi u postavke UEFI firmvera"
 
-#: ui/main.qml:64
+#: ui/main.qml:66
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter firmware setup screen"
 msgstr "Uđi u ekran za podešavanje firmvera"
 
-#: ui/main.qml:72
+#: ui/main.qml:74
 #, kde-format
 msgctxt "@title:group"
 msgid "Session Restore"
 msgstr "Obnavljanje sesije"
 
-#: ui/main.qml:79
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
 msgstr "Pri prijavljivanju:"
 
-#: ui/main.qml:82
+#: ui/main.qml:84
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
 msgstr "Povrati programe iz prethodne sesije"
 
-#: ui/main.qml:93
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -141,13 +141,13 @@ msgstr ""
 "Kad se ponovo prijavite, Plasma će automatski ponovo otvoriti programe i "
 "prozore koji su bili pokrenuti kad ste se poslednji put odjavili."
 
-#: ui/main.qml:101
+#: ui/main.qml:103
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
 msgstr "Povrati ručno sačuvanu sesiju"
 
-#: ui/main.qml:112
+#: ui/main.qml:114
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -161,69 +161,83 @@ msgstr ""
 "zapamtiti otvorene programe i obnoviti ih pri sledećem prijavljivanju. "
 "Kliknite ponovo da zamenite skup zapamćenih programa."
 
-#: ui/main.qml:121
+#: ui/main.qml:123
 #, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Pokreni praznu sesiju"
 
-#: ui/main.qml:134
+#: ui/main.qml:136
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
 msgstr "Podesi ignorisane programe…"
 
-#: ui/main.qml:148
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Prevent specified applications from autostarting with other session-"
+#| "restored apps. Use each application's desktop file identifier (e.g. org."
+#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
-"apps. Use each application's desktop file identifier (e.g. org.kde.kate."
-"desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+"apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Sprečava da se navedeni programi automatski pokreću zajedno sa ostalim "
 "programima obnovljenim iz sesije. Koristite identifikator .desktop fajla "
 "svakog programa (npr. org.kde.kate.desktop) ili, za programe koji koriste "
 "XWayland, ime izvršnog fajla (npr. xterm)."
 
-#: ui/main.qml:158
+#: ui/main.qml:160
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
 msgstr "Ignorisani programi"
 
-#: ui/main.qml:171
+#: ui/main.qml:168
 #, kde-format
-msgctxt "@info:placeholder"
-msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr "Unesite program (npr. org.kde.kate.desktop ili xterm)"
+msgctxt "@action:button choose app to exclude, opens dialog"
+msgid "Choose…"
+msgstr ""
 
 #: ui/main.qml:177
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter XWayland app executable name (e.g. xterm)"
+msgstr ""
+
+#: ui/main.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
 msgstr "Ignoriši ovaj program"
 
-#: ui/main.qml:179
+#: ui/main.qml:185
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
 msgstr "Dodaj %1 na spisak ignorisanih programa"
 
-#: ui/main.qml:180
+#: ui/main.qml:186
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
 msgstr "Dodaj program na spisak ignorisanih programa"
 
-#: ui/main.qml:214
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Ukloni"
 
-#: ui/main.qml:215
+#: ui/main.qml:227
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "Ukloni %1 sa spiska ignorisanih programa"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
+#~ msgstr "Unesite program (npr. org.kde.kate.desktop ili xterm)"

@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 18:58+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -867,55 +867,45 @@ msgctxt "@info placeholdermessage"
 msgid "No widgets available"
 msgstr "Žiadne miniaplikáciw nie sú dostupné"
 
-#: contents/lockscreen/config.qml:23
-#, kde-format
-msgctxt "@title: group"
-msgid "Show clock:"
-msgstr "Zobrazovať hodiny:"
-
-#: contents/lockscreen/config.qml:24
-#, kde-format
-msgctxt "@option:radio Clock always shown"
-msgid "Always"
-msgstr "Vždy"
-
 #: contents/lockscreen/config.qml:25
-#, kde-format
-msgctxt "@option:radio"
-msgid "Always show clock"
+#, fuzzy, kde-format
+#| msgctxt "@title: group"
+#| msgid "Clock:"
+msgctxt "@label:listbox completes e.g. … Always show"
+msgid "Clock:"
+msgstr "Hodiny:"
+
+#: contents/lockscreen/config.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Always show clock"
+msgctxt "@item:inlistbox Clock always shown"
+msgid "Always show"
 msgstr "Zobrazovať hodiny"
 
-#: contents/lockscreen/config.qml:40
-#, kde-format
-msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-msgid "On unlocking prompt"
-msgstr "Pod výzvou na odomknutie"
+#: contents/lockscreen/config.qml:29
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show under unlocking prompt"
+msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
+msgid "Show on unlocking prompt"
+msgstr "Zobraziť pod výzvou na odomknutie"
 
-#: contents/lockscreen/config.qml:41
-#, kde-format
-msgctxt "@option:radio"
-msgid "Show clock only on unlocking prompt"
-msgstr "Zobraziť hodiny iba pod výzvou na odomknutie"
-
-#: contents/lockscreen/config.qml:54
-#, kde-format
-msgctxt "@option:radio Clock never shown"
-msgid "Never"
-msgstr "Nikdy"
-
-#: contents/lockscreen/config.qml:55
-#, kde-format
-msgctxt "@option:radio"
-msgid "Never show clock"
+#: contents/lockscreen/config.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Never show clock"
+msgctxt "@item:inlistbox Clock never shown"
+msgid "Never show"
 msgstr "Nikdy nezobrazovať hodiny"
 
-#: contents/lockscreen/config.qml:70
+#: contents/lockscreen/config.qml:53
 #, kde-format
 msgctxt "@title: group UI controls for playback of multimedia content"
 msgid "Media controls:"
 msgstr "Ovládanie médií:"
 
-#: contents/lockscreen/config.qml:73
+#: contents/lockscreen/config.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Show under unlocking prompt"
@@ -1215,6 +1205,26 @@ msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indikátor zamerania panela"
 
+#~ msgctxt "@title: group"
+#~ msgid "Show clock:"
+#~ msgstr "Zobrazovať hodiny:"
+
+#~ msgctxt "@option:radio Clock always shown"
+#~ msgid "Always"
+#~ msgstr "Vždy"
+
+#~ msgctxt "@option:radio Clock shown only while unlock prompt is visible"
+#~ msgid "On unlocking prompt"
+#~ msgstr "Pod výzvou na odomknutie"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Show clock only on unlocking prompt"
+#~ msgstr "Zobraziť hodiny iba pod výzvou na odomknutie"
+
+#~ msgctxt "@option:radio Clock never shown"
+#~ msgid "Never"
+#~ msgstr "Nikdy"
+
 #~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
 #~ msgid "Open %1"
 #~ msgstr "Otvoriť %1"
@@ -1318,10 +1328,6 @@ msgstr "Indikátor zamerania panela"
 
 #~ msgid "Open the widget selector to drag and drop widgets to the panel"
 #~ msgstr "Otvorte výber widgetov a presuňte widgety na panel"
-
-#~ msgctxt "@title: group"
-#~ msgid "Clock:"
-#~ msgstr "Hodiny:"
 
 #~ msgid "Undo uninstall"
 #~ msgstr "Vrátiť odinštalovanie"

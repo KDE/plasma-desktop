@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 18:58+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-12-22 07:44+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -880,55 +880,45 @@ msgctxt "@info placeholdermessage"
 msgid "No widgets available"
 msgstr "Виджеты не найдены"
 
-#: contents/lockscreen/config.qml:23
-#, kde-format
-msgctxt "@title: group"
-msgid "Show clock:"
-msgstr "Показывать часы:"
-
-#: contents/lockscreen/config.qml:24
-#, kde-format
-msgctxt "@option:radio Clock always shown"
-msgid "Always"
-msgstr "Всегда"
-
 #: contents/lockscreen/config.qml:25
-#, kde-format
-msgctxt "@option:radio"
-msgid "Always show clock"
+#, fuzzy, kde-format
+#| msgctxt "@title: group"
+#| msgid "Clock:"
+msgctxt "@label:listbox completes e.g. … Always show"
+msgid "Clock:"
+msgstr "Часы:"
+
+#: contents/lockscreen/config.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Always show clock"
+msgctxt "@item:inlistbox Clock always shown"
+msgid "Always show"
 msgstr "Всегда показывать часы"
 
-#: contents/lockscreen/config.qml:40
-#, kde-format
-msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-msgid "On unlocking prompt"
+#: contents/lockscreen/config.qml:29
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show under unlocking prompt"
+msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
+msgid "Show on unlocking prompt"
 msgstr "Показывать под строкой ввода пароля"
 
-#: contents/lockscreen/config.qml:41
-#, kde-format
-msgctxt "@option:radio"
-msgid "Show clock only on unlocking prompt"
-msgstr "Показывать только под строкой ввода пароля"
-
-#: contents/lockscreen/config.qml:54
-#, kde-format
-msgctxt "@option:radio Clock never shown"
-msgid "Never"
-msgstr "Никогда"
-
-#: contents/lockscreen/config.qml:55
-#, kde-format
-msgctxt "@option:radio"
-msgid "Never show clock"
+#: contents/lockscreen/config.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Never show clock"
+msgctxt "@item:inlistbox Clock never shown"
+msgid "Never show"
 msgstr "Никогда не показывать часы"
 
-#: contents/lockscreen/config.qml:70
+#: contents/lockscreen/config.qml:53
 #, kde-format
 msgctxt "@title: group UI controls for playback of multimedia content"
 msgid "Media controls:"
 msgstr "Элементы управления проигрывателем:"
 
-#: contents/lockscreen/config.qml:73
+#: contents/lockscreen/config.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Show under unlocking prompt"
@@ -1240,6 +1230,26 @@ msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Индикатор получения фокуса панелью"
 
+#~ msgctxt "@title: group"
+#~ msgid "Show clock:"
+#~ msgstr "Показывать часы:"
+
+#~ msgctxt "@option:radio Clock always shown"
+#~ msgid "Always"
+#~ msgstr "Всегда"
+
+#~ msgctxt "@option:radio Clock shown only while unlock prompt is visible"
+#~ msgid "On unlocking prompt"
+#~ msgstr "Показывать под строкой ввода пароля"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Show clock only on unlocking prompt"
+#~ msgstr "Показывать только под строкой ввода пароля"
+
+#~ msgctxt "@option:radio Clock never shown"
+#~ msgid "Never"
+#~ msgstr "Никогда"
+
 #~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
 #~ msgid "Open %1"
 #~ msgstr "Открыть %1"
@@ -1353,10 +1363,6 @@ msgstr "Индикатор получения фокуса панелью"
 #~ msgstr ""
 #~ "Открыть панель выбора виджетов, из которой возможно перетаскивать их на "
 #~ "панель"
-
-#~ msgctxt "@title: group"
-#~ msgid "Clock:"
-#~ msgstr "Часы:"
 
 #~ msgid "Undo uninstall"
 #~ msgstr "Отменить удаление"

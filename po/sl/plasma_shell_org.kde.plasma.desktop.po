@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 18:58+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2026-12-22 13:59+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
@@ -872,55 +872,45 @@ msgctxt "@info placeholdermessage"
 msgid "No widgets available"
 msgstr "Gradnikov ni na voljo"
 
-#: contents/lockscreen/config.qml:23
-#, kde-format
-msgctxt "@title: group"
-msgid "Show clock:"
-msgstr "Prikaži uro:"
-
-#: contents/lockscreen/config.qml:24
-#, kde-format
-msgctxt "@option:radio Clock always shown"
-msgid "Always"
-msgstr "Vedno"
-
 #: contents/lockscreen/config.qml:25
-#, kde-format
-msgctxt "@option:radio"
-msgid "Always show clock"
+#, fuzzy, kde-format
+#| msgctxt "@title: group"
+#| msgid "Clock:"
+msgctxt "@label:listbox completes e.g. … Always show"
+msgid "Clock:"
+msgstr "Ura:"
+
+#: contents/lockscreen/config.qml:28
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Always show clock"
+msgctxt "@item:inlistbox Clock always shown"
+msgid "Always show"
 msgstr "Vedno prikazuj uro"
 
-#: contents/lockscreen/config.qml:40
-#, kde-format
-msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-msgid "On unlocking prompt"
-msgstr "Pri pozivu za odklepanje"
+#: contents/lockscreen/config.qml:29
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show under unlocking prompt"
+msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
+msgid "Show on unlocking prompt"
+msgstr "Prikaži pod pozivom za odklepanje"
 
-#: contents/lockscreen/config.qml:41
-#, kde-format
-msgctxt "@option:radio"
-msgid "Show clock only on unlocking prompt"
-msgstr "Prikaži uro samo pri pozivu za odklepanje"
-
-#: contents/lockscreen/config.qml:54
-#, kde-format
-msgctxt "@option:radio Clock never shown"
-msgid "Never"
-msgstr "Nikoli"
-
-#: contents/lockscreen/config.qml:55
-#, kde-format
-msgctxt "@option:radio"
-msgid "Never show clock"
+#: contents/lockscreen/config.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@option:radio"
+#| msgid "Never show clock"
+msgctxt "@item:inlistbox Clock never shown"
+msgid "Never show"
 msgstr "Nikoli ne prikazuj ure"
 
-#: contents/lockscreen/config.qml:70
+#: contents/lockscreen/config.qml:53
 #, kde-format
 msgctxt "@title: group UI controls for playback of multimedia content"
 msgid "Media controls:"
 msgstr "Nadzor medija:"
 
-#: contents/lockscreen/config.qml:73
+#: contents/lockscreen/config.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Show under unlocking prompt"
@@ -1241,6 +1231,26 @@ msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "Indikator fokusa plošče"
 
+#~ msgctxt "@title: group"
+#~ msgid "Show clock:"
+#~ msgstr "Prikaži uro:"
+
+#~ msgctxt "@option:radio Clock always shown"
+#~ msgid "Always"
+#~ msgstr "Vedno"
+
+#~ msgctxt "@option:radio Clock shown only while unlock prompt is visible"
+#~ msgid "On unlocking prompt"
+#~ msgstr "Pri pozivu za odklepanje"
+
+#~ msgctxt "@option:radio"
+#~ msgid "Show clock only on unlocking prompt"
+#~ msgstr "Prikaži uro samo pri pozivu za odklepanje"
+
+#~ msgctxt "@option:radio Clock never shown"
+#~ msgid "Never"
+#~ msgstr "Nikoli"
+
 #~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
 #~ msgid "Open %1"
 #~ msgstr "Odpri %1"
@@ -1344,10 +1354,6 @@ msgstr "Indikator fokusa plošče"
 
 #~ msgid "Open the widget selector to drag and drop widgets to the panel"
 #~ msgstr "Odpri izbirnik gradnikov za vlečenje in spuščanje gradnikov na pult"
-
-#~ msgctxt "@title: group"
-#~ msgid "Clock:"
-#~ msgstr "Ura:"
 
 #~ msgid "Undo uninstall"
 #~ msgstr "Razveljavi odstranitev"

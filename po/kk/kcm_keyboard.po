@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkeyboard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2013-01-03 06:33+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -160,7 +160,7 @@ msgctxt "@option:textbox"
 msgid "Shortcut:"
 msgstr "Тіркесімі:"
 
-#: ui/LayoutDialog.qml:150 ui/main.qml:285
+#: ui/LayoutDialog.qml:150 ui/main.qml:283
 #, fuzzy, kde-format
 #| msgid "Preview"
 msgctxt "@action:button"
@@ -173,66 +173,54 @@ msgctxt "@action:button"
 msgid "Configure Switching…"
 msgstr ""
 
-#: ui/main.qml:38
+#: ui/main.qml:43
 #, fuzzy, kde-format
 #| msgid "Configure layouts"
-msgctxt "@action:button accessible"
-msgid "Configure Switching"
+msgctxt "@action:button"
+msgid "Configure Key Bindings…"
 msgstr "Сәйкестіктерді баптау"
 
-#: ui/main.qml:44
-#, kde-format
-msgctxt "@action:button"
-msgid "Key Bindings"
-msgstr ""
-
-#: ui/main.qml:45
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Key Bindings"
-msgstr ""
-
-#: ui/main.qml:51
+#: ui/main.qml:49
 #, kde-format
 msgctxt "@action:button Layout"
 msgid "Add…"
 msgstr ""
 
-#: ui/main.qml:52
+#: ui/main.qml:50
 #, fuzzy, kde-format
 #| msgid "Add Layout"
 msgctxt "@action:button accessible"
 msgid "Add layout"
 msgstr "Сәйкестікті қосу"
 
-#: ui/main.qml:61
+#: ui/main.qml:59
 #, kde-format
 msgctxt "@label:listbox Keyboard model"
 msgid "Model:"
 msgstr ""
 
-#: ui/main.qml:89
+#: ui/main.qml:87
 #, fuzzy, kde-format
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
 msgstr "KDE бастағандағы StartupNumLock күйі"
 
-#: ui/main.qml:97
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgid "T&urn on"
 msgctxt "@item:inlistbox Turn on \"NumLock\" on startup"
 msgid "Turn on"
 msgstr "Қ&осулы"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, fuzzy, kde-format
 #| msgid "Turn o&ff"
 msgctxt "@item:inlistbox Turn off \"NumLock\" on startup"
 msgid "Turn off"
 msgstr "&Ажыратулы"
 
-#: ui/main.qml:105
+#: ui/main.qml:103
 #, fuzzy, kde-format
 #| msgid "Leave unchan&ged"
 msgctxt ""
@@ -241,100 +229,100 @@ msgctxt ""
 msgid "Leave unchanged"
 msgstr "&Өзгермесін"
 
-#: ui/main.qml:131
+#: ui/main.qml:129
 #, fuzzy, kde-format
 #| msgid "Keyboard Repeat"
 msgctxt "@label:checkbox"
 msgid "Key repeat:"
 msgstr "Пернетақтаның қайталауы"
 
-#: ui/main.qml:140 ui/main_phone.qml:101
+#: ui/main.qml:138 ui/main_phone.qml:101
 #, fuzzy, kde-format
 #| msgid "Keyboard Repeat"
 msgctxt "@label:checkbox accessible"
 msgid "Key repeat"
 msgstr "Пернетақтаның қайталауы"
 
-#: ui/main.qml:151 ui/main_phone.qml:117
+#: ui/main.qml:149 ui/main_phone.qml:117
 #, fuzzy, kde-format
 #| msgid "&Delay:"
 msgctxt "@label:textbox Key repeat delay"
 msgid "Delay:"
 msgstr "&Кідіруі:"
 
-#: ui/main.qml:165 ui/main_phone.qml:121
+#: ui/main.qml:163 ui/main_phone.qml:121
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat delay %1"
 msgstr ""
 
-#: ui/main.qml:173 ui/main_phone.qml:129
+#: ui/main.qml:171 ui/main_phone.qml:129
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "%1 ms"
 msgstr ""
 
-#: ui/main.qml:177 ui/main_phone.qml:133
+#: ui/main.qml:175 ui/main_phone.qml:133
 #, fuzzy, kde-format
 #| msgid " ms"
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "ms"
 msgstr " мсек"
 
-#: ui/main.qml:190 ui/main_phone.qml:148
+#: ui/main.qml:188 ui/main_phone.qml:148
 #, fuzzy, kde-format
 #| msgid "&Rate:"
 msgctxt "@label:textbox Key repeat rate"
 msgid "Rate:"
 msgstr "&Жиілігі:"
 
-#: ui/main.qml:204 ui/main_phone.qml:155
+#: ui/main.qml:202 ui/main_phone.qml:155
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat rate %1"
 msgstr ""
 
-#: ui/main.qml:212 ui/main_phone.qml:163
+#: ui/main.qml:210 ui/main_phone.qml:163
 #, fuzzy, kde-format
 #| msgid " repeats/s"
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "%1 repeats/s"
 msgstr " рет/сек"
 
-#: ui/main.qml:216 ui/main_phone.qml:167
+#: ui/main.qml:214 ui/main_phone.qml:167
 #, fuzzy, kde-format
 #| msgid " repeats/s"
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "repeats/s"
 msgstr " рет/сек"
 
-#: ui/main.qml:228
+#: ui/main.qml:226
 #, fuzzy, kde-format
 #| msgid "Test area:"
 msgctxt "@label:textbox"
 msgid "Test area:"
 msgstr "Сынақ аумағы:"
 
-#: ui/main.qml:230
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to test settings"
 msgstr ""
 
-#: ui/main.qml:241
+#: ui/main.qml:239
 #, fuzzy, kde-format
 #| msgid "Layouts"
 msgctxt "@title:view"
 msgid "Layouts"
 msgstr "Сайкестіктер"
 
-#: ui/main.qml:251
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@info:usagetip %1 is the name of a keyboard layout"
 msgid "Using system-wide layout “%1”"
 msgstr ""
 
-#: ui/main.qml:252
+#: ui/main.qml:250
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -342,74 +330,74 @@ msgid ""
 "<interface>Add…</interface> button."
 msgstr ""
 
-#: ui/main.qml:268
+#: ui/main.qml:266
 #, fuzzy, kde-format
 #| msgid "Move Up"
 msgctxt "@action:button"
 msgid "Move Up"
 msgstr "Жоғарлату"
 
-#: ui/main.qml:269
+#: ui/main.qml:267
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout up"
 msgstr ""
 
-#: ui/main.qml:275
+#: ui/main.qml:273
 #, fuzzy, kde-format
 #| msgid "Move Down"
 msgctxt "@action:button"
 msgid "Move Down"
 msgstr "Төмендету"
 
-#: ui/main.qml:276
+#: ui/main.qml:274
 #, fuzzy, kde-format
 #| msgid "Move Down"
 msgctxt "@action:button accessible"
 msgid "Move %1 layout Down"
 msgstr "Төмендету"
 
-#: ui/main.qml:286
+#: ui/main.qml:284
 #, fuzzy, kde-format
 #| msgid "Preview"
 msgctxt "@action:button accessible"
 msgid "Preview"
 msgstr "Карап-шығу"
 
-#: ui/main.qml:294
+#: ui/main.qml:292
 #, fuzzy, kde-format
 #| msgid "Remove"
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Өшіру"
 
-#: ui/main.qml:295
+#: ui/main.qml:293
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Remove layout %1"
 msgstr ""
 
-#: ui/main.qml:307
+#: ui/main.qml:305
 #, fuzzy, kde-format
 #| msgid "Spare layouts"
 msgctxt "@label:checkbox"
 msgid "Spare layouts:"
 msgstr "Қосалқы сәйкестіктер"
 
-#: ui/main.qml:338
+#: ui/main.qml:336
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Number of spared main layouts"
 msgstr ""
 
-#: ui/main.qml:366
+#: ui/main.qml:364
 #, fuzzy, kde-format
 #| msgid "Spare layouts"
 msgctxt "@label:textbox completes spinbox, x main layouts"
 msgid "main layouts"
 msgstr "Қосалқы сәйкестіктер"
 
-#: ui/main.qml:370
+#: ui/main.qml:368
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -419,14 +407,14 @@ msgid ""
 "shortcut."
 msgstr ""
 
-#: ui/main.qml:375
+#: ui/main.qml:373
 #, fuzzy, kde-format
 #| msgid "Main layout count:"
 msgctxt "@label:group Shortcut to change the keyboard layout. Keep it short"
 msgid "Change layout shortcut:"
 msgstr "Негізгі сәйкестік саны:"
 
-#: ui/main.qml:398
+#: ui/main.qml:396
 #, kde-format
 msgctxt "@label Change layout shortcut or \"Configure Switching\""
 msgid "or"
@@ -583,6 +571,12 @@ msgstr[0] "Тіркесімі:"
 msgctxt "no shortcuts defined"
 msgid "None"
 msgstr "Жоқ"
+
+#, fuzzy
+#~| msgid "Configure layouts"
+#~ msgctxt "@action:button accessible"
+#~ msgid "Configure Switching"
+#~ msgstr "Сәйкестіктерді баптау"
 
 #, fuzzy
 #~| msgid "Configure layouts"

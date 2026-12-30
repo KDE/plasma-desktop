@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: fc57ad16a28d02dea100ceb1c60de14e\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 18:58+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2024-11-06 22:00\n"
 "Last-Translator: Zmicier <zmicerturok@gmail.com>\n"
 "Language-Team: Belarusian\n"
@@ -985,60 +985,39 @@ msgctxt "@info placeholdermessage"
 msgid "No widgets available"
 msgstr "Няма даступных віджэтаў"
 
-#: contents/lockscreen/config.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show clock"
-msgctxt "@title: group"
-msgid "Show clock:"
-msgstr "Паказваць гадзіннік"
-
-#: contents/lockscreen/config.qml:24
-#, fuzzy, kde-format
-#| msgid "Always visible"
-msgctxt "@option:radio Clock always shown"
-msgid "Always"
-msgstr "Заўсёды бачна"
-
 #: contents/lockscreen/config.qml:25
 #, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show clock"
-msgctxt "@option:radio"
-msgid "Always show clock"
-msgstr "Паказваць гадзіннік"
+#| msgctxt "@title: group"
+#| msgid "Clock:"
+msgctxt "@label:listbox completes e.g. … Always show"
+msgid "Clock:"
+msgstr "Гадзіннік:"
 
-#: contents/lockscreen/config.qml:40
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
-msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-msgid "On unlocking prompt"
-msgstr "Паказваць пад запытам разблакавання"
-
-#: contents/lockscreen/config.qml:41
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
-msgctxt "@option:radio"
-msgid "Show clock only on unlocking prompt"
-msgstr "Паказваць пад запытам разблакавання"
-
-#: contents/lockscreen/config.qml:54
-#, kde-format
-msgctxt "@option:radio Clock never shown"
-msgid "Never"
-msgstr ""
-
-#: contents/lockscreen/config.qml:55
+#: contents/lockscreen/config.qml:28
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Show clock"
-msgctxt "@option:radio"
-msgid "Never show clock"
+msgctxt "@item:inlistbox Clock always shown"
+msgid "Always show"
 msgstr "Паказваць гадзіннік"
 
-#: contents/lockscreen/config.qml:70
+#: contents/lockscreen/config.qml:29
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show under unlocking prompt"
+msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
+msgid "Show on unlocking prompt"
+msgstr "Паказваць пад запытам разблакавання"
+
+#: contents/lockscreen/config.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show clock"
+msgctxt "@item:inlistbox Clock never shown"
+msgid "Never show"
+msgstr "Паказваць гадзіннік"
+
+#: contents/lockscreen/config.qml:53
 #, fuzzy, kde-format
 #| msgctxt "@title: group"
 #| msgid "Media controls:"
@@ -1046,7 +1025,7 @@ msgctxt "@title: group UI controls for playback of multimedia content"
 msgid "Media controls:"
 msgstr "Кіраванне прайграваннем медыяфайлаў:"
 
-#: contents/lockscreen/config.qml:73
+#: contents/lockscreen/config.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Show under unlocking prompt"
@@ -1367,6 +1346,33 @@ msgid "Panel Focus Indicator"
 msgstr "Індыкатар фокуса панэлі"
 
 #, fuzzy
+#~| msgctxt "@option:check"
+#~| msgid "Show clock"
+#~ msgctxt "@title: group"
+#~ msgid "Show clock:"
+#~ msgstr "Паказваць гадзіннік"
+
+#, fuzzy
+#~| msgid "Always visible"
+#~ msgctxt "@option:radio Clock always shown"
+#~ msgid "Always"
+#~ msgstr "Заўсёды бачна"
+
+#, fuzzy
+#~| msgctxt "@option:check"
+#~| msgid "Show under unlocking prompt"
+#~ msgctxt "@option:radio Clock shown only while unlock prompt is visible"
+#~ msgid "On unlocking prompt"
+#~ msgstr "Паказваць пад запытам разблакавання"
+
+#, fuzzy
+#~| msgctxt "@option:check"
+#~| msgid "Show under unlocking prompt"
+#~ msgctxt "@option:radio"
+#~ msgid "Show clock only on unlocking prompt"
+#~ msgstr "Паказваць пад запытам разблакавання"
+
+#, fuzzy
 #~| msgid "Open %1"
 #~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
 #~ msgid "Open %1"
@@ -1488,10 +1494,6 @@ msgstr "Індыкатар фокуса панэлі"
 
 #~ msgid "Open the widget selector to drag and drop widgets to the panel"
 #~ msgstr "Каб перацягваць віджэты на панэль, адкрыйце сродак выбару віджэтаў"
-
-#~ msgctxt "@title: group"
-#~ msgid "Clock:"
-#~ msgstr "Гадзіннік:"
 
 #~ msgid "Undo uninstall"
 #~ msgstr "Адрабіць выдаленне"

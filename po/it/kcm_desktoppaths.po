@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: kcm_desktoppaths\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-04-30 17:11+0200\n"
+"PO-Revision-Date: 2026-12-29 10:53+0100\n"
 "Last-Translator: Vincenzo Reale <smart2128vr@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -19,14 +19,13 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Desktop"
+msgstr "Desktop:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -41,11 +40,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "Questa cartella contiene tutti i file che vedi sul desktop."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Percorso dei documenti:"
+msgstr "Documenti:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -62,11 +60,10 @@ msgstr ""
 "documenti."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Percorso degli scaricamenti:"
+msgstr "Scaricamenti:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -83,11 +80,10 @@ msgstr ""
 "elementi scaricati."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Video"
+msgstr "Video:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -104,11 +100,10 @@ msgstr ""
 "salvare file video."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Immagini"
+msgstr "Immagini:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -125,8 +120,7 @@ msgstr ""
 "salvare i file di immagine."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
 msgstr "Musica"
@@ -146,11 +140,10 @@ msgstr ""
 "salvare file musicali."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Pubblico"
+msgstr "Pubblica"
 
 #: ui/main.qml:120
 #, kde-format
@@ -169,11 +162,10 @@ msgstr ""
 "pubblicamente quando la condivisione di rete è abilitata."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Percorso dei modelli:"
+msgstr "Modelli"
 
 #: ui/main.qml:133
 #, kde-format
@@ -190,12 +182,10 @@ msgstr ""
 "salvare imodelli."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Cartella dei progetti:"
+msgstr "Progetti:"
 
 #: ui/main.qml:146
 #, kde-format

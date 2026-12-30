@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-11-25 11:06+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
@@ -48,14 +48,14 @@ msgstr "En connectar-se"
 msgid "Applications to be excluded from session"
 msgstr "Aplicacions que s'exclouran de la sessió"
 
-#: ui/main.qml:30
+#: ui/main.qml:32
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Failed to request restart to firmware setup: %1"
 msgstr ""
 "Ha fallat en sol·licitar un reinici a la configuració del microprogramari: %1"
 
-#: ui/main.qml:31
+#: ui/main.qml:33
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -64,7 +64,7 @@ msgstr ""
 "La pròxima vegada que es reiniciï l'ordinador, entrarà a la configuració del "
 "microprogramari UEFI."
 
-#: ui/main.qml:32
+#: ui/main.qml:34
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -73,13 +73,13 @@ msgstr ""
 "La pròxima vegada que es reiniciï l'ordinador, presentarà la configuració "
 "del microprogramari."
 
-#: ui/main.qml:37
+#: ui/main.qml:39
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart Now"
 msgstr "Reinicia ara"
 
-#: ui/main.qml:45
+#: ui/main.qml:47
 #, kde-format
 msgctxt ""
 "@label beginning of the logical sentence 'Ask for confirmation on shutdown, "
@@ -87,7 +87,7 @@ msgctxt ""
 msgid "Ask for confirmation:"
 msgstr "Demana confirmació:"
 
-#: ui/main.qml:48
+#: ui/main.qml:50
 #, kde-format
 msgctxt ""
 "@option:check end of the logical sentence 'Ask for confirmation on shutdown, "
@@ -95,7 +95,7 @@ msgctxt ""
 msgid "On shutdown, restart, and logout"
 msgstr "En aturar, reiniciar i sortir"
 
-#: ui/main.qml:60
+#: ui/main.qml:62
 #, kde-format
 msgctxt ""
 "@label:check part of a sentence: After next restart enter UEFI/Firmware "
@@ -103,37 +103,37 @@ msgctxt ""
 msgid "After next restart:"
 msgstr "Després del reinici següent:"
 
-#: ui/main.qml:63
+#: ui/main.qml:65
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter UEFI firmware settings"
 msgstr "Entra a la configuració del microprogramari UEFI"
 
-#: ui/main.qml:64
+#: ui/main.qml:66
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter firmware setup screen"
 msgstr "Entra a la pantalla de configuració del microprogramari"
 
-#: ui/main.qml:72
+#: ui/main.qml:74
 #, kde-format
 msgctxt "@title:group"
 msgid "Session Restore"
 msgstr "Restauració de la sessió"
 
-#: ui/main.qml:79
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
 msgstr "En connectar-se:"
 
-#: ui/main.qml:82
+#: ui/main.qml:84
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
 msgstr "Restaura les aplicacions de la sessió anterior"
 
-#: ui/main.qml:93
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -143,13 +143,13 @@ msgstr ""
 "Quan torneu a iniciar la sessió, el Plasma reobrirà automàticament les "
 "aplicacions i finestres que s'estaven executant quan vau tancar la sessió."
 
-#: ui/main.qml:101
+#: ui/main.qml:103
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
 msgstr "Restaura manualment la sessió desada"
 
-#: ui/main.qml:112
+#: ui/main.qml:114
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -164,72 +164,86 @@ msgstr ""
 "següent. Feu-hi clic una altra vegada per a substituir el conjunt "
 "d'aplicacions recordades."
 
-#: ui/main.qml:121
+#: ui/main.qml:123
 #, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Comença amb una sessió buida"
 
-#: ui/main.qml:134
+#: ui/main.qml:136
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
 msgstr "Configureu les aplicacions ignorades…"
 
-#: ui/main.qml:148
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Prevent specified applications from autostarting with other session-"
+#| "restored apps. Use each application's desktop file identifier (e.g. org."
+#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
-"apps. Use each application's desktop file identifier (e.g. org.kde.kate."
-"desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+"apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Evita que les aplicacions especificades comencin automàticament amb altres "
 "aplicacions restaurades per sessió. Utilitzeu l'identificador del fitxer "
 "«desktop» de cada aplicació (p. ex. org.kde.kate.desktop) o, per a les "
 "aplicacions XWayland, el seu nom executable (p. ex. xterm)."
 
-#: ui/main.qml:158
+#: ui/main.qml:160
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
 msgstr "Aplicacions ignorades"
 
-#: ui/main.qml:171
+#: ui/main.qml:168
 #, kde-format
-msgctxt "@info:placeholder"
-msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr "Introduïu l'aplicació (p. ex. org.kde.kate.desktop o xterm)"
+msgctxt "@action:button choose app to exclude, opens dialog"
+msgid "Choose…"
+msgstr ""
 
 #: ui/main.qml:177
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter XWayland app executable name (e.g. xterm)"
+msgstr ""
+
+#: ui/main.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
 msgstr "Ignora aquesta aplicació"
 
-#: ui/main.qml:179
+#: ui/main.qml:185
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
 msgstr "Afegeix %1 a la llista d'aplicacions ignorades"
 
-#: ui/main.qml:180
+#: ui/main.qml:186
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
 msgstr "Afegeix una aplicació a la llista d'aplicacions ignorades"
 
-#: ui/main.qml:214
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Elimina"
 
-#: ui/main.qml:215
+#: ui/main.qml:227
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "Elimina %1 de la llista d'aplicacions ignorades"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
+#~ msgstr "Introduïu l'aplicació (p. ex. org.kde.kate.desktop o xterm)"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"

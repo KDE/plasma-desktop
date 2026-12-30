@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-11-25 13:55+0100\n"
 "Last-Translator: freek <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -49,13 +49,13 @@ msgstr "Bij aanmelden"
 msgid "Applications to be excluded from session"
 msgstr "Uit te sluiten toepassingen van sessie"
 
-#: ui/main.qml:30
+#: ui/main.qml:32
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Failed to request restart to firmware setup: %1"
 msgstr "Verzoek om te herstarten naar firmware-instellingen is mislukt: %1"
 
-#: ui/main.qml:31
+#: ui/main.qml:33
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -64,7 +64,7 @@ msgstr ""
 "De volgende keer dat de computer wordt herstart zal het naar de UEFI-"
 "firmware-instellingen gaan."
 
-#: ui/main.qml:32
+#: ui/main.qml:34
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
@@ -73,13 +73,13 @@ msgstr ""
 "De volgende keer dat de computer wordt herstart zal het naar het firmware "
 "instellingen-scherm gaan."
 
-#: ui/main.qml:37
+#: ui/main.qml:39
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart Now"
 msgstr "Nu herstarten"
 
-#: ui/main.qml:45
+#: ui/main.qml:47
 #, kde-format
 msgctxt ""
 "@label beginning of the logical sentence 'Ask for confirmation on shutdown, "
@@ -87,7 +87,7 @@ msgctxt ""
 msgid "Ask for confirmation:"
 msgstr "Om bevestiging vragen:"
 
-#: ui/main.qml:48
+#: ui/main.qml:50
 #, kde-format
 msgctxt ""
 "@option:check end of the logical sentence 'Ask for confirmation on shutdown, "
@@ -95,7 +95,7 @@ msgctxt ""
 msgid "On shutdown, restart, and logout"
 msgstr "Bij afsluiten, herstarten en afmelden"
 
-#: ui/main.qml:60
+#: ui/main.qml:62
 #, kde-format
 msgctxt ""
 "@label:check part of a sentence: After next restart enter UEFI/Firmware "
@@ -103,37 +103,37 @@ msgctxt ""
 msgid "After next restart:"
 msgstr "Na volgende herstart:"
 
-#: ui/main.qml:63
+#: ui/main.qml:65
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter UEFI firmware settings"
 msgstr "De UEFI-firmware-instellingen ingaan"
 
-#: ui/main.qml:64
+#: ui/main.qml:66
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter firmware setup screen"
 msgstr "Het firmware instellingen-scherm starten"
 
-#: ui/main.qml:72
+#: ui/main.qml:74
 #, kde-format
 msgctxt "@title:group"
 msgid "Session Restore"
 msgstr "Sessie herstellen"
 
-#: ui/main.qml:79
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
 msgstr "Bij aanmelden:"
 
-#: ui/main.qml:82
+#: ui/main.qml:84
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
 msgstr "Toepassingen van vorige sessie herstellen"
 
-#: ui/main.qml:93
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -144,13 +144,13 @@ msgstr ""
 "vensters heropenen die actief waren op het moment dat u de vorige keer zich "
 "afmeldde."
 
-#: ui/main.qml:101
+#: ui/main.qml:103
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
 msgstr "Handmatig opgeslagen sessie herstellen"
 
-#: ui/main.qml:112
+#: ui/main.qml:114
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -165,25 +165,29 @@ msgstr ""
 "bij de volgende keer aanmelden. Klik er nog eens op om de set van onthouden "
 "toepassingen te vervangen."
 
-#: ui/main.qml:121
+#: ui/main.qml:123
 #, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Met een lege sessie opstarten"
 
-#: ui/main.qml:134
+#: ui/main.qml:136
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
 msgstr "Genegeerde toepassingen configureren…"
 
-#: ui/main.qml:148
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Prevent specified applications from autostarting with other session-"
+#| "restored apps. Use each application's desktop file identifier (e.g. org."
+#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
-"apps. Use each application's desktop file identifier (e.g. org.kde.kate."
-"desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+"apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Voorkom dat specifieke toepassingen automatisch starten samen met andere "
 "toepassingen die bij het herstellen van een sessie worden teruggezet. "
@@ -191,47 +195,57 @@ msgstr ""
 "toepassing (bijv. org.kde.kate.desktop) of, voor XWayland-toepassingen, de "
 "naam van het uitvoerbare bestand (bijv. xterm)."
 
-#: ui/main.qml:158
+#: ui/main.qml:160
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
 msgstr "Genegeerde toepassingen"
 
-#: ui/main.qml:171
+#: ui/main.qml:168
 #, kde-format
-msgctxt "@info:placeholder"
-msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr "Voer toepassing in (bijv. org.kde.kate.desktop of xterm)"
+msgctxt "@action:button choose app to exclude, opens dialog"
+msgid "Choose…"
+msgstr ""
 
 #: ui/main.qml:177
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter XWayland app executable name (e.g. xterm)"
+msgstr ""
+
+#: ui/main.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
 msgstr "Deze toepassingen negeren"
 
-#: ui/main.qml:179
+#: ui/main.qml:185
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
 msgstr "Voeg %1 toe aan de lijst met genegeerde toepassingen"
 
-#: ui/main.qml:180
+#: ui/main.qml:186
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
 msgstr "Voeg een toepassing toe aan de lijst met genegeerde toepassingen"
 
-#: ui/main.qml:214
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Verwijderen"
 
-#: ui/main.qml:215
+#: ui/main.qml:227
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "Verwijder %1 uit de lijst met genegeerde toepassingen"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
+#~ msgstr "Voer toepassing in (bijv. org.kde.kate.desktop of xterm)"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"

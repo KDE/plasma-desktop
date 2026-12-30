@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 18:58+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2024-10-18 17:02+0100\n"
 "Last-Translator: Steve Allewell <steve.allewell@gmail.com>\n"
 "Language-Team: British English\n"
@@ -976,60 +976,39 @@ msgctxt "@info placeholdermessage"
 msgid "No widgets available"
 msgstr "No widgets available"
 
-#: contents/lockscreen/config.qml:23
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show clock"
-msgctxt "@title: group"
-msgid "Show clock:"
-msgstr "Show clock"
-
-#: contents/lockscreen/config.qml:24
-#, fuzzy, kde-format
-#| msgid "Always visible"
-msgctxt "@option:radio Clock always shown"
-msgid "Always"
-msgstr "Always visible"
-
 #: contents/lockscreen/config.qml:25
 #, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show clock"
-msgctxt "@option:radio"
-msgid "Always show clock"
-msgstr "Show clock"
+#| msgctxt "@title: group"
+#| msgid "Clock:"
+msgctxt "@label:listbox completes e.g. … Always show"
+msgid "Clock:"
+msgstr "Clock:"
 
-#: contents/lockscreen/config.qml:40
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
-msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-msgid "On unlocking prompt"
-msgstr "Show under unlocking prompt"
-
-#: contents/lockscreen/config.qml:41
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
-msgctxt "@option:radio"
-msgid "Show clock only on unlocking prompt"
-msgstr "Show under unlocking prompt"
-
-#: contents/lockscreen/config.qml:54
-#, kde-format
-msgctxt "@option:radio Clock never shown"
-msgid "Never"
-msgstr ""
-
-#: contents/lockscreen/config.qml:55
+#: contents/lockscreen/config.qml:28
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Show clock"
-msgctxt "@option:radio"
-msgid "Never show clock"
+msgctxt "@item:inlistbox Clock always shown"
+msgid "Always show"
 msgstr "Show clock"
 
-#: contents/lockscreen/config.qml:70
+#: contents/lockscreen/config.qml:29
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show under unlocking prompt"
+msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
+msgid "Show on unlocking prompt"
+msgstr "Show under unlocking prompt"
+
+#: contents/lockscreen/config.qml:30
+#, fuzzy, kde-format
+#| msgctxt "@option:check"
+#| msgid "Show clock"
+msgctxt "@item:inlistbox Clock never shown"
+msgid "Never show"
+msgstr "Show clock"
+
+#: contents/lockscreen/config.qml:53
 #, fuzzy, kde-format
 #| msgctxt "@title: group"
 #| msgid "Media controls:"
@@ -1037,7 +1016,7 @@ msgctxt "@title: group UI controls for playback of multimedia content"
 msgid "Media controls:"
 msgstr "Media controls:"
 
-#: contents/lockscreen/config.qml:73
+#: contents/lockscreen/config.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Show under unlocking prompt"
@@ -1346,6 +1325,33 @@ msgid "Panel Focus Indicator"
 msgstr "Panel Focus Indicator"
 
 #, fuzzy
+#~| msgctxt "@option:check"
+#~| msgid "Show clock"
+#~ msgctxt "@title: group"
+#~ msgid "Show clock:"
+#~ msgstr "Show clock"
+
+#, fuzzy
+#~| msgid "Always visible"
+#~ msgctxt "@option:radio Clock always shown"
+#~ msgid "Always"
+#~ msgstr "Always visible"
+
+#, fuzzy
+#~| msgctxt "@option:check"
+#~| msgid "Show under unlocking prompt"
+#~ msgctxt "@option:radio Clock shown only while unlock prompt is visible"
+#~ msgid "On unlocking prompt"
+#~ msgstr "Show under unlocking prompt"
+
+#, fuzzy
+#~| msgctxt "@option:check"
+#~| msgid "Show under unlocking prompt"
+#~ msgctxt "@option:radio"
+#~ msgid "Show clock only on unlocking prompt"
+#~ msgstr "Show under unlocking prompt"
+
+#, fuzzy
 #~| msgid "Open %1"
 #~ msgctxt "@info:whatsthis Accessible description for panel widget %1"
 #~ msgid "Open %1"
@@ -1466,10 +1472,6 @@ msgstr "Panel Focus Indicator"
 
 #~ msgid "Open the widget selector to drag and drop widgets to the panel"
 #~ msgstr "Open the widget selector to drag and drop widgets to the panel"
-
-#~ msgctxt "@title: group"
-#~ msgid "Clock:"
-#~ msgstr "Clock:"
 
 #~ msgid "Undo uninstall"
 #~ msgstr "Undo uninstall"

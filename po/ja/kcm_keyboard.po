@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkeyboard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-11-14 11:25+0900\n"
 "Last-Translator: Mint <5602mint@gmail.com>\n"
 "Language-Team: Japanese <kde-jp@kde.org>\n"
@@ -172,7 +172,7 @@ msgctxt "@option:textbox"
 msgid "Shortcut:"
 msgstr "ショートカット:"
 
-#: ui/LayoutDialog.qml:150 ui/main.qml:285
+#: ui/LayoutDialog.qml:150 ui/main.qml:283
 #, kde-format
 msgctxt "@action:button"
 msgid "Preview"
@@ -184,62 +184,52 @@ msgctxt "@action:button"
 msgid "Configure Switching…"
 msgstr "切り替えの設定..."
 
-#: ui/main.qml:38
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Configure Switching"
-msgstr "切り替えを設定"
-
-#: ui/main.qml:44
-#, kde-format
+#: ui/main.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@action:button"
+#| msgid "Configure Switching…"
 msgctxt "@action:button"
-msgid "Key Bindings"
-msgstr "キーバインド"
+msgid "Configure Key Bindings…"
+msgstr "切り替えの設定..."
 
-#: ui/main.qml:45
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Key Bindings"
-msgstr "キーバインド"
-
-#: ui/main.qml:51
+#: ui/main.qml:49
 #, kde-format
 msgctxt "@action:button Layout"
 msgid "Add…"
 msgstr "追加..."
 
-#: ui/main.qml:52
+#: ui/main.qml:50
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Add layout"
 msgstr "レイアウトを追加"
 
-#: ui/main.qml:61
+#: ui/main.qml:59
 #, kde-format
 msgctxt "@label:listbox Keyboard model"
 msgid "Model:"
 msgstr "モデル:"
 
-#: ui/main.qml:89
+#: ui/main.qml:87
 #, kde-format
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
 msgstr "起動時の NumLock:"
 
-#: ui/main.qml:97
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@item:inlistbox Turn on \"NumLock\" on startup"
 msgid "Turn on"
 msgstr "オンにする"
 
 # ACCELERATOR changed by translator
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@item:inlistbox Turn off \"NumLock\" on startup"
 msgid "Turn off"
 msgstr "オフにする"
 
-#: ui/main.qml:105
+#: ui/main.qml:103
 #, kde-format
 msgctxt ""
 "@item:inlistbox Leave \"NumLock\" at whatever it was set to before Plasma "
@@ -247,93 +237,93 @@ msgctxt ""
 msgid "Leave unchanged"
 msgstr "変更しない"
 
-#: ui/main.qml:131
+#: ui/main.qml:129
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Key repeat:"
 msgstr "キーリピート:"
 
-#: ui/main.qml:140 ui/main_phone.qml:101
+#: ui/main.qml:138 ui/main_phone.qml:101
 #, kde-format
 msgctxt "@label:checkbox accessible"
 msgid "Key repeat"
 msgstr "キーリピート"
 
 # ACCELERATOR changed by translator
-#: ui/main.qml:151 ui/main_phone.qml:117
+#: ui/main.qml:149 ui/main_phone.qml:117
 #, kde-format
 msgctxt "@label:textbox Key repeat delay"
 msgid "Delay:"
 msgstr "遅延:"
 
-#: ui/main.qml:165 ui/main_phone.qml:121
+#: ui/main.qml:163 ui/main_phone.qml:121
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat delay %1"
 msgstr "キーリピートの遅延 %1"
 
-#: ui/main.qml:173 ui/main_phone.qml:129
+#: ui/main.qml:171 ui/main_phone.qml:129
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "%1 ms"
 msgstr "%1 ミリ秒"
 
-#: ui/main.qml:177 ui/main_phone.qml:133
+#: ui/main.qml:175 ui/main_phone.qml:133
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "ms"
 msgstr "ミリ秒"
 
 # ACCELERATOR changed by translator
-#: ui/main.qml:190 ui/main_phone.qml:148
+#: ui/main.qml:188 ui/main_phone.qml:148
 #, kde-format
 msgctxt "@label:textbox Key repeat rate"
 msgid "Rate:"
 msgstr "レート:"
 
-#: ui/main.qml:204 ui/main_phone.qml:155
+#: ui/main.qml:202 ui/main_phone.qml:155
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat rate %1"
 msgstr "キーリピートのレート %1"
 
-#: ui/main.qml:212 ui/main_phone.qml:163
+#: ui/main.qml:210 ui/main_phone.qml:163
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "%1 repeats/s"
 msgstr "%1 リピート/秒"
 
-#: ui/main.qml:216 ui/main_phone.qml:167
+#: ui/main.qml:214 ui/main_phone.qml:167
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "repeats/s"
 msgstr "リピート/秒"
 
-#: ui/main.qml:228
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Test area:"
 msgstr "テストエリア:"
 
-#: ui/main.qml:230
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to test settings"
 msgstr "設定をテストするにはここに入力"
 
-#: ui/main.qml:241
+#: ui/main.qml:239
 #, kde-format
 msgctxt "@title:view"
 msgid "Layouts"
 msgstr "レイアウト"
 
-#: ui/main.qml:251
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@info:usagetip %1 is the name of a keyboard layout"
 msgid "Using system-wide layout “%1”"
 msgstr ""
 
-#: ui/main.qml:252
+#: ui/main.qml:250
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -341,67 +331,67 @@ msgid ""
 "<interface>Add…</interface> button."
 msgstr ""
 
-#: ui/main.qml:268
+#: ui/main.qml:266
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Up"
 msgstr "上へ移動"
 
-#: ui/main.qml:269
+#: ui/main.qml:267
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout up"
 msgstr "%1 レイアウトを上に移動"
 
-#: ui/main.qml:275
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Down"
 msgstr "下へ移動"
 
-#: ui/main.qml:276
+#: ui/main.qml:274
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout Down"
 msgstr "%1 レイアウトを下に移動"
 
-#: ui/main.qml:286
+#: ui/main.qml:284
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Preview"
 msgstr "プレビュー"
 
-#: ui/main.qml:294
+#: ui/main.qml:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "削除"
 
-#: ui/main.qml:295
+#: ui/main.qml:293
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Remove layout %1"
 msgstr "レイアウト %1 を削除"
 
-#: ui/main.qml:307
+#: ui/main.qml:305
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Spare layouts:"
 msgstr "予備のレイアウト:"
 
-#: ui/main.qml:338
+#: ui/main.qml:336
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Number of spared main layouts"
 msgstr "予備のメインレイアウトの数"
 
-#: ui/main.qml:366
+#: ui/main.qml:364
 #, kde-format
 msgctxt "@label:textbox completes spinbox, x main layouts"
 msgid "main layouts"
 msgstr "メインレイアウト"
 
-#: ui/main.qml:370
+#: ui/main.qml:368
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -415,13 +405,13 @@ msgstr ""
 "ターアプレットからか、カスタムショートカットを設定することで、アクセスできま"
 "す。"
 
-#: ui/main.qml:375
+#: ui/main.qml:373
 #, kde-format
 msgctxt "@label:group Shortcut to change the keyboard layout. Keep it short"
 msgid "Change layout shortcut:"
 msgstr "レイアウト変更のショートカット:"
 
-#: ui/main.qml:398
+#: ui/main.qml:396
 #, kde-format
 msgctxt "@label Change layout shortcut or \"Configure Switching\""
 msgid "or"
@@ -576,3 +566,15 @@ msgstr[0] "%1 ショートカット"
 msgctxt "no shortcuts defined"
 msgid "None"
 msgstr "なし"
+
+#~ msgctxt "@action:button accessible"
+#~ msgid "Configure Switching"
+#~ msgstr "切り替えを設定"
+
+#~ msgctxt "@action:button"
+#~ msgid "Key Bindings"
+#~ msgstr "キーバインド"
+
+#~ msgctxt "@action:button accessible"
+#~ msgid "Key Bindings"
+#~ msgstr "キーバインド"

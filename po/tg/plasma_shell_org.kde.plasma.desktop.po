@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-25 18:58+0000\n"
+"POT-Creation-Date: 2026-12-29 17:46+0000\n"
 "PO-Revision-Date: 2021-09-05 11:54-0700\n"
 "Last-Translator: Victor Ibragimov <victor.ibragimov@gmail.com>\n"
 "Language-Team: Tajik Language Support\n"
@@ -940,56 +940,38 @@ msgctxt "@info placeholdermessage"
 msgid "No widgets available"
 msgstr ""
 
-#: contents/lockscreen/config.qml:23
-#, kde-format
-msgctxt "@title: group"
-msgid "Show clock:"
-msgstr ""
-
-#: contents/lockscreen/config.qml:24
-#, fuzzy, kde-format
-#| msgid "Always Visible"
-msgctxt "@option:radio Clock always shown"
-msgid "Always"
-msgstr "Ҳамеша намоён"
-
 #: contents/lockscreen/config.qml:25
 #, kde-format
-msgctxt "@option:radio"
-msgid "Always show clock"
+msgctxt "@label:listbox completes e.g. … Always show"
+msgid "Clock:"
 msgstr ""
 
-#: contents/lockscreen/config.qml:40
+#: contents/lockscreen/config.qml:28
+#, fuzzy, kde-format
+#| msgid "Always Visible"
+msgctxt "@item:inlistbox Clock always shown"
+msgid "Always show"
+msgstr "Ҳамеша намоён"
+
+#: contents/lockscreen/config.qml:29
 #, kde-format
-msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-msgid "On unlocking prompt"
+msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
+msgid "Show on unlocking prompt"
 msgstr ""
 
-#: contents/lockscreen/config.qml:41
+#: contents/lockscreen/config.qml:30
 #, kde-format
-msgctxt "@option:radio"
-msgid "Show clock only on unlocking prompt"
+msgctxt "@item:inlistbox Clock never shown"
+msgid "Never show"
 msgstr ""
 
-#: contents/lockscreen/config.qml:54
-#, kde-format
-msgctxt "@option:radio Clock never shown"
-msgid "Never"
-msgstr ""
-
-#: contents/lockscreen/config.qml:55
-#, kde-format
-msgctxt "@option:radio"
-msgid "Never show clock"
-msgstr ""
-
-#: contents/lockscreen/config.qml:70
+#: contents/lockscreen/config.qml:53
 #, kde-format
 msgctxt "@title: group UI controls for playback of multimedia content"
 msgid "Media controls:"
 msgstr ""
 
-#: contents/lockscreen/config.qml:73
+#: contents/lockscreen/config.qml:58
 #, kde-format
 msgctxt "@option:check"
 msgid "Show under unlocking prompt"

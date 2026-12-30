@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-18 01:07+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-09-01 09:09+0300\n"
 "Last-Translator: Yaron Shahrabani <sh.yaron@gmail.com>\n"
 "Language-Team: צוות התרגום של KDE ישראל\n"
@@ -544,25 +544,25 @@ msgstr ""
 "הזה כדי להגדיר את לוח הציור במקום דרך ההגדרות האלה, אלא אם כן קיבלת הנחיות "
 "אחרות."
 
-#: ui/main.qml:107
+#: ui/main.qml:123
 #, kde-format
 msgctxt "@label:listbox The device we are configuring"
 msgid "Device:"
 msgstr "התקן:"
 
-#: ui/main.qml:175
+#: ui/main.qml:205
 #, kde-format
 msgctxt "@title:tab"
 msgid "Display"
 msgstr "צג"
 
-#: ui/main.qml:188
+#: ui/main.qml:218
 #, kde-format
 msgctxt "@title:tab"
 msgid "Pen"
 msgstr "עט"
 
-#: ui/main.qml:200
+#: ui/main.qml:230
 #, kde-format
 msgctxt "@title:tab"
 msgid "Pad"
@@ -625,19 +625,19 @@ msgctxt ""
 msgid "pad button %1"
 msgstr "כפתור לוח %1"
 
-#: ui/StylusTab.qml:228
+#: ui/StylusTab.qml:232
 #, kde-format
 msgctxt "@label prefix for checkbox"
 msgid "Left-handed mode:"
 msgstr "מצב לשמאליים:"
 
-#: ui/StylusTab.qml:231
+#: ui/StylusTab.qml:235
 #, kde-format
 msgctxt "@option:check Enable left-handed mode"
 msgid "Enable"
 msgstr "הפעלה"
 
-#: ui/StylusTab.qml:241
+#: ui/StylusTab.qml:245
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -648,14 +648,14 @@ msgstr ""
 "הנחיית המכשיר להסתגל לשמאליים. ההשפעה תשתנה בהתאם למכשיר אך בדרך כלל מקשי "
 "הלוח מתהפכים כך שאפשר להשתמש בלוח הציור הפוך."
 
-#: ui/StylusTab.qml:247
+#: ui/StylusTab.qml:251
 #, kde-format
 msgctxt ""
 "'Mode' is the mode the stylus is in, pen (absolute) or mouse (relative)"
 msgid "Mode:"
 msgstr "מצב:"
 
-#: ui/StylusTab.qml:251
+#: ui/StylusTab.qml:255
 #, kde-format
 msgctxt ""
 "@option:radio Pen mode, where the point on the screen is always where you "
@@ -663,20 +663,20 @@ msgctxt ""
 msgid "Pen"
 msgstr "עט"
 
-#: ui/StylusTab.qml:256
+#: ui/StylusTab.qml:260
 #, kde-format
 msgctxt "@info:whatsthis Accessible description"
 msgid "The cursor follows where you touch the pen on the surface"
 msgstr "הסמן עוקב אחר נקודת המגע עם העט על המשטח"
 
-#: ui/StylusTab.qml:265
+#: ui/StylusTab.qml:269
 #, kde-format
 msgctxt ""
 "@option:radio Mouse mode, or like using the tablet like a giant touchpad"
 msgid "Mouse"
 msgstr "עכבר"
 
-#: ui/StylusTab.qml:270
+#: ui/StylusTab.qml:274
 #, kde-format
 msgctxt "@info:whatsthis Accessible description"
 msgid ""
@@ -684,58 +684,63 @@ msgid ""
 "like a mouse"
 msgstr "הזזת העט על גבי המשטח מזיזה את הסמן ביחד למקום שלו, כמו עכבר."
 
-#: ui/StylusTab.qml:276
+#: ui/StylusTab.qml:280
 #, kde-format
 msgid "Sync with mouse cursor"
 msgstr "סנכרון מול סמן העכבר"
 
-#: ui/StylusTab.qml:345
+#: ui/StylusTab.qml:349
 #, kde-format
 msgctxt "@label prefix for pen pressure curve config"
 msgid "Pen Pressure:"
 msgstr "לחץ עט:"
 
-#: ui/StylusTab.qml:401
+#: ui/StylusTab.qml:408
 #, kde-format
 msgctxt "% of minimum pen pressure"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/StylusTab.qml:409
+#: ui/StylusTab.qml:416
 #, kde-format
 msgctxt "% of maximum pen pressure"
 msgid "%1%"
 msgstr "%1%"
 
-#: ui/StylusTab.qml:420
+#: ui/StylusTab.qml:427
 #, kde-format
 msgctxt "100% or maximum pen pressure"
 msgid "100%"
 msgstr "100%"
 
-#: ui/StylusTab.qml:428
+#: ui/StylusTab.qml:435
 #, kde-format
 msgctxt "0% or zero pen pressure"
 msgid "0%"
 msgstr "0%"
 
-#: ui/StylusTab.qml:433
-#, kde-format
+#: ui/StylusTab.qml:440
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "This curve controls the relationship between the pressure on the stylus "
+#| "and the pressure values received by applications."
 msgctxt "@info"
 msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
-"the pressure values received by applications."
+"the pressure values received by applications. Drag the two handles to modify "
+"the curve."
 msgstr ""
 "העקומה הזאת שולטת על היחס בין הלחץ על עט המגע וערכי הלחץ שמתקבלים על ידי "
 "היישומים."
 
-#: ui/StylusTab.qml:438
+#: ui/StylusTab.qml:445
 #, kde-format
 msgctxt "Pen pressure range"
 msgid "Pressure Range:"
 msgstr "טווח לחץ:"
 
-#: ui/StylusTab.qml:456
+#: ui/StylusTab.qml:464
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -743,7 +748,7 @@ msgid ""
 "new effective range."
 msgstr "לחץ מעל או מתחת לסף שלהלן ימותן וזה יהפוך להיות הטווח בפועל."
 
-#: ui/StylusTab.qml:461
+#: ui/StylusTab.qml:469
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -752,25 +757,25 @@ msgid ""
 msgstr ""
 "כיילת את הלוח ידנית. אם אינו פועל עוד כראוי, כדאי לנסות לאפס אותו תחילה."
 
-#: ui/StylusTab.qml:470
+#: ui/StylusTab.qml:478
 #, kde-format
 msgctxt "@action:button Calibration in progress"
 msgid "Calibration in Progress"
 msgstr "מתבצע כיול"
 
-#: ui/StylusTab.qml:472
+#: ui/StylusTab.qml:480
 #, kde-format
 msgctxt "@action:button Calibrate the pen display"
 msgid "Calibrate"
 msgstr "כיול"
 
-#: ui/StylusTab.qml:475
+#: ui/StylusTab.qml:483
 #, kde-format
 msgctxt "@action:button Pen display doesn't support calibration"
 msgid "Calibration Not Supported"
 msgstr "אין תמיכה בכיול"
 
-#: ui/StylusTab.qml:516
+#: ui/StylusTab.qml:524
 #, kde-format
 msgctxt "@action:button"
 msgid "Reset Custom Calibration"

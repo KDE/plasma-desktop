@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkeyboard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-11-12 15:23+0200\n"
 "Last-Translator: Moo\n"
 "Language-Team: Lithuanian <kde-i18n-lt@kde.org>\n"
@@ -159,7 +159,7 @@ msgctxt "@option:textbox"
 msgid "Shortcut:"
 msgstr "Spartusis klavišas:"
 
-#: ui/LayoutDialog.qml:150 ui/main.qml:285
+#: ui/LayoutDialog.qml:150 ui/main.qml:283
 #, kde-format
 msgctxt "@action:button"
 msgid "Preview"
@@ -171,61 +171,51 @@ msgctxt "@action:button"
 msgid "Configure Switching…"
 msgstr "Konfigūruoti perjungimą…"
 
-#: ui/main.qml:38
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Configure Switching"
-msgstr "Konfigūruoti perjungimą"
-
-#: ui/main.qml:44
-#, kde-format
+#: ui/main.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Configure Key Bindings…"
 msgctxt "@action:button"
-msgid "Key Bindings"
-msgstr "Klavišų susiejimai"
+msgid "Configure Key Bindings…"
+msgstr "Konfigūruoti klavišų susiejimus…"
 
-#: ui/main.qml:45
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Key Bindings"
-msgstr "Klavišų susiejimai"
-
-#: ui/main.qml:51
+#: ui/main.qml:49
 #, kde-format
 msgctxt "@action:button Layout"
 msgid "Add…"
 msgstr "Pridėti…"
 
-#: ui/main.qml:52
+#: ui/main.qml:50
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Add layout"
 msgstr "Pridėti išdėstymą"
 
-#: ui/main.qml:61
+#: ui/main.qml:59
 #, kde-format
 msgctxt "@label:listbox Keyboard model"
 msgid "Model:"
 msgstr "Modelis:"
 
-#: ui/main.qml:89
+#: ui/main.qml:87
 #, kde-format
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
 msgstr "Skaitmenų klaviatūros būsena įjungiant kompiuterį:"
 
-#: ui/main.qml:97
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@item:inlistbox Turn on \"NumLock\" on startup"
 msgid "Turn on"
 msgstr "Įjungti"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@item:inlistbox Turn off \"NumLock\" on startup"
 msgid "Turn off"
 msgstr "Išjungti"
 
-#: ui/main.qml:105
+#: ui/main.qml:103
 #, kde-format
 msgctxt ""
 "@item:inlistbox Leave \"NumLock\" at whatever it was set to before Plasma "
@@ -233,91 +223,91 @@ msgctxt ""
 msgid "Leave unchanged"
 msgstr "Nekeisti"
 
-#: ui/main.qml:131
+#: ui/main.qml:129
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Key repeat:"
 msgstr "Klavišo kartojimas:"
 
-#: ui/main.qml:140 ui/main_phone.qml:101
+#: ui/main.qml:138 ui/main_phone.qml:101
 #, kde-format
 msgctxt "@label:checkbox accessible"
 msgid "Key repeat"
 msgstr "Klavišo kartojimas"
 
-#: ui/main.qml:151 ui/main_phone.qml:117
+#: ui/main.qml:149 ui/main_phone.qml:117
 #, kde-format
 msgctxt "@label:textbox Key repeat delay"
 msgid "Delay:"
 msgstr "Delsa:"
 
-#: ui/main.qml:165 ui/main_phone.qml:121
+#: ui/main.qml:163 ui/main_phone.qml:121
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat delay %1"
 msgstr "Klavišo kartojimo delsa %1"
 
-#: ui/main.qml:173 ui/main_phone.qml:129
+#: ui/main.qml:171 ui/main_phone.qml:129
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "%1 ms"
 msgstr "%1 ms"
 
-#: ui/main.qml:177 ui/main_phone.qml:133
+#: ui/main.qml:175 ui/main_phone.qml:133
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "ms"
 msgstr "ms"
 
-#: ui/main.qml:190 ui/main_phone.qml:148
+#: ui/main.qml:188 ui/main_phone.qml:148
 #, kde-format
 msgctxt "@label:textbox Key repeat rate"
 msgid "Rate:"
 msgstr "Sparta:"
 
-#: ui/main.qml:204 ui/main_phone.qml:155
+#: ui/main.qml:202 ui/main_phone.qml:155
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat rate %1"
 msgstr "Klavišo kartojimo sparta %1"
 
-#: ui/main.qml:212 ui/main_phone.qml:163
+#: ui/main.qml:210 ui/main_phone.qml:163
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "%1 repeats/s"
 msgstr "%1 kartojimų/sek."
 
-#: ui/main.qml:216 ui/main_phone.qml:167
+#: ui/main.qml:214 ui/main_phone.qml:167
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "repeats/s"
 msgstr "kartojimų/sek."
 
-#: ui/main.qml:228
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Test area:"
 msgstr "Vieta pabandymui:"
 
-#: ui/main.qml:230
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to test settings"
 msgstr "Rašykite čia norėdami išbandyti nuostatas"
 
-#: ui/main.qml:241
+#: ui/main.qml:239
 #, kde-format
 msgctxt "@title:view"
 msgid "Layouts"
 msgstr "Išdėstymai"
 
-#: ui/main.qml:251
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@info:usagetip %1 is the name of a keyboard layout"
 msgid "Using system-wide layout “%1”"
 msgstr "Naudojamas sistemos masto „%1“ išdėstymas"
 
-#: ui/main.qml:252
+#: ui/main.qml:250
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -327,67 +317,67 @@ msgstr ""
 "Norėdami šiai paskyrai nustelbti šį išdėstymą ar pridėti jų daugiau, "
 "paspauskite mygtuką <interface>Pridėti…</interface>."
 
-#: ui/main.qml:268
+#: ui/main.qml:266
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Up"
 msgstr "Pakelti"
 
-#: ui/main.qml:269
+#: ui/main.qml:267
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout up"
 msgstr "Pakelti %1 išdėstymą"
 
-#: ui/main.qml:275
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Down"
 msgstr "Nuleisti"
 
-#: ui/main.qml:276
+#: ui/main.qml:274
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout Down"
 msgstr "Nuleisti %1 išdėstymą"
 
-#: ui/main.qml:286
+#: ui/main.qml:284
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Preview"
 msgstr "Peržiūra"
 
-#: ui/main.qml:294
+#: ui/main.qml:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "Šalinti"
 
-#: ui/main.qml:295
+#: ui/main.qml:293
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Remove layout %1"
 msgstr "Pašalinti %1 išdėstymą"
 
-#: ui/main.qml:307
+#: ui/main.qml:305
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Spare layouts:"
 msgstr "Atsarginiai išdėstymai:"
 
-#: ui/main.qml:338
+#: ui/main.qml:336
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Number of spared main layouts"
 msgstr "Atsarginių pagrindinių išdėstymų skaičius"
 
-#: ui/main.qml:366
+#: ui/main.qml:364
 #, kde-format
 msgctxt "@label:textbox completes spinbox, x main layouts"
 msgid "main layouts"
 msgstr "pagrindiniai išdėstymai"
 
-#: ui/main.qml:370
+#: ui/main.qml:368
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -401,13 +391,13 @@ msgstr ""
 "išdėstymus, bet juos galima pasiekti per klaviatūros indikatoriaus "
 "programėlę arba nustačius tinkintą spartųjį klavišą."
 
-#: ui/main.qml:375
+#: ui/main.qml:373
 #, kde-format
 msgctxt "@label:group Shortcut to change the keyboard layout. Keep it short"
 msgid "Change layout shortcut:"
 msgstr "Išdėstymo keitimo spartusis klavišas:"
 
-#: ui/main.qml:398
+#: ui/main.qml:396
 #, kde-format
 msgctxt "@label Change layout shortcut or \"Configure Switching\""
 msgid "or"
@@ -560,6 +550,18 @@ msgctxt "no shortcuts defined"
 msgid "None"
 msgstr "Nėra"
 
+#~ msgctxt "@action:button accessible"
+#~ msgid "Configure Switching"
+#~ msgstr "Konfigūruoti perjungimą"
+
+#~ msgctxt "@action:button"
+#~ msgid "Key Bindings"
+#~ msgstr "Klavišų susiejimai"
+
+#~ msgctxt "@action:button accessible"
+#~ msgid "Key Bindings"
+#~ msgstr "Klavišų susiejimai"
+
 #~ msgctxt "@label:checkbox configure layouts option"
 #~ msgid "Enable"
 #~ msgstr "Įjungti"
@@ -571,10 +573,6 @@ msgstr "Nėra"
 #~ msgctxt "@option:check"
 #~ msgid "Custom Layout"
 #~ msgstr "Tinkintas išdėstymas"
-
-#~ msgctxt "@title"
-#~ msgid "Configure Key Bindings…"
-#~ msgstr "Konfigūruoti klavišų susiejimus…"
 
 #~ msgctxt "@option:radio"
 #~ msgid "Turn Off"

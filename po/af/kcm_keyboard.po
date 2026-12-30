@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkeyboard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2008-01-30 13:35+0200\n"
 "Last-Translator: Petri Jooste <Petri.Jooste@nwu.ac.za>\n"
 "Language-Team: Afrikaans <translate-discuss-af@lists.sourceforge.net>\n"
@@ -153,7 +153,7 @@ msgctxt "@option:textbox"
 msgid "Shortcut:"
 msgstr ""
 
-#: ui/LayoutDialog.qml:150 ui/main.qml:285
+#: ui/LayoutDialog.qml:150 ui/main.qml:283
 #, fuzzy, kde-format
 #| msgid "Keyboard Repeat"
 msgctxt "@action:button"
@@ -166,66 +166,54 @@ msgctxt "@action:button"
 msgid "Configure Switching…"
 msgstr ""
 
-#: ui/main.qml:38
+#: ui/main.qml:43
 #, fuzzy, kde-format
 #| msgid "&Enable keyboard repeat"
-msgctxt "@action:button accessible"
-msgid "Configure Switching"
+msgctxt "@action:button"
+msgid "Configure Key Bindings…"
 msgstr "&Skakel sleutelbordherhaling aan"
 
-#: ui/main.qml:44
-#, kde-format
-msgctxt "@action:button"
-msgid "Key Bindings"
-msgstr ""
-
-#: ui/main.qml:45
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Key Bindings"
-msgstr ""
-
-#: ui/main.qml:51
+#: ui/main.qml:49
 #, kde-format
 msgctxt "@action:button Layout"
 msgid "Add…"
 msgstr ""
 
-#: ui/main.qml:52
+#: ui/main.qml:50
 #, fuzzy, kde-format
 #| msgid "Keyboard Repeat"
 msgctxt "@action:button accessible"
 msgid "Add layout"
 msgstr "Sleutelbordherhaling"
 
-#: ui/main.qml:61
+#: ui/main.qml:59
 #, kde-format
 msgctxt "@label:listbox Keyboard model"
 msgid "Model:"
 msgstr ""
 
-#: ui/main.qml:89
+#: ui/main.qml:87
 #, fuzzy, kde-format
 #| msgid "NumLock on KDE Startup"
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
 msgstr "NumLock as KDE begin"
 
-#: ui/main.qml:97
+#: ui/main.qml:95
 #, fuzzy, kde-format
 #| msgid "T&urn on"
 msgctxt "@item:inlistbox Turn on \"NumLock\" on startup"
 msgid "Turn on"
 msgstr "Skakel aa&n"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, fuzzy, kde-format
 #| msgid "Turn o&ff"
 msgctxt "@item:inlistbox Turn off \"NumLock\" on startup"
 msgid "Turn off"
 msgstr "Skakel a&f"
 
-#: ui/main.qml:105
+#: ui/main.qml:103
 #, fuzzy, kde-format
 #| msgid "Leave unchan&ged"
 msgctxt ""
@@ -234,96 +222,96 @@ msgctxt ""
 msgid "Leave unchanged"
 msgstr "Los &onveranderd"
 
-#: ui/main.qml:131
+#: ui/main.qml:129
 #, fuzzy, kde-format
 #| msgid "Keyboard Repeat"
 msgctxt "@label:checkbox"
 msgid "Key repeat:"
 msgstr "Sleutelbordherhaling"
 
-#: ui/main.qml:140 ui/main_phone.qml:101
+#: ui/main.qml:138 ui/main_phone.qml:101
 #, fuzzy, kde-format
 #| msgid "Keyboard Repeat"
 msgctxt "@label:checkbox accessible"
 msgid "Key repeat"
 msgstr "Sleutelbordherhaling"
 
-#: ui/main.qml:151 ui/main_phone.qml:117
+#: ui/main.qml:149 ui/main_phone.qml:117
 #, fuzzy, kde-format
 #| msgid "&Delay:"
 msgctxt "@label:textbox Key repeat delay"
 msgid "Delay:"
 msgstr "&Vertraging"
 
-#: ui/main.qml:165 ui/main_phone.qml:121
+#: ui/main.qml:163 ui/main_phone.qml:121
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat delay %1"
 msgstr ""
 
-#: ui/main.qml:173 ui/main_phone.qml:129
+#: ui/main.qml:171 ui/main_phone.qml:129
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "%1 ms"
 msgstr ""
 
-#: ui/main.qml:177 ui/main_phone.qml:133
+#: ui/main.qml:175 ui/main_phone.qml:133
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "ms"
 msgstr ""
 
-#: ui/main.qml:190 ui/main_phone.qml:148
+#: ui/main.qml:188 ui/main_phone.qml:148
 #, fuzzy, kde-format
 #| msgid "&Rate:"
 msgctxt "@label:textbox Key repeat rate"
 msgid "Rate:"
 msgstr "&Herhaaltempo:"
 
-#: ui/main.qml:204 ui/main_phone.qml:155
+#: ui/main.qml:202 ui/main_phone.qml:155
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat rate %1"
 msgstr ""
 
-#: ui/main.qml:212 ui/main_phone.qml:163
+#: ui/main.qml:210 ui/main_phone.qml:163
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "%1 repeats/s"
 msgstr ""
 
-#: ui/main.qml:216 ui/main_phone.qml:167
+#: ui/main.qml:214 ui/main_phone.qml:167
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "repeats/s"
 msgstr ""
 
-#: ui/main.qml:228
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Test area:"
 msgstr ""
 
-#: ui/main.qml:230
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to test settings"
 msgstr ""
 
-#: ui/main.qml:241
+#: ui/main.qml:239
 #, fuzzy, kde-format
 #| msgid "&Enable keyboard repeat"
 msgctxt "@title:view"
 msgid "Layouts"
 msgstr "&Skakel sleutelbordherhaling aan"
 
-#: ui/main.qml:251
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@info:usagetip %1 is the name of a keyboard layout"
 msgid "Using system-wide layout “%1”"
 msgstr ""
 
-#: ui/main.qml:252
+#: ui/main.qml:250
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -331,70 +319,70 @@ msgid ""
 "<interface>Add…</interface> button."
 msgstr ""
 
-#: ui/main.qml:268
+#: ui/main.qml:266
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Up"
 msgstr ""
 
-#: ui/main.qml:269
+#: ui/main.qml:267
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout up"
 msgstr ""
 
-#: ui/main.qml:275
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Down"
 msgstr ""
 
-#: ui/main.qml:276
+#: ui/main.qml:274
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout Down"
 msgstr ""
 
-#: ui/main.qml:286
+#: ui/main.qml:284
 #, fuzzy, kde-format
 #| msgid "Keyboard Repeat"
 msgctxt "@action:button accessible"
 msgid "Preview"
 msgstr "Sleutelbordherhaling"
 
-#: ui/main.qml:294
+#: ui/main.qml:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr ""
 
-#: ui/main.qml:295
+#: ui/main.qml:293
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Remove layout %1"
 msgstr ""
 
-#: ui/main.qml:307
+#: ui/main.qml:305
 #, fuzzy, kde-format
 #| msgid "&Enable keyboard repeat"
 msgctxt "@label:checkbox"
 msgid "Spare layouts:"
 msgstr "&Skakel sleutelbordherhaling aan"
 
-#: ui/main.qml:338
+#: ui/main.qml:336
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Number of spared main layouts"
 msgstr ""
 
-#: ui/main.qml:366
+#: ui/main.qml:364
 #, fuzzy, kde-format
 #| msgid "&Enable keyboard repeat"
 msgctxt "@label:textbox completes spinbox, x main layouts"
 msgid "main layouts"
 msgstr "&Skakel sleutelbordherhaling aan"
 
-#: ui/main.qml:370
+#: ui/main.qml:368
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -404,14 +392,14 @@ msgid ""
 "shortcut."
 msgstr ""
 
-#: ui/main.qml:375
+#: ui/main.qml:373
 #, fuzzy, kde-format
 #| msgid "&Enable keyboard repeat"
 msgctxt "@label:group Shortcut to change the keyboard layout. Keep it short"
 msgid "Change layout shortcut:"
 msgstr "&Skakel sleutelbordherhaling aan"
 
-#: ui/main.qml:398
+#: ui/main.qml:396
 #, kde-format
 msgctxt "@label Change layout shortcut or \"Configure Switching\""
 msgid "or"
@@ -563,6 +551,12 @@ msgstr[1] ""
 msgctxt "no shortcuts defined"
 msgid "None"
 msgstr "Geen"
+
+#, fuzzy
+#~| msgid "&Enable keyboard repeat"
+#~ msgctxt "@action:button accessible"
+#~ msgid "Configure Switching"
+#~ msgstr "&Skakel sleutelbordherhaling aan"
 
 #, fuzzy
 #~| msgid "&Enable keyboard repeat"

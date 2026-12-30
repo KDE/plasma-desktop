@@ -14,7 +14,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmkeyboard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-10 00:59+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-11-12 18:49+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -160,7 +160,7 @@ msgctxt "@option:textbox"
 msgid "Shortcut:"
 msgstr "快捷鍵："
 
-#: ui/LayoutDialog.qml:150 ui/main.qml:285
+#: ui/LayoutDialog.qml:150 ui/main.qml:283
 #, kde-format
 msgctxt "@action:button"
 msgid "Preview"
@@ -172,61 +172,51 @@ msgctxt "@action:button"
 msgid "Configure Switching…"
 msgstr "設定切換(&C)…"
 
-#: ui/main.qml:38
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Configure Switching"
-msgstr "設定切換"
-
-#: ui/main.qml:44
-#, kde-format
+#: ui/main.qml:43
+#, fuzzy, kde-format
+#| msgctxt "@title"
+#| msgid "Configure Key Bindings…"
 msgctxt "@action:button"
-msgid "Key Bindings"
-msgstr "按鍵組合"
+msgid "Configure Key Bindings…"
+msgstr "設定按鍵組合…"
 
-#: ui/main.qml:45
-#, kde-format
-msgctxt "@action:button accessible"
-msgid "Key Bindings"
-msgstr "按鍵組合"
-
-#: ui/main.qml:51
+#: ui/main.qml:49
 #, kde-format
 msgctxt "@action:button Layout"
 msgid "Add…"
 msgstr "新增(&D)…"
 
-#: ui/main.qml:52
+#: ui/main.qml:50
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Add layout"
 msgstr "新增佈局"
 
-#: ui/main.qml:61
+#: ui/main.qml:59
 #, kde-format
 msgctxt "@label:listbox Keyboard model"
 msgid "Model:"
 msgstr "型號(&M)："
 
-#: ui/main.qml:89
+#: ui/main.qml:87
 #, kde-format
 msgctxt "@label:listbox"
 msgid "NumLock on startup:"
 msgstr "啟動時的 NumLock 狀態："
 
-#: ui/main.qml:97
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@item:inlistbox Turn on \"NumLock\" on startup"
 msgid "Turn on"
 msgstr "開啟"
 
-#: ui/main.qml:101
+#: ui/main.qml:99
 #, kde-format
 msgctxt "@item:inlistbox Turn off \"NumLock\" on startup"
 msgid "Turn off"
 msgstr "關閉"
 
-#: ui/main.qml:105
+#: ui/main.qml:103
 #, kde-format
 msgctxt ""
 "@item:inlistbox Leave \"NumLock\" at whatever it was set to before Plasma "
@@ -234,91 +224,91 @@ msgctxt ""
 msgid "Leave unchanged"
 msgstr "保持不變"
 
-#: ui/main.qml:131
+#: ui/main.qml:129
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Key repeat:"
 msgstr "按鍵重複(&R)："
 
-#: ui/main.qml:140 ui/main_phone.qml:101
+#: ui/main.qml:138 ui/main_phone.qml:101
 #, kde-format
 msgctxt "@label:checkbox accessible"
 msgid "Key repeat"
 msgstr "按鍵重複"
 
-#: ui/main.qml:151 ui/main_phone.qml:117
+#: ui/main.qml:149 ui/main_phone.qml:117
 #, kde-format
 msgctxt "@label:textbox Key repeat delay"
 msgid "Delay:"
 msgstr "延遲："
 
-#: ui/main.qml:165 ui/main_phone.qml:121
+#: ui/main.qml:163 ui/main_phone.qml:121
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat delay %1"
 msgstr "按鍵重複延遲 %1"
 
-#: ui/main.qml:173 ui/main_phone.qml:129
+#: ui/main.qml:171 ui/main_phone.qml:129
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "%1 ms"
 msgstr "%1 毫秒"
 
-#: ui/main.qml:177 ui/main_phone.qml:133
+#: ui/main.qml:175 ui/main_phone.qml:133
 #, kde-format
 msgctxt "@spinbox:value Repeat delay interval"
 msgid "ms"
 msgstr "毫秒"
 
-#: ui/main.qml:190 ui/main_phone.qml:148
+#: ui/main.qml:188 ui/main_phone.qml:148
 #, kde-format
 msgctxt "@label:textbox Key repeat rate"
 msgid "Rate:"
 msgstr "頻率："
 
-#: ui/main.qml:204 ui/main_phone.qml:155
+#: ui/main.qml:202 ui/main_phone.qml:155
 #, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Key repeat rate %1"
 msgstr "按鍵重複頻率 %1"
 
-#: ui/main.qml:212 ui/main_phone.qml:163
+#: ui/main.qml:210 ui/main_phone.qml:163
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "%1 repeats/s"
 msgstr "%1 次/秒"
 
-#: ui/main.qml:216 ui/main_phone.qml:167
+#: ui/main.qml:214 ui/main_phone.qml:167
 #, kde-format
 msgctxt "@spinbox:value  Key repeat rate"
 msgid "repeats/s"
 msgstr "次/秒"
 
-#: ui/main.qml:228
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Test area:"
 msgstr "測試區(&T)："
 
-#: ui/main.qml:230
+#: ui/main.qml:228
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Type here to test settings"
 msgstr "在此打字來測試設定"
 
-#: ui/main.qml:241
+#: ui/main.qml:239
 #, kde-format
 msgctxt "@title:view"
 msgid "Layouts"
 msgstr "佈局"
 
-#: ui/main.qml:251
+#: ui/main.qml:249
 #, kde-format
 msgctxt "@info:usagetip %1 is the name of a keyboard layout"
 msgid "Using system-wide layout “%1”"
 msgstr "使用系統佈局「%1」"
 
-#: ui/main.qml:252
+#: ui/main.qml:250
 #, kde-kuit-format
 msgctxt "@info:usagetip"
 msgid ""
@@ -328,67 +318,67 @@ msgstr ""
 "要蓋過此設定值或為這個使用者帳號加入更多佈局，請點擊<interface>新增…</"
 "interface>按鈕。"
 
-#: ui/main.qml:268
+#: ui/main.qml:266
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Up"
 msgstr "上移"
 
-#: ui/main.qml:269
+#: ui/main.qml:267
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout up"
 msgstr "將 %1 佈局上移"
 
-#: ui/main.qml:275
+#: ui/main.qml:273
 #, kde-format
 msgctxt "@action:button"
 msgid "Move Down"
 msgstr "下移"
 
-#: ui/main.qml:276
+#: ui/main.qml:274
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Move %1 layout Down"
 msgstr "將 %1 佈局下移"
 
-#: ui/main.qml:286
+#: ui/main.qml:284
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Preview"
 msgstr "預覽"
 
-#: ui/main.qml:294
+#: ui/main.qml:292
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "移除"
 
-#: ui/main.qml:295
+#: ui/main.qml:293
 #, kde-format
 msgctxt "@action:button accessible"
 msgid "Remove layout %1"
 msgstr "移除佈局 %1"
 
-#: ui/main.qml:307
+#: ui/main.qml:305
 #, kde-format
 msgctxt "@label:checkbox"
 msgid "Spare layouts:"
 msgstr "外加佈局："
 
-#: ui/main.qml:338
+#: ui/main.qml:336
 #, kde-format
 msgctxt "@label:spinbox"
 msgid "Number of spared main layouts"
 msgstr "外加的主佈局數量"
 
-#: ui/main.qml:366
+#: ui/main.qml:364
 #, kde-format
 msgctxt "@label:textbox completes spinbox, x main layouts"
 msgid "main layouts"
 msgstr "主要佈局"
 
-#: ui/main.qml:370
+#: ui/main.qml:368
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -400,13 +390,13 @@ msgstr ""
 "您總共可以有最多 4 個主佈局，其他的全部都是外加佈局。外加佈局在循環切換佈局時"
 "不會包含在其中，但還是可以使用鍵盤指示器小程式或是您設定的自訂快捷鍵來存取。"
 
-#: ui/main.qml:375
+#: ui/main.qml:373
 #, kde-format
 msgctxt "@label:group Shortcut to change the keyboard layout. Keep it short"
 msgid "Change layout shortcut:"
 msgstr "切換佈局快捷鍵："
 
-#: ui/main.qml:398
+#: ui/main.qml:396
 #, kde-format
 msgctxt "@label Change layout shortcut or \"Configure Switching\""
 msgid "or"
@@ -553,6 +543,18 @@ msgctxt "no shortcuts defined"
 msgid "None"
 msgstr "無(&N)"
 
+#~ msgctxt "@action:button accessible"
+#~ msgid "Configure Switching"
+#~ msgstr "設定切換"
+
+#~ msgctxt "@action:button"
+#~ msgid "Key Bindings"
+#~ msgstr "按鍵組合"
+
+#~ msgctxt "@action:button accessible"
+#~ msgid "Key Bindings"
+#~ msgstr "按鍵組合"
+
 #~ msgctxt "@label:checkbox configure layouts option"
 #~ msgid "Enable"
 #~ msgstr "啟用(&E)"
@@ -564,10 +566,6 @@ msgstr "無(&N)"
 #~ msgctxt "@option:check"
 #~ msgid "Custom Layout"
 #~ msgstr "自訂佈局"
-
-#~ msgctxt "@title"
-#~ msgid "Configure Key Bindings…"
-#~ msgstr "設定按鍵組合…"
 
 #~ msgctxt "@option:radio"
 #~ msgid "Turn Off"

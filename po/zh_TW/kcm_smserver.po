@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:27+0000\n"
+"POT-Creation-Date: 2026-12-30 01:14+0000\n"
 "PO-Revision-Date: 2026-12-02 18:52+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -47,33 +47,33 @@ msgstr "登入時"
 msgid "Applications to be excluded from session"
 msgstr "要自工作階段排除的應用程式"
 
-#: ui/main.qml:30
+#: ui/main.qml:32
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid "Failed to request restart to firmware setup: %1"
 msgstr "無法請求重開機到韌體設定介面：%1"
 
-#: ui/main.qml:31
+#: ui/main.qml:33
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
 "Next time the computer is restarted, it will enter UEFI firmware settings."
 msgstr "下次電腦重新開機後將進入 UEFI 韌體設定畫面。"
 
-#: ui/main.qml:32
+#: ui/main.qml:34
 #, kde-format
 msgctxt "@info:status inlinemessage"
 msgid ""
 "Next time the computer is restarted, it will enter the firmware setup screen."
 msgstr "下次電腦重開機將進入韌體設定畫面。"
 
-#: ui/main.qml:37
+#: ui/main.qml:39
 #, kde-format
 msgctxt "@action:button"
 msgid "Restart Now"
 msgstr "立即重新啟動"
 
-#: ui/main.qml:45
+#: ui/main.qml:47
 #, kde-format
 msgctxt ""
 "@label beginning of the logical sentence 'Ask for confirmation on shutdown, "
@@ -81,7 +81,7 @@ msgctxt ""
 msgid "Ask for confirmation:"
 msgstr "詢問確認時機："
 
-#: ui/main.qml:48
+#: ui/main.qml:50
 #, kde-format
 msgctxt ""
 "@option:check end of the logical sentence 'Ask for confirmation on shutdown, "
@@ -89,7 +89,7 @@ msgctxt ""
 msgid "On shutdown, restart, and logout"
 msgstr "關機、重新啟動或登出時"
 
-#: ui/main.qml:60
+#: ui/main.qml:62
 #, kde-format
 msgctxt ""
 "@label:check part of a sentence: After next restart enter UEFI/Firmware "
@@ -97,37 +97,37 @@ msgctxt ""
 msgid "After next restart:"
 msgstr "下次重新啟動："
 
-#: ui/main.qml:63
+#: ui/main.qml:65
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter UEFI firmware settings"
 msgstr "進入 UEFI 韌體設定介面"
 
-#: ui/main.qml:64
+#: ui/main.qml:66
 #, kde-format
 msgctxt "@option:check"
 msgid "Enter firmware setup screen"
 msgstr "進入韌體設定介面"
 
-#: ui/main.qml:72
+#: ui/main.qml:74
 #, kde-format
 msgctxt "@title:group"
 msgid "Session Restore"
 msgstr "工作階段回復"
 
-#: ui/main.qml:79
+#: ui/main.qml:81
 #, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
 msgstr "登入時："
 
-#: ui/main.qml:82
+#: ui/main.qml:84
 #, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
 msgstr "回復上次工作階段的應用程式"
 
-#: ui/main.qml:93
+#: ui/main.qml:95
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -135,13 +135,13 @@ msgid ""
 "windows that were running when you last logged out."
 msgstr "您再次登入時，Plasma 會重新開啟上次登出時執行中的應用程式與視窗。"
 
-#: ui/main.qml:101
+#: ui/main.qml:103
 #, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
 msgstr "回復手動儲存的工作階段"
 
-#: ui/main.qml:112
+#: ui/main.qml:114
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -154,71 +154,85 @@ msgstr ""
 "</interface>選單。當您點擊它，Plasma 會記住當下開啟的應用程式，並且下次登入時"
 "會回復它們。再點擊時會取代掉目前記住的應用程式。"
 
-#: ui/main.qml:121
+#: ui/main.qml:123
 #, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "使用空白的工作階段來啟動"
 
-#: ui/main.qml:134
+#: ui/main.qml:136
 #, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
 msgstr "設定忽略應用程式…"
 
-#: ui/main.qml:148
-#, kde-format
+#: ui/main.qml:150
+#, fuzzy, kde-format
+#| msgctxt "@info"
+#| msgid ""
+#| "Prevent specified applications from autostarting with other session-"
+#| "restored apps. Use each application's desktop file identifier (e.g. org."
+#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
-"apps. Use each application's desktop file identifier (e.g. org.kde.kate."
-"desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+"apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "防止指定應用程式跟著其他應用程式一起回復。請用應用程式的 desktop 檔案識別子"
 "（像是 org.kde.kate.desktop）來指定；XWayland 應用程式請使用應用程式的執行檔"
 "的名稱（例如 xterm）。"
 
-#: ui/main.qml:158
+#: ui/main.qml:160
 #, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
 msgstr "忽略應用程式"
 
-#: ui/main.qml:171
+#: ui/main.qml:168
 #, kde-format
-msgctxt "@info:placeholder"
-msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-msgstr "輸入應用程式名稱（像是 org.kde.kate.desktop 或是 xterm）"
+msgctxt "@action:button choose app to exclude, opens dialog"
+msgid "Choose…"
+msgstr ""
 
 #: ui/main.qml:177
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Enter XWayland app executable name (e.g. xterm)"
+msgstr ""
+
+#: ui/main.qml:183
 #, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
 msgstr "忽略這個應用程式"
 
-#: ui/main.qml:179
+#: ui/main.qml:185
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
 msgstr "將 %1 加入忽略應用程式列表"
 
-#: ui/main.qml:180
+#: ui/main.qml:186
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
 msgstr "將應用程式加入忽略應用程式列表"
 
-#: ui/main.qml:214
+#: ui/main.qml:226
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
 msgstr "移除"
 
-#: ui/main.qml:215
+#: ui/main.qml:227
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "從忽略應用程式列表中移除 %1"
+
+#~ msgctxt "@info:placeholder"
+#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
+#~ msgstr "輸入應用程式名稱（像是 org.kde.kate.desktop 或是 xterm）"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"
