@@ -17,6 +17,8 @@ import org.kde.kirigami as Kirigami
 import org.kde.plasma.private.shell
 import org.kde.plasma.shell
 
+pragma ComponentBehavior: Bound
+
 PlasmaCore.Dialog {
     id: dialog
 
@@ -109,21 +111,32 @@ PlasmaCore.Dialog {
                 currentIndex: -1
                 boundsBehavior: Flickable.StopAtBounds
                 highlight: PlasmaExtras.Highlight {
-                    pressed: mainList.currentItem && mainList.currentItem.pressed
+                    pressed: mainList.currentItem && mainList.currentItem.down
                 }
                 highlightMoveDuration : 0
                 highlightResizeDuration: 0
 
-                height: contentHeight+Kirigami.Units.smallSpacing
+                delegate: Kirigami.RadioSubtitleDelegate {
+                    id: delegate
 
-                delegate: PlasmaComponents3.ItemDelegate {
-                    id: listItem
+                    required property var model
+                    required property int index
 
-                    implicitHeight: contentLayout.implicitHeight + Kirigami.Units.smallSpacing * 2
-                    width: ListView.view.width
+                    width: ListView.view.width - ListView.view.leftMargin - ListView.view.rightMargin
 
-                    Accessible.name: model.name
+                    text: model.name
+                    subtitle: model.description
                     Accessible.description: model.description
+
+                    icon.name: model.decoration
+                    icon.width: Kirigami.Units.iconSizes.huge
+                    icon.height: Kirigami.Units.iconSizes.huge
+
+                    font.bold: model.pluginName === dialog.alternativesHelper.currentPlugin
+
+                    checked: model.pluginName === dialog.alternativesHelper.currentPlugin
+
+                    background: null // ListView provides a Plasma-styled highlight
 
                     onHoveredChanged: {
                         if (hovered) {
@@ -138,8 +151,8 @@ PlasmaCore.Dialog {
                     Connections {
                         target: mainList
                         function onCurrentIndexChanged() {
-                            if (mainList.currentIndex === index) {
-                                root.currentPlugin = model.pluginName
+                            if (mainList.currentIndex === delegate.index) {
+                                root.currentPlugin = delegate.model.pluginName
                             }
                         }
                     }
@@ -149,58 +162,6 @@ PlasmaCore.Dialog {
                     Component.onCompleted: {
                         if (model.pluginName === dialog.alternativesHelper.currentPlugin) {
                             root.currentPlugin = model.pluginName
-                        }
-                    }
-
-                    contentItem: RowLayout {
-                        id: contentLayout
-                        spacing: Kirigami.Units.largeSpacing
-
-                        Kirigami.Icon {
-                            implicitWidth: Kirigami.Units.iconSizes.huge
-                            implicitHeight: Kirigami.Units.iconSizes.huge
-                            source: model.decoration
-                        }
-
-                        ColumnLayout {
-                            id: labelLayout
-
-                            readonly property color textColor: listItem.pressed ? Kirigami.Theme.highlightedTextColor : Kirigami.Theme.textColor
-
-                            Layout.fillHeight: true
-                            Layout.fillWidth: true
-                            spacing: 0 // The labels bring their own bottom margins
-
-                            Kirigami.Heading {
-                                level: 4
-                                Layout.fillWidth: true
-                                text: model.name
-                                textFormat: Text.PlainText
-                                elide: Text.ElideRight
-                                type: model.pluginName === dialog.alternativesHelper.currentPlugin ? PlasmaExtras.Heading.Type.Primary : PlasmaExtras.Heading.Type.Normal
-                                color: labelLayout.textColor
-                            }
-
-                            PlasmaComponents3.Label {
-                                Layout.fillWidth: true
-                                text: model.description
-                                textFormat: Text.PlainText
-                                font.pointSize: Kirigami.Theme.smallFont.pointSize
-                                font.family: Kirigami.Theme.smallFont.family
-                                font.bold: model.pluginName === dialog.alternativesHelper.currentPlugin
-                                opacity: 0.75
-                                maximumLineCount: 2
-                                wrapMode: Text.WordWrap
-                                elide: Text.ElideRight
-                                color: labelLayout.textColor
-                            }
-                        }
-
-                        Kirigami.Icon {
-                            implicitWidth: Kirigami.Units.iconSizes.smallMedium
-                            implicitHeight: Kirigami.Units.iconSizes.smallMedium
-                            source: "emblem-checked"
-                            visible: model.pluginName === dialog.alternativesHelper.currentPlugin
                         }
                     }
                 }
