@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-12-22 09:10+0100\n"
+"PO-Revision-Date: 2026-12-30 17:53+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -868,36 +868,28 @@ msgid "No widgets available"
 msgstr "No hi ha cap giny disponible"
 
 #: contents/lockscreen/config.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@action:button accessible only"
-#| msgid "Unlock"
+#, kde-format
 msgctxt "@label:listbox completes e.g. … Always show"
 msgid "Clock:"
-msgstr "Desbloqueja"
+msgstr "Rellotge:"
 
 #: contents/lockscreen/config.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Always show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock always shown"
 msgid "Always show"
-msgstr "Mostra sempre el rellotge"
+msgstr "Mostra sempre"
 
 #: contents/lockscreen/config.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
+#, kde-format
 msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
 msgid "Show on unlocking prompt"
-msgstr "Mostra sota l'indicador de desbloqueig"
+msgstr "Mostra en l'indicador de desbloqueig"
 
 #: contents/lockscreen/config.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Never show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock never shown"
 msgid "Never show"
-msgstr "No mostris mai el rellotge"
+msgstr "No mostris mai"
 
 #: contents/lockscreen/config.qml:53
 #, kde-format

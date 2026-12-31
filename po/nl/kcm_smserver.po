@@ -7,7 +7,7 @@
 # Rinse de Vries <rinse@kde.nl>, 2003, 2004.
 # Wilbert Berendsen <wbsoft@xs4all.nl>, 2003.
 # Rinse de Vries <rinsedevries@kde.nl>, 2004, 2005, 2008.
-# SPDX-FileCopyrightText: 2009, 2013, 2019, 2020, 2021, 2022, 2024, 2025, 2026 Freek de Kruijf <f.de.kruijf@hetnet.nl>
+# SPDX-FileCopyrightText: 2009, 2013, 2019-2022, 2024-2026 Freek de Kruijf <f.de.kruijf@hetnet.nl>
 # SPDX-FileCopyrightText: 2024 pieter <pieterkristensen@gmail.com>
 # SPDX-FileCopyrightText: 2026 freek <freekdekruijf@kde.nl>
 msgid ""
@@ -15,14 +15,14 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-25 13:55+0100\n"
-"Last-Translator: freek <freekdekruijf@kde.nl>\n"
+"PO-Revision-Date: 2026-12-30 18:05+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.04.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
@@ -178,22 +178,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Genegeerde toepassingen configureren…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Voorkom dat specifieke toepassingen automatisch starten samen met andere "
-"toepassingen die bij het herstellen van een sessie worden teruggezet. "
-"Gebruik hiervoor de identificatie van het desktopbestand van de betreffende "
-"toepassing (bijv. org.kde.kate.desktop) of, voor XWayland-toepassingen, de "
-"naam van het uitvoerbare bestand (bijv. xterm)."
+"toepassingen die bij het herstellen van een sessie worden teruggezet. Voor "
+"XWayland-toepassingen, de naam van het uitvoerbare bestand (bijv. xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -205,13 +198,13 @@ msgstr "Genegeerde toepassingen"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Kiezen…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "Voer uitvoerbare naam van XWayland-toepassing in (bijv. xterm)"
 
 #: ui/main.qml:183
 #, kde-format

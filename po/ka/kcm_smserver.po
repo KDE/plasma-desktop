@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-25 15:06+0100\n"
+"PO-Revision-Date: 2026-12-30 07:02+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
 "Language: ka\n"
@@ -171,21 +171,15 @@ msgid "Configure Ignored Applications…"
 msgstr "იგნორირებული აპლიკაციების მორგება…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "მითითებული აპლიკაციების ავტოგაშვების აკრძალვა სხვა სესიასთან აღდგენილ "
-"აპლიკაციებთან ერთად. გამოიყენეთ თითოეული აპლიკაციის სამუშაო ფალის "
-"იდენტიფიკატორი (მაგ: org.kde.kate.desktop) ან, XWayland-ის აპლიკაციების "
-"შემთხვევაში, მისი გამშვები ფაილის სახელი (მაგ: xterm)."
+"აპლიკაციებთან ერთად. XWayland-ის აპლიკაციების შემთხვევაში, მიუთითეთ მისი "
+"გამშვები ფაილის სახელი (მაგ: xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -197,13 +191,13 @@ msgstr "იგნორირებული აპლიკაციები"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "არჩევა…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "შეიყვანეთ XWayland-ის აპლიკაციის გამშვები ფაილის სახელი (მაგ: xterm)"
 
 #: ui/main.qml:183
 #, kde-format

@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-08-31 15:49+0300\n"
+"PO-Revision-Date: 2026-12-30 22:04+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -727,11 +727,7 @@ msgid "0%"
 msgstr "0%"
 
 #: ui/StylusTab.qml:440
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "This curve controls the relationship between the pressure on the stylus "
-#| "and the pressure values received by applications."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
@@ -739,7 +735,8 @@ msgid ""
 "the curve."
 msgstr ""
 "Ця крива керує зв'язком між натиском стила та значеннями натиску, які "
-"отримуватимуть програми."
+"отримуватимуть програми. Перетягніть два елементи керування, щоб змінити "
+"криву."
 
 #: ui/StylusTab.qml:445
 #, kde-format

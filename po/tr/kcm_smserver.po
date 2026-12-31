@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-25 18:02+0300\n"
+"PO-Revision-Date: 2026-12-30 12:19+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
 #: smserversettings.kcfg:9
@@ -174,21 +174,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Yok Sayılan Uygulamaları Yapılandır…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Belirtilen uygulamaların, oturum tarafından geri yüklenen diğer "
-"uygulamalarla kendiliğinden başlatılmasını önleyin. Her uygulamanın masaüstü "
-"dosya tanımlayıcısını (ör. org.kde.kate.desktop) veya XWayland uygulamaları "
-"için yürütülebilir adını (ör. xterm) kullanın."
+"uygulamalarla birlikte kendiliğinden başlatılmasını önleyin. XWayland "
+"uygulamaları için yürütülebilir dosya adını belirtin (ör. xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -200,13 +194,13 @@ msgstr "Yok Sayılan Uygulamalar"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Seç…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "XWayland uygulamasının yürütülebilir dosya adını girin (ör. xterm)"
 
 #: ui/main.qml:183
 #, kde-format

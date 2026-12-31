@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: kcm_smserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-27 00:18+0100\n"
+"PO-Revision-Date: 2026-12-31 00:51+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "First-Translator: Pablo de Vicente <pvicentea@nexo.es>\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
@@ -177,21 +177,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Configurar aplicaciones ignoradas…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Evitar que las aplicaciones indicadas se inicien automáticamente con otras "
-"aplicaciones restauradas de la sesión. Use el identificador de archivo de "
-"escritorio de cada aplicación (por ejemplo, org.kde.kate.desktop) o, para "
-"las aplicaciones XWayland, el nombre de su ejecutable (por ejemplo, xterm)."
+"aplicaciones restauradas de la sesión. Para aplicaciones XWayland, indique "
+"el nombre de su ejecutable (por ejemplo, xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -203,13 +197,15 @@ msgstr "Aplicaciones ignoradas"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Escoger…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
 msgstr ""
+"Introduzca el nombre del ejecutable de la aplicación XWayland (por ejemplo, "
+"xterm)"
 
 #: ui/main.qml:183
 #, kde-format
@@ -240,7 +236,3 @@ msgstr "Eliminar"
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "Eliminar %1 de la lista de aplicaciones ignoradas"
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-#~ msgstr "Introduzca aplicación (por ejemplo, org.kde.kate.desktop o xterm)"

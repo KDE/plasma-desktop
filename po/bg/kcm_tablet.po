@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-09-09 17:39+0200\n"
+"PO-Revision-Date: 2026-12-30 18:29+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: inputsequence.cpp:191
 #, kde-format
@@ -716,11 +716,7 @@ msgid "0%"
 msgstr "0%"
 
 #: ui/StylusTab.qml:440
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "This curve controls the relationship between the pressure on the stylus "
-#| "and the pressure values received by applications."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
@@ -728,7 +724,8 @@ msgid ""
 "the curve."
 msgstr ""
 "Тази крива контролира връзката между натиска върху писеца и стойностите на "
-"натиска, получени от приложенията."
+"натиска, получени от приложенията. Плъзнете двата манипулатора, за да "
+"промените кривата."
 
 #: ui/StylusTab.qml:445
 #, kde-format

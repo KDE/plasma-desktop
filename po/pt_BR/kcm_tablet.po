@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-08-31 07:06-0300\n"
+"PO-Revision-Date: 2026-12-30 03:24-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: inputsequence.cpp:191
 #, kde-format
@@ -721,11 +721,7 @@ msgid "0%"
 msgstr "0%"
 
 #: ui/StylusTab.qml:440
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "This curve controls the relationship between the pressure on the stylus "
-#| "and the pressure values received by applications."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
@@ -733,7 +729,8 @@ msgid ""
 "the curve."
 msgstr ""
 "Esta curva controla a relação entre a pressão exercida sobre a caneta e os "
-"valores de pressão recebidos pelos aplicativos."
+"valores de pressão recebidos pelos aplicativos. Arraste as duas alças para "
+"modificar a curva."
 
 #: ui/StylusTab.qml:445
 #, kde-format

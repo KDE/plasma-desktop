@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-28 11:21+0100\n"
+"PO-Revision-Date: 2026-12-30 17:38+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
 #: smserversettings.kcfg:9
@@ -166,21 +166,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Настройки на пропуснати приложения…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
-"Предотвратяване на автоматичното стартиране на зададени приложения заедно с "
-"останалите възстановени приложения от сесията. Използвайте идентификатора на "
-"десктоп файла на всяко приложение (напр. org.kde.kate.desktop) или, за "
-"XWayland приложения, името на изпълнимия файл (напр. xterm)."
+"Предотвратяване на автоматичното стартиране на посочените приложения заедно "
+"с останалите възстановени приложения от сесията. За приложения на XWayland "
+"посочете името на изпълнимия им файл (напр. xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -192,13 +186,15 @@ msgstr "Пропуснати приложения"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Избиране…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
 msgstr ""
+"Въведете името на изпълнимия файл на приложението за XWayland (например "
+"xterm)"
 
 #: ui/main.qml:183
 #, kde-format
@@ -229,7 +225,3 @@ msgstr "Премахване"
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "Премахване на %1 от списъка с пропуснати приложения"
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-#~ msgstr "Въвеждане на приложение (напр. org.kde.kate.desktop или xterm)"

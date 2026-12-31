@@ -13,14 +13,14 @@ msgstr ""
 "Project-Id-Version: kcm_keyboard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-10 16:10+0100\n"
+"PO-Revision-Date: 2026-12-31 00:48+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -174,12 +174,10 @@ msgid "Configure Switching…"
 msgstr "Configurar cambio…"
 
 #: ui/main.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Switching…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Key Bindings…"
-msgstr "Configurar cambio…"
+msgstr "Configurar asignaciones de teclas…"
 
 #: ui/main.qml:49
 #, kde-format
@@ -550,15 +548,3 @@ msgstr[1] "%1 atajos de teclado"
 msgctxt "no shortcuts defined"
 msgid "None"
 msgstr "Ninguno"
-
-#~ msgctxt "@action:button accessible"
-#~ msgid "Configure Switching"
-#~ msgstr "Configurar el cambio"
-
-#~ msgctxt "@action:button"
-#~ msgid "Key Bindings"
-#~ msgstr "Asociaciones de teclas"
-
-#~ msgctxt "@action:button accessible"
-#~ msgid "Key Bindings"
-#~ msgstr "Asociaciones de teclas"

@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-12-22 17:18+0300\n"
+"PO-Revision-Date: 2026-12-30 12:19+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -862,36 +862,28 @@ msgid "No widgets available"
 msgstr "Kullanılabilir araç takımı yok"
 
 #: contents/lockscreen/config.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title: group"
-#| msgid "Clock:"
+#, kde-format
 msgctxt "@label:listbox completes e.g. … Always show"
 msgid "Clock:"
 msgstr "Saat:"
 
 #: contents/lockscreen/config.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Always show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock always shown"
 msgid "Always show"
-msgstr "Her zaman saati göster"
+msgstr "Her zaman göster"
 
 #: contents/lockscreen/config.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
+#, kde-format
 msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
 msgid "Show on unlocking prompt"
-msgstr "Kilit açma isteminin altında göster"
+msgstr "Kilit açma isteminde göster"
 
 #: contents/lockscreen/config.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Never show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock never shown"
 msgid "Never show"
-msgstr "Saati hiçbir zaman gösterme"
+msgstr "Asla gösterme"
 
 #: contents/lockscreen/config.qml:53
 #, kde-format

@@ -1,7 +1,7 @@
 # translation of kcmsmserver.po to Slovenian
 # Translation of kcmsmserver.po to Slovenian
 # KDEBASE translation to Slovenian language.
-# $Id: kcm_smserver.po 1756663 2026-12-30 01:58:44Z scripty $
+# $Id: kcm_smserver.po 1756708 2026-12-31 01:45:35Z scripty $
 # $Source$
 #
 # Copyright (C) 2001, 2003, 2004, 2005 Free Software Foundation, Inc.
@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-12-03 11:30+0100\n"
+"PO-Revision-Date: 2026-12-30 10:21+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -179,22 +179,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Konfiguriraj prezrte aplikacije…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
-"Preprečite samodejni zagon določenih aplikacij skupaj z drugimi "
-"aplikacijami, katerih stanje se obnovi ob začetku seje. Uporabite "
-"identifikator namizne datoteke posamezne aplikacije (npr. org.kde.kate."
-"desktop) ali – v primeru aplikacij za XWayland – ime izvedljive datoteke "
-"(npr. xterm)."
+"Prepreči samodejni zagon določenih aplikacij skupaj z drugimi aplikacijami, "
+"katerih stanje se obnovi ob začetku seje. Za aplikacije XWayland navedite "
+"ime njihove izvršljive datoteke (npr. xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -206,13 +199,13 @@ msgstr "Prezrte aplikacije"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Izberite…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "Vnesite ime izvedljive datoteke aplikacije XWayland (npr. xterm)"
 
 #: ui/main.qml:183
 #, kde-format

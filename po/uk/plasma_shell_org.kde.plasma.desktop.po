@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: plasma_shell_org.kde.plasma.desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-12-22 08:50+0200\n"
+"PO-Revision-Date: 2026-12-30 22:05+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -869,36 +869,28 @@ msgid "No widgets available"
 msgstr "Немає доступних віджетів"
 
 #: contents/lockscreen/config.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title: group"
-#| msgid "Clock:"
+#, kde-format
 msgctxt "@label:listbox completes e.g. … Always show"
 msgid "Clock:"
 msgstr "Годинник:"
 
 #: contents/lockscreen/config.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Always show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock always shown"
 msgid "Always show"
-msgstr "Завжди показувати годинник"
+msgstr "Завжди показувати"
 
 #: contents/lockscreen/config.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
+#, kde-format
 msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
 msgid "Show on unlocking prompt"
-msgstr "Показувати під запитом щодо розблокування"
+msgstr "Показувати у запиті щодо розблокування"
 
 #: contents/lockscreen/config.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Never show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock never shown"
 msgid "Never show"
-msgstr "Не показувати годинник ніколи"
+msgstr "Ніколи не показувати"
 
 #: contents/lockscreen/config.qml:53
 #, kde-format

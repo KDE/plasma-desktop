@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-25 11:06+0100\n"
+"PO-Revision-Date: 2026-12-30 17:53+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -177,21 +177,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Configureu les aplicacions ignorades…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Evita que les aplicacions especificades comencin automàticament amb altres "
-"aplicacions restaurades per sessió. Utilitzeu l'identificador del fitxer "
-"«desktop» de cada aplicació (p. ex. org.kde.kate.desktop) o, per a les "
-"aplicacions XWayland, el seu nom executable (p. ex. xterm)."
+"aplicacions restaurades per sessió. Per a les aplicacions XWayland, "
+"especifiqueu el seu nom executable (p. ex. xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -203,13 +197,14 @@ msgstr "Aplicacions ignorades"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Trieu…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
 msgstr ""
+"Introduïu el nom de l'executable de l'aplicació XWayland (p. ex. xterm)"
 
 #: ui/main.qml:183
 #, kde-format

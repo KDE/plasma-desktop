@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kcm_smserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-25 14:10+0200\n"
+"PO-Revision-Date: 2026-12-30 22:05+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -176,21 +176,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Налаштувати ігноровані програми…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Заборонити автоматичний запуск визначених програм разом з іншими програмами, "
-"що відновлюються після сеансу. Скористайтеся ідентифікатором файлу файла "
-"desktop відповідної програми (наприклад, `org.kde.kate.desktop`) або, для "
-"програм XWayland — назвою виконуваного файла (наприклад, `xterm`)."
+"що відновлюються після сеансу. Для програм XWayland вкажіть назву "
+"виконуваного файла (наприклад, `xterm`)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -202,13 +196,13 @@ msgstr "Ігноровані програми"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Вибрати…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "Введіть назву виконуваного файла програми XWayland (приклад: xterm)"
 
 #: ui/main.qml:183
 #, kde-format

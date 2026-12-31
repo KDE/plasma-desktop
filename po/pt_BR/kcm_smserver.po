@@ -15,7 +15,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-25 04:50-0300\n"
+"PO-Revision-Date: 2026-12-30 03:23-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -23,7 +23,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
 #: smserversettings.kcfg:9
@@ -178,22 +178,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Configurar aplicativos ignorados…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Impede que aplicativos específicos iniciem automaticamente junto com outros "
-"aplicativos durante a restauração da sessão. Utilize o identificador do "
-"arquivo de desktop de cada aplicativo (por exemplo, org.kde.kate.desktop) "
-"ou, no caso de aplicativos XWayland, o nome do executável (por exemplo, "
-"xterm)."
+"aplicativos durante a restauração da sessão. Para aplicativos XWayland, "
+"especifique o nome do executável (por exemplo, xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -205,13 +198,14 @@ msgstr "Aplicativos ignorados"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Escolher…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
 msgstr ""
+"Insira o nome do executável do aplicativo XWayland (por exemplo, xterm)"
 
 #: ui/main.qml:183
 #, kde-format

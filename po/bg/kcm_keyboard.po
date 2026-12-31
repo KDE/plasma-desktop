@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kcmkeyboard\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-11 18:51+0100\n"
+"PO-Revision-Date: 2026-12-30 17:36+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -169,12 +169,10 @@ msgid "Configure Switching…"
 msgstr "Настройка на превключване на подредбите…"
 
 #: ui/main.qml:43
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Configure Switching…"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Key Bindings…"
-msgstr "Настройка на превключване на подредбите…"
+msgstr "Конфигуриране на клавишни комбинации…"
 
 #: ui/main.qml:49
 #, kde-format
@@ -544,15 +542,3 @@ msgstr[1] "%1 клавишни комбинации"
 msgctxt "no shortcuts defined"
 msgid "None"
 msgstr "Без"
-
-#~ msgctxt "@action:button accessible"
-#~ msgid "Configure Switching"
-#~ msgstr "Настройка на превключване на подредбите"
-
-#~ msgctxt "@action:button"
-#~ msgid "Key Bindings"
-#~ msgstr "Клавишни комбинации"
-
-#~ msgctxt "@action:button accessible"
-#~ msgid "Key Bindings"
-#~ msgstr "Клавишни комбинации"
