@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-15 15:39+0000\n"
-"PO-Revision-Date: 2026-11-11 17:57+0100\n"
+"PO-Revision-Date: 2026-12-31 14:12+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -67,12 +67,10 @@ msgid "Hide matching"
 msgstr "Ukryj pasujące"
 
 #: package/contents/ui/ConfigFilter.qml:72
-#, fuzzy, kde-format
-#| msgctxt "@option:check prefix"
-#| msgid "Show hidden files:"
+#, kde-format
 msgctxt "@option:check prefix"
 msgid "Show hidden files"
-msgstr "Pokaż ukryte pliki:"
+msgstr "Pokaż ukryte pliki"
 
 #: package/contents/ui/ConfigFilter.qml:77
 #, kde-format
@@ -303,12 +301,10 @@ msgid "When hovering over icons:"
 msgstr "Po najechaniu na ikonę:"
 
 #: package/contents/ui/ConfigIcons.qml:284
-#, fuzzy, kde-format
-#| msgctxt "@option:check When hovering over icons…"
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@option:check When hovering over icons…"
 msgid "Show details in tooltip"
-msgstr "Pokaż podpowiedzi"
+msgstr "Pokaż szczegóły w oknie podpowiedzi"
 
 #: package/contents/ui/ConfigIcons.qml:292
 #, kde-format
@@ -359,25 +355,19 @@ msgid "Previews:"
 msgstr "Podglądy:"
 
 #: package/contents/ui/ConfigIcons.qml:341
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show preview thumbnails"
+#, kde-format
 msgctxt "@option:check"
 msgid "Show thumbnails"
-msgstr "Pokaż miniatury podglądu"
+msgstr "Pokaż miniatury"
 
 #: package/contents/ui/ConfigIcons.qml:348
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog"
 msgid "Configure…"
-msgstr "Ustawienia wtyczek podglądu…"
+msgstr "Ustawienia…"
 
 #: package/contents/ui/ConfigIcons.qml:349
-#, fuzzy, kde-format
-#| msgctxt "@action:button opens dialog"
-#| msgid "Configure Preview Plugins…"
+#, kde-format
 msgctxt "@action:button opens dialog, accessible"
 msgid "Configure Preview Plugins…"
 msgstr "Ustawienia wtyczek podglądu…"
@@ -416,7 +406,7 @@ msgstr "Własne miejsce:"
 #, kde-format
 msgctxt "@info:placeholder custom location"
 msgid "Type path or URL…"
-msgstr "Wpisz ścieżkę lub adres URL..."
+msgstr "Wpisz ścieżkę lub adres URL…"
 
 #: package/contents/ui/ConfigLocation.qml:194
 #, kde-format
@@ -546,18 +536,16 @@ msgstr ""
 "tego znaleźć. Może zostało przeniesione lub usunięte."
 
 #: plugins/folder/foldermodel.cpp:1885
-#, fuzzy, kde-format
-#| msgctxt "@title:group for configuration dialog page"
-#| msgid "Location"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Copy Location"
-msgstr "Położenie"
+msgstr "S&kopiuj położenie"
 
 #: plugins/folder/foldermodel.cpp:1889
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Duplicate Here"
-msgstr ""
+msgstr "&Powiel tutaj"
 
 #: plugins/folder/foldermodel.cpp:1911
 #, kde-format
@@ -608,7 +596,7 @@ msgstr "&Właściwości"
 #, kde-format
 msgctxt "<filename> copy"
 msgid "%1 copy"
-msgstr ""
+msgstr "%1 kopia"
 
 #: plugins/folder/viewpropertiesmenu.cpp:21
 #, kde-format

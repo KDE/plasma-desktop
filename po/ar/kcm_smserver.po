@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-12-03 14:41+0400\n"
+"PO-Revision-Date: 2026-12-31 08:58+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -176,20 +176,15 @@ msgid "Configure Ignored Applications…"
 msgstr "اضبط التطبيقات المتجاهَلة…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "امنع التطبيقات المحددة من التشغيل الآلي مع التطبيقات الأخرى المستعادة من "
-"الجلسة. استخدم معرّف ملف سطح المكتب لكل تطبيق (مثل org.kde.kate.desktop) أو، "
-"لتطبيقات XWayland، اسمه التنفيذي (مثل xterm)."
+"الجلسة. بالنسبة لتطبيقات XWayland، حدد اسم الملف القابل للتنفيذ الخاص بها "
+"(مثل xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -201,13 +196,13 @@ msgstr "التطبيقات المتجاهلة"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "اختر..."
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "أدخل اسم الملف القابل للتنفيذ لتطبيق XWayland (مثل xterm)"
 
 #: ui/main.qml:183
 #, kde-format

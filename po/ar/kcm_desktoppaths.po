@@ -8,14 +8,14 @@
 # محمد سعد  Mohamed SAAD <metehyi@free.fr>, 2006.
 # AbdulAziz AlSharif <a.a-a.s@hotmail.com>, 2007.
 # Youssef Chahibi <chahibi@gmail.com>, 2007.
-# SPDX-FileCopyrightText: 2008, 2021, 2022, 2023, 2024, 2025, 2026 zayed <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2008, 2021-2026 zayed <zayed.alsaidi@gmail.com>
 # Abdalrahim Fakhouri <abdilra7eem@yahoo.com>, 2012.
 msgid ""
 msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-05-07 12:24+0400\n"
+"PO-Revision-Date: 2026-12-31 09:01+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -24,14 +24,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 23.08.5\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "سطح المكتب"
+msgstr "سطح المكتب:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -46,11 +45,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "هذا المجلد يحوي كل الملفات التي تراها على سطح مكتبك"
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "مسار المستندات:"
+msgstr "الوثائق:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -65,11 +63,10 @@ msgid "This folder will be used by default to open or save documents."
 msgstr "سيُستخدم هذا المجلد مبدئيًّا لتحميل المستندات منه أو حفظها فيه."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "مسار التنزيلات:"
+msgstr "التنزيلات:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -84,11 +81,10 @@ msgid "This folder will be used by default to save your downloaded items."
 msgstr "سيُستخدم هذا المجلد مبدئيًّا لحفظ العناصر التي تنزلها من الإنترنت."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "الفيديوهات"
+msgstr "الفيديوهات:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -103,11 +99,10 @@ msgid "This folder will be used by default to open or save video files."
 msgstr "سيُستخدم هذا المجلد مبدئيًّا لتحميل الفيديوهات منه أو حفظها فيه."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "الصور"
+msgstr "الصور:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -122,11 +117,10 @@ msgid "This folder will be used by default to open or save image files."
 msgstr "سيُستخدم هذا المجلد مبدئيًّا لتحميل الصور منه أو حفظها فيه."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "الموسيقى"
+msgstr "الموسيقى:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -141,11 +135,10 @@ msgid "This folder will be used by default to open or save music files."
 msgstr "سيُستخدم هذا المجلد مبدئيًّا لتحميل الملفات الصوتية منه أو حفظها فيه."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "العام"
+msgstr "عام:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -163,11 +156,10 @@ msgstr ""
 "سيُستخدم  هذا المجلد مبدئيًّا للملفات المشتركة بشكل عام عند تمكين مشاركة الشبكة."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "مسار القوالب:"
+msgstr "القوالب:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -182,12 +174,10 @@ msgid "This folder will be used by default to open or save file templates."
 msgstr "سيُستخدم هذا المجلد مبدئيًّا لتحميل القوالب منه أو حفظها فيه."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "مجلد المشاريع:"
+msgstr "المشاريع:"
 
 #: ui/main.qml:146
 #, kde-format

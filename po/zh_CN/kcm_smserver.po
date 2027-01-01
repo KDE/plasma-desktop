@@ -162,19 +162,12 @@ msgid "Configure Ignored Applications…"
 msgstr "配置忽略的应用程序…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
-"防止指定应用在恢复会话时自动启动。请使用应用的桌面文件标识符 (例如 org.kde."
-"kate.desktop)，对于 XWayland 应用，请使用其可执行文件名 (例如 xterm)。"
 
 #: ui/main.qml:160
 #, kde-format
@@ -223,7 +216,3 @@ msgstr "移除"
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
 msgstr "从忽略的应用程序列表中移除 %1"
-
-#~ msgctxt "@info:placeholder"
-#~ msgid "Enter application (e.g. org.kde.kate.desktop or xterm)"
-#~ msgstr "输入应用程序 (如 org.kde.kate.desktop 或 xterm)"

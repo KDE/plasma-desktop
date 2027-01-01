@@ -1,6 +1,6 @@
 # translation of kcmkonq.po to
 # translation of kcmkonq.po to
-# Version: $Revision: 1756443 $
+# Version: $Revision: 1756730 $
 # translation of kcmkonq.po to Polish
 # translation of kcmkonq.po to
 # translation of kcmkonq.po to
@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kcmkonq\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-25 02:54+0000\n"
-"PO-Revision-Date: 2026-05-16 12:22+0200\n"
+"PO-Revision-Date: 2026-12-31 13:53+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -27,14 +27,13 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: ui/main.qml:38
-#, fuzzy, kde-format
-#| msgid "Desktop"
+#, kde-format
 msgctxt "@label:textbox Desktop folder"
 msgid "Desktop:"
-msgstr "Pulpit"
+msgstr "Pulpit:"
 
 #: ui/main.qml:42
 #, kde-format
@@ -49,11 +48,10 @@ msgid "This folder contains all the files you see on your desktop."
 msgstr "Ten katalog zawiera wszystkie pliki, które widzisz nas swoim pulpicie."
 
 #: ui/main.qml:51
-#, fuzzy, kde-format
-#| msgid "Documents path:"
+#, kde-format
 msgctxt "@label:textbox Documents folder"
 msgid "Documents:"
-msgstr "Ścieżka do dokumentów:"
+msgstr "Dokumenty:"
 
 #: ui/main.qml:55
 #, kde-format
@@ -70,11 +68,10 @@ msgstr ""
 "dokumentów."
 
 #: ui/main.qml:64
-#, fuzzy, kde-format
-#| msgid "Downloads path:"
+#, kde-format
 msgctxt "@label:textbox Downloads folder"
 msgid "Downloads:"
-msgstr "Ścieżka do pobranych:"
+msgstr "Pobrane:"
 
 #: ui/main.qml:68
 #, kde-format
@@ -91,11 +88,10 @@ msgstr ""
 "plików."
 
 #: ui/main.qml:77
-#, fuzzy, kde-format
-#| msgid "Videos"
+#, kde-format
 msgctxt "@label:textbox Videos folder"
 msgid "Videos:"
-msgstr "Filmy"
+msgstr "Filmy:"
 
 #: ui/main.qml:81
 #, kde-format
@@ -112,11 +108,10 @@ msgstr ""
 "filmów."
 
 #: ui/main.qml:90
-#, fuzzy, kde-format
-#| msgid "Pictures"
+#, kde-format
 msgctxt "@label:textbox Pictures folder"
 msgid "Pictures:"
-msgstr "Obrazy"
+msgstr "Obrazy:"
 
 #: ui/main.qml:94
 #, kde-format
@@ -133,11 +128,10 @@ msgstr ""
 "obrazów."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Music"
+#, kde-format
 msgctxt "@label:textbox Music folder"
 msgid "Music:"
-msgstr "Muzyka"
+msgstr "Muzyka:"
 
 #: ui/main.qml:107
 #, kde-format
@@ -154,11 +148,10 @@ msgstr ""
 "muzyki."
 
 #: ui/main.qml:116
-#, fuzzy, kde-format
-#| msgid "Public"
+#, kde-format
 msgctxt "@label:textbox Public folder"
 msgid "Public:"
-msgstr "Publiczne"
+msgstr "Publiczne:"
 
 #: ui/main.qml:120
 #, kde-format
@@ -177,11 +170,10 @@ msgstr ""
 "włączeniu udostępniania w sieci."
 
 #: ui/main.qml:129
-#, fuzzy, kde-format
-#| msgid "Templates path:"
+#, kde-format
 msgctxt "@label:textbox Templates folder"
 msgid "Templates:"
-msgstr "Ścieżka do wzorców:"
+msgstr "Szablony:"
 
 #: ui/main.qml:133
 #, kde-format
@@ -198,12 +190,10 @@ msgstr ""
 "plików wzorcowych."
 
 #: ui/main.qml:142
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Projects folder:"
+#, kde-format
 msgctxt "@label:textbox Projects folder"
 msgid "Projects:"
-msgstr "Katalog projektów:"
+msgstr "Projekty:"
 
 #: ui/main.qml:146
 #, kde-format

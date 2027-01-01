@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-29 17:46+0000\n"
-"PO-Revision-Date: 2026-11-11 17:58+0100\n"
+"PO-Revision-Date: 2026-12-31 14:22+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -231,7 +231,7 @@ msgstr "Dodaj działanie"
 #, kde-format
 msgctxt "@label:listbox Wallpaper plugin type, keep short"
 msgid "Type:"
-msgstr ""
+msgstr "Rodzaj:"
 
 #: contents/configuration/ConfigurationContainmentAppearance.qml:135
 #, kde-format
@@ -247,24 +247,22 @@ msgid "Layout changes have been restricted by the system administrator"
 msgstr "Zmiany układu zostały ograniczone przez administratora systemu"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:106
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Remove Desktop"
+#, kde-format
 msgctxt "@label"
 msgid "Desktop:"
-msgstr "Usuń pulpit"
+msgstr "Pulpit:"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:107
 #, kde-format
 msgctxt "@info"
 msgid "Icons for items in the selected location appear on the desktop"
-msgstr ""
+msgstr "Ikony dla rzeczy w zaznaczonym miejscu są wyświetlane na pulpicie"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:110
 #, kde-format
 msgctxt "@option:check"
 msgid "Show files and folders"
-msgstr ""
+msgstr "Pokaż pliki i katalogi"
 
 #: contents/configuration/ConfigurationContainmentLayout.qml:118
 #, kde-format
@@ -303,12 +301,10 @@ msgid "Wallpaper"
 msgstr "Tapeta"
 
 #: contents/configuration/ContainmentConfiguration.qml:31
-#, fuzzy, kde-format
-#| msgctxt "@label:listbox"
-#| msgid "Layout:"
+#, kde-format
 msgctxt "@title:group for configuration dialog page"
 msgid "Layout"
-msgstr "Układ:"
+msgstr "Układ"
 
 #: contents/configuration/ContainmentConfiguration.qml:36
 #, kde-format
@@ -867,36 +863,28 @@ msgid "No widgets available"
 msgstr "Brak elementów interfejsu"
 
 #: contents/lockscreen/config.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@title: group"
-#| msgid "Clock:"
+#, kde-format
 msgctxt "@label:listbox completes e.g. … Always show"
 msgid "Clock:"
 msgstr "Zegar:"
 
 #: contents/lockscreen/config.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Always show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock always shown"
 msgid "Always show"
-msgstr "Zawsze pokazuj zegar"
+msgstr "Zawsze pokazuj"
 
 #: contents/lockscreen/config.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
+#, kde-format
 msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
 msgid "Show on unlocking prompt"
 msgstr "Pokaż pod pytaniem o odblokowanie"
 
 #: contents/lockscreen/config.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Never show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock never shown"
 msgid "Never show"
-msgstr "Nigdy nie pokazuj zegara"
+msgstr "Nie pokazuj nigdy"
 
 #: contents/lockscreen/config.qml:53
 #, kde-format

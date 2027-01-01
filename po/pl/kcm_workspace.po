@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-27 01:06+0000\n"
-"PO-Revision-Date: 2026-05-16 12:22+0200\n"
+"PO-Revision-Date: 2026-12-31 14:40+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 26.04.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: ui/main.qml:25
 #, kde-format
@@ -236,22 +236,19 @@ msgstr ""
 #, kde-format
 msgctxt "@title:group"
 msgid "Text Cursor"
-msgstr ""
+msgstr "Kursor tekstowy"
 
 #: ui/main.qml:314
-#, fuzzy, kde-format
-#| msgctxt "@label:spinbox"
-#| msgid "Double-click interval:"
+#, kde-format
 msgctxt "@option:check followed by a spinbox"
 msgid "Blink with interval:"
-msgstr "Okres dwukrotnego kliknięcia:"
+msgstr "Okres migotania:"
 
 #: ui/main.qml:347
-#, fuzzy, kde-format
-#| msgid "Double click interval"
+#, kde-format
 msgctxt "@label:spinbox accessible"
 msgid "Text cursor blink interval"
-msgstr "Okres dwukrotnego kliknięcia"
+msgstr "Okres migotania kursora"
 
 #: ui/main.qml:358
 #, kde-format
@@ -261,6 +258,10 @@ msgid ""
 "browsers. May be ignored by apps with their own cursor settings, such as "
 "some terminals and code editors."
 msgstr ""
+"Ma zastosowanie w przypadku aplikacji KDE, Qt oraz GTK, uwzględniając w tym "
+"przeglądarki oparte na Firefoksie oraz Chromium. Może zostać pominięte przez "
+"aplikacje, posiadające swoje własne ustawienia wskaźnika, takie jak "
+"terminale i edytory kodu."
 
 #: ui/main.qml:364
 #, kde-format
@@ -339,7 +340,7 @@ msgid ""
 "laptop's keyboard is flipped around or detached."
 msgstr ""
 "Tryb tabletu zostanie włączony przez system, gdy ten wykryje ekran dotykowy "
-"i nie wykryje myszy, czy gładzika. Na przykład: gdy klawiatura "
+"i nie wykryje myszy, czy płytki dotykowej. Na przykład: gdy klawiatura "
 "przekształcalnego laptopa zostanie obrócona lub odłączona."
 
 #: ui/main.qml:437
@@ -402,7 +403,7 @@ msgstr "Okres dwukrotnego kliknięcia"
 #: workspaceoptions_kdeglobalssettings.kcfg:35
 #, kde-format
 msgid "Text cursor blink rate, 0 disables blinking"
-msgstr ""
+msgstr "Szybkość migotania kursora, 0 wyłącza migotanie"
 
 #. i18n: ectx: label, entry (tabletMode), group (Input)
 #: workspaceoptions_kwinsettings.kcfg:9

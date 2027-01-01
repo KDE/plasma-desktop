@@ -1,13 +1,13 @@
 # Copyright (C) 2024 This file is copyright:
 # This file is distributed under the same license as the plasma-desktop package.
-# SPDX-FileCopyrightText: 2022, 2024, 2025, 2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
+# SPDX-FileCopyrightText: 2022, 2024-2026 Zayed Al-Saidi <zayed.alsaidi@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-09-01 17:40+0400\n"
+"PO-Revision-Date: 2026-12-31 08:56+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
 "Language: ar\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 "
 "&& n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #: inputsequence.cpp:191
 #, kde-format
@@ -731,11 +731,7 @@ msgid "0%"
 msgstr "0٪"
 
 #: ui/StylusTab.qml:440
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "This curve controls the relationship between the pressure on the stylus "
-#| "and the pressure values received by applications."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
@@ -743,7 +739,7 @@ msgid ""
 "the curve."
 msgstr ""
 "يتحكم هذا المنحنى في العلاقة بين الضغط على القلم وقيم الضغط التي تتلقاها "
-"التطبيقات."
+"التطبيقات. اسحب المقبضين لتعديل المنحنى."
 
 #: ui/StylusTab.qml:445
 #, kde-format

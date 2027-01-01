@@ -856,36 +856,28 @@ msgid "No widgets available"
 msgstr "没有可用的小部件"
 
 #: contents/lockscreen/config.qml:25
-#, fuzzy, kde-format
-#| msgctxt "@action:button accessible only"
-#| msgid "Unlock"
+#, kde-format
 msgctxt "@label:listbox completes e.g. … Always show"
 msgid "Clock:"
-msgstr "解锁"
+msgstr ""
 
 #: contents/lockscreen/config.qml:28
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Always show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock always shown"
 msgid "Always show"
-msgstr "始终显示时钟"
+msgstr ""
 
 #: contents/lockscreen/config.qml:29
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Show under unlocking prompt"
+#, kde-format
 msgctxt "@item:inlistbox Clock shown only while unlock prompt is visible"
 msgid "Show on unlocking prompt"
-msgstr "显示在解锁框下方"
+msgstr ""
 
 #: contents/lockscreen/config.qml:30
-#, fuzzy, kde-format
-#| msgctxt "@option:radio"
-#| msgid "Never show clock"
+#, kde-format
 msgctxt "@item:inlistbox Clock never shown"
 msgid "Never show"
-msgstr "不显示时钟"
+msgstr ""
 
 #: contents/lockscreen/config.qml:53
 #, kde-format
@@ -1173,23 +1165,3 @@ msgstr "退出编辑模式"
 msgctxt "@info:whatsthis Accessible name"
 msgid "Panel Focus Indicator"
 msgstr "面板焦点指示器"
-
-#~ msgctxt "@title: group"
-#~ msgid "Show clock:"
-#~ msgstr "显示时钟："
-
-#~ msgctxt "@option:radio Clock always shown"
-#~ msgid "Always"
-#~ msgstr "始终显示"
-
-#~ msgctxt "@option:radio Clock shown only while unlock prompt is visible"
-#~ msgid "On unlocking prompt"
-#~ msgstr "仅在解锁提示时显示"
-
-#~ msgctxt "@option:radio"
-#~ msgid "Show clock only on unlocking prompt"
-#~ msgstr "仅在解锁提示时显示时钟"
-
-#~ msgctxt "@option:radio Clock never shown"
-#~ msgid "Never"
-#~ msgstr "不显示"

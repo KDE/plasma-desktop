@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-18 14:35+0000\n"
-"PO-Revision-Date: 2026-10-04 12:56+0200\n"
+"PO-Revision-Date: 2026-12-31 14:19+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: backend.cpp:336
 #, kde-format
@@ -128,66 +128,49 @@ msgid "Behavior"
 msgstr "Zachowanie"
 
 #: qml/ConfigAppearance.qml:49
-#, fuzzy, kde-format
-#| msgid "Show tooltips"
+#, kde-format
 msgctxt "@title:group for several checkboxes"
 msgid "In task tooltips:"
-msgstr "Pokaż mały podgląd okna po najechaniu na jego zadanie"
+msgstr "W podpowiedziach do zadania:"
 
 #: qml/ConfigAppearance.qml:53
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@item:inlistbox Completes the sentence 'Clicking grouped task shows small "
-#| "window previews' "
-#| msgid "Shows small window previews"
+#, kde-format
 msgctxt "@option:check section General"
 msgid "Show small window previews"
-msgstr "Pokaż ich podgląd w małych oknach"
+msgstr "Pokaż małe podglądy okien"
 
 #: qml/ConfigAppearance.qml:61
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over previews"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over preview"
 msgstr "Ukryj pozostałe okna po najechaniu na podgląd"
 
 #: qml/ConfigAppearance.qml:62
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Hide other windows when hovering over tooltips"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Hide other windows when hovering over task"
-msgstr "Ukryj pozostałe okna po najechaniu na wskazówki"
+msgstr "Ukryj pozostałe okna po najechaniu na zadanie"
 
 #: qml/ConfigAppearance.qml:69
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show media and volume controls in tooltip"
+#, kde-format
 msgctxt "@option:check completes In task tooltips …"
 msgid "Show media and volume controls"
-msgstr "Pokaż sterowanie nośnikami i głośnością w podpowiedzi"
+msgstr "Pokaż sterowanie nośnikami i głośnością"
 
 #: qml/ConfigAppearance.qml:78
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@title:group for pair of checkboxes"
 msgid "On tasks playing audio:"
-msgstr "Dodaj znacznik do zadania, gdy odtwarza dźwięk"
+msgstr "Na zadaniach odtwarzających dźwięk:"
 
 #: qml/ConfigAppearance.qml:82
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Show an indicator when a task is playing audio"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Show an indicator on task icon"
-msgstr "Dodaj znacznik do zadania, gdy odtwarza dźwięk"
+msgstr "Pokaż znacznik na ikonie zadania"
 
 #: qml/ConfigAppearance.qml:94
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Mute task when clicking indicator"
+#, kde-format
 msgctxt "@option:check On tasks playing audio…"
 msgid "Mute task when clicking indicator"
 msgstr "Wycisz zadanie po naciśnięciu na jego znacznik"
@@ -196,15 +179,13 @@ msgstr "Wycisz zadanie po naciśnięciu na jego znacznik"
 #, kde-format
 msgctxt "@option:check prefix, completes … Fill free space"
 msgid "In panel:"
-msgstr ""
+msgstr "Na pasku:"
 
 #: qml/ConfigAppearance.qml:106
-#, fuzzy, kde-format
-#| msgctxt "@option:check section General"
-#| msgid "Fill free space on panel"
+#, kde-format
 msgctxt "@option:check completes In panel …"
 msgid "Fill available free space"
-msgstr "Wypełnij pustą przestrzeń na pasku"
+msgstr "Wypełnij dostępną przestrzeń"
 
 #: qml/ConfigAppearance.qml:110
 #, kde-format
@@ -886,9 +867,9 @@ msgstr "Uruchom %1"
 msgctxt "@info:tooltip"
 msgid "There is %1 new message."
 msgid_plural "There are %1 new messages."
-msgstr[0] "Istnieje %1 nowa wiadomość."
-msgstr[1] "Istnieją %1 nowe wiadomości."
-msgstr[2] "Istnieje %1 nowych wiadomości."
+msgstr[0] "%1 nowa wiadomość."
+msgstr[1] "%1 nowe wiadomości."
+msgstr[2] "%1 nowych wiadomości."
 
 #: qml/Task.qml:185
 #, kde-format

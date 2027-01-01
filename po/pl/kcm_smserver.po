@@ -2,7 +2,7 @@
 # translation of kcmsmserver.po to
 # translation of kcmsmserver.po to
 # translation of kcmsmserver.po to Polish
-# Version: $Revision: 1756663 $
+# Version: $Revision: 1756730 $
 # SPDX-FileCopyrightText: 2014, 2019-2022, 2024-2026 Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>
 # Michal Rudolf <mrudolf@kdewebdev.org>, 2004, 2005, 2008, 2009.
 # Krzysztof Lichota <lichota@mimuw.edu.pl>, 2005.
@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-07-18 16:47+0200\n"
+"PO-Revision-Date: 2026-12-31 14:00+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 26.04.2\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #. i18n: ectx: label, entry (confirmLogout), group (General)
 #: smserversettings.kcfg:9
@@ -122,18 +122,16 @@ msgid "Session Restore"
 msgstr "Przywracanie posiedzenia"
 
 #: ui/main.qml:81
-#, fuzzy, kde-format
-#| msgid "On login"
+#, kde-format
 msgctxt "@title:group prefix for radiobuttons"
 msgid "On login:"
-msgstr "Przy logowaniu"
+msgstr "Przy logowaniu:"
 
 #: ui/main.qml:84
-#, fuzzy, kde-format
-#| msgid "Restore previous saved session"
+#, kde-format
 msgctxt "@option:radio Automatic style of session restoration"
 msgid "Restore apps from previous session"
-msgstr "Przywróć poprzednio zapisaną sesję"
+msgstr "Przywróć aplikacje z poprzedniego posiedzenia"
 
 #: ui/main.qml:95
 #, kde-format
@@ -142,22 +140,17 @@ msgid ""
 "When you log back in, Plasma will automatically reopen applications and "
 "windows that were running when you last logged out."
 msgstr ""
+"Gdy wejdziesz ponownie, to Plazma sama przywróci aplikacje i okna, które "
+"były otwarte, gdy wychodziłeś."
 
 #: ui/main.qml:103
-#, fuzzy, kde-format
-#| msgid "Restore previous saved session"
+#, kde-format
 msgctxt "@option:radio Manual style of session restoration"
 msgid "Restore manually saved session"
-msgstr "Przywróć poprzednio zapisaną sesję"
+msgstr "Przywróć ręcznie zapisane posiedzenie"
 
 #: ui/main.qml:114
-#, fuzzy, kde-kuit-format
-#| msgctxt "@info"
-#| msgid ""
-#| "A <interface>Save Session</interface> button will appear in the "
-#| "<interface>Application Launcher</interface> menu. When you click it, "
-#| "Plasma will remember the apps that are open and restore them on the next "
-#| "login. Click it again to replace the set of remembered apps."
+#, kde-kuit-format
 msgctxt "@info"
 msgid ""
 "Adds a <interface>Save Session</interface> button to the "
@@ -165,30 +158,23 @@ msgid ""
 "will remember the open apps and restore them on the next login. Click it "
 "again to replace the set of remembered apps."
 msgstr ""
-"Przycisk <interface>Zapisz posiedzenie</interface> pojawi się w "
+"Dodaje przycisk <interface>Zapisz posiedzenie</interface> w "
 "menu<interface>Menu Aplikacji</interface>. Po naciśnięciu na niego, Plazma "
 "zapamięta aplikacje, które są otwarte i przywróci je po ponownym "
-"uruchomieniu komputera. Naciśnij to ponownie, aby zastąpić zestaw "
+"uruchomieniu komputera. Naciśnij ten przycisk ponownie, aby zastąpić zestaw "
 "zapamiętanych aplikacji."
 
 #: ui/main.qml:123
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@option:radio Here 'session' refers to the technical concept of session "
-#| "restoration, whereby the windows that were open on logout are re-opened "
-#| "on the next login"
-#| msgid "Start with an empty session"
+#, kde-format
 msgctxt "@option:radio"
 msgid "Start with an empty session"
 msgstr "Rozpocznij puste posiedzenie"
 
 #: ui/main.qml:136
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Configure Ignored Applications…"
-msgstr "Pomiń aplikacje:"
+msgstr "Ustawienia pomijanych aplikacji…"
 
 #: ui/main.qml:150
 #, kde-format
@@ -197,60 +183,56 @@ msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
+"Uniemożliwiaj przywracanie wymienionych aplikacji wraz z pozostałymi. Dla "
+"aplikacji XWayland, należy wpisać ich nazwę pliku wykonywalnego (np. xterm)."
 
 #: ui/main.qml:160
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@title:dialog"
 msgid "Ignored Applications"
-msgstr "Pomiń aplikacje:"
+msgstr "Pomijane aplikacje"
 
 #: ui/main.qml:168
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Wybierz…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "Wpisz nazwę pliku wykonywalnego aplikacji XWayland (np. xterm)"
 
 #: ui/main.qml:183
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@action:button"
 msgid "Ignore this Application"
-msgstr "Pomiń aplikacje:"
+msgstr "Pomiń tę aplikację"
 
 #: ui/main.qml:185
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Ignored applications:"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add %1 to the list of ignored applications"
-msgstr "Pomiń aplikacje:"
+msgstr "Dodaj %1 do spisu pomijanych aplikacji"
 
 #: ui/main.qml:186
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Add an application to the list of ignored applications"
-msgstr ""
+msgstr "Dodaj aplikację do spisu pomijanych aplikacji"
 
 #: ui/main.qml:226
 #, kde-format
 msgctxt "@action:button"
 msgid "Remove"
-msgstr ""
+msgstr "Usuń"
 
 #: ui/main.qml:227
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Remove %1 from the list of ignored applications"
-msgstr ""
+msgstr "Usuń %1 ze spisu pomijanych aplikacji"
 
 #~ msgctxt "@title:group"
 #~ msgid "General"
