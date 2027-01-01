@@ -355,10 +355,6 @@ Item {
                             return "white";
                         }
 
-                        if (main.selected) {
-                            return Kirigami.Theme.highlightedTextColor;
-                        }
-
                         return Kirigami.Theme.textColor;
 
                     }
@@ -383,6 +379,8 @@ Item {
                         hovered: impl.hovered
                         pressed: main.selected
                         active: Window.active
+                        // Toggling the selection changes the icon by a small step
+                        opacity: 0.5
                     }
                 }
 
