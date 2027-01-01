@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-17 03:07+0000\n"
-"PO-Revision-Date: 2026-10-04 12:51+0200\n"
+"PO-Revision-Date: 2026-12-31 14:05+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
 "Language: pl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 "
 "|| n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.08.2\n"
 
 #: kcm.cpp:57
 #, kde-format
@@ -77,19 +77,20 @@ msgstr "Odłączono urządzenie wskazujące. Nie znaleziono innych urządzeń."
 #: kwinwaylandbackend.cpp:45
 #, kde-format
 msgid "Critical error on reading fundamental device infos for touchpad %1."
-msgstr "Krytyczny błąd przy odczycie podstawowych informacji o gładziku %1."
+msgstr ""
+"Krytyczny błąd przy odczycie podstawowych informacji o płytce dotykowej %1."
 
 #: ui/main.qml:69
 #, kde-format
 msgctxt "@info:status placeholdermessage text"
 msgid "No touchpad found"
-msgstr "Nie znaleziono gładzika"
+msgstr "Nie znaleziono żadnej płytki dotykowej"
 
 #: ui/main.qml:70
 #, kde-format
 msgctxt "@info:usagetip placeholdermessage explanation"
 msgid "Connect an external touchpad"
-msgstr "Podłącz swój zewnętrzny gładzik"
+msgstr "Podłącz swoją zewnętrzną płytkę dotykową"
 
 #: ui/main.qml:87
 #, kde-format
@@ -328,8 +329,8 @@ msgid ""
 "Tap, then tap and immediately slide finger over the touchpad to drag. Lift "
 "finger to drop."
 msgstr ""
-"Stuknij, a następnie stuknij i natychmiastowo przesuń palcem po gładziku, "
-"aby rozpocząć przeciągnie. Oderwij palec, aby przerwać."
+"Stuknij, a następnie stuknij i natychmiastowo przesuń palcem po płytce "
+"dotykowej, aby rozpocząć przeciągnie. Oderwij palec, aby przerwać."
 
 #: ui/main.qml:595
 #, kde-format
