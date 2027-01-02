@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: plasma-desktop\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-08-31 11:58+0200\n"
-"Last-Translator: Libor Filipek <libor.filipek@gmail.com>\n"
+"PO-Revision-Date: 2026-12-30 22:38+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
@@ -721,19 +721,15 @@ msgid "0%"
 msgstr "0%"
 
 #: ui/StylusTab.qml:440
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "This curve controls the relationship between the pressure on the stylus "
-#| "and the pressure values received by applications."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "This curve controls the relationship between the pressure on the stylus and "
 "the pressure values received by applications. Drag the two handles to modify "
 "the curve."
 msgstr ""
-"Tato křivka řídí vztah mezi tlakem na stylus a hodnotami tlaku přijímanými "
-"aplikacemi."
+"Tato křivka určuje vztah mezi tlakem vyvíjeným na hrot a hodnotami tlaku, "
+"které aplikace přijímají. K úpravě křivky přetáhněte obě úchytky."
 
 #: ui/StylusTab.qml:445
 #, kde-format

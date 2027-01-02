@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-27 07:59+0200\n"
+"PO-Revision-Date: 2026-12-30 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -179,20 +179,14 @@ msgid "Configure Ignored Applications…"
 msgstr "Настроить исключённые приложения…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Не запускать указанные приложения вместе с остальными приложениями "
-"восстанавливаемого сеанса. Указывайте идентификатор desktop-файла приложения "
-"(например, org.kde.kate.desktop), а для приложений XWayland — имя "
+"восстанавливаемого сеанса. Для приложений XWayland указывайте имя "
 "исполняемого файла (например, xterm)."
 
 #: ui/main.qml:160
@@ -205,13 +199,13 @@ msgstr "Исключённые приложения"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Выбрать…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "Введите имя исполняемого файла приложения XWayland (например, xterm)"
 
 #: ui/main.qml:183
 #, kde-format

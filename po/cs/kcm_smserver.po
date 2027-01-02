@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kcmsmserver\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-30 01:14+0000\n"
-"PO-Revision-Date: 2026-11-26 01:28+0100\n"
+"PO-Revision-Date: 2026-12-30 22:38+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -167,21 +167,15 @@ msgid "Configure Ignored Applications…"
 msgstr "Nastavit ignorované aplikace…"
 
 #: ui/main.qml:150
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Prevent specified applications from autostarting with other session-"
-#| "restored apps. Use each application's desktop file identifier (e.g. org."
-#| "kde.kate.desktop) or, for XWayland apps, its executable name (e.g. xterm)."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Prevent specified applications from autostarting with other session-restored "
 "apps. For XWayland apps, specify their executable name (e.g. xterm)."
 msgstr ""
 "Zabránit automatickému spuštění určených aplikací společně s ostatními "
-"aplikacemi obnovenými při spuštění sezení. Použijte identifikátor souboru "
-"desktop dané aplikace (např. org.kde.kate.desktop) nebo, v případě aplikací "
-"XWayland, název jejího spustitelného souboru (např. xterm)."
+"aplikacemi obnovenými při spuštění sezení. U aplikací XWayland zadejte název "
+"jejich spustitelného souboru (např. xterm)."
 
 #: ui/main.qml:160
 #, kde-format
@@ -193,13 +187,13 @@ msgstr "Ignorované aplikace"
 #, kde-format
 msgctxt "@action:button choose app to exclude, opens dialog"
 msgid "Choose…"
-msgstr ""
+msgstr "Vybrat…"
 
 #: ui/main.qml:177
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Enter XWayland app executable name (e.g. xterm)"
-msgstr ""
+msgstr "Zadejte název spustitelného souboru pro XWayland (např. xterm)"
 
 #: ui/main.qml:183
 #, kde-format
