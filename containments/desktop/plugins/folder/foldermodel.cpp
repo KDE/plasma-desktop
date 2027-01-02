@@ -1237,7 +1237,7 @@ void FolderModel::addDragImage(QDrag *drag, int x, int y)
     QPoint offset = rect.topLeft();
     rect.translate(-offset.x(), -offset.y());
 
-    QImage dragImage(rect.size() * dpr, QImage::Format_RGBA8888);
+    QImage dragImage(rect.size() * dpr, QImage::Format_ARGB32_Premultiplied);
     dragImage.setDevicePixelRatio(dpr);
     dragImage.fill(Qt::transparent);
 
@@ -1257,6 +1257,7 @@ void FolderModel::addDragImage(QDrag *drag, int x, int y)
         // FIXME HACK: Operate on copy.
         image->rect.translate(m_dragHotSpotScrollOffset.x(), m_dragHotSpotScrollOffset.y());
     }
+    painter.end();
 
     drag->setPixmap(QPixmap::fromImage(dragImage));
     drag->setHotSpot(QPoint(x - offset.x(), y - offset.y()));
